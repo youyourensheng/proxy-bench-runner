@@ -97,7 +97,7 @@ def main():
     os.makedirs(args.outdir, exist_ok=True)
 
     log = open("mihomo.log", "wb")
-    proc = subprocess.Popen([args.mihomo, "-d", ".", "-c", "mihomo_config.yaml"],
+    proc = subprocess.Popen([args.mihomo, "-d", ".", "-f", "mihomo_config.yaml"],
                             stdout=log, stderr=subprocess.STDOUT)
     all_results = []
     try:
