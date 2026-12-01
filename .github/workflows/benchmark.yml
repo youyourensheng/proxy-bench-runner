@@ -40,7 +40,7 @@ jobs:
 
       - name: Layer 1 - stdlib full benchmark (TCP + HTTP + speed, ALL nodes, deduped)
         run: |
-          python3 proxy_benchmark.py data/all.txt --download --workers 150 --limit 0 --outdir out/ 2>&1 | tee layer1.txt
+          python3 proxy_benchmark.py data/all.txt --tcp-only --workers 200 --limit 0 --outdir out/ 2>&1 | tee layer1.txt
 
       - name: Download mihomo core
         run: |
