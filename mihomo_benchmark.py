@@ -135,11 +135,14 @@ def main():
                 print(f"[mihomo] provider {name} error: {e}", flush=True); continue
             proxies = pinfo.get("proxies", [])
             print(f"[mihomo] {name}: {len(proxies)} proxies", flush=True)
-            # trigger health check (tests all nodes)
+            # trigger health check (tests all nodes); tolerate non-JSON/empty 204 response
             try:
-                api(f"/providers/proxies/{name}/healthcheck?url={urllib.parse.quote(TEST_URL, safe='')}")
+                hurl = f"http://127.0.0.1:{API_PORT}/providers/proxies/{name}/healthcheck?url={urllib.parse.quote(TEST_URL, safe='')}"
+                hreq = urllib.request.Request(hurl, headers={"Authorization": f"Bearer {API_SECRET}"})
+                with urllib.request.urlopen(hreq, timeout=180) as hr:
+                    hr.read()  # ignore body; healthcheck returns 204 with no content
             except Exception as e:
-                print(f"[mihomo] {name} healthcheck err: {e}", flush=True)
+                print(f"[mihomo] {name} healthcheck note: {e}", flush=True)
             # re-fetch to get updated delays
             try:
                 pinfo = api(f"/providers/proxies/{name}")
