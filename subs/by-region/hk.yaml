@@ -1,0 +1,106 @@
+# 地区-HK | 9 nodes
+proxies:
+  - name: "HK VLESS-19 | free-nodes"
+    type: vless
+    server: e9a8144e-5237-488a-afb1-9ca3d8d54c80@152.175.6.229
+    port: 31884
+    # full params preserved via source subscription
+  - name: "🇭🇰_HK_香港_IPV4"
+    type: anytls
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: "0324fbc29561"
+    tls: "true"
+    servername: "images.ctfassets.net"
+    sni: "images.ctfassets.net"
+    skip-cert-verify: "true"
+    client-fingerprint: "chrome"
+  - name: "🇭🇰_HK_香港_IPV4 (2)"
+    type: anytls
+    server: ibsdsf.df6h451rh.xin
+    port: 443
+    password: "2902c46c8493"
+    tls: "true"
+    servername: "docs.microsoft.com"
+    sni: "docs.microsoft.com"
+    skip-cert-verify: "true"
+  - name: "🇭🇰 香港 | HKG #1"
+    type: vmess
+    server: 47.244.120.197
+    port: 44867
+    cipher: "auto"
+    uuid: "845e6b08-2919-4290-ade0-5dc7dcea59ca"
+    alterId: "0"
+    network: "ws"
+    tls: "false"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "🇭🇰 香港 | HKG 2"
+    type: vless
+    server: hk3.78b6f218-a566-9905-b660-cd30c9ea0e03.fec87cb9.the-best-airport.com
+    port: 443
+    uuid: "8c77c9ba-92ee-4869-88b3-ab37a57631ac"
+    network: "tcp"
+    tls: "true"
+    servername: "baidu.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "🇭🇰 香港 | HKG 3"
+    type: vless
+    server: 8.217.1.203
+    port: 8443
+    uuid: "8b17beac-b143-447d-aa68-14cbb121a602"
+    network: "tcp"
+    tls: "true"
+    servername: "www.apple.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "香港"
+    type: vmess
+    server: 85.137.247.54
+    port: 18565
+    cipher: "auto"
+    uuid: "853a251f-de85-40cc-84a6-ab8748c7258c"
+    alterId: "0"
+    tls: "false"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "香港 (2)"
+    type: vless
+    server: 107.149.82.48
+    port: 443
+    uuid: "9bed887b-155e-4730-b9a3-9cc7528a3c86"
+    tls: "true"
+    servername: "www.17173.com"
+    sni: "www.17173.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "HK - zhuhai.uk"
+    type: http
+    server: 202.85.53.25
+    port: 443
+    tls: "true"
+    skip-cert-verify: "true"
+
+proxy-groups:
+  - name: "地区-HK"
+    type: url-test
+    proxies:
+      - "HK VLESS-19 | free-nodes"
+      - "🇭🇰_HK_香港_IPV4"
+      - "🇭🇰_HK_香港_IPV4 (2)"
+      - "🇭🇰 香港 | HKG #1"
+      - "🇭🇰 香港 | HKG 2"
+      - "🇭🇰 香港 | HKG 3"
+      - "香港"
+      - "香港 (2)"
+      - "HK - zhuhai.uk"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-HK
