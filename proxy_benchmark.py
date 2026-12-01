@@ -1,54 +1,52 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-proxy_benchmark.py - Server-side proxy benchmark tool (stdlib only)
+proxy_benchmark.py v2 - Server-side proxy benchmark (stdlib only)
 
-Features:
-  1. TCP handshake latency (ms) - measures round-trip to node IP:Port
-  2. HTTP connectivity - real request through HTTP/SOCKS proxy
-  3. Download speed - measures bytes/sec through proxy
-  4. Results sorted by latency, marked alive/dead
+v2 changes:
+  - Dedup by normalized host:port (cross-protocol), keep all schemes seen
+  - Benchmark ALL nodes by default (--limit 0 = no limit)
+  - Skip HTTP probe entirely when TCP fails (major speedup)
+  - Break speed-test endpoint loop as soon as enough bytes received
+  - Emit structured results.json + sorted Clash YAML subscription
 
-Input support:
-  - Base64 subscription (v2rayfree / TGParse format)
-  - Plain text ip:port (HTTP/SOCKS)
-  - Standard proxy URI (http:// socks5:// ss:// vless:// etc.)
-
-NOTE:
-  - TCP latency measures "this host -> node entry", not the real exit
-  - HTTP/speed test works for http/socks5 proxies only
-  - Encrypted protocols (ss/vless/vmess/trojan) need a client core;
-    this script extracts their host:port for TCP latency but skips HTTP test
-  - For full-protocol latency use Clash/Mihomo url-test (clash_测速配置.yaml)
+Outputs:
+  report.txt            human-readable report
+  results.json          all results (structured)
+  sorted_proxies.yaml   Clash proxies sorted by TCP latency (reachable only)
+  http_nodes.yaml       local proxy-provider file for mihomo step
 
 Usage:
-  python3 proxy_benchmark.py <file> [--tcp-only] [--workers 50] [--limit 100]
-  python3 proxy_benchmark.py --text "1.2.3.4:8080\n5.6.7.8:1080"
+  python3 proxy_benchmark.py <file> [--download] [--workers 100] [--limit 0]
 """
 
 import argparse
 import base64
 import concurrent.futures
+import json
+import os
 import re
 import socket
-import sys
 import time
 import urllib.request
-from urllib.parse import urlparse
 
 TEST_URL = "http://www.gstatic.com/generate_204"
-# 测速端点：多个候选，取能返回实际内容的
 SPEED_URLS = [
     "http://speed.cloudflare.com/__down?bytes=102400",
     "https://www.google.com",
     "http://www.gstatic.com/generate_204",
 ]
+MIN_SPEED_BYTES = 1024  # stop fetching endpoints once we have this much
+TCP_TIMEOUT = 3
+HTTP_TIMEOUT = 8
 
 
-def decode_b64(s):
+def decode_b64(s, urlsafe=False):
     s = s.strip()
     s += "=" * (-len(s) % 4)
     try:
+        if urlsafe:
+            s = s.replace("-", "+").replace("_", "/")
         return base64.b64decode(s).decode("utf-8", "ignore")
     except Exception:
         return ""
@@ -57,36 +55,95 @@ def decode_b64(s):
 def parse_entry(line):
     """Return (scheme, host, port, raw) or None."""
     line = line.strip()
-    if not line or line.startswith("#"):
+    if not line or line.startswith("#") or line.startswith("proxies:"):
         return None
-    # Base64 blob: try decode if it looks like base64
-    if re.fullmatch(r"[A-Za-z0-9+/=]+", line) and len(line) > 40:
-        dec = decode_b64(line)
-        if dec and ("://" in dec or ":" in dec):
-            line = dec.strip().splitlines()[0]
+    if line.startswith("- "):
+        line = line[2:].strip()
+    if line.startswith("name:") or line.startswith("server:") or line.startswith("port:"):
+        return None
+
     # Standard URI
-    m = re.match(r"^([a-z0-9+]+)://(.+)$", line, re.I)
+    m = re.match(r"^([a-z0-9+]+)://([^?#\s]+)", line, re.I)
     if m:
         scheme, rest = m.group(1).lower(), m.group(2)
-        # strip userinfo
         rest = rest.split("@")[-1]
         hostport = rest.split("?")[0].split("#")[0]
         if ":" in hostport:
-            host, port = hostport.rsplit(":", 1)
-            port = re.sub(r"\D", "", port)
-            if port and host:
+            host, port_s = hostport.rsplit(":", 1)
+            port_s = re.sub(r"\D", "", port_s)
+            if host and port_s:
                 try:
-                    return scheme, host.strip("[]"), int(port), line
+                    p = int(port_s)
+                    if 1 <= p <= 65535:
+                        return scheme, host.strip("[]"), p, line
                 except ValueError:
-                    return None
+                    pass
     # bare ip:port
     m = re.match(r"^(\d{1,3}(?:\.\d{1,3}){3}):(\d{2,5})$", line)
     if m:
-        return "http", m.group(1), int(m.group(2)), line
+        p = int(m.group(2))
+        if 1 <= p <= 65535:
+            return "http", m.group(1), p, line
+    # Clash YAML server/port paired lines
     return None
 
 
-def tcp_latency(host, port, timeout=3):
+def parse_clash_yaml(content):
+    """Extract (host, port) pairs from Clash YAML proxies block."""
+    out = []
+    servers = re.findall(r"^\s*server:\s*([^\s#]+)", content, re.M)
+    ports = re.findall(r"^\s*port:\s*(\d+)", content, re.M)
+    for h, p in zip(servers, ports):
+        try:
+            out.append(("clash", h.strip(), int(p), f"{h}:{p}"))
+        except ValueError:
+            pass
+    return out
+
+
+def norm_key(scheme, host, port):
+    """Cross-protocol dedup key: same host:port == one endpoint."""
+    return f"{host.lower()}:{port}"
+
+
+def load_entries(path=None, text=None):
+    content = text.replace("\\n", "\n") if text else open(path, encoding="utf-8", errors="ignore").read()
+    merged = {}
+    order = []
+
+    def add(e):
+        scheme, host, port, raw = e
+        k = norm_key(scheme, host, port)
+        if k not in merged:
+            merged[k] = {"scheme": scheme, "host": host, "port": port,
+                         "schemes": {scheme}, "raw": raw, "count": 1}
+            order.append(k)
+        else:
+            merged[k]["schemes"].add(scheme)
+            merged[k]["count"] += 1
+
+    # collect all raw lines (decode base64 subscriptions)
+    lines = []
+    for line in content.splitlines():
+        s = line.strip()
+        if re.fullmatch(r"[A-Za-z0-9+/=_-]{100,}", s):
+            dec = decode_b64(s, urlsafe=("-" in s or "_" in s))
+            lines.extend(dec.splitlines())
+        else:
+            lines.append(line)
+
+    for line in lines:
+        e = parse_entry(line)
+        if e:
+            add(e)
+    # Clash YAML style
+    for e in parse_clash_yaml(content):
+        add(e)
+
+    return [merged[k] for k in order]
+
+
+def tcp_latency(host, port, timeout=TCP_TIMEOUT):
     t0 = time.time()
     try:
         with socket.create_connection((host, port), timeout=timeout):
@@ -95,78 +152,95 @@ def tcp_latency(host, port, timeout=3):
         return None
 
 
-def http_probe_via(scheme, host, port, timeout=8, download=False):
-    """Real HTTP request through http/socks proxy. Returns (ok, latency_ms, speed_kbps)."""
+def http_probe(scheme, host, port, download=False):
+    """HTTP connectivity + optional speed. Returns (ok, ms, speed_kbps)."""
     if scheme not in ("http", "https", "socks5", "socks"):
         return None, None, None
     px = f"{scheme}://{host}:{port}"
-    handler = urllib.request.ProxyHandler({"http": px, "https": px})
-    opener = urllib.request.build_opener(handler)
+    opener = urllib.request.build_opener(
+        urllib.request.ProxyHandler({"http": px, "https": px})
+    )
     t0 = time.time()
     try:
-        # 先测连通性延迟
-        opener.open(TEST_URL, timeout=timeout).read(64)
+        opener.open(TEST_URL, timeout=HTTP_TIMEOUT).read(64)
         ms = int((time.time() - t0) * 1000)
-        speed = None
-        if download:
-            # 再测下载速度：尝试多个端点，用返回内容最多的那个
-            best = (0, 0.0)  # (bytes, elapsed)
-            for url in SPEED_URLS:
-                try:
-                    t1 = time.time()
-                    data = opener.open(url, timeout=timeout).read()
-                    el = time.time() - t1
-                    if len(data) > best[0]:
-                        best = (len(data), el)
-                except Exception:
-                    continue
-            if best[1] > 0 and best[0] > 0:
-                speed = round(best[0] / 1024 / best[1], 1)
-        return True, ms, speed
     except Exception:
         return False, None, None
 
+    speed = None
+    if download:
+        best = (0, 0.0)
+        for url in SPEED_URLS:
+            try:
+                t1 = time.time()
+                data = opener.open(url, timeout=HTTP_TIMEOUT).read()
+                el = time.time() - t1
+                if len(data) > best[0]:
+                    best = (len(data), el)
+                if best[0] >= MIN_SPEED_BYTES:
+                    break  # early exit: enough data
+            except Exception:
+                continue
+        if best[1] > 0 and best[0] > 0:
+            speed = round(best[0] / 1024 / best[1], 1)
+    return True, ms, speed
 
-def check(entry, tcp_only=False, download=False):
-    scheme, host, port, raw = entry
+
+def check(node, tcp_only=False, download=False):
+    scheme = node["scheme"]
+    host = node["host"]
+    port = node["port"]
     lat = tcp_latency(host, port)
-    result = {"scheme": scheme, "host": host, "port": port, "tcp": lat}
+    r = {
+        "scheme": scheme, "host": host, "port": port,
+        "schemes": sorted(node["schemes"]), "dup_count": node["count"],
+        "tcp_ms": lat, "tcp_ok": lat is not None,
+        "http_ok": None, "http_ms": None, "speed_kbps": None,
+    }
+    # KEY OPTIMIZATION: skip HTTP probe when TCP failed
+    if lat is None:
+        return r
     if not tcp_only and scheme in ("http", "https", "socks5", "socks"):
-        ok, hms, speed = http_probe_via(scheme, host, port, download=download)
-        result["http_ok"] = ok
-        result["http_ms"] = hms
-        result["speed_kbps"] = speed
-    else:
-        result["http_ok"] = None
-    return result
+        ok, hms, spd = http_probe(scheme, host, port, download=download)
+        r["http_ok"], r["http_ms"], r["speed_kbps"] = ok, hms, spd
+    return r
 
 
-def load_entries(path=None, text=None):
-    if text:
-        content = text.replace("\\n", "\n")
-    else:
-        content = open(path, encoding="utf-8", errors="ignore").read()
-    entries = []
-    seen = set()
-    for line in content.splitlines():
-        # A base64 subscription: one long line decoding to many URIs
-        if re.fullmatch(r"[A-Za-z0-9+/=]+", line.strip()) and len(line.strip()) > 100:
-            decoded = decode_b64(line)
-            for sub in decoded.splitlines():
-                e = parse_entry(sub)
-                if e:
-                    k = (e[0], e[1], e[2])
-                    if k not in seen:
-                        seen.add(k)
-                        entries.append(e)
-            continue
-        e = parse_entry(line)
-        if e:
-            k = (e[0], e[1], e[2])
-            if k not in seen:
-                seen.add(k)
-                entries.append(e)
-    return entries
+def write_outputs(results, outdir="."):
+    os.makedirs(outdir, exist_ok=True)
+    alive = [r for r in results if r["tcp_ok"]]
+    alive.sort(key=lambda r: r["tcp_ms"])
+
+    # structured JSON
+    with open(f"{outdir}/results.json", "w", encoding="utf-8") as f:
+        json.dump({"total": len(results), "tcp_alive": len(alive),
+                   "results": sorted(results, key=lambda r: (r["tcp_ms"] is None, r["tcp_ms"] or 0))},
+                  f, ensure_ascii=False, indent=1)
+
+    # sorted Clash subscription (reachable nodes only, prefer http/socks5 when available)
+    lines = ["proxies:"]
+    for r in alive:
+        typ = "socks5" if "socks5" in r["schemes"] or "socks" in r["schemes"] else \
+              ("http" if "http" in r["schemes"] or "https" in r["schemes"] else "http")
+        lines.append(f'  - name: "{r["host"]}:{r["port"]}-{r["tcp_ms"]}ms"')
+        lines.append(f"    type: {typ}")
+        lines.append(f"    server: {r['host']}")
+        lines.append(f"    port: {r['port']}")
+        lines.append("    udp: false")
+    with open(f"{outdir}/sorted_proxies.yaml", "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+    # mihomo local proxy-provider file (http/socks nodes with TCP alive)
+    with open(f"{outdir}/http_nodes.yaml", "w", encoding="utf-8") as f:
+        f.write("proxies:\n")
+        n = 0
+        for r in alive:
+            if r["scheme"] in ("http", "https", "socks5", "socks"):
+                typ = "socks5" if r["scheme"].startswith("socks") else "http"
+                f.write(f'  - name: "H{n}-{r["host"]}"\n    type: {typ}\n'
+                        f'    server: {r["host"]}\n    port: {r["port"]}\n    udp: false\n')
+                n += 1
+    return alive, n
 
 
 def main():
@@ -174,44 +248,52 @@ def main():
     ap.add_argument("file", nargs="?")
     ap.add_argument("--text")
     ap.add_argument("--tcp-only", action="store_true")
-    ap.add_argument("--download", action="store_true", help="measure download speed")
-    ap.add_argument("--workers", type=int, default=50)
-    ap.add_argument("--limit", type=int, default=100)
+    ap.add_argument("--download", action="store_true")
+    ap.add_argument("--workers", type=int, default=100)
+    ap.add_argument("--limit", type=int, default=0, help="0 = ALL nodes")
+    ap.add_argument("--outdir", default=".")
     args = ap.parse_args()
 
     if not args.file and not args.text:
         ap.error("provide a file or --text")
 
-    entries = load_entries(args.file, args.text)
-    print(f"[INFO] parsed {len(entries)} nodes")
-    entries = entries[: args.limit]
-    print(f"[INFO] benchmarking {len(entries)} nodes (workers={args.workers})...")
+    nodes = load_entries(args.file, args.text)
+    print(f"[INFO] parsed+dedup {len(nodes)} unique nodes", flush=True)
+    if args.limit > 0:
+        nodes = nodes[:args.limit]
+        print(f"[INFO] limited to {len(nodes)} nodes", flush=True)
+    else:
+        print(f"[INFO] benchmarking ALL {len(nodes)} nodes (workers={args.workers})", flush=True)
 
+    t0 = time.time()
     results = []
+    done = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
-        for r in ex.map(lambda e: check(e, args.tcp_only, args.download), entries):
-            results.append(r)
+        futs = {ex.submit(check, n, args.tcp_only, args.download): n for n in nodes}
+        for fut in concurrent.futures.as_completed(futs):
+            results.append(fut.result())
+            done += 1
+            if done % 500 == 0:
+                print(f"[PROGRESS] {done}/{len(nodes)} elapsed={int(time.time()-t0)}s", flush=True)
 
-    alive = [r for r in results if r["tcp"] is not None]
-    alive.sort(key=lambda r: r["tcp"])
-    print(f"[INFO] TCP alive: {len(alive)}/{len(results)}")
-
-    print("\n=== TOP NODES BY TCP LATENCY ===")
-    print(f"{'scheme':10} {'host':28} {'port':6} {'tcp_ms':8} {'http':6} {'http_ms':8} {'KB/s':8}")
-    for r in alive[:30]:
-        hok = "-" if r.get("http_ok") is None else ("OK" if r["http_ok"] else "FAIL")
-        hms = r.get("http_ms") or "-"
-        spd = r.get("speed_kbps") or "-"
-        print(f"{r['scheme']:10} {r['host'][:28]:28} {r['port']:<6} "
-              f"{r['tcp']:<8} {str(hok):6} {str(hms):8} {str(spd):8}")
-
+    alive, http_n = write_outputs(results, args.outdir)
     http_ok = [r for r in results if r.get("http_ok") is True]
-    if http_ok:
-        http_ok.sort(key=lambda r: (r.get("http_ms") or 9999))
-        print("\n=== HTTP VERIFIED (connectivity + speed) ===")
-        for r in http_ok[:20]:
-            print(f"{r['scheme']:10} {r['host'][:28]:28} {r['port']:<6} "
-                  f"http_ms={r.get('http_ms')} speed={r.get('speed_kbps')}KB/s")
+
+    print(f"\n[INFO] TCP alive: {len(alive)}/{len(results)}  "
+          f"HTTP verified: {len(http_ok)}  elapsed={int(time.time()-t0)}s")
+    print("\n=== TOP 30 BY TCP LATENCY ===")
+    print(f"{'scheme':10} {'host':28} {'port':7} {'tcp_ms':8} {'http':6} {'http_ms':8} {'KB/s':9}")
+    for r in alive[:30]:
+        hok = "-" if r["http_ok"] is None else ("OK" if r["http_ok"] else "FAIL")
+        print(f"{r['scheme']:10} {r['host'][:28]:28} {r['port']:<7} {r['tcp_ms']:<8} "
+              f"{hok:6} {str(r['http_ms'] or '-'):8} {str(r['speed_kbps'] or '-'):9}")
+    http_ok.sort(key=lambda r: r.get("http_ms") or 99999)
+    print("\n=== HTTP VERIFIED (connectivity + speed), top 50 ===")
+    for r in http_ok[:50]:
+        print(f"{r['scheme']:10} {r['host'][:28]:28} {r['port']:<7} "
+              f"http_ms={r['http_ms']} speed={r['speed_kbps']}KB/s")
+    print(f"\n[OUTPUT] results.json / sorted_proxies.yaml / http_nodes.yaml "
+          f"({http_n} http/socks nodes) in {args.outdir}")
 
 
 if __name__ == "__main__":
