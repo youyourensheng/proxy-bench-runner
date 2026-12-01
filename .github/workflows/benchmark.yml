@@ -153,3 +153,11 @@ jobs:
           publish_dir: ./out
           publish_branch: gh-pages
           keep_files: true
+
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 9fcb3a5b205b42deec4c1aca1b948f85
+        run: |
+          npm install -g wrangler >/dev/null 2>&1
+          npx wrangler pages deploy out --project-name proxy-bench --branch main 2>&1 | tee cf-deploy.txt
