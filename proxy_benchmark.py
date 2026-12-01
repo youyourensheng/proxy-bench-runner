@@ -37,8 +37,12 @@ import urllib.request
 from urllib.parse import urlparse
 
 TEST_URL = "http://www.gstatic.com/generate_204"
-# 测速端点：返回约 100KB 实际内容，用于计算下载速度
-SPEED_URL = "http://speed.cloudflare.com/__down?bytes=102400"
+# 测速端点：多个候选，取能返回实际内容的
+SPEED_URLS = [
+    "http://speed.cloudflare.com/__down?bytes=102400",
+    "https://www.google.com",
+    "http://www.gstatic.com/generate_204",
+]
 
 
 def decode_b64(s):
@@ -105,12 +109,19 @@ def http_probe_via(scheme, host, port, timeout=8, download=False):
         ms = int((time.time() - t0) * 1000)
         speed = None
         if download:
-            # 再测下载速度
-            t1 = time.time()
-            data = opener.open(SPEED_URL, timeout=timeout).read()
-            elapsed = time.time() - t1
-            if elapsed > 0:
-                speed = round(len(data) / 1024 / elapsed, 1)
+            # 再测下载速度：尝试多个端点，用返回内容最多的那个
+            best = (0, 0.0)  # (bytes, elapsed)
+            for url in SPEED_URLS:
+                try:
+                    t1 = time.time()
+                    data = opener.open(url, timeout=timeout).read()
+                    el = time.time() - t1
+                    if len(data) > best[0]:
+                        best = (len(data), el)
+                except Exception:
+                    continue
+            if best[1] > 0 and best[0] > 0:
+                speed = round(best[0] / 1024 / best[1], 1)
         return True, ms, speed
     except Exception:
         return False, None, None
