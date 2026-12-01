@@ -121,6 +121,7 @@ jobs:
           Layer1 (stdlib): <b>{l1.get("tcp_alive",0)}</b>/{l1.get("total",0)} TCP alive<br>
           Layer2 (mihomo all-protocol): <b>{l2.get("alive",0)}</b>/{l2.get("total",0)} nodes alive</div>
           <div class="links">
+          <a href="subscriptions.html">订阅中心 (分类订阅)</a>
           <a href="sorted_proxies.yaml">sorted_proxies.yaml (import)</a>
           <a href="mihomo_report.txt">mihomo report</a>
           <a href="results.json">results.json</a>
@@ -138,6 +139,12 @@ jobs:
           (out/'index.html').write_text(page)
           print('report built', stamp)
           PY
+
+      - name: Export classified subscriptions
+        run: |
+          cp sorted_proxies.yaml out/ 2>/dev/null || true
+          [ -f out/sorted_proxies.yaml ] || cp sorted_proxies.yaml out/ 2>/dev/null || true
+          python3 export_subscriptions.py out/ 2>&1 | tee export.txt
 
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@v4
