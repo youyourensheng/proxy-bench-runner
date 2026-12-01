@@ -31,9 +31,24 @@ API_SECRET = "bench"
 TEST_URL = "http://www.gstatic.com/generate_204"
 
 SOURCES = {
+    # 原有核心源
     "v2rayfree": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
     "au1rxx": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/clash.yaml",
     "tgparse": "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed",
+    # 新加入：全网/开源社区验证有效 (200 + 有内容)
+    "pawdroid": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
+    "pawdroid_cf": "https://sub.shadowsharing.com/sub",
+    "anaer": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
+    "ermaozi": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
+    "vxiaov": "https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml",
+    "free18": "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml",
+    "zhuhai_nodes": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt",
+    "zhuhai_clash": "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
+    # Au1rxx 按国家分片（真实路径 output/by-country/）
+    "au1_us": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-US.yaml",
+    "au1_jp": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-JP.yaml",
+    "au1_sg": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-SG.yaml",
+    "au1_hk": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-HK.yaml",
 }
 
 
