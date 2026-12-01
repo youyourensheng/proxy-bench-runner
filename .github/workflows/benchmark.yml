@@ -1,0 +1,68 @@
+name: Proxy Benchmark
+
+# 在 GitHub 远程服务器(runner)上做真正的服务器端测速：TCP 延迟 + HTTP 连通性 + 下载速度
+# 定时运行：每 6 小时一次，也可手动触发
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download fresh proxy lists
+        run: |
+          mkdir -p data sources out
+          i=0
+          while IFS= read -r url; do
+            [ -z "$url" ] && continue
+            case "$url" in \#*) continue;; esac
+            i=$((i+1))
+            curl -fsSL --max-time 30 -A 'Mozilla/5.0' "$url" -o "sources/src_$i.txt" || echo "skip $url"
+          done < proxy_sources.txt
+          cat sources/*.txt > data/all.txt 2>/dev/null || true
+          echo "downloaded $(wc -l < data/all.txt 2>/dev/null || echo 0) lines"
+
+      - name: Run server-side benchmark
+        run: |
+          python3 proxy_benchmark.py data/all.txt --download --workers 60 --limit 300 > report.txt 2>&1 || true
+          cat report.txt
+
+      - name: Build report page
+        run: |
+          python3 - <<'PY'
+          import datetime, html, pathlib
+          txt = pathlib.Path('report.txt').read_text(errors='ignore') if pathlib.Path('report.txt').exists() else '(no report)'
+          now = datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC')
+          page = f"""<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+          <meta name="viewport" content="width=device-width,initial-scale=1">
+          <title>Proxy Benchmark Report</title>
+          <style>body{{font-family:ui-monospace,monospace;background:#0d1117;color:#c9d1d9;margin:0;padding:24px}}
+          h1{{font-size:20px}}pre{{background:#161b22;padding:16px;border-radius:8px;overflow:auto;line-height:1.5}}
+          .meta{{color:#8b949e;margin-bottom:16px}}</style></head><body>
+          <h1>Proxy Benchmark - GitHub Server</h1>
+          <div class="meta">Measured from GitHub Actions runner (Ubuntu, server-side TCP/HTTP). Updated: {now}</div>
+          <pre>{html.escape(txt)}</pre></body></html>"""
+          pathlib.Path('out/index.html').write_text(page)
+          pathlib.Path('out/report.txt').write_text(txt)
+          PY
+
+      - name: Publish report to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out
+          publish_branch: gh-pages
