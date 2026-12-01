@@ -1,5 +1,13 @@
-# 公共 HTTP/HTTPS/SOCKS4/SOCKS5 代理抓取器数据源
-# 每行一个 URL；输出为纯文本 ip:port；已全部验证 HTTP 200 + 有内容
+# 公共 HTTP/HTTPS/SOCKS4/SOCKS5 代理数据源
+# 每行一个 URL；输出纯文本 ip:port；全部已验证 HTTP 200 + 有内容
+# 策略：用高质量预验证源，避免超大低质源拖慢全量测速
+
+# Proxifly —— 每 5 分钟更新，已验证、去重、按协议+国家分类（7.1k star）
+# CDN 路径（官方推荐，比 raw 快且稳定）
+https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/http/data.txt
+https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/https/data.txt
+https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/socks4/data.txt
+https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/socks5/data.txt
 
 # monosans/proxy-list —— 每小时重新验证
 https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/http.txt
@@ -22,12 +30,10 @@ https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/http.txt
 https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/socks4.txt
 https://raw.githubusercontent.com/ShiftyTR/Proxy-List/master/socks5.txt
 
-# MuRongPIG/Proxy-Master —— 超大规模（各约 10 万行）
-https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/http.txt
-https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/socks4.txt
-https://raw.githubusercontent.com/MuRongPIG/Proxy-Master/main/socks5.txt
-
 # roosterkid/openproxylist
 https://raw.githubusercontent.com/roosterkid/openproxylist/main/HTTPS_RAW.txt
 https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS4_RAW.txt
 https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt
+
+# 已移除：MuRongPIG/Proxy-Master（单源 10 万行、质量低、严重拖慢全量测速）
+# 已移除：proxifly 错误的 raw 路径（404，已改用上方 CDN 正确路径）
