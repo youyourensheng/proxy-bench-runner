@@ -1,0 +1,97 @@
+# 地区-ZA | 13 nodes
+proxies:
+  - name: "@leviconfigs🪐-15"
+    type: ss
+    server: 20.164.205.35
+    port: 443
+    # full params preserved via source subscription
+  - name: "@filembad"
+    type: ss
+    server: 20.87.215.106
+    port: 443
+    # full params preserved via source subscription
+  - name: "@V2rayng_market_1378"
+    type: ss
+    server: 102.133.161.245
+    port: 443
+    # full params preserved via source subscription
+  - name: "@daredevill_404"
+    type: ss
+    server: 4.221.224.246
+    port: 443
+    # full params preserved via source subscription
+  - name: "@sora1co"
+    type: ss
+    server: 20.164.204.82
+    port: 443
+    # full params preserved via source subscription
+  - name: "@confiig_hub"
+    type: ss
+    server: 4.168.234.5
+    port: 443
+    # full params preserved via source subscription
+  - name: "@V2rayng_market_1378"
+    type: ss
+    server: 40.123.254.236
+    port: 443
+    # full params preserved via source subscription
+  - name: "@ghand_sheken"
+    type: ss
+    server: 4.168.234.190
+    port: 443
+    # full params preserved via source subscription
+  - name: "@daredevill_404"
+    type: ss
+    server: 20.164.220.189
+    port: 443
+    # full params preserved via source subscription
+  - name: "@ghand_sheken"
+    type: ss
+    server: 102.133.165.160
+    port: 16233
+    # full params preserved via source subscription
+  - name: "🇿🇦"
+    type: ss
+    server: 102.37.156.224
+    port: 443
+    # full params preserved via source subscription
+  - name: "@appsooner"
+    type: ss
+    server: 4.168.233.69
+    port: 443
+    # full params preserved via source subscription
+  - name: "南非"
+    type: vless
+    server: 139.84.242.103
+    port: 443
+    uuid: "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
+    network: "ws"
+    tls: "true"
+    servername: "vlso5.1d.mom"
+    sni: "vlso5.1d.mom"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "chrome"
+
+proxy-groups:
+  - name: "地区-ZA"
+    type: url-test
+    proxies:
+      - "@leviconfigs🪐-15"
+      - "@filembad"
+      - "@V2rayng_market_1378"
+      - "@daredevill_404"
+      - "@sora1co"
+      - "@confiig_hub"
+      - "@V2rayng_market_1378"
+      - "@ghand_sheken"
+      - "@daredevill_404"
+      - "@ghand_sheken"
+      - "🇿🇦"
+      - "@appsooner"
+      - "南非"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-ZA

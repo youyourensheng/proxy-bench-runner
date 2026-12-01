@@ -1,0 +1,62 @@
+# 地区-VN | 5 nodes
+proxies:
+  - name: "vless-2076747388"
+    type: vless
+    server: 150.95.109.109
+    port: 2086
+    uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
+    network: "tcp"
+    udp: "true"
+  - name: "vless-2074160676"
+    type: vless
+    server: 103.163.24.22
+    port: 56026
+    uuid: "a1f0cbb8-c74a-4c27-b881-7b14d96aece1"
+    network: "tcp"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    udp: "true"
+    client-fingerprint: "random"
+  - name: "越南 001"
+    type: vless
+    server: 221.133.21.135
+    port: 8444
+    uuid: "2144e802-a64f-4261-af53-41309fee1d99"
+    network: "ws"
+    tls: "true"
+    servername: "www.bing.com"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "越南 002"
+    type: vmess
+    server: 103.232.54.160
+    port: 80
+    cipher: "auto"
+    uuid: "d95cded2-816a-4b5d-bb21-6180bd6d4d3a"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "亚太地区 001"
+    type: vmess
+    server: 103.176.111.247
+    port: 80
+    cipher: "auto"
+    uuid: "e982184f-c6e0-4ba4-91cc-71eb6c702588"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+
+proxy-groups:
+  - name: "地区-VN"
+    type: url-test
+    proxies:
+      - "vless-2076747388"
+      - "vless-2074160676"
+      - "越南 001"
+      - "越南 002"
+      - "亚太地区 001"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-VN

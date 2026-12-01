@@ -1,5 +1,143 @@
-# 地区-TW | 6 nodes
+# 地区-TW | 22 nodes
 proxies:
+  - name: "hysteria2-1828371723"
+    type: hysteria2
+    server: 103.115.109.49
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "https://t.me/wangcai2\\U0001F1E8\\U0001F1F3"
+    skip-cert-verify: "true"
+  - name: "hysteria2-1854030061"
+    type: hysteria2
+    server: 160.187.100.109
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "off"
+    skip-cert-verify: "true"
+  - name: "中国 007"
+    type: vless
+    server: 211.76.176.127
+    port: 10000
+    uuid: "d26598cf-2cdf-4219-80d0-94646dff160d"
+    network: "tcp"
+  - name: "加拿大 006"
+    type: vmess
+    server: 165.154.195.38
+    port: 35034
+    cipher: "auto"
+    uuid: "959a8caf-4cea-43d0-a548-3628e7ddfafc"
+    alterId: "0"
+    network: "tcp"
+    tls: "false"
+  - name: "中国 008"
+    type: vless
+    server: 61.221.84.89
+    port: 10000
+    uuid: "d26598cf-2cdf-4219-80d0-94646dff160d"
+    network: "tcp"
+    tls: "false"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "中国 009"
+    type: vless
+    server: 61.221.84.90
+    port: 10000
+    uuid: "d26598cf-2cdf-4219-80d0-94646dff160d"
+    network: "tcp"
+  - name: "中国 023"
+    type: vless
+    server: 59.125.69.22
+    port: 443
+    uuid: "c1c04450-bf71-4049-ad0c-9cf6d94d9f1f"
+    network: "ws"
+    tls: "true"
+    servername: "tse1.mm.bing.net"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "中国 029"
+    type: vmess
+    server: 211.22.180.68
+    port: 443
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "中国 031"
+    type: vmess
+    server: 45.121.51.103
+    port: 20715
+    cipher: "auto"
+    uuid: "f6406b6d-5487-46da-f793-46611269a306"
+    alterId: "0"
+    network: "http"
+    skip-cert-verify: "true"
+  - name: "加拿大 025"
+    type: vmess
+    server: 165.154.246.71
+    port: 80
+    cipher: "auto"
+    uuid: "13581ae8-65c9-4fbe-9c78-77fac9ca503a"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "中国 057"
+    type: vmess
+    server: 211.72.35.110
+    port: 443
+    cipher: "auto"
+    uuid: "2eb30779-2e8c-4b89-e6bd-a0ec760ca506"
+    alterId: "0"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "中国 058"
+    type: vmess
+    server: 220.130.80.179
+    port: 443
+    cipher: "auto"
+    uuid: "ceb8a7f4-a45b-48a7-8f8e-ca7124a5ebee"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "中国 059"
+    type: vmess
+    server: 61.216.85.68
+    port: 443
+    cipher: "auto"
+    uuid: "5ba738e7-0abf-4935-b67e-d404a083d6a6"
+    alterId: "64"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "加拿大 027"
+    type: vmess
+    server: 165.154.246.107
+    port: 80
+    cipher: "auto"
+    uuid: "fa0702f4-8ec9-48e5-9b53-a0afb7c3717e"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "中国 083"
+    type: vmess
+    server: 45.121.48.196
+    port: 10001
+    cipher: "auto"
+    uuid: "0ed35629-919a-4891-ba0f-13cd198f863b"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: "true"
+  - name: "中国 084"
+    type: vmess
+    server: 45.121.48.172
+    port: 10001
+    cipher: "auto"
+    uuid: "dba51a2e-a788-43b7-9ac4-9f7cc1255f15"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: "true"
   - name: "🇹🇼_TW_台湾_IPV4"
     type: anytls
     server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -69,6 +207,22 @@ proxy-groups:
   - name: "地区-TW"
     type: url-test
     proxies:
+      - "hysteria2-1828371723"
+      - "hysteria2-1854030061"
+      - "中国 007"
+      - "加拿大 006"
+      - "中国 008"
+      - "中国 009"
+      - "中国 023"
+      - "中国 029"
+      - "中国 031"
+      - "加拿大 025"
+      - "中国 057"
+      - "中国 058"
+      - "中国 059"
+      - "加拿大 027"
+      - "中国 083"
+      - "中国 084"
       - "🇹🇼_TW_台湾_IPV4"
       - "🇹🇼_TW_台湾_IPV4 (2)"
       - "🇹🇼 🇨🇳 台湾 | TWN 2"

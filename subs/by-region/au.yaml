@@ -1,0 +1,100 @@
+# 地区-AU | 8 nodes
+proxies:
+  - name: "vless-2074279515"
+    type: vless
+    server: 82.117.225.12
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    network: "tcp"
+    tls: "true"
+    servername: "kuruish.org"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "🇦🇺139754"
+    type: ss
+    server: 104.156.233.234
+    port: 27116
+    # full params preserved via source subscription
+  - name: "澳大利亚 002"
+    type: vmess
+    server: 1.1.1.1
+    port: 443
+    cipher: "auto"
+    uuid: "36f71b02-04bf-4ab6-8f17-850a002b448d"
+    alterId: "0"
+    network: "ws"
+    tls: "true"
+    servername: "usbk.cfip.top"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "澳大利亚 015"
+    type: vless
+    server: 172.105.169.70
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    network: "tcp"
+    tls: "true"
+    servername: "172.105.169.70"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "澳大利亚 022"
+    type: vless
+    server: 202.166.187.132
+    port: 443
+    uuid: "8be20011-59b1-4118-91ed-83e8e6b662cd"
+    network: "ws"
+    tls: "true"
+    servername: "f.yoptybla.ru"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "澳大利亚 024"
+    type: vmess
+    server: 139.99.135.182
+    port: 80
+    cipher: "auto"
+    uuid: "e7df0582-d168-43af-bfff-90c25af7d085"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "澳大利亚 027"
+    type: vmess
+    server: 119.252.190.115
+    port: 443
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "塞舌尔 (37)"
+    type: vless
+    server: 196.242.10.38
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: "grpc"
+    tls: "true"
+    servername: "15b171g.nl7.h1clayd.click"
+    sni: "15b171g.nl7.h1clayd.click"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "chrome"
+
+proxy-groups:
+  - name: "地区-AU"
+    type: url-test
+    proxies:
+      - "vless-2074279515"
+      - "🇦🇺139754"
+      - "澳大利亚 002"
+      - "澳大利亚 015"
+      - "澳大利亚 022"
+      - "澳大利亚 024"
+      - "澳大利亚 027"
+      - "塞舌尔 (37)"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-AU

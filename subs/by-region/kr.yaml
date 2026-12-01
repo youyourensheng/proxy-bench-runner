@@ -1,5 +1,81 @@
-# 地区-KR | 29 nodes
+# 地区-KR | 49 nodes
 proxies:
+  - name: "hysteria2-1832881372"
+    type: hysteria2
+    server: 152.70.237.123
+    port: 2053
+    password: "maintell"
+    sni: "bing.com"
+    skip-cert-verify: "true"
+  - name: "hysteria2-1853488242"
+    type: hysteria2
+    server: 132.226.226.189
+    port: 50160
+    password: "1671a252e2a97dc2bda4e515475931da"
+    sni: "132.226.226.189"
+    skip-cert-verify: "true"
+  - name: "hysteria2-1828373252"
+    type: hysteria2
+    server: 152.67.200.82
+    port: 50160
+    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
+    sni: "152.67.200.82"
+    skip-cert-verify: "true"
+  - name: "vless-1947361111"
+    type: vless
+    server: 152.69.226.63
+    port: 25555
+    uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
+    network: "ws"
+    udp: "true"
+  - name: "vmess-2074038507"
+    type: vmess
+    server: 129.154.61.196
+    port: 800
+    cipher: "auto"
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: "0"
+    network: "raw"
+    udp: "true"
+  - name: "vless-2066778690"
+    type: vless
+    server: 151.245.106.49
+    port: 2053
+    uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
+    network: "tcp"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "vmess-1853351502"
+    type: vmess
+    server: 140.238.2.250
+    port: 443
+    cipher: "auto"
+    uuid: "41a7089a-040b-4538-8b8d-010902405bde"
+    alterId: "0"
+    network: "tcp"
+    udp: "true"
+  - name: "@VPsave"
+    type: ss
+    server: 43.203.223.135
+    port: 8443
+    # full params preserved via source subscription
+  - name: "🇰🇷"
+    type: ss
+    server: 115.161.136.145
+    port: 10099
+    # full params preserved via source subscription
+  - name: "ss-141.164.45.187"
+    type: ss
+    server: 141.164.45.187
+    port: 9090
+    # full params preserved via source subscription
+  - name: "filembad-60"
+    type: ss
+    server: 211.233.33.228
+    port: 8388
+    # full params preserved via source subscription
   - name: "韩国 001"
     type: vmess
     server: 193.122.121.218
@@ -90,6 +166,28 @@ proxies:
     network: "ws"
     tls: "false"
     skip-cert-verify: "false"
+  - name: "中国 003"
+    type: vless
+    server: 101.33.75.233
+    port: 39738
+    uuid: "03d73bc8-01a9-46a7-90b9-3d27065ed328"
+    network: "ws"
+    tls: "true"
+    servername: "c.eoa.ccwu.cc"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "澳大利亚 011"
+    type: vless
+    server: 43.128.147.145
+    port: 443
+    uuid: "03d73bc8-01a9-46a7-90b9-3d27065ed328"
+    network: "ws"
+    tls: "true"
+    servername: "c.eoa.ccwu.cc"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "韩国 010"
     type: vless
     server: 141.164.42.2
@@ -164,6 +262,14 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
+  - name: "澳大利亚 014"
+    type: trojan
+    server: 129.154.222.63
+    port: 8443
+    password: "eeb6823c-b926-4ea2-866a-5542edd26e59"
+    network: "ws"
+    sni: "hhcm.hhxaf.cc.cd"
+    client-fingerprint: "chrome"
   - name: "韩国 018"
     type: trojan
     server: 103.133.240.115
@@ -188,6 +294,14 @@ proxies:
     network: "ws"
     sni: "tjsp.hhxaf.cc.cd"
     client-fingerprint: "chrome"
+  - name: "瑞士 003"
+    type: trojan
+    server: 64.110.70.64
+    port: 443
+    password: "eeb6823c-b926-4ea2-866a-5542edd26e59"
+    network: "ws"
+    sni: "tjsp.hhxaf.cc.cd"
+    client-fingerprint: "chrome"
   - name: "韩国 021"
     type: trojan
     server: 140.238.17.157
@@ -199,6 +313,14 @@ proxies:
   - name: "韩国 022"
     type: trojan
     server: 54.180.151.15
+    port: 443
+    password: "eeb6823c-b926-4ea2-866a-5542edd26e59"
+    network: "ws"
+    sni: "hhcm.hhxaf.cc.cd"
+    client-fingerprint: "chrome"
+  - name: "荷兰 007"
+    type: trojan
+    server: 132.226.23.185
     port: 443
     password: "eeb6823c-b926-4ea2-866a-5542edd26e59"
     network: "ws"
@@ -220,12 +342,39 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
+  - name: "瑞典 001"
+    type: vmess
+    server: 217.142.138.61
+    port: 80
+    cipher: "auto"
+    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: "true"
   - name: "韩国 025"
     type: vmess
     server: 92.223.61.25
     port: 80
     cipher: "auto"
     uuid: "22aa72b1-605b-4807-8a81-fb414cbb409c"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "澳大利亚 025"
+    type: vmess
+    server: 43.201.103.12
+    port: 29930
+    cipher: "auto"
+    uuid: "f46b2e2a-e02c-437a-833c-023410840a80"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "澳大利亚 026"
+    type: vmess
+    server: 43.201.253.222
+    port: 26540
+    cipher: "auto"
+    uuid: "c841c903-7657-41f7-bf55-b41dd9456179"
     alterId: "0"
     network: "ws"
     skip-cert-verify: "true"
@@ -247,6 +396,11 @@ proxies:
     alterId: "0"
     network: "ws"
     tls: "true"
+    skip-cert-verify: "true"
+  - name: "🇰🇷KR_1|1.3MB/s"
+    type: socks5
+    server: 59.11.209.162
+    port: 1080
     skip-cert-verify: "true"
   - name: "🇰🇷 韩国 | KOR #1"
     type: hysteria2
@@ -273,6 +427,17 @@ proxy-groups:
   - name: "地区-KR"
     type: url-test
     proxies:
+      - "hysteria2-1832881372"
+      - "hysteria2-1853488242"
+      - "hysteria2-1828373252"
+      - "vless-1947361111"
+      - "vmess-2074038507"
+      - "vless-2066778690"
+      - "vmess-1853351502"
+      - "@VPsave"
+      - "🇰🇷"
+      - "ss-141.164.45.187"
+      - "filembad-60"
       - "韩国 001"
       - "韩国 002"
       - "韩国 003"
@@ -282,6 +447,8 @@ proxy-groups:
       - "韩国 007"
       - "韩国 008"
       - "韩国 009"
+      - "中国 003"
+      - "澳大利亚 011"
       - "韩国 010"
       - "韩国 011"
       - "韩国 012"
@@ -290,16 +457,23 @@ proxy-groups:
       - "韩国 015"
       - "韩国 016"
       - "韩国 017"
+      - "澳大利亚 014"
       - "韩国 018"
       - "韩国 019"
       - "韩国 020"
+      - "瑞士 003"
       - "韩国 021"
       - "韩国 022"
+      - "荷兰 007"
       - "韩国 023"
       - "韩国 024"
+      - "瑞典 001"
       - "韩国 025"
+      - "澳大利亚 025"
+      - "澳大利亚 026"
       - "韩国 026"
       - "韩国 027"
+      - "🇰🇷KR_1|1.3MB/s"
       - "🇰🇷 韩国 | KOR #1"
       - "韩国 (3)"
     url: http://www.gstatic.com/generate_204

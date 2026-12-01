@@ -1,0 +1,76 @@
+# 地区-KZ | 6 nodes
+proxies:
+  - name: "罗马尼亚 001"
+    type: vmess
+    server: 45.82.31.164
+    port: 3389
+    cipher: "auto"
+    uuid: "9c050a86-d612-48f1-ec32-e573df08a1b7"
+    alterId: "0"
+    network: "http"
+    tls: "false"
+  - name: "哈萨克斯坦 002"
+    type: vmess
+    server: 217.76.64.195
+    port: 443
+    cipher: "auto"
+    uuid: "4abdf58e-0516-468d-9571-fe25cb4897ef"
+    alterId: "0"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "哈萨克斯坦 003"
+    type: vmess
+    server: 92.46.108.106
+    port: 80
+    cipher: "auto"
+    uuid: "ecba5b33-f768-4d8a-b004-b29e8e5c676f"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "🇰🇿 哈萨克斯坦 | KAZ"
+    type: hysteria2
+    server: 5.180.27.81
+    port: 443
+    password: "lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k"
+    sni: "n51.neproxy.net"
+    skip-cert-verify: "true"
+  - name: "哈萨克斯坦 (4)"
+    type: vmess
+    server: 38.107.234.57
+    port: 80
+    cipher: "auto"
+    uuid: "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
+    alterId: "0"
+    network: "ws"
+    tls: "false"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "哈萨克斯坦 (2)"
+    type: vless
+    server: 196.198.111.190
+    port: 8443
+    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    tls: "true"
+    servername: "usr-6b09ce88-api-v3.alcors.net"
+    sni: "usr-6b09ce88-api-v3.alcors.net"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "firefox"
+
+proxy-groups:
+  - name: "地区-KZ"
+    type: url-test
+    proxies:
+      - "罗马尼亚 001"
+      - "哈萨克斯坦 002"
+      - "哈萨克斯坦 003"
+      - "🇰🇿 哈萨克斯坦 | KAZ"
+      - "哈萨克斯坦 (4)"
+      - "哈萨克斯坦 (2)"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-KZ

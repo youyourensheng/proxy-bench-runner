@@ -1,0 +1,156 @@
+# 地区-IT | 16 nodes
+proxies:
+  - name: "未知 SS-02 | free-nodes"
+    type: ss
+    server: 202.50.253.81
+    port: 19999
+    # full params preserved via source subscription
+  - name: "vless-2074306575"
+    type: vless
+    server: 217.60.57.76
+    port: 8443
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    network: "tcp"
+    tls: "true"
+    servername: "glyphs.larchstatic.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "shadowsocks-1827147481"
+    type: ss
+    server: 185.164.175.81
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: "true"
+  - name: "vless-2066778688"
+    type: vless
+    server: 57.131.38.163
+    port: 2053
+    uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f"
+    network: "tcp"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "vless-2075050852"
+    type: vless
+    server: 82.118.16.189
+    port: 443
+    uuid: "29f178f7-f96f-46ba-8fc0-bbcd690ba788"
+    network: "raw"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "@EXPRESSVPN_420-New⁵"
+    type: ss
+    server: 57.131.21.102
+    port: 8080
+    # full params preserved via source subscription
+  - name: "@Shh_Proxy-New¹⁰"
+    type: ss
+    server: 57.131.4.13
+    port: 8080
+    # full params preserved via source subscription
+  - name: "🇮🇹"
+    type: ss
+    server: 57.131.27.21
+    port: 8388
+    # full params preserved via source subscription
+  - name: "法国 015"
+    type: vless
+    server: 151.115.164.134
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "法国 016"
+    type: vless
+    server: 151.115.164.43
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "法国 017"
+    type: vless
+    server: 151.115.165.172
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "法国 018"
+    type: vless
+    server: 151.115.166.68
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "法国 019"
+    type: vless
+    server: 151.115.167.188
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "法国 020"
+    type: vless
+    server: 151.115.167.190
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "伊朗 087"
+    type: vmess
+    server: 109.122.208.205
+    port: 48377
+    cipher: "auto"
+    uuid: "21745bfe-ef4d-4e61-c142-97b4848fdc14"
+    alterId: "0"
+    network: "http"
+    skip-cert-verify: "true"
+  - name: "🇮🇹IT_8|2.5MB/s"
+    type: socks5
+    server: 69.16.157.244
+    port: 1080
+    password: "JdFlrZhqHP"
+    skip-cert-verify: "true"
+
+proxy-groups:
+  - name: "地区-IT"
+    type: url-test
+    proxies:
+      - "未知 SS-02 | free-nodes"
+      - "vless-2074306575"
+      - "shadowsocks-1827147481"
+      - "vless-2066778688"
+      - "vless-2075050852"
+      - "@EXPRESSVPN_420-New⁵"
+      - "@Shh_Proxy-New¹⁰"
+      - "🇮🇹"
+      - "法国 015"
+      - "法国 016"
+      - "法国 017"
+      - "法国 018"
+      - "法国 019"
+      - "法国 020"
+      - "伊朗 087"
+      - "🇮🇹IT_8|2.5MB/s"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-IT

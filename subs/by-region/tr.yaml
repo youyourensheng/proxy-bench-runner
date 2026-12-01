@@ -1,0 +1,155 @@
+# 地区-TR | 17 nodes
+proxies:
+  - name: "⚡️"
+    type: ss
+    server: 87.236.166.122
+    port: 47647
+    # full params preserved via source subscription
+  - name: "⚡️"
+    type: ss
+    server: 206.1.103.120
+    port: 43994
+    # full params preserved via source subscription
+  - name: "⚡️"
+    type: ss
+    server: 206.1.103.22
+    port: 44364
+    # full params preserved via source subscription
+  - name: "⚡️"
+    type: ss
+    server: 206.1.103.22
+    port: 46382
+    # full params preserved via source subscription
+  - name: "⚡️"
+    type: ss
+    server: 206.1.103.120
+    port: 24374
+    # full params preserved via source subscription
+  - name: "@confiig_hub"
+    type: ss
+    server: 176.53.17.241
+    port: 1943
+    # full params preserved via source subscription
+  - name: "TEL;Father_vpn"
+    type: ss
+    server: 62.133.63.169
+    port: 37096
+    # full params preserved via source subscription
+  - name: "@v2rayng3"
+    type: ss
+    server: 188.41.249.20
+    port: 1080
+    # full params preserved via source subscription
+  - name: "立陶宛 002"
+    type: trojan
+    server: 86.38.214.205
+    port: 443
+    password: "humanity"
+    network: "ws"
+    sni: "www.ignitelimit.com"
+    skip-cert-verify: "false"
+  - name: "荷兰 014"
+    type: vless
+    server: 130.185.123.32
+    port: 443
+    uuid: "14f493a7-242a-4add-8413-cecc063b3ce3"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "荷兰 020"
+    type: vless
+    server: 107.181.155.210
+    port: 44030
+    uuid: "247396b2-12d9-4744-8203-9cd761a1117a"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "土耳其 002"
+    type: vless
+    server: 188.132.174.14
+    port: 24
+    uuid: "7d5cdbb1-9632-483a-9b50-27932cfa9390"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "乌克兰 007"
+    type: vless
+    server: 87.76.154.28
+    port: 57231
+    uuid: "c34a41b6-598f-46ac-bea3-8b39a906f922"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "土耳其 004"
+    type: vless
+    server: 188.132.174.62
+    port: 443
+    uuid: "d63b4d0c-dbec-403a-8597-8b4ab557337d"
+    network: "ws"
+    tls: "true"
+    servername: "188.132.174.62"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "印度 002"
+    type: vmess
+    server: 202.78.162.5
+    port: 443
+    cipher: "auto"
+    uuid: "2ff97c6d-8557-42a4-b43f-19c77c5959ea"
+    alterId: "0"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "🇹🇷 土耳其 | TUR"
+    type: vless
+    server: 87.120.106.21
+    port: 443
+    uuid: "7f0af1c8-49bf-4930-be35-1258c816ba5e"
+    network: "tcp"
+    tls: "true"
+    servername: "game.worldoftanks.eu"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "🇹🇷 土耳其 | TUR 2"
+    type: vless
+    server: 87.120.106.95
+    port: 443
+    uuid: "ad991610-4fbc-4069-9f37-73320f689565"
+    network: "xhttp"
+    tls: "true"
+    servername: "lockheart.info"
+    udp: "true"
+    client-fingerprint: "firefox"
+
+proxy-groups:
+  - name: "地区-TR"
+    type: url-test
+    proxies:
+      - "⚡️"
+      - "⚡️"
+      - "⚡️"
+      - "⚡️"
+      - "⚡️"
+      - "@confiig_hub"
+      - "TEL;Father_vpn"
+      - "@v2rayng3"
+      - "立陶宛 002"
+      - "荷兰 014"
+      - "荷兰 020"
+      - "土耳其 002"
+      - "乌克兰 007"
+      - "土耳其 004"
+      - "印度 002"
+      - "🇹🇷 土耳其 | TUR"
+      - "🇹🇷 土耳其 | TUR 2"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-TR

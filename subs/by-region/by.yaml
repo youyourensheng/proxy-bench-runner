@@ -1,0 +1,58 @@
+# 地区-BY | 5 nodes
+proxies:
+  - name: "vless-2077797549"
+    type: vless
+    server: 79.182.70.187
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "grpc"
+    tls: "true"
+    servername: "f5c43cg.nl2.h1clayd.click"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "vless-1853489144"
+    type: vless
+    server: 178.172.227.228
+    port: 14430
+    uuid: "b6e5dc56-836f-48c1-9163-b0b0b43b647d"
+    network: "ws"
+    udp: "true"
+  - name: "巴西 036"
+    type: vless
+    server: 179.254.191.251
+    port: 4443
+    uuid: "a35c508f-4d5d-4531-842e-6e9d43c762c0"
+    network: "xhttp"
+    tls: "true"
+    servername: "bl1.nexfile.net"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "@OutlineReleasedKey #7"
+    type: hysteria2
+    server: 179.254.191.251
+    port: 4444
+    password: "a35c508f-4d5d-4531-842e-6e9d43c762c0"
+    tls: "false"
+    sni: "bl1.nexfile.net"
+  - name: "🇧🇾[www.v2nodes.com] vless-BY-1... #1"
+    type: vless
+    server: 178.172.227.124
+    port: 10443
+    uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
+    tls: "false"
+
+proxy-groups:
+  - name: "地区-BY"
+    type: url-test
+    proxies:
+      - "vless-2077797549"
+      - "vless-1853489144"
+      - "巴西 036"
+      - "@OutlineReleasedKey #7"
+      - "🇧🇾[www.v2nodes.com] vless-BY-1... #1"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-BY

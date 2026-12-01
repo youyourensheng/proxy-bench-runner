@@ -1,0 +1,58 @@
+# 地区-CZ | 5 nodes
+proxies:
+  - name: "@Tarkshodeh"
+    type: ss
+    server: 141.227.134.63
+    port: 17000
+    # full params preserved via source subscription
+  - name: "荷兰 024"
+    type: vless
+    server: 45.151.183.22
+    port: 443
+    uuid: "50414e45-4c5f-5a45-5553-eefd05ea62b0"
+    network: "ws"
+    tls: "true"
+    servername: "etzgote4ubxs.ulzzygequ8es.workers.dev"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "unsafe"
+  - name: "BR_speednode_0002"
+    type: http
+    server: 152.233.16.174
+    port: 9443
+    password: "None"
+    tls: "true"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "🇨🇿CZ_2|1.0MB/s"
+    type: http
+    server: 185.216.35.66
+    port: 443
+    tls: "true"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "🇨🇿 捷克 | CZE #3"
+    type: vless
+    server: 91.199.147.41
+    port: 443
+    uuid: "4d945644-69ab-47e0-98b3-d43a6313135d"
+    network: "ws"
+    tls: "true"
+    servername: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+    udp: "true"
+    client-fingerprint: "chrome"
+
+proxy-groups:
+  - name: "地区-CZ"
+    type: url-test
+    proxies:
+      - "@Tarkshodeh"
+      - "荷兰 024"
+      - "BR_speednode_0002"
+      - "🇨🇿CZ_2|1.0MB/s"
+      - "🇨🇿 捷克 | CZE #3"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-CZ
