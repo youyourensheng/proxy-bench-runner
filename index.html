@@ -1,67 +1,31 @@
 <!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Proxy Benchmark Report</title>
-<style>body{font-family:ui-monospace,monospace;background:#0d1117;color:#c9d1d9;margin:0;padding:24px}
-h1{font-size:20px}pre{background:#161b22;padding:16px;border-radius:8px;overflow:auto;line-height:1.5}
-.meta{color:#8b949e;margin-bottom:16px}</style></head><body>
-<h1>Proxy Benchmark - GitHub Server</h1>
-<div class="meta">Measured from GitHub Actions runner (Ubuntu, server-side TCP/HTTP). Updated: 2026-12-01 13:46 UTC</div>
-<pre>[INFO] parsed 16411 nodes
-[INFO] benchmarking 300 nodes (workers=60)...
-[INFO] TCP alive: 107/300
-
-=== TOP NODES BY TCP LATENCY ===
-scheme     host                         port   tcp_ms   http   http_ms  KB/s    
-http       172.105.18.249               30005  14       OK     3955     3.9     
-http       18.217.248.118               28637  18       FAIL   -        -       
-http       162.35.122.51                8118   26       FAIL   -        -       
-http       50.238.106.26                3128   30       OK     429      61.7    
-http       20.98.234.24                 8080   31       OK     70       415.4   
-http       137.31.54.25                 9443   51       OK     904      32.4    
-http       45.153.165.86                999    56       FAIL   -        -       
-http       137.31.54.25                 80     56       OK     895      36.6    
-http       187.190.58.152               8081   58       OK     5924     12.4    
-http       137.31.55.105                9443   59       OK     242      89.4    
-http       44.251.163.66                21194  64       FAIL   -        -       
-http       103.88.234.239               40002  65       FAIL   -        -       
-http       216.125.18.67                3128   87       OK     491      66.1    
-http       177.234.217.83               999    97       OK     2823     -       
-http       177.234.245.231              999    100      OK     3800     28.7    
-http       131.100.50.158               3128   104      FAIL   -        -       
-http       35.43.246.3                  17592  110      FAIL   -        -       
-http       46.39.105.157                8080   112      OK     237      -       
-http       128.140.113.110              3128   113      OK     223      -       
-http       173.212.234.174              3128   114      FAIL   -        -       
-http       51.89.24.168                 10005  115      FAIL   -        -       
-http       128.140.113.110              4145   115      OK     230      -       
-http       176.111.37.5                 39811  117      OK     666      58.4    
-http       45.155.226.177               3128   119      OK     3236     34.9    
-http       65.108.203.35                28080  126      FAIL   -        -       
-http       193.181.35.140               8118   135      FAIL   -        -       
-http       200.106.124.83               999    149      FAIL   -        -       
-http       85.104.3.232                 3310   163      OK     473      35.9    
-http       87.76.138.37                 8080   163      OK     2553     -       
-http       137.31.55.105                80     164      OK     753      20.6    
-
-=== HTTP VERIFIED (connectivity + speed) ===
-http       20.98.234.24                 8080   http_ms=70 speed=415.4KB/s
-http       128.140.113.110              3128   http_ms=223 speed=NoneKB/s
-http       128.140.113.110              4145   http_ms=230 speed=NoneKB/s
-http       46.39.105.157                8080   http_ms=237 speed=NoneKB/s
-http       137.31.55.105                9443   http_ms=242 speed=89.4KB/s
-http       43.99.60.244                 8089   http_ms=382 speed=70.9KB/s
-http       50.238.106.26                3128   http_ms=429 speed=61.7KB/s
-http       20.235.56.94                 8080   http_ms=454 speed=58.1KB/s
-http       120.136.23.70                8800   http_ms=466 speed=7.4KB/s
-http       85.104.3.232                 3310   http_ms=473 speed=35.9KB/s
-http       58.254.153.146               17981  http_ms=474 speed=NoneKB/s
-http       158.58.187.50                8080   http_ms=482 speed=53.0KB/s
-http       216.125.18.67                3128   http_ms=491 speed=66.1KB/s
-http       158.58.187.50                3128   http_ms=504 speed=47.4KB/s
-http       120.136.23.170               8800   http_ms=516 speed=22.4KB/s
-http       162.4.96.92                  2001   http_ms=525 speed=NoneKB/s
-http       101.251.204.174              8080   http_ms=539 speed=NoneKB/s
-http       176.111.37.5                 39811  http_ms=666 speed=58.4KB/s
-http       42.96.18.62                  1311   http_ms=742 speed=13.8KB/s
-http       54.117.6.131                 5651   http_ms=746 speed=0.6KB/s
-</pre></body></html>
+<title>Proxy Benchmark v2</title><style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#0d1117;color:#c9d1d9;margin:0;padding:20px}
+h1{font-size:20px}h2{font-size:16px;margin-top:28px;color:#58a6ff}
+.stats{background:#161b22;padding:12px 16px;border-radius:8px;margin-bottom:14px}
+table{border-collapse:collapse;width:100%;font-size:12px;margin-bottom:16px}
+th,td{padding:6px 8px;border-bottom:1px solid #30363d;text-align:left}
+th{background:#161b22;position:sticky;top:0}tr:hover{background:#1c2128}
+.fast{color:#3fb950}.mid{color:#d29922}.slow{color:#f85149}
+a{color:#58a6ff}.links a{margin-right:14px}
+</style></head><body>
+<h1>Proxy Benchmark v2 - GitHub Server</h1>
+<div class="stats">Updated: 2026-12-01 14:06 UTC<br>
+Layer1 (stdlib): <b>3643</b>/15432 TCP alive<br>
+Layer2 (mihomo all-protocol): <b>0</b>/0 nodes alive</div>
+<div class="links">
+<a href="sorted_proxies.yaml">sorted_proxies.yaml (import)</a>
+<a href="mihomo_report.txt">mihomo report</a>
+<a href="results.json">results.json</a>
+<a href="history.json">history.json</a>
+<a href="layer1.txt">raw layer1</a></div>
+<h2>Layer1 - TCP latency + HTTP + speed</h2>
+<table><thead><tr><th>#</th><th>host:port</th><th>proto</th><th>TCP</th><th>HTTP ms</th><th>KB/s</th></tr></thead>
+<tbody><tr><td>1</td><td>192.73.242.77:9050</td><td>socks5</td><td class="fast">6ms</td><td>-</td><td>-</td></tr><tr><td>2</td><td>24.225.10.211:443</td><td>https</td><td class="fast">14ms</td><td>-</td><td>-</td></tr><tr><td>3</td><td>185.162.228.102:80</td><td>http</td><td class="fast">17ms</td><td>-</td><td>-</td></tr><tr><td>4</td><td>45.131.208.46:80</td><td>http</td><td class="fast">17ms</td><td>-</td><td>-</td></tr><tr><td>5</td><td>45.12.31.188:80</td><td>http</td><td class="fast">17ms</td><td>-</td><td>-</td></tr><tr><td>6</td><td>173.245.49.21:80</td><td>http</td><td class="fast">17ms</td><td>-</td><td>-</td></tr><tr><td>7</td><td>45.12.31.236:80</td><td>http</td><td class="fast">17ms</td><td>-</td><td>-</td></tr><tr><td>8</td><td>173.245.49.43:80</td><td>http</td><td class="fast">17ms</td><td>-</td><td>-</td></tr><tr><td>9</td><td>173.245.49.98:80</td><td>http</td><td class="fast">17ms</td><td>-</td><td>-</td></tr><tr><td>10</td><td>192.154.227.9:3001</td><td>https</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>11</td><td>192.154.227.12:3001</td><td>https</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>12</td><td>172.67.70.113:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>13</td><td>45.131.4.75:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>14</td><td>45.131.6.176:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>15</td><td>185.238.228.120:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>16</td><td>172.67.254.243:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>17</td><td>173.245.49.37:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>18</td><td>141.193.213.76:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>19</td><td>185.238.228.48:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>20</td><td>173.245.49.190:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>21</td><td>5.10.245.158:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>22</td><td>141.101.120.143:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>23</td><td>159.112.235.96:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>24</td><td>188.114.97.130:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>25</td><td>45.131.5.135:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>26</td><td>172.67.182.59:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>27</td><td>173.245.49.244:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>28</td><td>173.245.49.214:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>29</td><td>173.245.49.59:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>30</td><td>45.12.31.46:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>31</td><td>160.153.0.13:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>32</td><td>172.64.86.128:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>33</td><td>173.245.49.55:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>34</td><td>159.112.235.46:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>35</td><td>63.141.128.141:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>36</td><td>172.64.145.201:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>37</td><td>173.245.49.153:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>38</td><td>173.245.49.24:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>39</td><td>63.141.128.67:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>40</td><td>45.131.5.18:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>41</td><td>5.10.245.165:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>42</td><td>172.64.154.2:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>43</td><td>173.245.49.217:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>44</td><td>141.101.120.66:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>45</td><td>173.245.49.230:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>46</td><td>185.162.228.235:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>47</td><td>172.64.149.65:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>48</td><td>173.245.49.229:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>49</td><td>173.245.49.42:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>50</td><td>206.238.236.92:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>51</td><td>23.227.60.245:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>52</td><td>185.162.228.32:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>53</td><td>141.193.213.185:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>54</td><td>172.67.171.204:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>55</td><td>173.245.49.147:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>56</td><td>45.131.7.191:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>57</td><td>173.245.49.247:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>58</td><td>185.162.229.197:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>59</td><td>159.112.235.127:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr><tr><td>60</td><td>172.65.90.2:80</td><td>http</td><td class="fast">18ms</td><td>-</td><td>-</td></tr></tbody></table>
+<h2>Layer2 - mihomo full-protocol delay</h2>
+<table><thead><tr><th>#</th><th>name</th><th>type</th><th>provider</th><th>delay</th></tr></thead>
+<tbody></tbody></table>
+<h2>History</h2>
+<table><thead><tr><th>time</th><th>Layer1</th><th>Layer2</th></tr></thead><tbody><tr><td>2026-12-01 14:06 UTC</td><td>3643/15432</td><td>0/0</td></tr></tbody></table>
+</body></html>
