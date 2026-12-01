@@ -15,7 +15,7 @@ permissions:
 jobs:
   benchmark:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -52,7 +52,7 @@ jobs:
 
       - name: Layer 2 - mihomo full-protocol benchmark (all protocols)
         run: |
-          python3 mihomo_benchmark.py --mihomo ./mihomo --outdir out/ --wait 50 2>&1 | tee layer2.txt
+          python3 mihomo_benchmark.py --mihomo ./mihomo --outdir out/ --wait 90 2>&1 | tee layer2.txt
 
       - name: Build rich report + history
         run: |
