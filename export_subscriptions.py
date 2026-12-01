@@ -24,6 +24,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 
@@ -59,6 +60,15 @@ REGION_PATTERNS = [
     ("TW", r"(?i)台湾|taiwan|\bTW\b"),
     ("KR", r"(?i)韩国|korea|\bKR\b"),
 ]
+
+# 常见国家码 -> 我们的地区代码
+CC_MAP = {
+    "HK": "HK", "JP": "JP", "US": "US", "SG": "SG", "GB": "UK", "UK": "UK",
+    "DE": "DE", "RU": "RU", "TW": "TW", "KR": "KR", "CN": "CN", "CA": "CA",
+    "FR": "FR", "NL": "NL", "AU": "AU", "IN": "IN", "IT": "IT", "CH": "CH",
+    "SE": "SE", "FI": "FI", "PL": "PL", "ID": "ID", "TH": "TH", "VN": "VN",
+    "TR": "TR", "BR": "BR", "MY": "MY", "PH": "PH", "IR": "IR", "UA": "UA",
+}
 PROTO_ORDER = ["Vless", "Vmess", "Shadowsocks", "Hysteria2", "Trojan",
                "Http", "Socks5", "AnyTLS", "Hysteria", "ShadowsocksR", "WireGuard"]
 
@@ -164,6 +174,31 @@ def load_delay_map(outdir="out"):
         except Exception:
             pass
     return dm
+
+
+def geoip_batch(servers, batch=100):
+    """Batch query ip-api.com for country codes. Free tier: 100 IPs/request, 45 req/min.
+    Returns {ip: country_code}."""
+    result = {}
+    servers = [s for s in servers if re.fullmatch(r"\d{1,3}(\.\d{1,3}){3}", s or "")]
+    servers = list(dict.fromkeys(servers))[:2000]  # cap to avoid rate limits
+    for i in range(0, len(servers), batch):
+        chunk = servers[i:i+batch]
+        payload = json.dumps([{"query": s, "fields": "status,countryCode"} for s in chunk]).encode()
+        try:
+            req = urllib.request.Request(
+                "http://ip-api.com/batch?fields=status,countryCode",
+                data=payload, headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                arr = json.loads(r.read())
+            for s, item in zip(chunk, arr):
+                if item.get("status") == "success":
+                    result[s] = item.get("countryCode")
+        except Exception:
+            pass
+        if len(servers) > batch:
+            time.sleep(1.5)  # free tier: 45 req/min; keep well under
+    return result
 
 
 def detect_region(provider, name):
@@ -400,14 +435,35 @@ def write_subs(nodes, outdir):
             slug = proto.lower().replace("shadowsocks", "ss").replace(" ", "-")
             emit(f"by-protocol/{slug}", subset, f"协议-{proto}")
 
-    # by region
-    with_delay = [n for n in nodes if n["delay"]]
-    for code in ["HK", "JP", "US", "SG", "UK", "DE", "RU", "TW", "KR", "OTHER"]:
-        subset = [n for n in nodes if detect_region(n.get("provider"), n["name"]) == code]
+    # by region (GeoIP-backed: name/provider first, then IP geolocation for OTHER)
+    geo = geoip_batch([n["server"] for n in nodes if detect_region(n.get("provider"), n["name"]) == "OTHER"])
+    def node_region(n):
+        r = detect_region(n.get("provider"), n["name"])
+        if r == "OTHER":
+            cc = geo.get(n["server"])
+            if cc:
+                return CC_MAP.get(cc, cc)
+        return r
+    # collect region codes present
+    region_codes = ["HK", "JP", "US", "SG", "UK", "DE", "RU", "TW", "KR", "CN", "CA", "FR", "NL", "AU", "OTHER"]
+    region_codes += sorted({node_region(n) for n in nodes} - set(region_codes))
+    # build region buckets; small countries (<5 nodes) merge into OTHER
+    region_buckets = {}
+    for n in nodes:
+        r = node_region(n)
+        region_buckets.setdefault(r, []).append(n)
+    merged_other = list(region_buckets.get("OTHER", []))
+    for code, lst in list(region_buckets.items()):
+        if code != "OTHER" and len(lst) < 5:
+            merged_other.extend(lst)
+            del region_buckets[code]
+    region_buckets["OTHER"] = merged_other
+    for code, subset in sorted(region_buckets.items()):
         if subset:
             emit(f"by-region/{code.lower()}", subset, f"地区-{code}")
 
-    # by quality
+    # by quality (use nodes that have a measured delay)
+    with_delay = [n for n in nodes if n.get("delay")]
     verified = sorted(with_delay, key=lambda n: n["delay"])
     if verified:
         emit("by-quality/fastest-50", verified[:50], "质量-最快50")
