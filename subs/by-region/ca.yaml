@@ -1,4 +1,4 @@
-# 地区-CA | 79 nodes
+# 地区-CA | 76 nodes
 proxies:
   - name: "vless-2076882018"
     type: vless
@@ -55,21 +55,22 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vmess-2078674716"
-    type: vmess
-    server: 104.19.50.121
-    port: 2082
-    cipher: "auto"
-    uuid: "94ddc411-85d7-4850-b545-acf889333997"
-    alterId: "0"
-    network: "ws"
-    udp: "true"
   - name: "shadowsocks-1827964140"
     type: ss
     server: 138.197.141.58
     port: 8080
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
+    udp: "true"
+  - name: "vless-1955082336"
+    type: vless
+    server: 151.101.193.242
+    port: 443
+    uuid: "9819d5c6-bc6e-4e31-8af7-c023ecff6022"
+    network: "ws"
+    tls: "true"
+    servername: "bounded-crammed.video-streams.org"
+    skip-cert-verify: "false"
     udp: "true"
   - name: "vmess-1959093338"
     type: vmess
@@ -117,26 +118,6 @@ proxies:
     servername: "worker3.daticah6555.workers.dev"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-2077364457"
-    type: vless
-    server: 151.101.65.242
-    port: 443
-    uuid: "cbd0ff6d-2dff-4ceb-a049-388d9a8079fc"
-    network: "ws"
-    tls: "true"
-    servername: "barbered-mattocks.video-streams.org"
-    skip-cert-verify: "false"
-    udp: "true"
-  - name: "vless-2077966831"
-    type: vless
-    server: 104.16.242.124
-    port: 8443
-    uuid: "4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b"
-    network: "ws"
-    tls: "true"
-    servername: "worker3.paneger955.workers.dev"
-    skip-cert-verify: "false"
-    udp: "true"
   - name: "vless-2076883001"
     type: vless
     server: 104.18.0.1
@@ -175,6 +156,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "zDNVedRFPQexG9v"
     udp: "true"
+  - name: "shadowsocks-2059002721"
+    type: ss
+    server: 134.195.198.163
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "PmCqK98WqhSC"
+    udp: "true"
   - name: "vless-2077966324"
     type: vless
     server: 104.18.220.84
@@ -183,16 +171,6 @@ proxies:
     network: "ws"
     tls: "true"
     servername: "worker3.reviso4655.workers.dev"
-    skip-cert-verify: "false"
-    udp: "true"
-  - name: "vless-2078555963"
-    type: vless
-    server: 151.101.193.242
-    port: 443
-    uuid: "5f7fec97-0286-416a-8b78-1404ec5ba812"
-    network: "ws"
-    tls: "true"
-    servername: "barbered-mattocks.video-streams.org"
     skip-cert-verify: "false"
     udp: "true"
   - name: "vless-2078069068"
@@ -255,11 +233,6 @@ proxies:
     type: ss
     server: 15.235.75.71
     port: 8388
-    # full params preserved via source subscription
-  - name: "@OutlineReleasedKey"
-    type: ss
-    server: 134.195.198.163
-    port: 443
     # full params preserved via source subscription
   - name: "@IRAN_V2RAY1"
     type: ss
@@ -684,21 +657,19 @@ proxy-groups:
       - "vless-2077966437"
       - "vless-2074037204"
       - "vless-2073981814"
-      - "vmess-2078674716"
       - "shadowsocks-1827964140"
+      - "vless-1955082336"
       - "vmess-1959093338"
       - "shadowsocks-1827146224"
       - "shadowsocks-1827147479"
       - "vless-2077966812"
       - "vless-2077967291"
-      - "vless-2077364457"
-      - "vless-2077966831"
       - "vless-2076883001"
       - "vmess-1950777716"
       - "vmess-1994734443"
       - "shadowsocks-1827147678"
+      - "shadowsocks-2059002721"
       - "vless-2077966324"
-      - "vless-2078555963"
       - "vless-2078069068"
       - "vless-2079316496"
       - "vless-2078069080"
@@ -708,7 +679,6 @@ proxy-groups:
       - "🇦🇲AZARBAYJB1"
       - "🔺@DemonVpn🔻"
       - "@confiig_hub"
-      - "@OutlineReleasedKey"
       - "@IRAN_V2RAY1"
       - "🇨🇦"
       - "🇨🇦"

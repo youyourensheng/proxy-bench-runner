@@ -1,10 +1,17 @@
-# 地区-HK | 67 nodes
+# 地区-HK | 66 nodes
 proxies:
   - name: "HK VLESS-19 | free-nodes"
     type: vless
     server: e9a8144e-5237-488a-afb1-9ca3d8d54c80@152.175.6.229
     port: 31884
     # full params preserved via source subscription
+  - name: "hysteria2-1828371668"
+    type: hysteria2
+    server: 202.146.222.89
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "t.me"
+    skip-cert-verify: "true"
   - name: "hysteria2-2074641991"
     type: hysteria2
     server: 202.146.222.29
@@ -18,13 +25,6 @@ proxies:
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "t.me"
-    skip-cert-verify: "true"
-  - name: "hysteria2-1828371224"
-    type: hysteria2
-    server: 202.146.222.89
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3"
     skip-cert-verify: "true"
   - name: "vless-2074370512"
     type: vless
@@ -44,6 +44,13 @@ proxies:
     uuid: "adac6223-170c-4f1c-8f52-88e5b4020673"
     network: "ws"
     udp: "true"
+  - name: "hysteria2-1857072036"
+    type: hysteria2
+    server: 31.57.248.176
+    port: 50160
+    password: "b0917015b656b3dd2286b5633af0c5c1"
+    sni: "31.57.248.176"
+    skip-cert-verify: "true"
   - name: "vless-2074464657"
     type: vless
     server: 91.199.84.134
@@ -54,12 +61,12 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "hysteria2-2077881697"
+  - name: "hysteria2-2078454162"
     type: hysteria2
     server: 116.48.34.227
     port: 443
-    password: "f7d95364-607b-11ee-93af-f23c91369f2d"
-    sni: "e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com"
+    password: "40e084d6-0316-11f0-90e2-f23c913c8d2b"
+    sni: "11b15510-tpneo0-u0aht1-1rz5s.hk3.hyhuawei.com"
     skip-cert-verify: "false"
   - name: "shadowsocks-2069747381"
     type: ss
@@ -68,17 +75,6 @@ proxies:
     cipher: "2022-blake3-aes-256-gcm"
     password: "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
     udp: "true"
-  - name: "vless-2078009046"
-    type: vless
-    server: 116.213.43.43
-    port: 11106
-    uuid: "2e7bd251-52be-4ffa-b79e-108e1fe07185"
-    network: "tcp"
-    tls: "true"
-    servername: "www.apple.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "ios"
   - name: "hysteria2-2075683930"
     type: hysteria2
     server: 42.200.231.107
@@ -108,22 +104,17 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "hysteria2-1853501557"
-    type: hysteria2
-    server: 31.57.248.176
-    port: 50160
-    password: "b0917015b656b3dd2286b5633af0c5c1"
-    sni: "www.bing.com"
-    skip-cert-verify: "true"
-  - name: "vmess-1879685221"
-    type: vmess
-    server: 156.245.232.239
-    port: 35043
-    cipher: "auto"
-    uuid: "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
-    alterId: "0"
-    network: "ws"
+  - name: "vless-2073661496"
+    type: vless
+    server: 116.213.43.43
+    port: 11106
+    uuid: "2e7bd251-52be-4ffa-b79e-108e1fe07185"
+    network: "raw"
+    tls: "true"
+    servername: "www.apple.com"
+    flow: "xtls-rprx-vision"
     udp: "true"
+    client-fingerprint: "chrome"
   - name: "🇮🇷05"
     type: ss
     server: 103.149.182.79
@@ -597,20 +588,19 @@ proxy-groups:
     type: url-test
     proxies:
       - "HK VLESS-19 | free-nodes"
+      - "hysteria2-1828371668"
       - "hysteria2-2074641991"
       - "hysteria2-1832880264"
-      - "hysteria2-1828371224"
       - "vless-2074370512"
       - "vless-2074021712"
+      - "hysteria2-1857072036"
       - "vless-2074464657"
-      - "hysteria2-2077881697"
+      - "hysteria2-2078454162"
       - "shadowsocks-2069747381"
-      - "vless-2078009046"
       - "hysteria2-2075683930"
       - "vless-2075660374"
       - "vless-2077282981"
-      - "hysteria2-1853501557"
-      - "vmess-1879685221"
+      - "vless-2073661496"
       - "🇮🇷05"
       - "⚡14"
       - "澳大利亚 003"

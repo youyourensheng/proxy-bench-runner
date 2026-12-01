@@ -1,16 +1,16 @@
 # 地区-FI | 16 nodes
 proxies:
-  - name: "vless-2074060460"
+  - name: "vless-2074160622"
     type: vless
-    server: 31.76.21.252
+    server: 201.58.176.19
     port: 443
     uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
     network: "tcp"
     tls: "true"
-    servername: "lesson5.schoolpizorbz.xyz"
+    servername: "lesson9.schoolpizorbz.xyz"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "firefox"
+    client-fingerprint: "random"
   - name: "vless-2074024054"
     type: vless
     server: 83.143.112.79
@@ -19,17 +19,6 @@ proxies:
     network: "tcp"
     tls: "true"
     servername: "lesson10.schoolpizorbz.xyz"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "vless-2073849911"
-    type: vless
-    server: 201.58.176.19
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "tcp"
-    tls: "true"
-    servername: "lesson9.schoolpizorbz.xyz"
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "chrome"
@@ -141,6 +130,18 @@ proxies:
     tls: "false"
     sni: "fiproxy1.lockdwn.com"
     skip-cert-verify: "false"
+  - name: "芬兰 (5)"
+    type: vless
+    server: 31.76.21.252
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    tls: "true"
+    servername: "/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/"
+    sni: "/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "芬兰 (7)"
     type: vless
     server: 185.242.247.252
@@ -158,9 +159,8 @@ proxy-groups:
   - name: "地区-FI"
     type: url-test
     proxies:
-      - "vless-2074060460"
+      - "vless-2074160622"
       - "vless-2074024054"
-      - "vless-2073849911"
       - "@v2rayng3"
       - "🇫🇮"
       - "中国 011"
@@ -173,6 +173,7 @@ proxy-groups:
       - "芬兰 003"
       - "芬兰 004"
       - "Telegram:@v2rayng3"
+      - "芬兰 (5)"
       - "芬兰 (7)"
     url: http://www.gstatic.com/generate_204
     interval: 300

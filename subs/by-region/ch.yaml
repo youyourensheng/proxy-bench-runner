@@ -1,4 +1,4 @@
-# 地区-CH | 13 nodes
+# 地区-CH | 16 nodes
 proxies:
   - name: "shadowsocks-1959050517"
     type: ss
@@ -18,6 +18,13 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "random"
+  - name: "shadowsocks-1957196916"
+    type: ss
+    server: 79.127.184.75
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: "true"
   - name: "vless-2078009993"
     type: vless
     server: 134.195.199.16
@@ -29,19 +36,9 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "vless-2075092229"
+  - name: "vless-2008694960"
     type: vless
-    server: 208.69.78.217
-    port: 2053
-    uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
-    network: "tcp"
-    tls: "true"
-    servername: "www.apple.com"
-    udp: "true"
-    client-fingerprint: "firefox"
-  - name: "vless-2008694944"
-    type: vless
-    server: 186.190.215.12
+    server: 186.190.215.47
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -50,9 +47,20 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "random"
-  - name: "vless-2008694960"
+  - name: "vmess-2073092165"
+    type: vmess
+    server: 186.190.215.4
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "vless-2008694944"
     type: vless
-    server: 186.190.215.47
+    server: 186.190.215.12
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -68,6 +76,27 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
+  - name: "vless-2078012477"
+    type: vless
+    server: 208.69.78.217
+    port: 2053
+    uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
+    network: "tcp"
+    tls: "true"
+    servername: "www.apple.com"
+    udp: "true"
+    client-fingerprint: "ios"
+  - name: "vless-2074031038"
+    type: vless
+    server: 45.90.59.15
+    port: 443
+    uuid: "3950b45e-740d-4dca-ac95-505ec8534592"
+    network: "tcp"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "firefox"
   - name: "🩵+@Azarakhsh_Proxy+🩷"
     type: ss
     server: 156.146.62.162
@@ -119,11 +148,14 @@ proxy-groups:
     proxies:
       - "shadowsocks-1959050517"
       - "vless-2008694993"
+      - "shadowsocks-1957196916"
       - "vless-2078009993"
-      - "vless-2075092229"
-      - "vless-2008694944"
       - "vless-2008694960"
+      - "vmess-2073092165"
+      - "vless-2008694944"
       - "shadowsocks-1959070398"
+      - "vless-2078012477"
+      - "vless-2074031038"
       - "🩵+@Azarakhsh_Proxy+🩷"
       - "🇨🇭"
       - "🇨🇭"

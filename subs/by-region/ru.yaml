@@ -112,17 +112,6 @@ proxies:
     flow: "xtls-rprx-vision"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-2074058510"
-    type: vless
-    server: 196.240.125.246
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-    network: "tcp"
-    tls: "true"
-    servername: "api-v1-6b09ce88.vmagnum.win"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
   - name: "🇷🇺"
     type: ss
     server: 90.156.203.62
@@ -178,6 +167,13 @@ proxies:
     server: a71d6c6d-c95e-4ec1-a892-22e21733bf09@178.248.236.229
     port: 443
     # full params preserved via source subscription
+  - name: "白俄罗斯 001"
+    type: vless
+    server: 178.172.227.228
+    port: 14430
+    uuid: "b6e5dc56-836f-48c1-9163-b0b0b43b647d"
+    network: "ws"
+    tls: "false"
   - name: "白俄罗斯 002"
     type: vless
     server: 95.128.71.79
@@ -963,7 +959,6 @@ proxy-groups:
       - "vless-2077966785"
       - "vless-2077968151"
       - "vless-2074022168"
-      - "vless-2074058510"
       - "🇷🇺"
       - "@leviconfigs🪐-7"
       - "🇷🇺"
@@ -975,6 +970,7 @@ proxy-groups:
       - "vless-29777784-b5ad-4e2a-be7b-335f033ab97c@cdn.oldertown.ru"
       - "🇷🇺RU-🚀@VPNine1"
       - "俄罗斯+V2CROSS.COM"
+      - "白俄罗斯 001"
       - "白俄罗斯 002"
       - "巴西 004"
       - "俄罗斯 002"

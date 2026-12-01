@@ -1,12 +1,5 @@
 # 地区-JP | 161 nodes
 proxies:
-  - name: "hysteria2-2075649694"
-    type: hysteria2
-    server: 129.225.181.46
-    port: 8443
-    password: "oracle_hy2_pass_2026"
-    sni: "129.225.181.46"
-    skip-cert-verify: "true"
   - name: "hysteria2-1853341683"
     type: hysteria2
     server: 8.211.175.236
@@ -14,23 +7,15 @@ proxies:
     password: "u63SxILNwtrQZ7Y1ZrFaZfsA"
     sni: "bing.com"
     skip-cert-verify: "true"
-  - name: "shadowsocks-2072887520"
-    type: ss
-    server: 8.216.11.25
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: "true"
+  - name: "hysteria2-2074570584"
+    type: hysteria2
+    server: 129.225.181.46
+    port: 8443
+    password: "oracle_hy2_pass_2026"
+    skip-cert-verify: "true"
   - name: "shadowsocks-2072887495"
     type: ss
     server: 8.216.9.15
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: "true"
-  - name: "shadowsocks-2072887502"
-    type: ss
-    server: 8.216.9.151
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -42,16 +27,16 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: "true"
-  - name: "shadowsocks-2072887548"
+  - name: "shadowsocks-2072887527"
     type: ss
-    server: 47.74.18.249
+    server: 8.216.16.102
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: "true"
-  - name: "shadowsocks-2072887527"
+  - name: "shadowsocks-2072887548"
     type: ss
-    server: 8.216.16.102
+    server: 47.74.18.249
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -66,6 +51,13 @@ proxies:
   - name: "shadowsocks-2072966359"
     type: ss
     server: 8.209.196.11
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: "true"
+  - name: "shadowsocks-2072887502"
+    type: ss
+    server: 8.216.9.151
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -98,13 +90,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: "true"
-  - name: "shadowsocks-2072887519"
-    type: ss
-    server: 8.216.1.127
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: "true"
   - name: "shadowsocks-2072887489"
     type: ss
     server: 47.245.54.15
@@ -122,17 +107,6 @@ proxies:
     servername: "itunes.apple.com"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "vless-2056837088"
-    type: vless
-    server: 158.101.151.157
-    port: 443
-    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
-    network: "tcp"
-    tls: "true"
-    servername: "www.microsoft.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "vless-2041509408"
     type: vless
     server: 139.162.91.200
@@ -148,16 +122,6 @@ proxies:
     server: 139.162.91.182
     port: 443
     uuid: "b4ec7f6b-b41e-4018-9f76-19204e138db9"
-    network: "ws"
-    tls: "true"
-    servername: "itunes.apple.com"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "vless-2069757054"
-    type: vless
-    server: 172.105.203.15
-    port: 443
-    uuid: "c8c9b995-b4b9-4915-9c7d-dee94aa733ba"
     network: "ws"
     tls: "true"
     servername: "itunes.apple.com"
@@ -193,21 +157,22 @@ proxies:
     servername: "itunes.apple.com"
     udp: "true"
     client-fingerprint: "chrome"
+  - name: "vless-2023179322"
+    type: vless
+    server: 158.101.151.157
+    port: 443
+    uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
+    network: "tcp"
+    tls: "true"
+    servername: "www.microsoft.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "firefox"
   - name: "vless-2072560859"
     type: vless
     server: 172.237.14.142
     port: 443
     uuid: "323aa578-bddb-47ed-bdb6-5650ade5825c"
-    network: "ws"
-    tls: "true"
-    servername: "itunes.apple.com"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "vless-2074156636"
-    type: vless
-    server: 139.162.91.224
-    port: 443
-    uuid: "ff3038b1-a2f5-428f-89cd-5d5e4efba8e7"
     network: "ws"
     tls: "true"
     servername: "itunes.apple.com"
@@ -243,11 +208,31 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: "false"
     udp: "true"
+  - name: "vless-2041509435"
+    type: vless
+    server: 172.105.203.15
+    port: 443
+    uuid: "c8c9b995-b4b9-4915-9c7d-dee94aa733ba"
+    network: "ws"
+    tls: "true"
+    servername: "itunes.apple.com"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "vless-2041509443"
     type: vless
     server: 172.105.212.91
     port: 443
     uuid: "1f08d52f-126e-46e3-929a-4b6a58e21168"
+    network: "ws"
+    tls: "true"
+    servername: "itunes.apple.com"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "vless-2074156636"
+    type: vless
+    server: 139.162.91.224
+    port: 443
+    uuid: "ff3038b1-a2f5-428f-89cd-5d5e4efba8e7"
     network: "ws"
     tls: "true"
     servername: "itunes.apple.com"
@@ -318,13 +303,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: "true"
-  - name: "shadowsocks-2072887563"
-    type: ss
-    server: 8.216.17.52
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: "true"
   - name: "shadowsocks-2072887510"
     type: ss
     server: 8.216.18.173
@@ -363,16 +341,16 @@ proxies:
     cipher: "aes-256-gcm"
     password: "123456"
     udp: "true"
-  - name: "shadowsocks-2072887494"
+  - name: "shadowsocks-2072887500"
     type: ss
-    server: 8.209.253.213
+    server: 8.216.10.204
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
     udp: "true"
-  - name: "shadowsocks-2072887558"
+  - name: "shadowsocks-2072887494"
     type: ss
-    server: 8.211.128.146
+    server: 8.209.253.213
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -401,6 +379,13 @@ proxies:
   - name: "shadowsocks-2072887506"
     type: ss
     server: 8.216.4.158
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: "true"
+  - name: "shadowsocks-2072887563"
+    type: ss
+    server: 8.216.17.52
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
@@ -506,6 +491,13 @@ proxies:
     cipher: "aes-128-gcm"
     password: "shadowsocks"
     udp: "true"
+  - name: "shadowsocks-2014574605"
+    type: ss
+    server: 168.138.205.100
+    port: 53758
+    cipher: "aes-128-gcm"
+    password: "Bwlqh7GcFB"
+    udp: "true"
   - name: "shadowsocks-2072887507"
     type: ss
     server: 8.216.17.19
@@ -583,6 +575,11 @@ proxies:
   - name: "🇯🇵11"
     type: ss
     server: 8.216.0.168
+    port: 5555
+    # full params preserved via source subscription
+  - name: "@ConfigV2RayNG"
+    type: ss
+    server: 8.216.1.127
     port: 5555
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
@@ -1308,36 +1305,34 @@ proxy-groups:
   - name: "地区-JP"
     type: url-test
     proxies:
-      - "hysteria2-2075649694"
       - "hysteria2-1853341683"
-      - "shadowsocks-2072887520"
+      - "hysteria2-2074570584"
       - "shadowsocks-2072887495"
-      - "shadowsocks-2072887502"
       - "shadowsocks-2072887522"
-      - "shadowsocks-2072887548"
       - "shadowsocks-2072887527"
+      - "shadowsocks-2072887548"
       - "shadowsocks-2072887537"
       - "shadowsocks-2072966359"
+      - "shadowsocks-2072887502"
       - "shadowsocks-2072887564"
       - "shadowsocks-2074022416"
       - "shadowsocks-2072887501"
       - "shadowsocks-2072887557"
-      - "shadowsocks-2072887519"
       - "shadowsocks-2072887489"
       - "vless-2041509417"
-      - "vless-2056837088"
       - "vless-2041509408"
       - "vless-2069911775"
-      - "vless-2069757054"
       - "vless-2041509402"
       - "vless-2041509403"
       - "vless-2071499544"
+      - "vless-2023179322"
       - "vless-2072560859"
-      - "vless-2074156636"
       - "vless-2036328860"
       - "vless-2041509420"
       - "vless-2074464640"
+      - "vless-2041509435"
       - "vless-2041509443"
+      - "vless-2074156636"
       - "vless-2041509409"
       - "vless-2041509429"
       - "vless-2050889348"
@@ -1345,18 +1340,18 @@ proxy-groups:
       - "vmess-2076121819"
       - "vmess-2062821744"
       - "shadowsocks-2072887536"
-      - "shadowsocks-2072887563"
       - "shadowsocks-2072887510"
       - "vless-2041509442"
       - "shadowsocks-1827146287"
       - "shadowsocks-2072887538"
       - "shadowsocks-2072887566"
+      - "shadowsocks-2072887500"
       - "shadowsocks-2072887494"
-      - "shadowsocks-2072887558"
       - "shadowsocks-2072887539"
       - "shadowsocks-2072887549"
       - "shadowsocks-2072887499"
       - "shadowsocks-2072887506"
+      - "shadowsocks-2072887563"
       - "shadowsocks-2072887487"
       - "shadowsocks-1827146197"
       - "shadowsocks-2072887498"
@@ -1370,6 +1365,7 @@ proxy-groups:
       - "shadowsocks-2072887523"
       - "vless-2079316485"
       - "shadowsocks-1827146270"
+      - "shadowsocks-2014574605"
       - "shadowsocks-2072887507"
       - "shadowsocks-2072887526"
       - "@KAFING_2"
@@ -1385,6 +1381,7 @@ proxy-groups:
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "🇯🇵11"
+      - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "🇯🇵05"
       - "@VPsave"

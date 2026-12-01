@@ -5,6 +5,13 @@ proxies:
     server: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174
     port: 443
     # full params preserved via source subscription
+  - name: "hysteria2-1854030130"
+    type: hysteria2
+    server: 138.2.73.238
+    port: 50160
+    password: "f87376e17da040ed04c9665ce8972930"
+    sni: "off"
+    skip-cert-verify: "true"
   - name: "shadowsocks-1959050527"
     type: ss
     server: 149.88.107.74
@@ -23,6 +30,27 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "random"
+  - name: "vless-2074155774"
+    type: vless
+    server: 47.84.226.221
+    port: 443
+    uuid: "49b91402-f8e3-4390-9d7b-b7eddc2684a4"
+    network: "tcp"
+    tls: "true"
+    servername: "www.samsung.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "random"
+  - name: "vless-2036330858"
+    type: vless
+    server: 139.162.20.241
+    port: 443
+    uuid: "7f0270f9-1abc-4c4f-960d-0a23e32f1eb8"
+    network: "ws"
+    tls: "true"
+    servername: "itunes.apple.com"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "vless-2041509455"
     type: vless
     server: 172.104.48.194
@@ -63,6 +91,18 @@ proxies:
     servername: "nsg1.anyco.vip"
     skip-cert-verify: "false"
     udp: "true"
+  - name: "vmess-2008043716"
+    type: vmess
+    server: 149.88.107.51
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: "true"
+    servername: "xmfhlpy.com"
+    skip-cert-verify: "false"
+    udp: "true"
   - name: "vmess-2075662565"
     type: vmess
     server: 8.222.172.146
@@ -72,27 +112,6 @@ proxies:
     alterId: "0"
     network: "ws"
     udp: "true"
-  - name: "vless-2074155774"
-    type: vless
-    server: 47.84.226.221
-    port: 443
-    uuid: "49b91402-f8e3-4390-9d7b-b7eddc2684a4"
-    network: "tcp"
-    tls: "true"
-    servername: "www.samsung.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "random"
-  - name: "vless-2036330858"
-    type: vless
-    server: 139.162.20.241
-    port: 443
-    uuid: "7f0270f9-1abc-4c4f-960d-0a23e32f1eb8"
-    network: "ws"
-    tls: "true"
-    servername: "itunes.apple.com"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "vless-2008695921"
     type: vless
     server: 149.88.106.72
@@ -114,17 +133,27 @@ proxies:
     servername: "itunes.apple.com"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "vless-2075660320"
+  - name: "vless-2071499556"
+    type: vless
+    server: 172.104.48.162
+    port: 443
+    uuid: "0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85"
+    network: "ws"
+    tls: "true"
+    servername: "itunes.apple.com"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "vless-2076747372"
     type: vless
     server: 140.245.113.33
     port: 443
     uuid: "f4ca59b2-767d-3425-8dfc-95a96a0e6802"
-    network: "tcp"
+    network: "raw"
     tls: "true"
     servername: "learn.microsoft.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "random"
+    client-fingerprint: "firefox"
   - name: "vless-2047299438"
     type: vless
     server: 103.106.229.177
@@ -145,18 +174,16 @@ proxies:
     servername: "www.cloudflare.com"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "vmess-2074048884"
-    type: vmess
-    server: 149.88.107.51
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "vless-2071876218"
+    type: vless
+    server: 103.106.229.177
+    port: 21002
+    uuid: "67952583-8572-42e1-943d-0602794f885b"
     network: "tcp"
     tls: "true"
-    servername: "xmfhlpy.com"
-    skip-cert-verify: "true"
+    servername: "www.cloudflare.com"
     udp: "true"
+    client-fingerprint: "random"
   - name: "shadowsocks-1827147315"
     type: ss
     server: 68.183.227.4
@@ -171,17 +198,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
-  - name: "vless-2074160667"
-    type: vless
-    server: 103.106.229.177
-    port: 21002
-    uuid: "67952583-8572-42e1-943d-0602794f885b"
-    network: "tcp"
-    tls: "true"
-    servername: "www.cloudflare.com"
-    udp: "true"
-    client-fingerprint: "random"
-  - name: "vless-1951180712"
+  - name: "vless-2044762725"
     type: vless
     server: 103.106.229.177
     port: 21001
@@ -190,14 +207,7 @@ proxies:
     tls: "true"
     servername: "www.cloudflare.com"
     udp: "true"
-    client-fingerprint: "chrome"
-  - name: "hysteria2-1828373659"
-    type: hysteria2
-    server: 138.2.73.238
-    port: 50160
-    password: "f87376e17da040ed04c9665ce8972930"
-    sni: "www.bing.com"
-    skip-cert-verify: "true"
+    client-fingerprint: "firefox"
   - name: "vless-1843512947"
     type: vless
     server: 139.162.27.96
@@ -215,14 +225,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
-  - name: "shadowsocks-1828226964"
-    type: ss
-    server: 68.183.227.236
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: "true"
-  - name: "vless-2075660305"
+  - name: "vless-2071876213"
     type: vless
     server: 206.206.78.36
     port: 443
@@ -232,7 +235,14 @@ proxies:
     servername: "www.cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "random"
+    client-fingerprint: "firefox"
+  - name: "shadowsocks-1827963019"
+    type: ss
+    server: 128.199.172.224
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: "true"
   - name: "vless-2079448229"
     type: vless
     server: 54.169.214.77
@@ -938,17 +948,6 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "新加坡 013"
-    type: vless
-    server: 172.104.48.162
-    port: 443
-    uuid: "0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85"
-    network: "ws"
-    tls: "true"
-    servername: "itunes.apple.com"
-    skip-cert-verify: "true"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "新加坡 015"
     type: vless
     server: 172.104.186.185
@@ -1180,30 +1179,31 @@ proxy-groups:
     type: url-test
     proxies:
       - "SG VLESS-21 | free-nodes"
+      - "hysteria2-1854030130"
       - "shadowsocks-1959050527"
       - "vless-2008695933"
+      - "vless-2074155774"
+      - "vless-2036330858"
       - "vless-2041509455"
       - "vmess-1853452282"
       - "vmess-1828150806"
       - "vmess-2077877433"
+      - "vmess-2008043716"
       - "vmess-2075662565"
-      - "vless-2074155774"
-      - "vless-2036330858"
       - "vless-2008695921"
       - "vless-2041509381"
-      - "vless-2075660320"
+      - "vless-2071499556"
+      - "vless-2076747372"
       - "vless-2047299438"
       - "vless-1951141189"
-      - "vmess-2074048884"
+      - "vless-2071876218"
       - "shadowsocks-1827147315"
       - "shadowsocks-1959069402"
-      - "vless-2074160667"
-      - "vless-1951180712"
-      - "hysteria2-1828373659"
+      - "vless-2044762725"
       - "vless-1843512947"
       - "shadowsocks-1959048525"
-      - "shadowsocks-1828226964"
-      - "vless-2075660305"
+      - "vless-2071876213"
+      - "shadowsocks-1827963019"
       - "vless-2079448229"
       - "vless-2077966336"
       - "vless-2077966515"
@@ -1292,7 +1292,6 @@ proxy-groups:
       - "澳大利亚 017"
       - "澳大利亚 018"
       - "中国 010"
-      - "新加坡 013"
       - "新加坡 015"
       - "新加坡 016"
       - "澳大利亚 020"
