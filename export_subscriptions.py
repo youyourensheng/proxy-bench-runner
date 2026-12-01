@@ -176,14 +176,31 @@ def load_delay_map(outdir="out"):
     return dm
 
 
+GEO_CACHE_FILE = "geoip_cache.json"
+
+
+def load_geo_cache():
+    try:
+        return json.load(open(GEO_CACHE_FILE, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def save_geo_cache(cache):
+    try:
+        json.dump(cache, open(GEO_CACHE_FILE, "w", encoding="utf-8"), ensure_ascii=False)
+    except Exception:
+        pass
+
+
 def geoip_batch(servers, batch=100):
-    """Batch query ip-api.com for country codes. Free tier: 100 IPs/request, 45 req/min.
-    Returns {ip: country_code}."""
+    """Batch query ip-api.com for country codes with persistent cache."""
+    cache = load_geo_cache()
     result = {}
-    servers = [s for s in servers if re.fullmatch(r"\d{1,3}(\.\d{1,3}){3}", s or "")]
-    servers = list(dict.fromkeys(servers))[:2000]  # cap to avoid rate limits
-    for i in range(0, len(servers), batch):
-        chunk = servers[i:i+batch]
+    todo = [s for s in dict.fromkeys(servers)
+            if re.fullmatch(r"\d{1,3}(\.\d{1,3}){3}", s or "") and s not in cache][:2000]
+    for i in range(0, len(todo), batch):
+        chunk = todo[i:i+batch]
         payload = json.dumps([{"query": s, "fields": "status,countryCode"} for s in chunk]).encode()
         try:
             req = urllib.request.Request(
@@ -193,11 +210,15 @@ def geoip_batch(servers, batch=100):
                 arr = json.loads(r.read())
             for s, item in zip(chunk, arr):
                 if item.get("status") == "success":
-                    result[s] = item.get("countryCode")
+                    cache[s] = item.get("countryCode")
         except Exception:
             pass
-        if len(servers) > batch:
-            time.sleep(1.5)  # free tier: 45 req/min; keep well under
+        if len(todo) > batch:
+            time.sleep(1.5)
+    save_geo_cache(cache)
+    for s in dict.fromkeys(servers):
+        if s in cache:
+            result[s] = cache[s]
     return result
 
 
