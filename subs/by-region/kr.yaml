@@ -1,11 +1,11 @@
-# 地区-KR | 52 nodes
+# 地区-KR | 51 nodes
 proxies:
-  - name: "hysteria2-2057922477"
+  - name: "hysteria2-1832881408"
     type: hysteria2
-    server: 152.70.237.123
-    port: 2053
-    password: "maintell"
-    sni: "bing.comsocks5://152.70.237.238:3128"
+    server: 152.67.200.82
+    port: 50160
+    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
+    sni: "www.bing.com"
     skip-cert-verify: "true"
   - name: "hysteria2-1828529012"
     type: hysteria2
@@ -14,20 +14,13 @@ proxies:
     password: "1671a252e2a97dc2bda4e515475931da"
     sni: "off"
     skip-cert-verify: "true"
-  - name: "hysteria2-1832881284"
+  - name: "hysteria2-1832881372"
     type: hysteria2
-    server: 152.67.200.82
-    port: 50160
-    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
-    sni: "google.com"
+    server: 152.70.237.123
+    port: 2053
+    password: "maintell"
+    sni: "bing.com"
     skip-cert-verify: "true"
-  - name: "shadowsocks-1827145973"
-    type: ss
-    server: 211.178.105.134
-    port: 6123
-    cipher: "aes-256-cfb"
-    password: "qwerREWQ@@"
-    udp: "true"
   - name: "vless-1961320906"
     type: vless
     server: 152.69.226.63
@@ -35,7 +28,7 @@ proxies:
     uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
     network: "ws"
     udp: "true"
-  - name: "vless-2076208529"
+  - name: "vless-2078010962"
     type: vless
     server: 151.245.106.49
     port: 2053
@@ -44,15 +37,24 @@ proxies:
     tls: "true"
     servername: "www.cloudflare.com"
     udp: "true"
-    client-fingerprint: "firefox"
-  - name: "vmess-1853351502"
+    client-fingerprint: "edge"
+  - name: "vmess-1828529207"
     type: vmess
     server: 140.238.2.250
     port: 443
     cipher: "auto"
     uuid: "41a7089a-040b-4538-8b8d-010902405bde"
     alterId: "0"
-    network: "tcp"
+    network: "none"
+    udp: "true"
+  - name: "vmess-2074038507"
+    type: vmess
+    server: 129.154.61.196
+    port: 800
+    cipher: "auto"
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: "0"
+    network: "raw"
     udp: "true"
   - name: "shadowsocks-1827969068"
     type: ss
@@ -342,15 +344,6 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "澳大利亚 019"
-    type: vmess
-    server: 129.154.61.196
-    port: 800
-    cipher: "auto"
-    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: "true"
   - name: "瑞典 001"
     type: vmess
     server: 217.142.138.61
@@ -449,13 +442,13 @@ proxy-groups:
   - name: "地区-KR"
     type: url-test
     proxies:
-      - "hysteria2-2057922477"
+      - "hysteria2-1832881408"
       - "hysteria2-1828529012"
-      - "hysteria2-1832881284"
-      - "shadowsocks-1827145973"
+      - "hysteria2-1832881372"
       - "vless-1961320906"
-      - "vless-2076208529"
-      - "vmess-1853351502"
+      - "vless-2078010962"
+      - "vmess-1828529207"
+      - "vmess-2074038507"
       - "shadowsocks-1827969068"
       - "@ConfigV2RayNG"
       - "ss-141.164.45.187"
@@ -489,7 +482,6 @@ proxy-groups:
       - "荷兰 007"
       - "韩国 023"
       - "韩国 024"
-      - "澳大利亚 019"
       - "瑞典 001"
       - "韩国 025"
       - "澳大利亚 025"

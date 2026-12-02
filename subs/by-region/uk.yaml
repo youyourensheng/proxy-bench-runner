@@ -1,6 +1,6 @@
-# 地区-UK | 159 nodes
+# 地区-UK | 164 nodes
 proxies:
-  - name: "vless-2066778692"
+  - name: "vless-2078101873"
     type: vless
     server: 46.250.250.149
     port: 2053
@@ -9,8 +9,8 @@ proxies:
     tls: "true"
     servername: "www.cloudflare.com"
     udp: "true"
-    client-fingerprint: "chrome"
-  - name: "vless-2078102701"
+    client-fingerprint: "safari"
+  - name: "vless-2078102713"
     type: vless
     server: 46.250.240.80
     port: 2053
@@ -19,14 +19,7 @@ proxies:
     tls: "true"
     servername: "www.cloudflare.com"
     udp: "true"
-    client-fingerprint: "edge"
-  - name: "shadowsocks-1827963919"
-    type: ss
-    server: 146.70.61.18
-    port: 8080
-    cipher: "rc4-md5"
-    password: "14fFPrbezE3HDZzsMOr6"
-    udp: "true"
+    client-fingerprint: "ios"
   - name: "vless-2080689990"
     type: vless
     server: 50.7.221.230
@@ -37,7 +30,14 @@ proxies:
     servername: "znbzdnccicwu.qwbinhfywema.bid"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-2005058615"
+  - name: "vless-2074570588"
+    type: vless
+    server: 57.129.131.200
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    network: "tcp"
+    udp: "true"
+  - name: "vless-2074160702"
     type: vless
     server: 136.176.68.34
     port: 443
@@ -47,15 +47,8 @@ proxies:
     servername: "www.apple.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "firefox"
-  - name: "vless-2074570588"
-    type: vless
-    server: 57.129.131.200
-    port: 4443
-    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
-    network: "tcp"
-    udp: "true"
-  - name: "vless-2078010029"
+    client-fingerprint: "random"
+  - name: "vless-2079111630"
     type: vless
     server: 51.89.194.151
     port: 2053
@@ -64,7 +57,7 @@ proxies:
     tls: "true"
     servername: "www.apple.com"
     udp: "true"
-    client-fingerprint: "safari"
+    client-fingerprint: "firefox"
   - name: "vless-2072377524"
     type: vless
     server: 104.164.82.74
@@ -95,16 +88,16 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
-  - name: "shadowsocks-1827147826"
+  - name: "shadowsocks-1959023486"
     type: ss
-    server: 82.110.60.9
+    server: 198.244.201.129
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
-  - name: "shadowsocks-1959023486"
+  - name: "shadowsocks-1827147826"
     type: ss
-    server: 198.244.201.129
+    server: 82.110.60.9
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -345,11 +338,6 @@ proxies:
     type: ss
     server: 146.70.61.37
     port: 8080
-    # full params preserved via source subscription
-  - name: "英国+V2CROSS.COM"
-    type: vless
-    server: bf14dc50-e9f2-49fd-8642-620446edeafb@31.76.127.59
-    port: 443
     # full params preserved via source subscription
   - name: "英国 001"
     type: vless
@@ -1167,55 +1155,97 @@ proxies:
     tls: "false"
     skip-cert-verify: "true"
     udp: "true"
+  - name: "BR - zhuhai.uk"
+    type: socks5
+    server: uwrgfkwg:0mvrt5jb@191.7.129.133
+    port: 62000
+    # full params preserved via source subscription
+  - name: "VN - zhuhai.uk 02"
+    type: socks5
+    server: KUs4xRXd:480w0Yy4@221.133.22.195
+    port: 62000
+    # full params preserved via source subscription
   - name: "TH - zhuhai.uk"
     type: socks5
-    server: userLjVB:Ks4Iab43@82.47.152.113
+    server: user2523:Ksnervw2@87.81.70.159
     port: 42000
     # full params preserved via source subscription
-  - name: "NO - zhuhai.uk"
+  - name: "TH - zhuhai.uk 02"
     type: socks5
-    server: 06H2RAOKU3OIB2EK2U9LGCTCO35F56VQGCG2CSIC0DI09JS5196TG3UF84:x@by-us-fmt-5-edge-4.bringyour.com
-    port: 7159
+    server: h87527jJ:fAgE2jqK@151.246.108.20
+    port: 42000
     # full params preserved via source subscription
+  - name: "VN - zhuhai.uk"
+    type: http
+    server: 14.225.71.128
+    port: 443
+    tls: "true"
+    sni: "14.225.71.128"
+    skip-cert-verify: "true"
+  - name: "BR - zhuhai.uk"
+    type: socks5
+    server: 191.7.129.133
+    port: 62000
+    password: "0mvrt5jb"
   - name: "NL - zhuhai.uk"
+    type: http
+    server: 161.129.60.66
+    port: 9443
+    tls: "true"
+    sni: "161.129.60.66"
+    skip-cert-verify: "true"
+  - name: "KR - zhuhai.uk"
+    type: http
+    server: 152.69.230.221
+    port: 443
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "FR - zhuhai.uk"
+    type: http
+    server: 82.66.235.221
+    port: 443
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "VN - zhuhai.uk 02"
+    type: socks5
+    server: 221.133.22.195
+    port: 62000
+    password: "480w0Yy4"
+  - name: "NL - zhuhai.uk 04"
+    type: http
+    server: 185.140.209.235
+    port: 443
+    password: "null"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "NL - zhuhai.uk 05"
+    type: http
+    server: 82.196.9.7
+    port: 443
+    password: "e4b72b531a2d10900519"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "NL - zhuhai.uk 06"
+    type: http
+    server: 84.17.47.126
+    port: 9002
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "TH - zhuhai.uk"
+    type: socks5
+    server: 87.81.70.159
+    port: 42000
+    password: "Ksnervw2"
+  - name: "TH - zhuhai.uk 02"
+    type: socks5
+    server: 151.246.108.20
+    port: 42000
+    password: "fAgE2jqK"
+  - name: "NL - zhuhai.uk 07"
     type: http
     server: 84.17.47.146
     port: 9002
     password: "null"
-    tls: "true"
-    sni: "84.17.47.146"
-    skip-cert-verify: "true"
-  - name: "IL - zhuhai.uk"
-    type: http
-    server: 62.90.77.30
-    port: 443
-    tls: "true"
-    skip-cert-verify: "true"
-  - name: "NL - zhuhai.uk 03"
-    type: http
-    server: 5.2.73.112
-    port: 443
-    password: "null"
-    tls: "true"
-    skip-cert-verify: "true"
-  - name: "TH - zhuhai.uk"
-    type: socks5
-    server: 82.47.152.113
-    port: 42000
-    password: "Ks4Iab43"
-  - name: "NO - zhuhai.uk"
-    type: socks5
-    server: by-us-fmt-5-edge-4.bringyour.com
-    port: 7159
-    password: "x"
-  - name: "KR - zhuhai.uk"
-    type: socks5
-    server: 121.169.46.116
-    port: 1090
-  - name: "KR - zhuhai.uk 02"
-    type: http
-    server: 152.69.230.221
-    port: 443
     tls: "true"
     skip-cert-verify: "true"
 
@@ -1223,18 +1253,17 @@ proxy-groups:
   - name: "地区-UK"
     type: url-test
     proxies:
-      - "vless-2066778692"
-      - "vless-2078102701"
-      - "shadowsocks-1827963919"
+      - "vless-2078101873"
+      - "vless-2078102713"
       - "vless-2080689990"
-      - "vless-2005058615"
       - "vless-2074570588"
-      - "vless-2078010029"
+      - "vless-2074160702"
+      - "vless-2079111630"
       - "vless-2072377524"
       - "vmess-1960827265"
       - "shadowsocks-1959048527"
-      - "shadowsocks-1827147826"
       - "shadowsocks-1959023486"
+      - "shadowsocks-1827147826"
       - "shadowsocks-1827146143"
       - "@V2rayNGVPN"
       - "ss-18.133.241.233"
@@ -1282,7 +1311,6 @@ proxy-groups:
       - "🇬🇧"
       - "🇬🇧"
       - "⚡05"
-      - "英国+V2CROSS.COM"
       - "英国 001"
       - "英国 002"
       - "英国 003"
@@ -1373,15 +1401,22 @@ proxy-groups:
       - "荷兰 (43)"
       - "荷兰 (35)"
       - "英国 (6)"
+      - "BR - zhuhai.uk"
+      - "VN - zhuhai.uk 02"
       - "TH - zhuhai.uk"
-      - "NO - zhuhai.uk"
+      - "TH - zhuhai.uk 02"
+      - "VN - zhuhai.uk"
+      - "BR - zhuhai.uk"
       - "NL - zhuhai.uk"
-      - "IL - zhuhai.uk"
-      - "NL - zhuhai.uk 03"
-      - "TH - zhuhai.uk"
-      - "NO - zhuhai.uk"
       - "KR - zhuhai.uk"
-      - "KR - zhuhai.uk 02"
+      - "FR - zhuhai.uk"
+      - "VN - zhuhai.uk 02"
+      - "NL - zhuhai.uk 04"
+      - "NL - zhuhai.uk 05"
+      - "NL - zhuhai.uk 06"
+      - "TH - zhuhai.uk"
+      - "TH - zhuhai.uk 02"
+      - "NL - zhuhai.uk 07"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

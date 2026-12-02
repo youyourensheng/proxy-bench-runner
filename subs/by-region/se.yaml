@@ -10,18 +10,6 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vmess-1983887615"
-    type: vmess
-    server: 62.93.166.184
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: "true"
-    servername: "xmfhlpy.com"
-    skip-cert-verify: "false"
-    udp: "true"
   - name: "@ICV2RAY"
     type: ss
     server: 13.49.210.251
@@ -42,6 +30,16 @@ proxies:
     server: 172.238.244.13
     port: 17000
     # full params preserved via source subscription
+  - name: "西班牙 003"
+    type: vmess
+    server: 62.93.166.184
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "true"
   - name: "瑞典 002"
     type: vless
     server: 185.146.173.59
@@ -138,11 +136,11 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2014769658"
-      - "vmess-1983887615"
       - "@ICV2RAY"
       - "@appsooner"
       - "🇸🇪"
       - "@daredevill_404"
+      - "西班牙 003"
       - "瑞典 002"
       - "立陶宛 004"
       - "伊朗 067"

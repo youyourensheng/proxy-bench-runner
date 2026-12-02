@@ -1,4 +1,4 @@
-# 地区-FI | 18 nodes
+# 地区-FI | 17 nodes
 proxies:
   - name: "vless-2074412568"
     type: vless
@@ -11,28 +11,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "ios"
-  - name: "vless-2074415283"
-    type: vless
-    server: 144.31.119.115
-    port: 4443
-    uuid: "a7c34591-cc3c-49fb-a270-6f4ef8e12de3"
-    network: "tcp"
-    tls: "true"
-    servername: "bobaibiba.site"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "edge"
-  - name: "vless-2074160622"
-    type: vless
-    server: 201.58.176.19
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "tcp"
-    tls: "true"
-    servername: "lesson9.schoolpizorbz.xyz"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "random"
   - name: "@v2rayng3"
     type: ss
     server: 65.109.178.10
@@ -146,6 +124,18 @@ proxies:
     tls: "false"
     sni: "fiproxy1.lockdwn.com"
     skip-cert-verify: "false"
+  - name: "芬兰 (3)"
+    type: vless
+    server: 201.58.176.19
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    tls: "true"
+    servername: "lesson9.schoolpizorbz.xyz"
+    sni: "lesson9.schoolpizorbz.xyz"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "芬兰 (5)"
     type: vless
     server: 31.76.21.252
@@ -176,8 +166,6 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2074412568"
-      - "vless-2074415283"
-      - "vless-2074160622"
       - "@v2rayng3"
       - "ss-213.176.92.148"
       - "🇫🇮"
@@ -191,6 +179,7 @@ proxy-groups:
       - "芬兰 003"
       - "芬兰 004"
       - "Telegram:@v2rayng3"
+      - "芬兰 (3)"
       - "芬兰 (5)"
       - "芬兰 (7)"
     url: http://www.gstatic.com/generate_204

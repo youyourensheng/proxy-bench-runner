@@ -1,12 +1,5 @@
-# 地区-FR | 62 nodes
+# 地区-FR | 58 nodes
 proxies:
-  - name: "shadowsocks-2079514827"
-    type: ss
-    server: 62.210.101.87
-    port: 19327
-    cipher: "aes-128-gcm"
-    password: "RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ"
-    udp: "true"
   - name: "shadowsocks-2072372957"
     type: ss
     server: 23.162.152.245
@@ -14,16 +7,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "ySGkGhr2sKHV"
     udp: "true"
-  - name: "vless-1827152497"
-    type: vless
-    server: 152.228.139.33
-    port: 35108
-    uuid: "81dc0b61-f9fe-4ad6-8b4e-b8c067b73712"
-    network: "grpc"
-    tls: "true"
-    servername: "www.nvidia.com"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "vless-1831093772"
     type: vless
     server: 152.228.139.33
@@ -34,18 +17,6 @@ proxies:
     servername: "www.sony.com"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "vmess-2054454245"
-    type: vmess
-    server: 23.162.152.127
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: "true"
-    servername: "xmfhlpy.com"
-    skip-cert-verify: "false"
-    udp: "true"
   - name: "shadowsocks-1959023478"
     type: ss
     server: 167.17.64.175
@@ -63,6 +34,16 @@ proxies:
     servername: "1d5c51g.nl2.h1clayd.click"
     udp: "true"
     client-fingerprint: "firefox"
+  - name: "vless-2078010772"
+    type: vless
+    server: 152.228.139.33
+    port: 35108
+    uuid: "81dc0b61-f9fe-4ad6-8b4e-b8c067b73712"
+    network: "grpc"
+    tls: "true"
+    servername: "www.nvidia.com"
+    udp: "true"
+    client-fingerprint: "safari"
   - name: "shadowsocks-1959048535"
     type: ss
     server: 167.17.64.27
@@ -102,17 +83,6 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-1853341334"
-    type: vless
-    server: 62.210.91.2
-    port: 23576
-    uuid: "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-    network: "tcp"
-    tls: "true"
-    servername: "fuck.rkn"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "random"
   - name: "vless-2008695937"
     type: vless
     server: 167.17.64.176
@@ -163,16 +133,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "vless-2074370447"
-    type: vless
-    server: 51.77.217.70
-    port: 2053
-    uuid: "d4ff3428-d624-4ce6-837a-713b14d3841d"
-    network: "tcp"
-    tls: "true"
-    servername: "www.cloudflare.com"
-    udp: "true"
-    client-fingerprint: "firefox"
   - name: "shadowsocks-1959019489"
     type: ss
     server: 167.17.64.22
@@ -545,24 +505,20 @@ proxy-groups:
   - name: "地区-FR"
     type: url-test
     proxies:
-      - "shadowsocks-2079514827"
       - "shadowsocks-2072372957"
-      - "vless-1827152497"
       - "vless-1831093772"
-      - "vmess-2054454245"
       - "shadowsocks-1959023478"
       - "vless-2077292979"
+      - "vless-2078010772"
       - "shadowsocks-1959048535"
       - "vless-2079257518"
       - "vless-1853341458"
       - "vless-2079591133"
-      - "vless-1853341334"
       - "vless-2008695937"
       - "shadowsocks-1959050521"
       - "vless-2079187349"
       - "vless-2078010105"
       - "vless-2074614622"
-      - "vless-2074370447"
       - "shadowsocks-1959019489"
       - "vless-2008694947"
       - "@appsooner"
