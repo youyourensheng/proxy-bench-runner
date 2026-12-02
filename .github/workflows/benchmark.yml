@@ -106,7 +106,7 @@ jobs:
                           for h in reversed(hist))
           page = f'''<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
           <meta name="viewport" content="width=device-width,initial-scale=1">
-          <title>Proxy Benchmark v2</title><style>
+          <title>代理测速 v2</title><style>
           body{{font-family:system-ui,-apple-system,sans-serif;background:#0d1117;color:#c9d1d9;margin:0;padding:20px}}
           h1{{font-size:20px}}h2{{font-size:16px;margin-top:28px;color:#58a6ff}}
           .stats{{background:#161b22;padding:12px 16px;border-radius:8px;margin-bottom:14px}}
@@ -116,25 +116,25 @@ jobs:
           .fast{{color:#3fb950}}.mid{{color:#d29922}}.slow{{color:#f85149}}
           a{{color:#58a6ff}}.links a{{margin-right:14px}}
           </style></head><body>
-          <h1>Proxy Benchmark v2 - GitHub Server</h1>
-          <div class="stats">Updated: {human}<br>
-          Layer1 (stdlib): <b>{l1.get("tcp_alive",0)}</b>/{l1.get("total",0)} TCP alive<br>
-          Layer2 (mihomo all-protocol): <b>{l2.get("alive",0)}</b>/{l2.get("total",0)} nodes alive</div>
+          <h1>代理测速 v2 — GitHub 服务器</h1>
+          <div class="stats">更新时间：{human}<br>
+          第一层（基础库）：<b>{l1.get("tcp_alive",0)}</b>/{l1.get("total",0)} 个 TCP 可用<br>
+          第二层（mihomo 全协议）：<b>{l2.get("alive",0)}</b>/{l2.get("total",0)} 个节点可用</div>
           <div class="links">
           <a href="subscriptions.html">订阅中心 (分类订阅)</a>
-          <a href="sorted_proxies.yaml">sorted_proxies.yaml (import)</a>
-          <a href="mihomo_report.txt">mihomo report</a>
-          <a href="results.json">results.json</a>
-          <a href="history.json">history.json</a>
-          <a href="layer1.txt">raw layer1</a></div>
-          <h2>Layer1 - TCP latency + HTTP + speed</h2>
-          <table><thead><tr><th>#</th><th>host:port</th><th>proto</th><th>TCP</th><th>HTTP ms</th><th>KB/s</th></tr></thead>
+          <a href="sorted_proxies.yaml">排序订阅.yaml（导入）</a>
+          <a href="mihomo_report.txt">全协议报告</a>
+          <a href="results.json">结果.json</a>
+          <a href="history.json">历史.json</a>
+          <a href="layer1.txt">原始日志</a></div>
+          <h2>第一层 — TCP 延迟 / HTTP 连通 / 下载速度</h2>
+          <table><thead><tr><th>#</th><th>地址:端口</th><th>协议</th><th>TCP</th><th>HTTP 毫秒</th><th>KB/s</th></tr></thead>
           <tbody>{rows1}</tbody></table>
-          <h2>Layer2 - mihomo full-protocol delay</h2>
-          <table><thead><tr><th>#</th><th>name</th><th>type</th><th>provider</th><th>delay</th></tr></thead>
+          <h2>第二层 — mihomo 全协议延迟</h2>
+          <table><thead><tr><th>#</th><th>名称</th><th>类型</th><th>来源</th><th>延迟</th></tr></thead>
           <tbody>{rows2}</tbody></table>
-          <h2>History</h2>
-          <table><thead><tr><th>time</th><th>Layer1</th><th>Layer2</th></tr></thead><tbody>{trend}</tbody></table>
+          <h2>历史记录</h2>
+          <table><thead><tr><th>时间</th><th>第一层</th><th>第二层</th></tr></thead><tbody>{trend}</tbody></table>
           </body></html>'''
           (out/'index.html').write_text(page)
           print('report built', stamp)
