@@ -1,6 +1,6 @@
 # 地区-IN | 12 nodes
 proxies:
-  - name: "vless-2078012518"
+  - name: "vless-2078012659"
     type: vless
     server: 187.127.191.9
     port: 8443
@@ -9,28 +9,8 @@ proxies:
     tls: "true"
     servername: "ftp.debian.org"
     udp: "true"
-    client-fingerprint: "safari"
-  - name: "vless-2075024737"
-    type: vless
-    server: 185.67.126.88
-    port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    network: "tcp"
-    tls: "true"
-    servername: "kuruish.org"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "vless-2072491615"
-    type: vless
-    server: 178.212.35.198
-    port: 443
-    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
-    network: "tcp"
-    tls: "true"
-    servername: "www.cloudflare.com"
-    udp: "true"
-    client-fingerprint: "random"
-  - name: "vless-2079111598"
+    client-fingerprint: "ios"
+  - name: "vless-2072423677"
     type: vless
     server: 194.61.31.126
     port: 2053
@@ -38,6 +18,16 @@ proxies:
     network: "tcp"
     tls: "true"
     servername: "www.apple.com"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "vless-1928317282"
+    type: vless
+    server: 178.212.35.198
+    port: 443
+    uuid: "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
+    network: "tcp"
+    tls: "true"
+    servername: "www.cloudflare.com"
     udp: "true"
     client-fingerprint: "chrome"
   - name: "T.me/Vpn_Mafia"
@@ -55,17 +45,7 @@ proxies:
     server: 172.105.39.124
     port: 7002
     # full params preserved via source subscription
-  - name: "比利时 006"
-    type: vless
-    server: 147.93.171.8
-    port: 8443
-    uuid: "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a"
-    network: "ws"
-    tls: "true"
-    servername: "147-93-171-8.sslip.io"
-    skip-cert-verify: "false"
-    udp: "true"
-  - name: "印度 003"
+  - name: "印度 002"
     type: vmess
     server: 129.227.201.234
     port: 443
@@ -75,6 +55,27 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
+  - name: "比利时 029"
+    type: vless
+    server: 147.93.171.8
+    port: 8443
+    uuid: "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a"
+    network: "ws"
+    tls: "true"
+    servername: "147-93-171-8.sslip.io"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "土耳其 002"
+    type: vless
+    server: 185.67.126.88
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    network: "tcp"
+    tls: "true"
+    servername: "kuruish.org"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "🇮🇳_印度"
     type: vmess
     server: 152.67.8.205
@@ -115,15 +116,15 @@ proxy-groups:
   - name: "地区-IN"
     type: url-test
     proxies:
-      - "vless-2078012518"
-      - "vless-2075024737"
-      - "vless-2072491615"
-      - "vless-2079111598"
+      - "vless-2078012659"
+      - "vless-2072423677"
+      - "vless-1928317282"
       - "T.me/Vpn_Mafia"
       - "⚡08"
       - "configprxy"
-      - "比利时 006"
-      - "印度 003"
+      - "印度 002"
+      - "比利时 029"
+      - "土耳其 002"
       - "🇮🇳_印度"
       - "🇮🇳_印度 (2)"
       - "🇮🇳_印度 (3)"

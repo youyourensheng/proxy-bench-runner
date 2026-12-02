@@ -1,5 +1,19 @@
 # 地区-ZA | 13 nodes
 proxies:
+  - name: "shadowsocks-1827146396"
+    type: ss
+    server: 102.133.165.160
+    port: 16233
+    cipher: "chacha20-ietf-poly1305"
+    password: "Xsy8Ox4yOV3xLlpxtjzs3X"
+    udp: "true"
+  - name: "shadowsocks-1827146619"
+    type: ss
+    server: 102.37.156.224
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "aduB9HGxQHjA2SBMRjkHX6"
+    udp: "true"
   - name: "@leviconfigs🪐-15"
     type: ss
     server: 20.164.205.35
@@ -45,16 +59,6 @@ proxies:
     server: 20.164.220.189
     port: 443
     # full params preserved via source subscription
-  - name: "@ghand_sheken"
-    type: ss
-    server: 102.133.165.160
-    port: 16233
-    # full params preserved via source subscription
-  - name: "🇿🇦"
-    type: ss
-    server: 102.37.156.224
-    port: 443
-    # full params preserved via source subscription
   - name: "@appsooner"
     type: ss
     server: 4.168.233.69
@@ -77,6 +81,8 @@ proxy-groups:
   - name: "地区-ZA"
     type: url-test
     proxies:
+      - "shadowsocks-1827146396"
+      - "shadowsocks-1827146619"
       - "@leviconfigs🪐-15"
       - "@ConfigV2RayNG"
       - "@V2rayng_market_1378"
@@ -86,8 +92,6 @@ proxy-groups:
       - "@V2rayng_market_1378"
       - "@ghand_sheken"
       - "@daredevill_404"
-      - "@ghand_sheken"
-      - "🇿🇦"
       - "@appsooner"
       - "🇿🇦_南非"
     url: http://www.gstatic.com/generate_204

@@ -1,15 +1,5 @@
-# 地区-RO | 10 nodes
+# 地区-RO | 11 nodes
 proxies:
-  - name: "vless-2079520951"
-    type: vless
-    server: 13.141.36.16
-    port: 443
-    uuid: "89424034-d8de-4173-98b6-ef0a85b8c98f"
-    network: "grpc"
-    tls: "true"
-    servername: "fdd919g.de40.h1clayd.shop"
-    udp: "true"
-    client-fingerprint: "firefox"
   - name: "@Selinc"
     type: ss
     server: 82.152.132.211
@@ -28,25 +18,44 @@ proxies:
     tls: "false"
     sni: "speedtest.tinkoff.ru"
     skip-cert-verify: "true"
-  - name: "🇷🇴234388 | ⚡️Telegram = t.me/L..."
-    type: hysteria2
-    server: 85.204.107.178
-    port: 8080
-    password: "Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0"
-    tls: "false"
-    sni: "hopp-romania-new.roxa.org"
-    skip-cert-verify: "true"
-  - name: "🇷🇴234390 | ⚡️Telegram = t.me/L..."
-    type: hysteria2
-    server: 85.204.107.181
-    port: 8080
-    password: "Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0"
-    tls: "false"
-    sni: "hopp-romania-new.roxa.org"
-    skip-cert-verify: "true"
-  - name: "🇷🇴RO_1|1.4MB/s"
+  - name: "🇷🇴RO_1|2.3MB/s"
     type: http
-    server: 193.176.84.30
+    server: 193.176.84.39
+    port: 9002
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "🇷🇴RO_2|1.7MB/s"
+    type: http
+    server: 193.176.84.27
+    port: 9002
+    tls: "true"
+    sni: "www.bing.com"
+    skip-cert-verify: "true"
+  - name: "🇷🇴RO_3|1.1MB/s"
+    type: http
+    server: 193.176.84.32
+    port: 9002
+    tls: "true"
+    sni: "www.bing.com"
+    skip-cert-verify: "true"
+  - name: "🇷🇴RO_7|3.3MB/s"
+    type: http
+    server: 193.176.84.36
+    port: 9002
+    tls: "true"
+    sni: "www.bing.com"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "🇷🇴RO_6|1.9MB/s"
+    type: http
+    server: 193.176.84.40
+    port: 9002
+    tls: "true"
+    sni: "www.bing.com"
+    skip-cert-verify: "true"
+  - name: "🇷🇴RO_8|1.9MB/s"
+    type: http
+    server: 193.176.84.20
     port: 9002
     tls: "true"
     sni: "www.bing.com"
@@ -59,17 +68,6 @@ proxies:
     tls: "true"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "🇳🇱 荷兰 | NLD 7"
-    type: vless
-    server: 13.141.36.43
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "tcp"
-    tls: "true"
-    servername: "6bf329t.nl18.h1clayd.click"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "🇷🇴_罗马尼亚"
     type: vless
     server: 103.76.130.155
@@ -87,15 +85,16 @@ proxy-groups:
   - name: "地区-RO"
     type: url-test
     proxies:
-      - "vless-2079520951"
       - "@Selinc"
       - "🇷🇴139787"
       - "@VPsave"
-      - "🇷🇴234388 | ⚡️Telegram = t.me/L..."
-      - "🇷🇴234390 | ⚡️Telegram = t.me/L..."
-      - "🇷🇴RO_1|1.4MB/s"
+      - "🇷🇴RO_1|2.3MB/s"
+      - "🇷🇴RO_2|1.7MB/s"
+      - "🇷🇴RO_3|1.1MB/s"
+      - "🇷🇴RO_7|3.3MB/s"
+      - "🇷🇴RO_6|1.9MB/s"
+      - "🇷🇴RO_8|1.9MB/s"
       - "RO_speednode_0024"
-      - "🇳🇱 荷兰 | NLD 7"
       - "🇷🇴_罗马尼亚"
     url: http://www.gstatic.com/generate_204
     interval: 300

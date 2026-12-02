@@ -20,7 +20,17 @@ proxies:
     server: 195.238.126.20
     port: 9012
     # full params preserved via source subscription
-  - name: "立陶宛 005"
+  - name: "立陶宛 004"
+    type: vmess
+    server: 85.206.168.71
+    port: 30000
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "立陶宛 007"
     type: vless
     server: 84.32.209.103
     port: 443
@@ -31,16 +41,6 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "立陶宛 009"
-    type: vmess
-    server: 85.206.168.71
-    port: 30000
-    cipher: "auto"
-    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
-    alterId: "64"
-    network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
 
 proxy-groups:
   - name: "地区-LT"
@@ -50,8 +50,8 @@ proxy-groups:
       - "⚡01"
       - "⚡02"
       - "⚡03"
-      - "立陶宛 005"
-      - "立陶宛 009"
+      - "立陶宛 004"
+      - "立陶宛 007"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

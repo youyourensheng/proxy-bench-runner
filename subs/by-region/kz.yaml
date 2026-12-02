@@ -1,5 +1,15 @@
 # 地区-KZ | 6 nodes
 proxies:
+  - name: "vless-2083718722"
+    type: vless
+    server: 31.43.179.0
+    port: 443
+    uuid: "1bc29b34-0a7d-4252-97bb-1cc3514e7d42"
+    network: "ws"
+    tls: "true"
+    servername: "worker3.xomoh98816.workers.dev"
+    skip-cert-verify: "false"
+    udp: "true"
   - name: "罗马尼亚 001"
     type: vmess
     server: 45.82.31.164
@@ -9,7 +19,7 @@ proxies:
     alterId: "0"
     network: "http"
     tls: "false"
-  - name: "哈萨克斯坦 002"
+  - name: "哈萨克斯坦 001"
     type: vmess
     server: 217.76.64.195
     port: 443
@@ -19,7 +29,7 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "哈萨克斯坦 003"
+  - name: "哈萨克斯坦 002"
     type: vmess
     server: 92.46.108.106
     port: 80
@@ -28,49 +38,40 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: "true"
-  - name: "哈萨克斯坦 (4)"
-    type: vmess
-    server: 38.107.234.57
-    port: 80
-    cipher: "auto"
-    uuid: "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    alterId: "0"
-    network: "ws"
-    tls: "false"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "哈萨克斯坦 (2)"
+  - name: "🇰🇿 哈萨克斯坦 | KAZ"
     type: vless
-    server: 196.198.111.190
-    port: 8443
-    uuid: "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+    server: 45.8.98.88
+    port: 443
+    uuid: "403eb770-0355-4406-be4a-4f73ffc83b71"
+    network: "tcp"
     tls: "true"
-    servername: "usr-6b09ce88-api-v3.alcors.net"
-    sni: "usr-6b09ce88-api-v3.alcors.net"
+    servername: "stats.vk-portal.net"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "safari"
+  - name: "🇰🇿_哈萨克斯坦"
+    type: vless
+    server: 95.57.50.157
+    port: 443
+    uuid: "63d90679-8c8d-4e13-9687-c544127b7db3"
+    tls: "true"
+    servername: "kz1.sky-vault.top"
+    sni: "kz1.sky-vault.top"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "哈萨克斯坦"
-    type: hysteria2
-    server: 5.180.27.81
-    port: 443
-    password: "lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k"
-    servername: "n51.neproxy.net"
-    sni: "n51.neproxy.net"
-    skip-cert-verify: "true"
-    udp: "true"
 
 proxy-groups:
   - name: "地区-KZ"
     type: url-test
     proxies:
+      - "vless-2083718722"
       - "罗马尼亚 001"
+      - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
-      - "哈萨克斯坦 003"
-      - "哈萨克斯坦 (4)"
-      - "哈萨克斯坦 (2)"
-      - "哈萨克斯坦"
+      - "🇰🇿 哈萨克斯坦 | KAZ"
+      - "🇰🇿_哈萨克斯坦"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

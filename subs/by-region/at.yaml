@@ -1,12 +1,5 @@
-# 地区-AT | 9 nodes
+# 地区-AT | 11 nodes
 proxies:
-  - name: "shadowsocks-1955228289"
-    type: ss
-    server: 152.53.1.57
-    port: 8388
-    cipher: "chacha20-ietf-poly1305"
-    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    udp: "true"
   - name: "🇦🇹139728"
     type: ss
     server: 138.124.90.40
@@ -27,6 +20,23 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
+  - name: "🇦🇹"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    # full params preserved via source subscription
+  - name: "西班牙 001"
+    type: vless
+    server: 62.83.11.210
+    port: 443
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    network: "ws"
+    tls: "true"
+    servername: "v1n4.11676767.xyz"
+    sni: "v1n4.11676767.xyz"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "罗马尼亚 002"
     type: trojan
     server: 185.126.236.44
@@ -46,19 +56,7 @@ proxies:
     network: "tcp"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "荷兰 028"
-    type: vless
-    server: 50.7.184.28
-    port: 443
-    uuid: "a7810e85-0ce5-41b8-9868-c9435618b85e"
-    network: "tcp"
-    tls: "true"
-    servername: "hb.sdvgamma.top"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "🇦🇹_奥地利"
+  - name: "奥地利 001"
     type: vless
     server: 185.175.58.196
     port: 443
@@ -66,7 +64,23 @@ proxies:
     network: "ws"
     tls: "true"
     servername: "v5-4b5.pages.dev"
-    sni: "v5-4b5.pages.dev"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "❓Other_3|2.2MB/s"
+    type: http
+    server: 159.195.110.240
+    port: 8080
+    skip-cert-verify: "true"
+  - name: "🇨🇾_塞浦路斯 (2) (2)"
+    type: vless
+    server: 45.89.105.218
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    tls: "true"
+    servername: "e293c7t.us3.h1clayd.click"
+    sni: "e293c7t.us3.h1clayd.click"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
@@ -75,15 +89,17 @@ proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "shadowsocks-1955228289"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
+      - "🇦🇹"
+      - "西班牙 001"
       - "罗马尼亚 002"
       - "欧洲 003"
-      - "荷兰 028"
-      - "🇦🇹_奥地利"
+      - "奥地利 001"
+      - "❓Other_3|2.2MB/s"
+      - "🇨🇾_塞浦路斯 (2) (2)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

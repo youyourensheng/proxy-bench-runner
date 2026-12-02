@@ -1,16 +1,48 @@
-# 地区-FI | 15 nodes
+# 地区-FI | 20 nodes
 proxies:
-  - name: "vless-2074412568"
+  - name: "vless-2075650680"
     type: vless
-    server: 83.143.112.79
+    server: 77.90.161.15
+    port: 443
+    uuid: "0bd8c571-79e9-413a-8d82-e59ee8654834"
+    network: "grpc"
+    tls: "true"
+    servername: "help-b8i3.saffronheath.org"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "vless-2078101883"
+    type: vless
+    server: 201.58.176.19
     port: 443
     uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
     network: "tcp"
     tls: "true"
-    servername: "lesson10.schoolpizorbz.xyz"
+    servername: "lesson9.schoolpizorbz.xyz"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "ios"
+    client-fingerprint: "safari"
+  - name: "vless-2074027531"
+    type: vless
+    server: 31.76.21.252
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "tcp"
+    tls: "true"
+    servername: "lesson5.schoolpizorbz.xyz"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "vless-2074412555"
+    type: vless
+    server: 31.76.8.195
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "tcp"
+    tls: "true"
+    servername: "lesson12.schoolpizorbz.xyz"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "edge"
   - name: "@v2rayng3"
     type: ss
     server: 65.109.178.10
@@ -26,7 +58,14 @@ proxies:
     server: 213.176.92.148
     port: 40647
     # full params preserved via source subscription
-  - name: "中国 011"
+  - name: "荷兰 002"
+    type: vless
+    server: 45.144.234.157
+    port: 14430
+    uuid: "59b0d30e-9b29-4fda-a35c-b2901ec32db7"
+    network: "ws"
+    tls: "false"
+  - name: "中国 013"
     type: vless
     server: 62.60.229.255
     port: 443
@@ -39,6 +78,25 @@ proxies:
     client-fingerprint: "chrome"
   - name: "芬兰 001"
     type: vmess
+    server: 95.216.186.191
+    port: 80
+    cipher: "auto"
+    uuid: "2aac77de-b3e4-4017-845c-ca1380f2e8d0"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "芬兰 002"
+    type: vmess
+    server: 91.132.197.5
+    port: 443
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "芬兰 003"
+    type: vmess
     server: 185.212.149.7
     port: 52080
     cipher: "auto"
@@ -46,7 +104,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: "true"
-  - name: "欧洲 004"
+  - name: "欧洲 005"
     type: vless
     server: 213.176.17.26
     port: 80
@@ -55,7 +113,7 @@ proxies:
     tls: "true"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "瑞士 008"
+  - name: "瑞士 007"
     type: vless
     server: 138.124.244.77
     port: 8443
@@ -67,7 +125,7 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "中国 022"
+  - name: "中国 080"
     type: vless
     server: 213.176.92.168
     port: 14430
@@ -77,7 +135,7 @@ proxies:
     servername: "213.176.92.168"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "伊朗 081"
+  - name: "伊朗 090"
     type: vless
     server: 46.62.152.237
     port: 8009
@@ -88,7 +146,7 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "芬兰 002"
+  - name: "芬兰 004"
     type: vless
     server: 135.181.41.45
     port: 443
@@ -97,25 +155,6 @@ proxies:
     tls: "true"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "芬兰 003"
-    type: vmess
-    server: 95.216.186.191
-    port: 80
-    cipher: "auto"
-    uuid: "2aac77de-b3e4-4017-845c-ca1380f2e8d0"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: "true"
-  - name: "芬兰 004"
-    type: vmess
-    server: 91.132.197.5
-    port: 443
-    cipher: "auto"
-    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
-    alterId: "64"
-    network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
   - name: "Telegram:@v2rayng3"
     type: hysteria2
     server: 31.76.80.69
@@ -124,14 +163,21 @@ proxies:
     tls: "false"
     sni: "fiproxy1.lockdwn.com"
     skip-cert-verify: "false"
-  - name: "🇫🇮_芬兰 (2)"
+  - name: "@OutlineReleasedKey #4"
+    type: hysteria2
+    server: 48.102.214.173
+    port: 4444
+    password: "8ea3b839-a364-4402-992d-aa6b5d3d2166"
+    tls: "false"
+    sni: "fl1.edgeport.cloud"
+  - name: "🇫🇮_芬兰"
     type: vless
-    server: 201.58.176.19
+    server: 83.143.112.79
     port: 443
     uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
     tls: "true"
-    servername: "lesson9.schoolpizorbz.xyz"
-    sni: "lesson9.schoolpizorbz.xyz"
+    servername: "lesson10.schoolpizorbz.xyz"
+    sni: "lesson10.schoolpizorbz.xyz"
     flow: "xtls-rprx-vision"
     skip-cert-verify: "false"
     udp: "true"
@@ -141,21 +187,26 @@ proxy-groups:
   - name: "地区-FI"
     type: url-test
     proxies:
-      - "vless-2074412568"
+      - "vless-2075650680"
+      - "vless-2078101883"
+      - "vless-2074027531"
+      - "vless-2074412555"
       - "@v2rayng3"
       - "ss-213.176.92.148"
       - "🇫🇮"
-      - "中国 011"
+      - "荷兰 002"
+      - "中国 013"
       - "芬兰 001"
-      - "欧洲 004"
-      - "瑞士 008"
-      - "中国 022"
-      - "伊朗 081"
       - "芬兰 002"
       - "芬兰 003"
+      - "欧洲 005"
+      - "瑞士 007"
+      - "中国 080"
+      - "伊朗 090"
       - "芬兰 004"
       - "Telegram:@v2rayng3"
-      - "🇫🇮_芬兰 (2)"
+      - "@OutlineReleasedKey #4"
+      - "🇫🇮_芬兰"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

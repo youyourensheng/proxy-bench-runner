@@ -1,21 +1,30 @@
 # 地区-AU | 7 nodes
 proxies:
-  - name: "vless-2074401763"
+  - name: "vless-2082301783"
     type: vless
-    server: 82.117.225.12
+    server: 109.123.227.30
     port: 443
-    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
-    network: "tcp"
+    uuid: "a2fe6247-e0af-33e4-ffc8-32102454c573"
+    network: "ws"
     tls: "true"
-    servername: "kuruish.org"
+    servername: "xray-e2vfrajc-workspace-obdg27.cloady.io"
     skip-cert-verify: "false"
+    udp: "true"
+  - name: "vmess-2086147005"
+    type: vmess
+    server: 15.135.210.138
+    port: 8080
+    cipher: "auto"
+    uuid: "7afb37ac-f83f-40f6-bd78-b22ec23b1b88"
+    alterId: "0"
+    network: "tcp"
     udp: "true"
   - name: "🇦🇺139754"
     type: ss
     server: 104.156.233.234
     port: 27116
     # full params preserved via source subscription
-  - name: "澳大利亚 002"
+  - name: "澳大利亚 001"
     type: vmess
     server: 1.1.1.1
     port: 443
@@ -27,7 +36,7 @@ proxies:
     servername: "usbk.cfip.top"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "澳大利亚 015"
+  - name: "澳大利亚 014"
     type: vless
     server: 172.105.169.70
     port: 443
@@ -37,18 +46,7 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "澳大利亚 022"
-    type: vless
-    server: 202.166.187.132
-    port: 443
-    uuid: "8be20011-59b1-4118-91ed-83e8e6b662cd"
-    network: "ws"
-    tls: "true"
-    servername: "f.yoptybla.ru"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "澳大利亚 024"
+  - name: "澳大利亚 018"
     type: vmess
     server: 139.99.135.182
     port: 80
@@ -57,7 +55,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: "true"
-  - name: "澳大利亚 027"
+  - name: "澳大利亚 021"
     type: vmess
     server: 119.252.190.115
     port: 443
@@ -72,13 +70,13 @@ proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
-      - "vless-2074401763"
+      - "vless-2082301783"
+      - "vmess-2086147005"
       - "🇦🇺139754"
-      - "澳大利亚 002"
-      - "澳大利亚 015"
-      - "澳大利亚 022"
-      - "澳大利亚 024"
-      - "澳大利亚 027"
+      - "澳大利亚 001"
+      - "澳大利亚 014"
+      - "澳大利亚 018"
+      - "澳大利亚 021"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

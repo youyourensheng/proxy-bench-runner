@@ -1,4 +1,4 @@
-# 地区-TH | 5 nodes
+# 地区-TH | 6 nodes
 proxies:
   - name: "@ConfigV2RayNG"
     type: ss
@@ -6,26 +6,6 @@ proxies:
     port: 1081
     # full params preserved via source subscription
   - name: "泰国 001"
-    type: vless
-    server: 103.86.49.57
-    port: 80
-    uuid: "3c52e091-6714-4915-949f-2149fe69951b"
-    network: "ws"
-    tls: "true"
-    servername: "aIs.SpEeDtEsT.nEt"
-    skip-cert-verify: "false"
-    udp: "true"
-  - name: "泰国 002"
-    type: vless
-    server: 116.206.124.228
-    port: 80
-    uuid: "3c52e091-6714-4915-949f-2149fe69951b"
-    network: "ws"
-    tls: "true"
-    servername: "aIs.SpEeDtEsT.nEt"
-    skip-cert-verify: "false"
-    udp: "true"
-  - name: "泰国 003"
     type: vmess
     server: 119.59.98.39
     port: 30001
@@ -35,13 +15,39 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "🇹🇭234428 | ⚡️Telegram = t.me/L..."
+  - name: "泰国 003"
+    type: vless
+    server: 103.86.49.57
+    port: 80
+    uuid: "3c52e091-6714-4915-949f-2149fe69951b"
+    network: "ws"
+    tls: "true"
+    servername: "aIs.SpEeDtEsT.nEt"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "泰国 004"
+    type: vless
+    server: 116.206.124.228
+    port: 80
+    uuid: "3c52e091-6714-4915-949f-2149fe69951b"
+    network: "ws"
+    tls: "true"
+    servername: "aIs.SpEeDtEsT.nEt"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "@V2rayNPVTConfig"
     type: hysteria2
     server: 167.179.34.13
     port: 55443
     password: "6f7a8009ecf6a12e10d03f9d88493c89"
     tls: "false"
     sni: "gorbachev-th.kvnfreetest.uk"
+    skip-cert-verify: "true"
+  - name: "🇹🇭TH_1|2.0MB/s"
+    type: socks5
+    server: 103.14.164.30
+    port: 42000
+    password: "VAwyJQX0iKMJiyCw5UVK9wGH"
     skip-cert-verify: "true"
 
 proxy-groups:
@@ -50,9 +56,10 @@ proxy-groups:
     proxies:
       - "@ConfigV2RayNG"
       - "泰国 001"
-      - "泰国 002"
       - "泰国 003"
-      - "🇹🇭234428 | ⚡️Telegram = t.me/L..."
+      - "泰国 004"
+      - "@V2rayNPVTConfig"
+      - "🇹🇭TH_1|2.0MB/s"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

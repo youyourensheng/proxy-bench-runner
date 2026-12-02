@@ -1,0 +1,79 @@
+# 地区-MX | 8 nodes
+proxies:
+  - name: "vless-2079806857"
+    type: vless
+    server: 40.233.14.223
+    port: 61263
+    uuid: "5445f463-c444-47f7-aeb6-9800b6f89715"
+    network: "tcp"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "vmess-2080562428"
+    type: vmess
+    server: 38.60.224.173
+    port: 32153
+    cipher: "auto"
+    uuid: "5cf1f470-3f70-4589-a2a4-4657ea3a1edf"
+    alterId: "0"
+    network: "raw"
+    udp: "true"
+  - name: "巴西 045"
+    type: vless
+    server: 45.164.20.114
+    port: 10226
+    uuid: "9aab8f39-ccb3-44ea-acdc-a8aefe211287"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "🇲🇽MX_1|3.0MB/s"
+    type: socks5
+    server: 94.194.165.96
+    port: 62000
+    password: "lcFa8dTH"
+    skip-cert-verify: "true"
+  - name: "🇲🇽MX_2|1.1MB/s"
+    type: socks5
+    server: 94.194.166.52
+    port: 42000
+    password: "KsPAxZGn"
+    skip-cert-verify: "true"
+  - name: "🇲🇽MX_3|3.0MB/s"
+    type: socks5
+    server: 72.57.228.87
+    port: 62000
+    password: "VvUAFi2E"
+    skip-cert-verify: "true"
+  - name: "🇲🇽MX_4|1.1MB/s"
+    type: socks5
+    server: 94.194.164.203
+    port: 62000
+    password: "2j7CCZQb"
+    skip-cert-verify: "true"
+  - name: "🇲🇽MX_5|2.1MB/s"
+    type: socks5
+    server: 94.194.165.32
+    port: 62000
+    password: "lcFa8dTH"
+    skip-cert-verify: "true"
+
+proxy-groups:
+  - name: "地区-MX"
+    type: url-test
+    proxies:
+      - "vless-2079806857"
+      - "vmess-2080562428"
+      - "巴西 045"
+      - "🇲🇽MX_1|3.0MB/s"
+      - "🇲🇽MX_2|1.1MB/s"
+      - "🇲🇽MX_3|3.0MB/s"
+      - "🇲🇽MX_4|1.1MB/s"
+      - "🇲🇽MX_5|2.1MB/s"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-MX
