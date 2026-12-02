@@ -167,9 +167,9 @@ def main():
             json.dump({"total": len(all_results), "alive": len(alive),
                        "results": all_results}, f, ensure_ascii=False, indent=1)
         with open(f"{args.outdir}/mihomo_report.txt", "w", encoding="utf-8") as f:
-            f.write(f"mihomo FULL-PROTOCOL benchmark (all protocols)\n")
-            f.write(f"alive {len(alive)}/{len(all_results)}\n\n")
-            f.write(f"{'delay_ms':>9}  {'type':14} {'provider':12} name\n")
+            f.write(f"mihomo 全协议测速报告\n")
+            f.write(f"可用 {len(alive)}/{len(all_results)}\n\n")
+            f.write(f"{'延迟毫秒':>9}  {'类型':14} {'来源':12} 名称\n")
             for r in alive[:200]:
                 f.write(f"{r['delay_ms']:>9}  {str(r['type']):14} {r['provider']:12} {r['name']}\n")
     finally:
