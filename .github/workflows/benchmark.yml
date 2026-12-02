@@ -25,28 +25,36 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Download fresh proxy lists
+      - name: Download fresh proxy lists (parallel, P1-4)
         run: |
           mkdir -p data sources out
-          i=0
-          while IFS= read -r url; do
-            [ -z "$url" ] && continue
-            case "$url" in \#*) continue;; esac
-            i=$((i+1))
-            curl -fsSL --max-time 30 -A 'Mozilla/5.0' "$url" -o "sources/src_$i.txt" || echo "skip $url"
-          done < proxy_sources.txt
+          grep -v '^#' proxy_sources.txt | grep -v '^$' | nl -ba | \
+            xargs -P 8 -n 2 sh -c 'curl -fsSL --retry 2 --max-time 30 -A "Mozilla/5.0" "$1" -o "sources/src_$0.txt" || echo "skip $1"'
           cat sources/*.txt > data/all.txt 2>/dev/null || true
           echo "downloaded $(wc -l < data/all.txt 2>/dev/null || echo 0) lines"
 
-      - name: Layer 1 - stdlib full benchmark (TCP + HTTP + speed, ALL nodes, deduped)
+      - name: Layer 1 - stdlib full benchmark (TCP only, ALL nodes, deduped)
         run: |
           python3 proxy_benchmark.py data/all.txt --tcp-only --workers 200 --limit 0 --outdir out/ 2>&1 | tee layer1.txt
 
-      - name: Download mihomo core
+      - name: Layer 1b - HTTP verify bare proxies (P0-2, real connectivity)
         run: |
-          VER=$(curl -fsSL https://api.github.com/repos/MetaCubeX/mihomo/releases/latest | grep -o '"tag_name": *"[^"]*"' | head -1 | cut -d'"' -f4)
+          python3 proxy_benchmark.py --verify-http out/results.json --outdir out/ --workers 60 2>&1 | tee layer1b.txt
+
+      - name: Download mihomo core (fixed version + retry, P1-3)
+        run: |
+          VER="${{ vars.MIHOMO_VERSION }}"
+          [ -z "$VER" ] && VER="v1.19.34"
           echo "mihomo version: $VER"
-          curl -fsSL -o mihomo.gz "https://github.com/MetaCubeX/mihomo/releases/download/${VER}/mihomo-linux-amd64-compatible-${VER}.gz"
+          ok=0
+          for i in 1 2 3; do
+            if curl -fsSL --retry 2 --max-time 60 -o mihomo.gz \
+              "https://github.com/MetaCubeX/mihomo/releases/download/${VER}/mihomo-linux-amd64-compatible-${VER}.gz"; then
+              ok=1 && break
+            fi
+            sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "mihomo download failed"; exit 1; }
           gzip -dc mihomo.gz > mihomo && chmod +x mihomo
           ./mihomo -v | head -2
 
@@ -69,7 +77,7 @@ jobs:
           human = now.strftime('%Y-%m-%d %H:%M UTC')
 
           # copy raw reports
-          for src,dst in [('layer1.txt','layer1.txt'),('layer2.txt','layer2.txt'),
+          for src,dst in [('layer1.txt','layer1.txt'),('layer1b.txt','layer1b.txt'),('layer2.txt','layer2.txt'),
                           ('out/mihomo_report.txt','mihomo_report.txt'),
                           ('out/sorted_proxies.yaml','sorted_proxies.yaml')]:
               if pathlib.Path(src).exists():
@@ -122,11 +130,14 @@ jobs:
           第二层（mihomo 全协议）：<b>{l2.get("alive",0)}</b>/{l2.get("total",0)} 个节点可用</div>
           <div class="links">
           <a href="subscriptions.html">订阅中心 (分类订阅)</a>
-          <a href="sorted_proxies.yaml">排序订阅.yaml（导入）</a>
+          <a href="sorted_all_sub.txt">全协议订阅.yaml（推荐）</a>
+          <a href="sorted_proxies.yaml">HTTP/SOCKS 订阅（已验证）</a>
           <a href="mihomo_report.txt">全协议报告</a>
           <a href="results.json">结果.json</a>
           <a href="history.json">历史.json</a>
           <a href="layer1.txt">原始日志</a></div>
+          <div style="font-size:12px;color:#8b949e;margin:-6px 0 12px">
+          说明：sorted_proxies.yaml 仅含已通过真实 HTTP 验证的 HTTP/SOCKS 裸代理；全协议节点请用「全协议订阅」或订阅中心。</div>
           <h2>第一层 — TCP 延迟 / HTTP 连通 / 下载速度</h2>
           <table><thead><tr><th>#</th><th>地址:端口</th><th>协议</th><th>TCP</th><th>HTTP 毫秒</th><th>KB/s</th></tr></thead>
           <tbody>{rows1}</tbody></table>
@@ -159,5 +170,4 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: 9fcb3a5b205b42deec4c1aca1b948f85
         run: |
-          npm install -g wrangler >/dev/null 2>&1
-          npx wrangler pages deploy out --project-name proxy-bench --branch main 2>&1 | tee cf-deploy.txt
+          npx --yes wrangler@4.25.0 pages deploy out --project-name proxy-bench --branch main 2>&1 | tee cf-deploy.txt
