@@ -12,6 +12,16 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
+  - name: "41.184.92.221:80"
+    type: http
+    server: 41.184.92.221
+    port: 80
+    # full params preserved via source subscription
+  - name: "196.1.182.130:1080"
+    type: socks5
+    server: 196.1.182.130
+    port: 1080
+    # full params preserved via source subscription
   - name: "41.203.83.242:8080"
     type: http
     server: 41.203.83.242
@@ -52,19 +62,9 @@ proxies:
     server: 154.113.196.49
     port: 5678
     # full params preserved via source subscription
-  - name: "41.75.85.22:8080"
+  - name: "154.113.19.30:8080"
     type: http
-    server: 41.75.85.22
-    port: 8080
-    # full params preserved via source subscription
-  - name: "41.78.173.81:80"
-    type: http
-    server: 41.78.173.81
-    port: 80
-    # full params preserved via source subscription
-  - name: "41.203.83.66:8080"
-    type: http
-    server: 41.203.83.66
+    server: 154.113.19.30
     port: 8080
     # full params preserved via source subscription
 
@@ -73,6 +73,8 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇸🇨_塞舌尔 (3)"
+      - "41.184.92.221:80"
+      - "196.1.182.130:1080"
       - "41.203.83.242:8080"
       - "102.90.0.149:8080"
       - "102.36.133.62:8080"
@@ -81,9 +83,7 @@ proxy-groups:
       - "129.222.204.27:10000"
       - "154.113.179.218:5678"
       - "154.113.196.49:5678"
-      - "41.75.85.22:8080"
-      - "41.78.173.81:80"
-      - "41.203.83.66:8080"
+      - "154.113.19.30:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

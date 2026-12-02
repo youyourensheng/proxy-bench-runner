@@ -1,4 +1,4 @@
-# 地区-IT | 29 nodes
+# 地区-IT | 28 nodes
 proxies:
   - name: "vless-2074030139"
     type: vless
@@ -109,45 +109,40 @@ proxies:
     port: 1080
     password: "JdFlrZhqHP"
     skip-cert-verify: "true"
-  - name: "46.21.186.252:1080"
-    type: socks5
-    server: 46.21.186.252
-    port: 1080
-    # full params preserved via source subscription
   - name: "77.242.177.57:3128"
     type: http
     server: 77.242.177.57
     port: 3128
+    # full params preserved via source subscription
+  - name: "46.21.186.252:1080"
+    type: socks5
+    server: 46.21.186.252
+    port: 1080
     # full params preserved via source subscription
   - name: "84.8.248.36:8686"
     type: http
     server: 84.8.248.36
     port: 8686
     # full params preserved via source subscription
+  - name: "93.55.126.190:8080"
+    type: http
+    server: 93.55.126.190
+    port: 8080
+    # full params preserved via source subscription
   - name: "89.40.143.28:7788"
     type: http
     server: 89.40.143.28
     port: 7788
-    # full params preserved via source subscription
-  - name: "5.95.121.180:4153"
-    type: socks5
-    server: 5.95.121.180
-    port: 4153
-    # full params preserved via source subscription
-  - name: "91.192.25.158:4145"
-    type: socks5
-    server: 91.192.25.158
-    port: 4145
     # full params preserved via source subscription
   - name: "78.134.20.48:8080"
     type: http
     server: 78.134.20.48
     port: 8080
     # full params preserved via source subscription
-  - name: "79.52.108.2:8080"
+  - name: "80.211.24.177:3128"
     type: http
-    server: 79.52.108.2
-    port: 8080
+    server: 80.211.24.177
+    port: 3128
     # full params preserved via source subscription
   - name: "79.52.108.2:8081"
     type: http
@@ -158,11 +153,6 @@ proxies:
     type: http
     server: 85.208.200.185
     port: 8081
-    # full params preserved via source subscription
-  - name: "93.55.126.190:8080"
-    type: http
-    server: 93.55.126.190
-    port: 8080
     # full params preserved via source subscription
   - name: "84.8.248.36:3128"
     type: http
@@ -184,6 +174,11 @@ proxies:
     server: 77.242.177.57
     port: 3129
     # full params preserved via source subscription
+  - name: "151.22.181.229:8080"
+    type: http
+    server: 151.22.181.229
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IT"
@@ -203,21 +198,20 @@ proxy-groups:
       - "法国 029"
       - "法国 030"
       - "🇮🇹IT_8|2.6MB/s"
-      - "46.21.186.252:1080"
       - "77.242.177.57:3128"
+      - "46.21.186.252:1080"
       - "84.8.248.36:8686"
+      - "93.55.126.190:8080"
       - "89.40.143.28:7788"
-      - "5.95.121.180:4153"
-      - "91.192.25.158:4145"
       - "78.134.20.48:8080"
-      - "79.52.108.2:8080"
+      - "80.211.24.177:3128"
       - "79.52.108.2:8081"
       - "85.208.200.185:8081"
-      - "93.55.126.190:8080"
       - "84.8.248.36:3128"
       - "213.82.87.21:443"
       - "77.89.35.50:8080"
       - "77.242.177.57:3129"
+      - "151.22.181.229:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

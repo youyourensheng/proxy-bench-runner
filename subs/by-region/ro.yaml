@@ -80,20 +80,10 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "194.50.50.100:1080"
-    type: socks5
-    server: 194.50.50.100
-    port: 1080
-    # full params preserved via source subscription
   - name: "185.128.240.2:3128"
     type: http
     server: 185.128.240.2
     port: 3128
-    # full params preserved via source subscription
-  - name: "86.125.19.21:8080"
-    type: http
-    server: 86.125.19.21
-    port: 8080
     # full params preserved via source subscription
   - name: "89.40.77.249:8787"
     type: http
@@ -110,10 +100,20 @@ proxies:
     server: 188.211.30.65
     port: 8787
     # full params preserved via source subscription
+  - name: "81.18.90.43:4153"
+    type: socks5
+    server: 81.18.90.43
+    port: 4153
+    # full params preserved via source subscription
   - name: "93.115.174.1:1080"
     type: http
     server: 93.115.174.1
     port: 1080
+    # full params preserved via source subscription
+  - name: "92.86.92.126:42740"
+    type: http
+    server: 92.86.92.126
+    port: 42740
     # full params preserved via source subscription
 
 proxy-groups:
@@ -131,13 +131,13 @@ proxy-groups:
       - "🇷🇴RO_8|1.9MB/s"
       - "RO_speednode_0024"
       - "🇷🇴_罗马尼亚"
-      - "194.50.50.100:1080"
       - "185.128.240.2:3128"
-      - "86.125.19.21:8080"
       - "89.40.77.249:8787"
       - "185.128.240.2:3129"
       - "188.211.30.65:8787"
+      - "81.18.90.43:4153"
       - "93.115.174.1:1080"
+      - "92.86.92.126:42740"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

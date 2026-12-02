@@ -1,4 +1,4 @@
-# 地区-CH | 25 nodes
+# 地区-CH | 26 nodes
 proxies:
   - name: "shadowsocks-1959069398"
     type: ss
@@ -131,30 +131,40 @@ proxies:
     server: 165.225.66.43
     port: 11588
     # full params preserved via source subscription
-  - name: "165.225.66.40:11588"
+  - name: "165.225.66.42:11589"
     type: http
-    server: 165.225.66.40
-    port: 11588
+    server: 165.225.66.42
+    port: 11589
     # full params preserved via source subscription
   - name: "16.18.22.211:4000"
     type: http
     server: 16.18.22.211
     port: 4000
     # full params preserved via source subscription
+  - name: "165.225.66.40:11588"
+    type: http
+    server: 165.225.66.40
+    port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.42:11588"
+    type: http
+    server: 165.225.66.42
+    port: 11588
+    # full params preserved via source subscription
   - name: "185.191.239.248:3128"
     type: http
     server: 185.191.239.248
+    port: 3128
+    # full params preserved via source subscription
+  - name: "74.242.169.16:3128"
+    type: http
+    server: 74.242.169.16
     port: 3128
     # full params preserved via source subscription
   - name: "34.65.99.32:3128"
     type: http
     server: 34.65.99.32
     port: 3128
-    # full params preserved via source subscription
-  - name: "62.220.129.81:8080"
-    type: http
-    server: 62.220.129.81
-    port: 8080
     # full params preserved via source subscription
   - name: "91.92.155.207:1080"
     type: socks5
@@ -170,11 +180,6 @@ proxies:
     type: http
     server: 34.65.99.32
     port: 3129
-    # full params preserved via source subscription
-  - name: "185.191.239.248:8080"
-    type: http
-    server: 185.191.239.248
-    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -197,15 +202,16 @@ proxy-groups:
       - "瑞士 008"
       - "91.92.155.207:3128"
       - "165.225.66.43:11588"
-      - "165.225.66.40:11588"
+      - "165.225.66.42:11589"
       - "16.18.22.211:4000"
+      - "165.225.66.40:11588"
+      - "165.225.66.42:11588"
       - "185.191.239.248:3128"
+      - "74.242.169.16:3128"
       - "34.65.99.32:3128"
-      - "62.220.129.81:8080"
       - "91.92.155.207:1080"
       - "51.103.137.65:80"
       - "34.65.99.32:3129"
-      - "185.191.239.248:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

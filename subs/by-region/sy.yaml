@@ -1,18 +1,38 @@
-# 地区-SY | 34 nodes
+# 地区-SY | 38 nodes
 proxies:
   - name: "185.235.16.12:80"
     type: http
     server: 185.235.16.12
     port: 80
     # full params preserved via source subscription
-  - name: "205.209.64.141:8080"
+  - name: "195.123.190.37:8585"
     type: http
-    server: 205.209.64.141
+    server: 195.123.190.37
+    port: 8585
+    # full params preserved via source subscription
+  - name: "128.0.7.180:8080"
+    type: http
+    server: 128.0.7.180
     port: 8080
     # full params preserved via source subscription
-  - name: "195.5.168.41:8080"
+  - name: "193.43.159.161:1080"
+    type: socks5
+    server: 193.43.159.161
+    port: 1080
+    # full params preserved via source subscription
+  - name: "193.43.140.229:8080"
     type: http
-    server: 195.5.168.41
+    server: 193.43.140.229
+    port: 8080
+    # full params preserved via source subscription
+  - name: "193.43.145.231:8080"
+    type: http
+    server: 193.43.145.231
+    port: 8080
+    # full params preserved via source subscription
+  - name: "193.33.157.195:8080"
+    type: http
+    server: 193.33.157.195
     port: 8080
     # full params preserved via source subscription
   - name: "185.146.138.180:8080"
@@ -20,20 +40,10 @@ proxies:
     server: 185.146.138.180
     port: 8080
     # full params preserved via source subscription
-  - name: "193.33.157.4:8080"
-    type: http
-    server: 193.33.157.4
-    port: 8080
-    # full params preserved via source subscription
   - name: "193.43.140.220:7890"
     type: http
     server: 193.43.140.220
     port: 7890
-    # full params preserved via source subscription
-  - name: "193.43.159.168:8080"
-    type: http
-    server: 193.43.159.168
-    port: 8080
     # full params preserved via source subscription
   - name: "185.146.138.163:8080"
     type: http
@@ -50,14 +60,29 @@ proxies:
     server: 128.0.7.188
     port: 8085
     # full params preserved via source subscription
+  - name: "193.33.157.4:8080"
+    type: http
+    server: 193.33.157.4
+    port: 8080
+    # full params preserved via source subscription
   - name: "193.33.157.18:8080"
     type: http
     server: 193.33.157.18
     port: 8080
     # full params preserved via source subscription
-  - name: "213.217.33.6:8080"
+  - name: "193.33.157.21:8080"
     type: http
-    server: 213.217.33.6
+    server: 193.33.157.21
+    port: 8080
+    # full params preserved via source subscription
+  - name: "193.43.140.101:8080"
+    type: http
+    server: 193.43.140.101
+    port: 8080
+    # full params preserved via source subscription
+  - name: "128.0.7.11:8080"
+    type: http
+    server: 128.0.7.11
     port: 8080
     # full params preserved via source subscription
   - name: "89.43.132.226:8080"
@@ -105,11 +130,6 @@ proxies:
     server: 193.124.83.47
     port: 8080
     # full params preserved via source subscription
-  - name: "89.43.135.42:8080"
-    type: http
-    server: 89.43.135.42
-    port: 8080
-    # full params preserved via source subscription
   - name: "89.43.132.239:8080"
     type: http
     server: 89.43.132.239
@@ -118,11 +138,6 @@ proxies:
   - name: "193.43.140.85:8080"
     type: http
     server: 193.43.140.85
-    port: 8080
-    # full params preserved via source subscription
-  - name: "193.33.157.87:8080"
-    type: http
-    server: 193.33.157.87
     port: 8080
     # full params preserved via source subscription
   - name: "91.144.9.131:1080"
@@ -165,6 +180,11 @@ proxies:
     server: 193.33.157.81
     port: 8080
     # full params preserved via source subscription
+  - name: "185.225.40.122:1080"
+    type: socks5
+    server: 185.225.40.122
+    port: 1080
+    # full params preserved via source subscription
   - name: "193.33.157.4:1080"
     type: socks5
     server: 193.33.157.4
@@ -176,17 +196,22 @@ proxy-groups:
     type: url-test
     proxies:
       - "185.235.16.12:80"
-      - "205.209.64.141:8080"
-      - "195.5.168.41:8080"
+      - "195.123.190.37:8585"
+      - "128.0.7.180:8080"
+      - "193.43.159.161:1080"
+      - "193.43.140.229:8080"
+      - "193.43.145.231:8080"
+      - "193.33.157.195:8080"
       - "185.146.138.180:8080"
-      - "193.33.157.4:8080"
       - "193.43.140.220:7890"
-      - "193.43.159.168:8080"
       - "185.146.138.163:8080"
       - "213.178.250.33:8080"
       - "128.0.7.188:8085"
+      - "193.33.157.4:8080"
       - "193.33.157.18:8080"
-      - "213.217.33.6:8080"
+      - "193.33.157.21:8080"
+      - "193.43.140.101:8080"
+      - "128.0.7.11:8080"
       - "89.43.132.226:8080"
       - "89.43.133.229:8080"
       - "193.43.140.240:8080"
@@ -196,10 +221,8 @@ proxy-groups:
       - "89.43.134.41:8080"
       - "193.43.159.165:8080"
       - "193.124.83.47:8080"
-      - "89.43.135.42:8080"
       - "89.43.132.239:8080"
       - "193.43.140.85:8080"
-      - "193.33.157.87:8080"
       - "91.144.9.131:1080"
       - "195.5.168.195:8080"
       - "91.144.9.132:1080"
@@ -208,6 +231,7 @@ proxy-groups:
       - "89.43.133.131:8080"
       - "82.137.244.151:8080"
       - "193.33.157.81:8080"
+      - "185.225.40.122:1080"
       - "193.33.157.4:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

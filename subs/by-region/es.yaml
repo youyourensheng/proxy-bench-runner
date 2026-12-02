@@ -1,4 +1,4 @@
-# 地区-ES | 32 nodes
+# 地区-ES | 29 nodes
 proxies:
   - name: "vless-2078008386"
     type: vless
@@ -158,11 +158,6 @@ proxies:
     server: 195.114.209.50
     port: 80
     # full params preserved via source subscription
-  - name: "2.139.41.14:3128"
-    type: http
-    server: 2.139.41.14
-    port: 3128
-    # full params preserved via source subscription
   - name: "185.174.80.7:3128"
     type: http
     server: 185.174.80.7
@@ -177,6 +172,11 @@ proxies:
     type: http
     server: 185.44.232.30
     port: 53281
+    # full params preserved via source subscription
+  - name: "37.59.138.176:8080"
+    type: http
+    server: 37.59.138.176
+    port: 8080
     # full params preserved via source subscription
   - name: "79.116.43.39:80"
     type: http
@@ -203,16 +203,6 @@ proxies:
     server: 90.161.220.67
     port: 3129
     # full params preserved via source subscription
-  - name: "83.56.15.57:5678"
-    type: socks5
-    server: 83.56.15.57
-    port: 5678
-    # full params preserved via source subscription
-  - name: "185.130.219.12:4153"
-    type: socks5
-    server: 185.130.219.12
-    port: 4153
-    # full params preserved via source subscription
   - name: "178.33.162.89:58574"
     type: http
     server: 178.33.162.89
@@ -222,11 +212,6 @@ proxies:
     type: http
     server: 188.164.199.199
     port: 36938
-    # full params preserved via source subscription
-  - name: "90.161.220.67:3128"
-    type: http
-    server: 90.161.220.67
-    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -251,20 +236,17 @@ proxy-groups:
       - "🇸🇨_塞舌尔 (5) (2)"
       - "🇸🇨_塞舌尔 (19)"
       - "195.114.209.50:80"
-      - "2.139.41.14:3128"
       - "185.174.80.7:3128"
       - "45.13.185.217:3128"
       - "185.44.232.30:53281"
+      - "37.59.138.176:8080"
       - "79.116.43.39:80"
       - "37.10.74.41:8080"
       - "90.168.207.33:1080"
       - "78.142.215.111:1080"
       - "90.161.220.67:3129"
-      - "83.56.15.57:5678"
-      - "185.130.219.12:4153"
       - "178.33.162.89:58574"
       - "188.164.199.199:36938"
-      - "90.161.220.67:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

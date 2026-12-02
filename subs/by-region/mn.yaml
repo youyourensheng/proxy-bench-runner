@@ -1,4 +1,4 @@
-# 地区-MN | 5 nodes
+# 地区-MN | 6 nodes
 proxies:
   - name: "蒙古 001"
     type: vmess
@@ -10,6 +10,11 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
+  - name: "202.179.2.250:8080"
+    type: http
+    server: 202.179.2.250
+    port: 8080
+    # full params preserved via source subscription
   - name: "202.21.124.132:1011"
     type: http
     server: 202.21.124.132
@@ -36,6 +41,7 @@ proxy-groups:
     type: url-test
     proxies:
       - "蒙古 001"
+      - "202.179.2.250:8080"
       - "202.21.124.132:1011"
       - "202.21.101.37:8088"
       - "202.21.124.132:1010"

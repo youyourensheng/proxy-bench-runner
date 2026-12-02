@@ -1,4 +1,4 @@
-# 地区-LT | 9 nodes
+# 地区-LT | 10 nodes
 proxies:
   - name: "⚡01"
     type: ss
@@ -56,6 +56,11 @@ proxies:
     server: 193.216.224.108
     port: 8192
     # full params preserved via source subscription
+  - name: "93.93.61.153:1080"
+    type: socks5
+    server: 93.93.61.153
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
@@ -70,6 +75,7 @@ proxy-groups:
       - "88.222.65.45:3128"
       - "46.36.74.66:1080"
       - "193.216.224.108:8192"
+      - "93.93.61.153:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

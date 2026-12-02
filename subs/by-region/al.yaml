@@ -13,10 +13,20 @@ proxies:
     network: "tcp"
     sni: "🔒"
     skip-cert-verify: "true"
-  - name: "37.26.86.206:47464"
+  - name: "77.242.21.133:8080"
     type: http
-    server: 37.26.86.206
-    port: 47464
+    server: 77.242.21.133
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.89.156.2:44224"
+    type: http
+    server: 185.89.156.2
+    port: 44224
+    # full params preserved via source subscription
+  - name: "79.106.44.66:2095"
+    type: http
+    server: 79.106.44.66
+    port: 2095
     # full params preserved via source subscription
   - name: "66.186.199.33:8080"
     type: http
@@ -28,40 +38,30 @@ proxies:
     server: 217.24.245.58
     port: 8079
     # full params preserved via source subscription
-  - name: "79.106.44.66:2095"
+  - name: "79.106.108.147:8079"
     type: http
-    server: 79.106.44.66
-    port: 2095
+    server: 79.106.108.147
+    port: 8079
     # full params preserved via source subscription
   - name: "188.164.218.209:8080"
     type: http
     server: 188.164.218.209
     port: 8080
     # full params preserved via source subscription
-  - name: "109.236.45.95:8989"
-    type: http
-    server: 109.236.45.95
-    port: 8989
-    # full params preserved via source subscription
   - name: "185.196.182.22:8080"
     type: http
     server: 185.196.182.22
     port: 8080
     # full params preserved via source subscription
+  - name: "37.26.86.206:47464"
+    type: http
+    server: 37.26.86.206
+    port: 47464
+    # full params preserved via source subscription
   - name: "84.22.48.28:8080"
     type: http
     server: 84.22.48.28
     port: 8080
-    # full params preserved via source subscription
-  - name: "185.23.110.106:8080"
-    type: http
-    server: 185.23.110.106
-    port: 8080
-    # full params preserved via source subscription
-  - name: "37.26.86.206:4145"
-    type: http
-    server: 37.26.86.206
-    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
@@ -70,16 +70,16 @@ proxy-groups:
     proxies:
       - "@FarazV2ray"
       - "保加利亚 001"
-      - "37.26.86.206:47464"
+      - "77.242.21.133:8080"
+      - "185.89.156.2:44224"
+      - "79.106.44.66:2095"
       - "66.186.199.33:8080"
       - "217.24.245.58:8079"
-      - "79.106.44.66:2095"
+      - "79.106.108.147:8079"
       - "188.164.218.209:8080"
-      - "109.236.45.95:8989"
       - "185.196.182.22:8080"
+      - "37.26.86.206:47464"
       - "84.22.48.28:8080"
-      - "185.23.110.106:8080"
-      - "37.26.86.206:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

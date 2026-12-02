@@ -1,4 +1,4 @@
-# 地区-CZ | 17 nodes
+# 地区-CZ | 18 nodes
 proxies:
   - name: "@Tarkshodeh"
     type: ss
@@ -35,6 +35,11 @@ proxies:
     type: http
     server: 147.231.163.133
     port: 80
+    # full params preserved via source subscription
+  - name: "46.23.61.97:8080"
+    type: http
+    server: 46.23.61.97
+    port: 8080
     # full params preserved via source subscription
   - name: "185.82.238.42:8888"
     type: http
@@ -86,15 +91,15 @@ proxies:
     server: 217.75.208.178
     port: 8080
     # full params preserved via source subscription
-  - name: "37.221.248.119:10002"
-    type: socks5
-    server: 37.221.248.119
-    port: 10002
-    # full params preserved via source subscription
   - name: "185.40.80.143:4153"
     type: socks5
     server: 185.40.80.143
     port: 4153
+    # full params preserved via source subscription
+  - name: "185.199.84.161:53281"
+    type: http
+    server: 185.199.84.161
+    port: 53281
     # full params preserved via source subscription
 
 proxy-groups:
@@ -106,6 +111,7 @@ proxy-groups:
       - "BR_speednode_0002"
       - "🇫🇷 法国 | FRA 2"
       - "147.231.163.133:80"
+      - "46.23.61.97:8080"
       - "185.82.238.42:8888"
       - "185.100.197.58:8080"
       - "77.240.102.149:800"
@@ -116,8 +122,8 @@ proxy-groups:
       - "213.151.79.84:8080"
       - "188.127.247.152:3129"
       - "217.75.208.178:8080"
-      - "37.221.248.119:10002"
       - "185.40.80.143:4153"
+      - "185.199.84.161:53281"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

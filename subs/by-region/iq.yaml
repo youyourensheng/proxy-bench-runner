@@ -1,5 +1,25 @@
-# 地区-IQ | 10 nodes
+# 地区-IQ | 13 nodes
 proxies:
+  - name: "185.166.24.221:1981"
+    type: http
+    server: 185.166.24.221
+    port: 1981
+    # full params preserved via source subscription
+  - name: "31.7.86.35:1080"
+    type: socks5
+    server: 31.7.86.35
+    port: 1080
+    # full params preserved via source subscription
+  - name: "185.166.24.221:1976"
+    type: http
+    server: 185.166.24.221
+    port: 1976
+    # full params preserved via source subscription
+  - name: "188.72.42.241:47193"
+    type: http
+    server: 188.72.42.241
+    port: 47193
+    # full params preserved via source subscription
   - name: "185.166.24.191:1981"
     type: http
     server: 185.166.24.191
@@ -30,11 +50,6 @@ proxies:
     server: 109.224.22.35
     port: 51372
     # full params preserved via source subscription
-  - name: "130.255.95.177:4080"
-    type: socks5
-    server: 130.255.95.177
-    port: 4080
-    # full params preserved via source subscription
   - name: "31.25.139.82:21"
     type: socks5
     server: 31.25.139.82
@@ -55,13 +70,16 @@ proxy-groups:
   - name: "地区-IQ"
     type: url-test
     proxies:
+      - "185.166.24.221:1981"
+      - "31.7.86.35:1080"
+      - "185.166.24.221:1976"
+      - "188.72.42.241:47193"
       - "185.166.24.191:1981"
       - "31.24.252.97:8080"
       - "65.20.230.118:9090"
       - "109.224.2.58:8080"
       - "95.170.205.202:8080"
       - "109.224.22.35:51372"
-      - "130.255.95.177:4080"
       - "31.25.139.82:21"
       - "37.237.228.113:1080"
       - "185.166.24.191:1976"

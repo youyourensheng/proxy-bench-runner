@@ -1,4 +1,4 @@
-# 地区-PL | 38 nodes
+# 地区-PL | 35 nodes
 proxies:
   - name: "vless-2075103134"
     type: vless
@@ -172,6 +172,11 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
+  - name: "37.247.58.246:8888"
+    type: http
+    server: 37.247.58.246
+    port: 8888
+    # full params preserved via source subscription
   - name: "79.110.202.131:8081"
     type: http
     server: 79.110.202.131
@@ -192,10 +197,10 @@ proxies:
     server: 185.32.4.102
     port: 4153
     # full params preserved via source subscription
-  - name: "37.131.164.102:59341"
-    type: socks5
-    server: 37.131.164.102
-    port: 59341
+  - name: "51.38.129.42:3169"
+    type: http
+    server: 51.38.129.42
+    port: 3169
     # full params preserved via source subscription
   - name: "45.88.0.115:3128"
     type: http
@@ -212,11 +217,6 @@ proxies:
     server: 213.73.25.230
     port: 8080
     # full params preserved via source subscription
-  - name: "185.238.238.21:58080"
-    type: http
-    server: 185.238.238.21
-    port: 58080
-    # full params preserved via source subscription
   - name: "185.238.238.141:58080"
     type: http
     server: 185.238.238.141
@@ -226,11 +226,6 @@ proxies:
     type: http
     server: 212.244.235.217
     port: 4153
-    # full params preserved via source subscription
-  - name: "185.32.4.210:8090"
-    type: http
-    server: 185.32.4.210
-    port: 8090
     # full params preserved via source subscription
   - name: "80.51.61.1:8080"
     type: http
@@ -247,20 +242,10 @@ proxies:
     server: 109.95.175.64
     port: 1080
     # full params preserved via source subscription
-  - name: "91.150.189.122:30389"
-    type: http
-    server: 91.150.189.122
-    port: 30389
-    # full params preserved via source subscription
   - name: "2.58.217.1:8080"
     type: http
     server: 2.58.217.1
     port: 8080
-    # full params preserved via source subscription
-  - name: "91.150.189.122:60647"
-    type: http
-    server: 91.150.189.122
-    port: 60647
     # full params preserved via source subscription
 
 proxy-groups:
@@ -287,24 +272,21 @@ proxy-groups:
       - "🇫🇷 法国 | FRA"
       - "🇵🇱_波兰 (5)"
       - "🇵🇱_波兰 (6)"
+      - "37.247.58.246:8888"
       - "79.110.202.131:8081"
       - "185.49.31.205:8080"
       - "83.168.74.163:8080"
       - "185.32.4.102:4153"
-      - "37.131.164.102:59341"
+      - "51.38.129.42:3169"
       - "45.88.0.115:3128"
       - "212.127.95.235:8081"
       - "213.73.25.230:8080"
-      - "185.238.238.21:58080"
       - "185.238.238.141:58080"
       - "212.244.235.217:4153"
-      - "185.32.4.210:8090"
       - "80.51.61.1:8080"
       - "51.38.155.24:46069"
       - "109.95.175.64:1080"
-      - "91.150.189.122:30389"
       - "2.58.217.1:8080"
-      - "91.150.189.122:60647"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
