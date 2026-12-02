@@ -1,0 +1,78 @@
+# 地区-NP | 11 nodes
+proxies:
+  - name: "202.166.196.105:48293"
+    type: socks5
+    server: 202.166.196.105
+    port: 48293
+    # full params preserved via source subscription
+  - name: "103.167.229.147:8080"
+    type: http
+    server: 103.167.229.147
+    port: 8080
+    # full params preserved via source subscription
+  - name: "36.253.25.11:8181"
+    type: http
+    server: 36.253.25.11
+    port: 8181
+    # full params preserved via source subscription
+  - name: "103.124.97.12:8080"
+    type: http
+    server: 103.124.97.12
+    port: 8080
+    # full params preserved via source subscription
+  - name: "103.114.25.33:8088"
+    type: http
+    server: 103.114.25.33
+    port: 8088
+    # full params preserved via source subscription
+  - name: "110.34.2.225:1080"
+    type: http
+    server: 110.34.2.225
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.114.25.25:8088"
+    type: http
+    server: 103.114.25.25
+    port: 8088
+    # full params preserved via source subscription
+  - name: "103.114.25.204:8088"
+    type: http
+    server: 103.114.25.204
+    port: 8088
+    # full params preserved via source subscription
+  - name: "110.34.2.186:1080"
+    type: socks5
+    server: 110.34.2.186
+    port: 1080
+    # full params preserved via source subscription
+  - name: "118.91.175.146:5678"
+    type: http
+    server: 118.91.175.146
+    port: 5678
+    # full params preserved via source subscription
+  - name: "182.93.82.191:8080"
+    type: http
+    server: 182.93.82.191
+    port: 8080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-NP"
+    type: url-test
+    proxies:
+      - "202.166.196.105:48293"
+      - "103.167.229.147:8080"
+      - "36.253.25.11:8181"
+      - "103.124.97.12:8080"
+      - "103.114.25.33:8088"
+      - "110.34.2.225:1080"
+      - "103.114.25.25:8088"
+      - "103.114.25.204:8088"
+      - "110.34.2.186:1080"
+      - "118.91.175.146:5678"
+      - "182.93.82.191:8080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-NP

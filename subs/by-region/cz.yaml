@@ -1,21 +1,17 @@
-# 地区-CZ | 6 nodes
+# 地区-CZ | 17 nodes
 proxies:
   - name: "@Tarkshodeh"
     type: ss
     server: 141.227.134.63
     port: 17000
     # full params preserved via source subscription
-  - name: "荷兰 024"
-    type: vless
-    server: 45.151.183.22
+  - name: "🇨🇿CZ_1|3.0MB/s"
+    type: http
+    server: 185.216.35.66
     port: 443
-    uuid: "50414e45-4c5f-5a45-5553-eefd05ea62b0"
-    network: "ws"
     tls: "true"
-    servername: "etzgote4ubxs.ulzzygequ8es.workers.dev"
-    skip-cert-verify: "false"
+    skip-cert-verify: "true"
     udp: "true"
-    client-fingerprint: "unsafe"
   - name: "BR_speednode_0002"
     type: http
     server: 152.233.16.174
@@ -24,46 +20,104 @@ proxies:
     tls: "true"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "🇨🇿CZ_2|1.0MB/s"
-    type: http
-    server: 185.216.35.66
-    port: 443
-    tls: "true"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "🇨🇿 捷克 | CZE #3"
-    type: vless
-    server: 91.199.147.41
-    port: 443
-    uuid: "4d945644-69ab-47e0-98b3-d43a6313135d"
-    network: "ws"
-    tls: "true"
-    servername: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "🇨🇭_瑞士 (2)"
+  - name: "🇫🇷 法国 | FRA 2"
     type: vless
     server: 194.87.242.41
     port: 443
     uuid: "89f55644-6d2c-4e65-8cab-ff72f2d78746"
+    network: "tcp"
     tls: "true"
     servername: "stream.selectus.ru"
-    sni: "stream.selectus.ru"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "firefox"
+  - name: "147.231.163.133:80"
+    type: http
+    server: 147.231.163.133
+    port: 80
+    # full params preserved via source subscription
+  - name: "185.82.238.42:8888"
+    type: http
+    server: 185.82.238.42
+    port: 8888
+    # full params preserved via source subscription
+  - name: "185.100.197.58:8080"
+    type: http
+    server: 185.100.197.58
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.240.102.149:800"
+    type: http
+    server: 77.240.102.149
+    port: 800
+    # full params preserved via source subscription
+  - name: "84.244.119.36:23500"
+    type: http
+    server: 84.244.119.36
+    port: 23500
+    # full params preserved via source subscription
+  - name: "188.120.198.182:1080"
+    type: http
+    server: 188.120.198.182
+    port: 1080
+    # full params preserved via source subscription
+  - name: "185.71.233.113:8080"
+    type: http
+    server: 185.71.233.113
+    port: 8080
+    # full params preserved via source subscription
+  - name: "193.165.115.78:1080"
+    type: socks5
+    server: 193.165.115.78
+    port: 1080
+    # full params preserved via source subscription
+  - name: "213.151.79.84:8080"
+    type: http
+    server: 213.151.79.84
+    port: 8080
+    # full params preserved via source subscription
+  - name: "188.127.247.152:3129"
+    type: http
+    server: 188.127.247.152
+    port: 3129
+    # full params preserved via source subscription
+  - name: "217.75.208.178:8080"
+    type: http
+    server: 217.75.208.178
+    port: 8080
+    # full params preserved via source subscription
+  - name: "37.221.248.119:10002"
+    type: socks5
+    server: 37.221.248.119
+    port: 10002
+    # full params preserved via source subscription
+  - name: "185.40.80.143:4153"
+    type: socks5
+    server: 185.40.80.143
+    port: 4153
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CZ"
     type: url-test
     proxies:
       - "@Tarkshodeh"
-      - "荷兰 024"
+      - "🇨🇿CZ_1|3.0MB/s"
       - "BR_speednode_0002"
-      - "🇨🇿CZ_2|1.0MB/s"
-      - "🇨🇿 捷克 | CZE #3"
-      - "🇨🇭_瑞士 (2)"
+      - "🇫🇷 法国 | FRA 2"
+      - "147.231.163.133:80"
+      - "185.82.238.42:8888"
+      - "185.100.197.58:8080"
+      - "77.240.102.149:800"
+      - "84.244.119.36:23500"
+      - "188.120.198.182:1080"
+      - "185.71.233.113:8080"
+      - "193.165.115.78:1080"
+      - "213.151.79.84:8080"
+      - "188.127.247.152:3129"
+      - "217.75.208.178:8080"
+      - "37.221.248.119:10002"
+      - "185.40.80.143:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

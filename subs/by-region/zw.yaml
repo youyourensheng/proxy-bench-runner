@@ -1,0 +1,48 @@
+# 地区-ZW | 6 nodes
+proxies:
+  - name: "41.220.22.6:80"
+    type: http
+    server: 41.220.22.6
+    port: 80
+    # full params preserved via source subscription
+  - name: "197.221.249.196:80"
+    type: http
+    server: 197.221.249.196
+    port: 80
+    # full params preserved via source subscription
+  - name: "197.221.240.178:80"
+    type: http
+    server: 197.221.240.178
+    port: 80
+    # full params preserved via source subscription
+  - name: "41.220.22.7:80"
+    type: http
+    server: 41.220.22.7
+    port: 80
+    # full params preserved via source subscription
+  - name: "197.221.237.248:80"
+    type: http
+    server: 197.221.237.248
+    port: 80
+    # full params preserved via source subscription
+  - name: "154.119.80.27:3128"
+    type: http
+    server: 154.119.80.27
+    port: 3128
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-ZW"
+    type: url-test
+    proxies:
+      - "41.220.22.6:80"
+      - "197.221.249.196:80"
+      - "197.221.240.178:80"
+      - "41.220.22.7:80"
+      - "197.221.237.248:80"
+      - "154.119.80.27:3128"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-ZW

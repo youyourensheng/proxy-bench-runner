@@ -1,4 +1,4 @@
-# 地区-KZ | 6 nodes
+# 地区-KZ | 12 nodes
 proxies:
   - name: "vless-2083718722"
     type: vless
@@ -61,6 +61,36 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "firefox"
+  - name: "95.182.107.210:1080"
+    type: socks5
+    server: 95.182.107.210
+    port: 1080
+    # full params preserved via source subscription
+  - name: "89.126.195.243:3128"
+    type: http
+    server: 89.126.195.243
+    port: 3128
+    # full params preserved via source subscription
+  - name: "188.241.217.138:3128"
+    type: http
+    server: 188.241.217.138
+    port: 3128
+    # full params preserved via source subscription
+  - name: "87.255.200.108:60080"
+    type: http
+    server: 87.255.200.108
+    port: 60080
+    # full params preserved via source subscription
+  - name: "37.151.124.215:3129"
+    type: http
+    server: 37.151.124.215
+    port: 3129
+    # full params preserved via source subscription
+  - name: "37.151.124.215:3128"
+    type: http
+    server: 37.151.124.215
+    port: 3128
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KZ"
@@ -72,6 +102,12 @@ proxy-groups:
       - "哈萨克斯坦 002"
       - "🇰🇿 哈萨克斯坦 | KAZ"
       - "🇰🇿_哈萨克斯坦"
+      - "95.182.107.210:1080"
+      - "89.126.195.243:3128"
+      - "188.241.217.138:3128"
+      - "87.255.200.108:60080"
+      - "37.151.124.215:3129"
+      - "37.151.124.215:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

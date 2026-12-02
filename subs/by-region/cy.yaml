@@ -1,17 +1,18 @@
 # 地区-CY | 5 nodes
 proxies:
-  - name: "荷兰 032"
+  - name: "乌克兰 001"
     type: vless
-    server: 45.88.176.223
+    server: 213.111.177.107
     port: 443
-    uuid: "d73e3cdc-a80b-4e73-a11b-cc467d7a84f8"
-    network: "xhttp"
+    uuid: "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
+    network: "ws"
     tls: "true"
-    servername: "m.yourvibe.my"
-    skip-cert-verify: "false"
+    servername: "vlso5.1d.mom"
+    sni: "vlso5.1d.mom"
+    skip-cert-verify: "true"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "澳大利亚 028"
+  - name: "澳大利亚 022"
     type: vmess
     server: 203.24.108.10
     port: 443
@@ -21,7 +22,7 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "澳大利亚 029"
+  - name: "澳大利亚 023"
     type: vmess
     server: 203.24.108.8
     port: 443
@@ -31,40 +32,32 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "🇨🇾_塞浦路斯 (2)"
+  - name: "荷兰 036"
     type: vless
-    server: 213.111.177.107
-    port: 443
-    uuid: "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
+    server: 104.239.72.33
+    port: 2087
+    uuid: "71748931-046a-4b26-a61f-81f87950fda5"
     network: "ws"
     tls: "true"
-    servername: "vlso5.1d.mom"
-    sni: "vlso5.1d.mom"
+    servername: "vpn.parsvisit.org"
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "🇨🇾_塞浦路斯 (2) (2)"
-    type: vless
-    server: 45.89.105.218
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    tls: "true"
-    servername: "e293c7t.us3.h1clayd.click"
-    sni: "e293c7t.us3.h1clayd.click"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
+  - name: "185.37.186.159:4145"
+    type: http
+    server: 185.37.186.159
+    port: 4145
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CY"
     type: url-test
     proxies:
-      - "荷兰 032"
-      - "澳大利亚 028"
-      - "澳大利亚 029"
-      - "🇨🇾_塞浦路斯 (2)"
-      - "🇨🇾_塞浦路斯 (2) (2)"
+      - "乌克兰 001"
+      - "澳大利亚 022"
+      - "澳大利亚 023"
+      - "荷兰 036"
+      - "185.37.186.159:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

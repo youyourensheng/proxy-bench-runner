@@ -1,0 +1,47 @@
+# 地区-KG | 5 nodes
+proxies:
+  - name: "吉尔吉斯斯坦 001"
+    type: vmess
+    server: 185.48.136.150
+    port: 443
+    cipher: "auto"
+    uuid: "14bb927f-a4ec-4de7-90fb-388c1f69dbc1"
+    alterId: "0"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "77.235.31.24:8080"
+    type: http
+    server: 77.235.31.24
+    port: 8080
+    # full params preserved via source subscription
+  - name: "178.217.168.164:55443"
+    type: http
+    server: 178.217.168.164
+    port: 55443
+    # full params preserved via source subscription
+  - name: "212.112.127.20:8080"
+    type: http
+    server: 212.112.127.20
+    port: 8080
+    # full params preserved via source subscription
+  - name: "80.72.176.101:8080"
+    type: http
+    server: 80.72.176.101
+    port: 8080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-KG"
+    type: url-test
+    proxies:
+      - "吉尔吉斯斯坦 001"
+      - "77.235.31.24:8080"
+      - "178.217.168.164:55443"
+      - "212.112.127.20:8080"
+      - "80.72.176.101:8080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-KG

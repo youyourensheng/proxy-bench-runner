@@ -1,23 +1,6 @@
 # 地区-BY | 5 nodes
 proxies:
-  - name: "vless-2077797549"
-    type: vless
-    server: 79.182.70.187
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "grpc"
-    tls: "true"
-    servername: "f5c43cg.nl2.h1clayd.click"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "vless-1853489144"
-    type: vless
-    server: 178.172.227.228
-    port: 14430
-    uuid: "b6e5dc56-836f-48c1-9163-b0b0b43b647d"
-    network: "ws"
-    udp: "true"
-  - name: "巴西 036"
+  - name: "巴西 047"
     type: vless
     server: 179.254.191.251
     port: 4443
@@ -28,7 +11,7 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "@OutlineReleasedKey #7"
+  - name: "@OutlineReleasedKey #8"
     type: hysteria2
     server: 179.254.191.251
     port: 4444
@@ -41,16 +24,26 @@ proxies:
     port: 10443
     uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
     tls: "false"
+  - name: "93.125.3.22:8080"
+    type: http
+    server: 93.125.3.22
+    port: 8080
+    # full params preserved via source subscription
+  - name: "80.249.81.179:9050"
+    type: socks5
+    server: 80.249.81.179
+    port: 9050
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BY"
     type: url-test
     proxies:
-      - "vless-2077797549"
-      - "vless-1853489144"
-      - "巴西 036"
-      - "@OutlineReleasedKey #7"
+      - "巴西 047"
+      - "@OutlineReleasedKey #8"
       - "🇧🇾[www.v2nodes.com] vless-BY-1... #1"
+      - "93.125.3.22:8080"
+      - "80.249.81.179:9050"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

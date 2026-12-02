@@ -1,4 +1,4 @@
-# 地区-LT | 6 nodes
+# 地区-LT | 9 nodes
 proxies:
   - name: "⚡01"
     type: ss
@@ -41,6 +41,21 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
+  - name: "88.222.65.45:3128"
+    type: http
+    server: 88.222.65.45
+    port: 3128
+    # full params preserved via source subscription
+  - name: "46.36.74.66:1080"
+    type: socks5
+    server: 46.36.74.66
+    port: 1080
+    # full params preserved via source subscription
+  - name: "193.216.224.108:8192"
+    type: http
+    server: 193.216.224.108
+    port: 8192
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
@@ -52,6 +67,9 @@ proxy-groups:
       - "⚡03"
       - "立陶宛 004"
       - "立陶宛 007"
+      - "88.222.65.45:3128"
+      - "46.36.74.66:1080"
+      - "193.216.224.108:8192"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

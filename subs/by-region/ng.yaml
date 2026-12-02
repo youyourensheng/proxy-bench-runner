@@ -1,0 +1,91 @@
+# 地区-NG | 12 nodes
+proxies:
+  - name: "🇸🇨_塞舌尔 (3)"
+    type: vless
+    server: 196.196.149.18
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    tls: "true"
+    servername: "4935e4t.de25.h1clayd.click"
+    sni: "4935e4t.de25.h1clayd.click"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "41.203.83.242:8080"
+    type: http
+    server: 41.203.83.242
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.90.0.149:8080"
+    type: http
+    server: 102.90.0.149
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.36.133.62:8080"
+    type: http
+    server: 102.36.133.62
+    port: 8080
+    # full params preserved via source subscription
+  - name: "41.203.76.166:8080"
+    type: http
+    server: 41.203.76.166
+    port: 8080
+    # full params preserved via source subscription
+  - name: "105.235.201.234:32639"
+    type: socks5
+    server: 105.235.201.234
+    port: 32639
+    # full params preserved via source subscription
+  - name: "129.222.204.27:10000"
+    type: http
+    server: 129.222.204.27
+    port: 10000
+    # full params preserved via source subscription
+  - name: "154.113.179.218:5678"
+    type: http
+    server: 154.113.179.218
+    port: 5678
+    # full params preserved via source subscription
+  - name: "154.113.196.49:5678"
+    type: http
+    server: 154.113.196.49
+    port: 5678
+    # full params preserved via source subscription
+  - name: "41.75.85.22:8080"
+    type: http
+    server: 41.75.85.22
+    port: 8080
+    # full params preserved via source subscription
+  - name: "41.78.173.81:80"
+    type: http
+    server: 41.78.173.81
+    port: 80
+    # full params preserved via source subscription
+  - name: "41.203.83.66:8080"
+    type: http
+    server: 41.203.83.66
+    port: 8080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-NG"
+    type: url-test
+    proxies:
+      - "🇸🇨_塞舌尔 (3)"
+      - "41.203.83.242:8080"
+      - "102.90.0.149:8080"
+      - "102.36.133.62:8080"
+      - "41.203.76.166:8080"
+      - "105.235.201.234:32639"
+      - "129.222.204.27:10000"
+      - "154.113.179.218:5678"
+      - "154.113.196.49:5678"
+      - "41.75.85.22:8080"
+      - "41.78.173.81:80"
+      - "41.203.83.66:8080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-NG

@@ -1,17 +1,5 @@
-# 地区-SE | 19 nodes
+# 地区-SE | 28 nodes
 proxies:
-  - name: "vmess-1975435106"
-    type: vmess
-    server: 62.93.166.184
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: "true"
-    servername: "xmfhlpy.com"
-    skip-cert-verify: "true"
-    udp: "true"
   - name: "vless-1965801601"
     type: vless
     server: 138.124.86.230
@@ -32,6 +20,17 @@ proxies:
     servername: "push.shiftsforge.com"
     udp: "true"
     client-fingerprint: "ios"
+  - name: "vless-2078010060"
+    type: vless
+    server: 62.93.166.168
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: "true"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "edge"
   - name: "vless-2077760907"
     type: vless
     server: 2.26.124.209
@@ -50,7 +49,18 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
-  - name: "vless-2078010041"
+  - name: "vless-2008695918"
+    type: vless
+    server: 62.93.166.155
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: "true"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "random"
+  - name: "vless-2078010026"
     type: vless
     server: 138.199.55.246
     port: 52014
@@ -60,18 +70,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "edge"
-  - name: "vless-2080614550"
-    type: vless
-    server: 62.93.166.168
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: "true"
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "chrome"
+    client-fingerprint: "ios"
   - name: "@ICV2RAY"
     type: ss
     server: 13.49.210.251
@@ -104,6 +103,16 @@ proxies:
     uuid: "dc0cf22d-e35c-4b77-8924-977f6844909b"
     alterId: "64"
     network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "西班牙 004"
+    type: vmess
+    server: 62.93.166.184
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
     tls: "true"
     skip-cert-verify: "true"
   - name: "瑞典 012"
@@ -176,23 +185,64 @@ proxies:
     tls: "false"
     sni: "se-213-165-32-210.sslip.io"
     skip-cert-verify: "true"
+  - name: "172.232.155.226:8118"
+    type: http
+    server: 172.232.155.226
+    port: 8118
+    # full params preserved via source subscription
+  - name: "91.186.217.84:3128"
+    type: http
+    server: 91.186.217.84
+    port: 3128
+    # full params preserved via source subscription
+  - name: "31.77.18.217:10000"
+    type: socks5
+    server: 31.77.18.217
+    port: 10000
+    # full params preserved via source subscription
+  - name: "217.64.149.146:8118"
+    type: http
+    server: 217.64.149.146
+    port: 8118
+    # full params preserved via source subscription
+  - name: "193.181.35.79:8118"
+    type: http
+    server: 193.181.35.79
+    port: 8118
+    # full params preserved via source subscription
+  - name: "185.6.9.176:8072"
+    type: http
+    server: 185.6.9.176
+    port: 8072
+    # full params preserved via source subscription
+  - name: "176.74.197.163:36918"
+    type: http
+    server: 176.74.197.163
+    port: 36918
+    # full params preserved via source subscription
+  - name: "176.74.192.44:24822"
+    type: http
+    server: 176.74.192.44
+    port: 24822
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vmess-1975435106"
       - "vless-1965801601"
       - "vless-2078008453"
+      - "vless-2078010060"
       - "vless-2077760907"
       - "shadowsocks-1959070397"
-      - "vless-2078010041"
-      - "vless-2080614550"
+      - "vless-2008695918"
+      - "vless-2078010026"
       - "@ICV2RAY"
       - "@appsooner"
       - "@daredevill_404"
       - "瑞典 008"
       - "瑞典 009"
+      - "西班牙 004"
       - "瑞典 012"
       - "立陶宛 006"
       - "伊朗 075"
@@ -200,6 +250,14 @@ proxy-groups:
       - "瑞典 019"
       - "巴西 046"
       - "🇸🇪29@exclavevpn"
+      - "172.232.155.226:8118"
+      - "91.186.217.84:3128"
+      - "31.77.18.217:10000"
+      - "217.64.149.146:8118"
+      - "193.181.35.79:8118"
+      - "185.6.9.176:8072"
+      - "176.74.197.163:36918"
+      - "176.74.192.44:24822"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

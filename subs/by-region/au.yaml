@@ -1,4 +1,4 @@
-# 地区-AU | 7 nodes
+# 地区-AU | 19 nodes
 proxies:
   - name: "vless-2082301783"
     type: vless
@@ -18,6 +18,16 @@ proxies:
     uuid: "7afb37ac-f83f-40f6-bd78-b22ec23b1b88"
     alterId: "0"
     network: "tcp"
+    udp: "true"
+  - name: "vless-2079106498"
+    type: vless
+    server: 82.117.225.12
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    network: "tcp"
+    tls: "true"
+    servername: "kuruish.org"
+    skip-cert-verify: "true"
     udp: "true"
   - name: "🇦🇺139754"
     type: ss
@@ -65,6 +75,61 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
+  - name: "114.111.151.41:80"
+    type: http
+    server: 114.111.151.41
+    port: 80
+    # full params preserved via source subscription
+  - name: "16.51.53.116:37101"
+    type: http
+    server: 16.51.53.116
+    port: 37101
+    # full params preserved via source subscription
+  - name: "180.181.215.232:3128"
+    type: http
+    server: 180.181.215.232
+    port: 3128
+    # full params preserved via source subscription
+  - name: "159.196.182.72:8080"
+    type: http
+    server: 159.196.182.72
+    port: 8080
+    # full params preserved via source subscription
+  - name: "202.174.103.98:3128"
+    type: http
+    server: 202.174.103.98
+    port: 3128
+    # full params preserved via source subscription
+  - name: "168.138.9.147:1080"
+    type: socks5
+    server: 168.138.9.147
+    port: 1080
+    # full params preserved via source subscription
+  - name: "172.105.166.114:31282"
+    type: http
+    server: 172.105.166.114
+    port: 31282
+    # full params preserved via source subscription
+  - name: "152.67.99.80:80"
+    type: http
+    server: 152.67.99.80
+    port: 80
+    # full params preserved via source subscription
+  - name: "103.248.47.230:1080"
+    type: socks5
+    server: 103.248.47.230
+    port: 1080
+    # full params preserved via source subscription
+  - name: "202.174.103.98:3129"
+    type: http
+    server: 202.174.103.98
+    port: 3129
+    # full params preserved via source subscription
+  - name: "61.29.96.146:8000"
+    type: http
+    server: 61.29.96.146
+    port: 8000
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
@@ -72,11 +137,23 @@ proxy-groups:
     proxies:
       - "vless-2082301783"
       - "vmess-2086147005"
+      - "vless-2079106498"
       - "🇦🇺139754"
       - "澳大利亚 001"
       - "澳大利亚 014"
       - "澳大利亚 018"
       - "澳大利亚 021"
+      - "114.111.151.41:80"
+      - "16.51.53.116:37101"
+      - "180.181.215.232:3128"
+      - "159.196.182.72:8080"
+      - "202.174.103.98:3128"
+      - "168.138.9.147:1080"
+      - "172.105.166.114:31282"
+      - "152.67.99.80:80"
+      - "103.248.47.230:1080"
+      - "202.174.103.98:3129"
+      - "61.29.96.146:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

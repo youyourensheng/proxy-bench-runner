@@ -1,0 +1,65 @@
+# 地区-MD | 6 nodes
+proxies:
+  - name: "乌克兰 006"
+    type: vmess
+    server: 94.131.14.177
+    port: 2082
+    cipher: "auto"
+    uuid: "2c5fee13-f08b-4ba8-86db-27dd51cb9781"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "摩尔多瓦 001"
+    type: vmess
+    server: 178.175.135.155
+    port: 443
+    cipher: "auto"
+    uuid: "7e4219ae-8bf1-4f79-902b-4f259c64533d"
+    alterId: "64"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "乌克兰 010"
+    type: vmess
+    server: 94.131.9.155
+    port: 38854
+    cipher: "auto"
+    uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: "true"
+  - name: "伊朗 094"
+    type: vless
+    server: 85.133.228.198
+    port: 41546
+    uuid: "narcod_ping"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "45.86.86.179:3128"
+    type: http
+    server: 45.86.86.179
+    port: 3128
+    # full params preserved via source subscription
+  - name: "5.56.92.25:8090"
+    type: http
+    server: 5.56.92.25
+    port: 8090
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-MD"
+    type: url-test
+    proxies:
+      - "乌克兰 006"
+      - "摩尔多瓦 001"
+      - "乌克兰 010"
+      - "伊朗 094"
+      - "45.86.86.179:3128"
+      - "5.56.92.25:8090"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-MD

@@ -1,4 +1,4 @@
-# 地区-IE | 24 nodes
+# 地区-IE | 27 nodes
 proxies:
   - name: "@B2Hub"
     type: ss
@@ -133,6 +133,21 @@ proxies:
     tls: "true"
     skip-cert-verify: "true"
     udp: "true"
+  - name: "108.131.152.118:5050"
+    type: http
+    server: 108.131.152.118
+    port: 5050
+    # full params preserved via source subscription
+  - name: "20.166.235.122:3129"
+    type: http
+    server: 20.166.235.122
+    port: 3129
+    # full params preserved via source subscription
+  - name: "45.94.73.133:8080"
+    type: http
+    server: 45.94.73.133
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
@@ -162,6 +177,9 @@ proxy-groups:
       - "爱尔兰 002"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
+      - "108.131.152.118:5050"
+      - "20.166.235.122:3129"
+      - "45.94.73.133:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

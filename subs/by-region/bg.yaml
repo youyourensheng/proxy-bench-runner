@@ -1,0 +1,159 @@
+# 地区-BG | 22 nodes
+proxies:
+  - name: "@sora1co"
+    type: ss
+    server: 213.183.63.60
+    port: 9054
+    # full params preserved via source subscription
+  - name: "乌克兰 007"
+    type: vmess
+    server: 95.164.69.27
+    port: 80
+    cipher: "auto"
+    uuid: "cd4a6d0d-4b26-4ee1-8a42-c2878b5c3b2a"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "乌克兰 009"
+    type: vmess
+    server: 95.164.37.67
+    port: 443
+    cipher: "auto"
+    uuid: "81594e2a-a2a1-4190-9a62-dc389f829807"
+    alterId: "0"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "保加利亚 003"
+    type: vless
+    server: 91.92.137.165
+    port: 443
+    uuid: "1d46250c-f015-439d-a7fd-c4d9e2a4c63d"
+    network: "grpc"
+    tls: "true"
+    servername: "bg.oncloudvpn.com"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "82.137.90.253:80"
+    type: http
+    server: 82.137.90.253
+    port: 80
+    # full params preserved via source subscription
+  - name: "82.137.90.220:80"
+    type: http
+    server: 82.137.90.220
+    port: 80
+    # full params preserved via source subscription
+  - name: "151.237.86.78:8080"
+    type: http
+    server: 151.237.86.78
+    port: 8080
+    # full params preserved via source subscription
+  - name: "94.156.3.205:8080"
+    type: http
+    server: 94.156.3.205
+    port: 8080
+    # full params preserved via source subscription
+  - name: "5.104.174.199:23500"
+    type: http
+    server: 5.104.174.199
+    port: 23500
+    # full params preserved via source subscription
+  - name: "78.154.10.164:3128"
+    type: http
+    server: 78.154.10.164
+    port: 3128
+    # full params preserved via source subscription
+  - name: "213.169.33.7:8001"
+    type: http
+    server: 213.169.33.7
+    port: 8001
+    # full params preserved via source subscription
+  - name: "46.10.209.230:8080"
+    type: http
+    server: 46.10.209.230
+    port: 8080
+    # full params preserved via source subscription
+  - name: "78.128.124.108:5678"
+    type: http
+    server: 78.128.124.108
+    port: 5678
+    # full params preserved via source subscription
+  - name: "82.137.90.192:80"
+    type: http
+    server: 82.137.90.192
+    port: 80
+    # full params preserved via source subscription
+  - name: "94.139.204.51:8081"
+    type: http
+    server: 94.139.204.51
+    port: 8081
+    # full params preserved via source subscription
+  - name: "87.126.65.11:1388"
+    type: http
+    server: 87.126.65.11
+    port: 1388
+    # full params preserved via source subscription
+  - name: "151.237.84.9:8080"
+    type: http
+    server: 151.237.84.9
+    port: 8080
+    # full params preserved via source subscription
+  - name: "46.10.208.106:8192"
+    type: http
+    server: 46.10.208.106
+    port: 8192
+    # full params preserved via source subscription
+  - name: "77.238.79.111:8080"
+    type: http
+    server: 77.238.79.111
+    port: 8080
+    # full params preserved via source subscription
+  - name: "31.211.130.237:8192"
+    type: http
+    server: 31.211.130.237
+    port: 8192
+    # full params preserved via source subscription
+  - name: "194.182.178.90:1080"
+    type: socks5
+    server: 194.182.178.90
+    port: 1080
+    # full params preserved via source subscription
+  - name: "77.238.79.111:5678"
+    type: socks5
+    server: 77.238.79.111
+    port: 5678
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-BG"
+    type: url-test
+    proxies:
+      - "@sora1co"
+      - "乌克兰 007"
+      - "乌克兰 009"
+      - "保加利亚 003"
+      - "82.137.90.253:80"
+      - "82.137.90.220:80"
+      - "151.237.86.78:8080"
+      - "94.156.3.205:8080"
+      - "5.104.174.199:23500"
+      - "78.154.10.164:3128"
+      - "213.169.33.7:8001"
+      - "46.10.209.230:8080"
+      - "78.128.124.108:5678"
+      - "82.137.90.192:80"
+      - "94.139.204.51:8081"
+      - "87.126.65.11:1388"
+      - "151.237.84.9:8080"
+      - "46.10.208.106:8192"
+      - "77.238.79.111:8080"
+      - "31.211.130.237:8192"
+      - "194.182.178.90:1080"
+      - "77.238.79.111:5678"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-BG

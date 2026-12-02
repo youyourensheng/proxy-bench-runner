@@ -1,18 +1,18 @@
-# 地区-TW | 22 nodes
+# 地区-TW | 44 nodes
 proxies:
+  - name: "hysteria2-1827145501"
+    type: hysteria2
+    server: 160.187.100.109
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "vpn-tw-002.fastervpn.world"
+    skip-cert-verify: "true"
   - name: "hysteria2-2063831137"
     type: hysteria2
     server: 103.115.109.49
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "off"
-    skip-cert-verify: "true"
-  - name: "hysteria2-1832765364"
-    type: hysteria2
-    server: 160.187.100.109
-    port: 443
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "127.0.0.1"
     skip-cert-verify: "true"
   - name: "中国 009"
     type: vless
@@ -175,6 +175,18 @@ proxies:
     sni: "px.ads.linkedin.com"
     skip-cert-verify: "true"
     udp: "true"
+  - name: "🇹🇼_台湾"
+    type: vless
+    server: free.fugui.lol
+    port: 54075
+    uuid: "1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9"
+    tls: "true"
+    servername: "swdist.apple.com"
+    sni: "swdist.apple.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "ios"
   - name: "🇹🇼_台湾 (3)"
     type: vless
     server: free.fugui.lol
@@ -199,13 +211,118 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
+  - name: "34.81.160.132:80"
+    type: http
+    server: 34.81.160.132
+    port: 80
+    # full params preserved via source subscription
+  - name: "220.128.223.136:8082"
+    type: http
+    server: 220.128.223.136
+    port: 8082
+    # full params preserved via source subscription
+  - name: "122.116.125.115:8888"
+    type: http
+    server: 122.116.125.115
+    port: 8888
+    # full params preserved via source subscription
+  - name: "164.52.11.194:18080"
+    type: http
+    server: 164.52.11.194
+    port: 18080
+    # full params preserved via source subscription
+  - name: "220.134.5.4:8080"
+    type: http
+    server: 220.134.5.4
+    port: 8080
+    # full params preserved via source subscription
+  - name: "210.61.216.63:60808"
+    type: http
+    server: 210.61.216.63
+    port: 60808
+    # full params preserved via source subscription
+  - name: "104.199.219.13:3128"
+    type: http
+    server: 104.199.219.13
+    port: 3128
+    # full params preserved via source subscription
+  - name: "35.194.228.247:3128"
+    type: http
+    server: 35.194.228.247
+    port: 3128
+    # full params preserved via source subscription
+  - name: "34.80.202.6:3128"
+    type: http
+    server: 34.80.202.6
+    port: 3128
+    # full params preserved via source subscription
+  - name: "35.189.183.169:3128"
+    type: http
+    server: 35.189.183.169
+    port: 3128
+    # full params preserved via source subscription
+  - name: "103.136.250.154:8080"
+    type: http
+    server: 103.136.250.154
+    port: 8080
+    # full params preserved via source subscription
+  - name: "210.201.86.72:8080"
+    type: http
+    server: 210.201.86.72
+    port: 8080
+    # full params preserved via source subscription
+  - name: "37.128.252.5:1080"
+    type: socks5
+    server: 37.128.252.5
+    port: 1080
+    # full params preserved via source subscription
+  - name: "59.124.62.9:3129"
+    type: http
+    server: 59.124.62.9
+    port: 3129
+    # full params preserved via source subscription
+  - name: "61.216.156.222:60808"
+    type: http
+    server: 61.216.156.222
+    port: 60808
+    # full params preserved via source subscription
+  - name: "220.132.41.160:1088"
+    type: socks5
+    server: 220.132.41.160
+    port: 1088
+    # full params preserved via source subscription
+  - name: "220.135.195.152:10801"
+    type: socks5
+    server: 220.135.195.152
+    port: 10801
+    # full params preserved via source subscription
+  - name: "125.228.94.232:4145"
+    type: socks5
+    server: 125.228.94.232
+    port: 4145
+    # full params preserved via source subscription
+  - name: "125.227.225.157:3389"
+    type: http
+    server: 125.227.225.157
+    port: 3389
+    # full params preserved via source subscription
+  - name: "125.228.94.199:4145"
+    type: socks5
+    server: 125.228.94.199
+    port: 4145
+    # full params preserved via source subscription
+  - name: "178.93.151.99:8080"
+    type: http
+    server: 178.93.151.99
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-TW"
     type: url-test
     proxies:
+      - "hysteria2-1827145501"
       - "hysteria2-2063831137"
-      - "hysteria2-1832765364"
       - "中国 009"
       - "加拿大 007"
       - "中国 010"
@@ -224,8 +341,30 @@ proxy-groups:
       - "🇹🇼_TW_台湾_IPV4 (2)"
       - "🇹🇼_TW_台湾_IPV4 (3)"
       - "🇹🇼 台湾3|@ripaojiedian"
+      - "🇹🇼_台湾"
       - "🇹🇼_台湾 (3)"
       - "🇹🇼_台湾 (7)"
+      - "34.81.160.132:80"
+      - "220.128.223.136:8082"
+      - "122.116.125.115:8888"
+      - "164.52.11.194:18080"
+      - "220.134.5.4:8080"
+      - "210.61.216.63:60808"
+      - "104.199.219.13:3128"
+      - "35.194.228.247:3128"
+      - "34.80.202.6:3128"
+      - "35.189.183.169:3128"
+      - "103.136.250.154:8080"
+      - "210.201.86.72:8080"
+      - "37.128.252.5:1080"
+      - "59.124.62.9:3129"
+      - "61.216.156.222:60808"
+      - "220.132.41.160:1088"
+      - "220.135.195.152:10801"
+      - "125.228.94.232:4145"
+      - "125.227.225.157:3389"
+      - "125.228.94.199:4145"
+      - "178.93.151.99:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,0 +1,42 @@
+# 地区-SA | 5 nodes
+proxies:
+  - name: "89.108.0.172:3128"
+    type: http
+    server: 89.108.0.172
+    port: 3128
+    # full params preserved via source subscription
+  - name: "130.110.103.245:3128"
+    type: http
+    server: 130.110.103.245
+    port: 3128
+    # full params preserved via source subscription
+  - name: "130.110.103.245:3129"
+    type: http
+    server: 130.110.103.245
+    port: 3129
+    # full params preserved via source subscription
+  - name: "89.108.0.172:3129"
+    type: http
+    server: 89.108.0.172
+    port: 3129
+    # full params preserved via source subscription
+  - name: "168.149.1.227:8080"
+    type: http
+    server: 168.149.1.227
+    port: 8080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-SA"
+    type: url-test
+    proxies:
+      - "89.108.0.172:3128"
+      - "130.110.103.245:3128"
+      - "130.110.103.245:3129"
+      - "89.108.0.172:3129"
+      - "168.149.1.227:8080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-SA

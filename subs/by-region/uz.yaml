@@ -1,0 +1,82 @@
+# 地区-UZ | 11 nodes
+proxies:
+  - name: "乌兹别克斯坦 001"
+    type: vmess
+    server: 37.110.209.228
+    port: 80
+    cipher: "auto"
+    uuid: "ecba5b33-f768-4d8a-b004-b29e8e5c676f"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "90.156.160.234:3128"
+    type: http
+    server: 90.156.160.234
+    port: 3128
+    # full params preserved via source subscription
+  - name: "93.188.80.28:3128"
+    type: http
+    server: 93.188.80.28
+    port: 3128
+    # full params preserved via source subscription
+  - name: "195.158.8.123:3128"
+    type: http
+    server: 195.158.8.123
+    port: 3128
+    # full params preserved via source subscription
+  - name: "83.222.7.47:3333"
+    type: http
+    server: 83.222.7.47
+    port: 3333
+    # full params preserved via source subscription
+  - name: "87.192.231.122:3128"
+    type: http
+    server: 87.192.231.122
+    port: 3128
+    # full params preserved via source subscription
+  - name: "94.158.53.145:3128"
+    type: http
+    server: 94.158.53.145
+    port: 3128
+    # full params preserved via source subscription
+  - name: "93.188.80.28:3129"
+    type: http
+    server: 93.188.80.28
+    port: 3129
+    # full params preserved via source subscription
+  - name: "87.192.243.177:8080"
+    type: http
+    server: 87.192.243.177
+    port: 8080
+    # full params preserved via source subscription
+  - name: "195.158.8.123:3129"
+    type: http
+    server: 195.158.8.123
+    port: 3129
+    # full params preserved via source subscription
+  - name: "90.156.160.234:3129"
+    type: http
+    server: 90.156.160.234
+    port: 3129
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-UZ"
+    type: url-test
+    proxies:
+      - "乌兹别克斯坦 001"
+      - "90.156.160.234:3128"
+      - "93.188.80.28:3128"
+      - "195.158.8.123:3128"
+      - "83.222.7.47:3333"
+      - "87.192.231.122:3128"
+      - "94.158.53.145:3128"
+      - "93.188.80.28:3129"
+      - "87.192.243.177:8080"
+      - "195.158.8.123:3129"
+      - "90.156.160.234:3129"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-UZ

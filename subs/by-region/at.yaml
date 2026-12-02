@@ -1,4 +1,4 @@
-# 地区-AT | 11 nodes
+# 地区-AT | 15 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -84,6 +84,26 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
+  - name: "62.99.138.162:80"
+    type: http
+    server: 62.99.138.162
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.33.126.130:80"
+    type: http
+    server: 213.33.126.130
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
+  - name: "90.146.196.18:8080"
+    type: http
+    server: 90.146.196.18
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
@@ -100,6 +120,10 @@ proxy-groups:
       - "奥地利 001"
       - "❓Other_3|2.2MB/s"
       - "🇨🇾_塞浦路斯 (2) (2)"
+      - "62.99.138.162:80"
+      - "213.33.126.130:80"
+      - "213.143.113.82:80"
+      - "90.146.196.18:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
