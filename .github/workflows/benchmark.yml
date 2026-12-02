@@ -66,6 +66,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, datetime, html, pathlib, os
+          from collections import Counter
           out = pathlib.Path('out')
           def load(p, default):
               try: return json.loads(pathlib.Path(p).read_text())
@@ -112,6 +113,51 @@ jobs:
           trend = ''.join(f'<tr><td>{html.escape(h["time"])}</td><td>{h["tcp_alive"]}/{h["tcp_total"]}</td>'
                           f'<td>{h["mihomo_alive"]}/{h["mihomo_total"]}</td></tr>'
                           for h in reversed(hist))
+
+          # P2: distribution stats
+          type_counter = Counter(str(r.get('type','?')) for r in l2.get('results',[]) if r.get('alive'))
+          provider_counter = Counter(str(r.get('provider','?')) for r in l2.get('results',[]) if r.get('alive'))
+          l1_scheme_counter = Counter()
+          for r in l1_alive:
+              for s in (r.get('schemes') or [r.get('scheme','')]):
+                  l1_scheme_counter[s] += 1
+          def bar_rows(counter, top=12, total_ref=None):
+              items = counter.most_common(top)
+              mx = max((v for _,v in items), default=1) or 1
+              return ''.join(f'<tr><td>{html.escape(str(k))}</td><td>{v}</td>'
+                             f'<td style="width:60%"><div class="bar" style="width:{int(v/mx*100)}%"></div></td></tr>'
+                             for k,v in items)
+          dist_types = bar_rows(type_counter)
+          dist_providers = bar_rows(provider_counter)
+          dist_schemes = bar_rows(l1_scheme_counter)
+
+          # P2: SVG trend chart (last N points, both layers alive %)
+          def svg_trend(history, w=680, h=160):
+              pts = list(history)[-30:]
+              if len(pts) < 2:
+                  return '<div style="color:#8b949e;font-size:12px">历史数据不足，至少需要 2 次记录</div>'
+              def line(key_a, key_b, color):
+                  coords = []
+                  for i, p in enumerate(pts):
+                      a = p.get(key_a,0) or 0; b = p.get(key_b,1) or 1
+                      ratio = a / max(b,1)
+                      x = 30 + i * (w-50) / max(len(pts)-1,1)
+                      y = h-20 - ratio * (h-40)
+                      coords.append(f'{x:.1f},{y:.1f}')
+                  return (f'<polyline fill="none" stroke="{color}" stroke-width="2" '
+                          f'points="{" ".join(coords)}"/>')
+              svg = (f'<svg viewBox="0 0 {w} {h}" width="100%" style="max-width:{w}px;background:#161b22;border-radius:8px">'
+                     f'<line x1="30" y1="{h-20}" x2="{w-20}" y2="{h-20}" stroke="#30363d"/>'
+                     f'<line x1="30" y1="20" x2="30" y2="{h-20}" stroke="#30363d"/>'
+                     f'{line("tcp_alive","tcp_total","#58a6ff")}'
+                     f'{line("mihomo_alive","mihomo_total","#3fb950")}'
+                     f'<text x="32" y="14" fill="#8b949e" font-size="10">100%</text>'
+                     f'<text x="32" y="{h-8}" fill="#8b949e" font-size="10">0%</text>'
+                     f'</svg>')
+              return svg + ('<div style="font-size:11px;color:#8b949e;margin-top:4px">'
+                            '<span style="color:#58a6ff">━</span> 第一层 TCP 可用率　'
+                            '<span style="color:#3fb950">━</span> 第二层全协议可用率</div>')
+          trend_chart = svg_trend(hist)
           page = f'''<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
           <meta name="viewport" content="width=device-width,initial-scale=1">
           <title>代理测速 v2</title><style>
@@ -123,7 +169,20 @@ jobs:
           th{{background:#161b22;position:sticky;top:0}}tr:hover{{background:#1c2128}}
           .fast{{color:#3fb950}}.mid{{color:#d29922}}.slow{{color:#f85149}}
           a{{color:#58a6ff}}.links a{{margin-right:14px}}
+          .bar{{background:linear-gradient(90deg,#1f6feb,#58a6ff);height:12px;border-radius:3px;min-width:2px}}
+          .grid3{{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}}
+          .card{{background:#161b22;padding:12px 16px;border-radius:8px}}
+          .card h3{{font-size:14px;margin:0 0 10px;color:#58a6ff}}
+          .search{{width:100%;max-width:420px;padding:7px 10px;margin:8px 0 12px;background:#0d1117;
+          color:#c9d1d9;border:1px solid #30363d;border-radius:6px;font-size:13px}}
           </style></head><body>
+          <script>
+          function filterTable(inputId, tableId){{
+            var q=document.getElementById(inputId).value.toLowerCase();
+            var rows=document.querySelectorAll('#'+tableId+' tbody tr');
+            rows.forEach(function(tr){{ tr.style.display = tr.innerText.toLowerCase().indexOf(q)>-1 ? '' : 'none'; }});
+          }}
+          </script>
           <h1>代理测速 v2 — GitHub 服务器</h1>
           <div class="stats">更新时间：{human}<br>
           第一层（基础库）：<b>{l1.get("tcp_alive",0)}</b>/{l1.get("total",0)} 个 TCP 可用<br>
@@ -138,11 +197,24 @@ jobs:
           <a href="layer1.txt">原始日志</a></div>
           <div style="font-size:12px;color:#8b949e;margin:-6px 0 12px">
           说明：HTTP/SOCKS 订阅已通过真实 HTTP 验证可直接导入；全协议（vless/ss/trojan 等）请用「订阅中心」按协议/地区分类导入；sorted_all_sub.txt 仅为 Layer1 裸代理 URI 汇总。</div>
+          <h2>可用率趋势</h2>
+          <div class="card">{trend_chart}</div>
+          <h2>节点分布（已验证）</h2>
+          <div class="grid3">
+          <div class="card"><h3>第二层 · 按协议</h3>
+          <table><thead><tr><th>协议</th><th>数量</th><th>占比</th></tr></thead><tbody>{dist_types}</tbody></table></div>
+          <div class="card"><h3>第二层 · 按来源</h3>
+          <table><thead><tr><th>来源</th><th>数量</th><th>占比</th></tr></thead><tbody>{dist_providers}</tbody></table></div>
+          <div class="card"><h3>第一层 · 按协议</h3>
+          <table><thead><tr><th>协议</th><th>数量</th><th>占比</th></tr></thead><tbody>{dist_schemes}</tbody></table></div>
+          </div>
           <h2>第一层 — TCP 延迟 / HTTP 连通 / 下载速度</h2>
-          <table><thead><tr><th>#</th><th>地址:端口</th><th>协议</th><th>TCP</th><th>HTTP 毫秒</th><th>KB/s</th></tr></thead>
+          <input class="search" id="q1" placeholder="过滤第一层：输入 IP / 协议…" oninput="filterTable('q1','tbl1')">
+          <table id="tbl1"><thead><tr><th>#</th><th>地址:端口</th><th>协议</th><th>TCP</th><th>HTTP 毫秒</th><th>KB/s</th></tr></thead>
           <tbody>{rows1}</tbody></table>
           <h2>第二层 — mihomo 全协议延迟</h2>
-          <table><thead><tr><th>#</th><th>名称</th><th>类型</th><th>来源</th><th>延迟</th></tr></thead>
+          <input class="search" id="q2" placeholder="过滤第二层：输入名称 / 类型 / 来源…" oninput="filterTable('q2','tbl2')">
+          <table id="tbl2"><thead><tr><th>#</th><th>名称</th><th>类型</th><th>来源</th><th>延迟</th></tr></thead>
           <tbody>{rows2}</tbody></table>
           <h2>历史记录</h2>
           <table><thead><tr><th>时间</th><th>第一层</th><th>第二层</th></tr></thead><tbody>{trend}</tbody></table>
