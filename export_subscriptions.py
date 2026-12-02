@@ -506,12 +506,16 @@ def write_subs(nodes, outdir):
         return CC_MAP.get(geo.get(n["server"]), geo.get(n["server"], ""))
 
     def is_cn(n):
-        # name/provider explicit CN, or GeoIP country code == CN
-        if detect_region(n.get("provider"), n["name"]) == "CN":
+        name = n.get("name") or ""
+        # Explicitly exclude HK/TW/MO even if name contains "中国"
+        if re.search(r"(?i)香港|hong\s?kong|\bHK\b|台湾|taiwan|\bTW\b|澳门|macau|\bMO\b", name):
+            return False
+        # Strict: only GeoIP CN code, or explicit mainland markers
+        if geo.get(n["server"]) == "CN":
             return True
-        if re.search(r"(?i)中国|大陆|国内|china|mainland|\bCN\b", n.get("name") or ""):
+        if re.search(r"(?i)大陆|国内|mainland|china[-_ ]?mobile|china[-_ ]?unicom|china[-_ ]?telecom|\bCN\b", name):
             return True
-        return geo.get(n["server"]) == "CN"
+        return False
 
     def to_scheme(n):
         typ = n.get("type", "")
@@ -530,7 +534,16 @@ def write_subs(nodes, outdir):
     def write_plain(path, nodelist):
         seen, lines = set(), []
         for n in nodelist:
-            line = f"{to_scheme(n)}://{n['server']}:{n['port']}"
+            try:
+                port = int(n["port"])
+                if port < 2 or port > 65535:   # drop 0/1 and invalid ports
+                    continue
+            except (ValueError, TypeError):
+                continue
+            host = str(n["server"]).strip()
+            if not host:
+                continue
+            line = f"{to_scheme(n)}://{host}:{port}"
             if line in seen:
                 continue
             seen.add(line)
