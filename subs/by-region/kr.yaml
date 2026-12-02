@@ -1,11 +1,11 @@
-# 地区-KR | 49 nodes
+# 地区-KR | 52 nodes
 proxies:
-  - name: "hysteria2-1832881372"
+  - name: "hysteria2-2057922477"
     type: hysteria2
     server: 152.70.237.123
     port: 2053
     password: "maintell"
-    sni: "bing.com"
+    sni: "bing.comsocks5://152.70.237.238:3128"
     skip-cert-verify: "true"
   - name: "hysteria2-1853488242"
     type: hysteria2
@@ -14,20 +14,37 @@ proxies:
     password: "1671a252e2a97dc2bda4e515475931da"
     sni: "132.226.226.189"
     skip-cert-verify: "true"
-  - name: "hysteria2-1828373252"
-    type: hysteria2
-    server: 152.67.200.82
-    port: 50160
-    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
-    sni: "152.67.200.82"
-    skip-cert-verify: "true"
-  - name: "vless-1939176777"
+  - name: "shadowsocks-1827145973"
+    type: ss
+    server: 211.178.105.134
+    port: 6123
+    cipher: "aes-256-cfb"
+    password: "qwerREWQ@@"
+    udp: "true"
+  - name: "vless-1982592806"
     type: vless
     server: 152.69.226.63
     port: 25555
     uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
     network: "ws"
     udp: "true"
+  - name: "vless-2076208529"
+    type: vless
+    server: 151.245.106.49
+    port: 2053
+    uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
+    network: "tcp"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "hysteria2-1854030047"
+    type: hysteria2
+    server: 152.67.200.82
+    port: 50160
+    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
+    sni: "off"
+    skip-cert-verify: "true"
   - name: "vmess-2074038507"
     type: vmess
     server: 129.154.61.196
@@ -37,16 +54,6 @@ proxies:
     alterId: "0"
     network: "raw"
     udp: "true"
-  - name: "vless-2066778690"
-    type: vless
-    server: 151.245.106.49
-    port: 2053
-    uuid: "97b915bb-f536-4565-8044-8c11b6cf8fd7"
-    network: "tcp"
-    tls: "true"
-    servername: "www.cloudflare.com"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "vmess-1853351502"
     type: vmess
     server: 140.238.2.250
@@ -56,22 +63,24 @@ proxies:
     alterId: "0"
     network: "tcp"
     udp: "true"
-  - name: "@VPsave"
+  - name: "shadowsocks-1827969068"
+    type: ss
+    server: 218.237.185.234
+    port: 4652
+    cipher: "aes-256-cfb"
+    password: "qwerREWQ@@"
+    udp: "true"
+  - name: "@ConfigV2RayNG"
     type: ss
     server: 43.203.223.135
     port: 8443
-    # full params preserved via source subscription
-  - name: "🇰🇷"
-    type: ss
-    server: 115.161.136.145
-    port: 10099
     # full params preserved via source subscription
   - name: "ss-141.164.45.187"
     type: ss
     server: 141.164.45.187
     port: 9090
     # full params preserved via source subscription
-  - name: "filembad-60"
+  - name: "ss-211.233.33.228"
     type: ss
     server: 211.233.33.228
     port: 8388
@@ -397,6 +406,12 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
+  - name: "🇰🇷[www.v2nodes.com] ss-KR-1126..."
+    type: ss
+    server: 115.161.136.145
+    port: 10099
+    cipher: "chacha20-ietf-poly1305"
+    password: "12242"
   - name: "🇰🇷KR_1|1.3MB/s"
     type: socks5
     server: 59.11.209.162
@@ -408,6 +423,13 @@ proxies:
     port: 443
     password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
     tls: "false"
+    sni: "www.bing.com"
+    skip-cert-verify: "true"
+  - name: "🇰🇷 韩国 | KOR"
+    type: hysteria2
+    server: 13.124.103.200
+    port: 443
+    password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
     sni: "www.bing.com"
     skip-cert-verify: "true"
   - name: "韩国 (3)"
@@ -427,17 +449,18 @@ proxy-groups:
   - name: "地区-KR"
     type: url-test
     proxies:
-      - "hysteria2-1832881372"
+      - "hysteria2-2057922477"
       - "hysteria2-1853488242"
-      - "hysteria2-1828373252"
-      - "vless-1939176777"
+      - "shadowsocks-1827145973"
+      - "vless-1982592806"
+      - "vless-2076208529"
+      - "hysteria2-1854030047"
       - "vmess-2074038507"
-      - "vless-2066778690"
       - "vmess-1853351502"
-      - "@VPsave"
-      - "🇰🇷"
+      - "shadowsocks-1827969068"
+      - "@ConfigV2RayNG"
       - "ss-141.164.45.187"
-      - "filembad-60"
+      - "ss-211.233.33.228"
       - "韩国 001"
       - "韩国 002"
       - "韩国 003"
@@ -473,8 +496,10 @@ proxy-groups:
       - "澳大利亚 026"
       - "韩国 026"
       - "韩国 027"
+      - "🇰🇷[www.v2nodes.com] ss-KR-1126..."
       - "🇰🇷KR_1|1.3MB/s"
       - "🇰🇷 韩国 | KOR #1"
+      - "🇰🇷 韩国 | KOR"
       - "韩国 (3)"
     url: http://www.gstatic.com/generate_204
     interval: 300

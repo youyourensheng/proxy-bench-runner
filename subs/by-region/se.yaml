@@ -1,6 +1,16 @@
 # 地区-SE | 19 nodes
 proxies:
-  - name: "vless-2071159760"
+  - name: "vless-2078008453"
+    type: vless
+    server: 88.216.130.34
+    port: 443
+    uuid: "0bd8c571-79e9-413a-8d82-e59ee8654834"
+    network: "grpc"
+    tls: "true"
+    servername: "push.shiftsforge.com"
+    udp: "true"
+    client-fingerprint: "ios"
+  - name: "vless-2014769658"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -10,6 +20,17 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: "false"
     udp: "true"
+  - name: "vless-2078010087"
+    type: vless
+    server: 62.93.166.168
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: "true"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "ios"
   - name: "vless-2008694964"
     type: vless
     server: 138.199.55.246
@@ -21,14 +42,18 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "random"
-  - name: "hysteria2-1903638912"
-    type: hysteria2
-    server: 50.7.38.243
+  - name: "vless-2074441977"
+    type: vless
+    server: 150.241.75.79
     port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    sni: "promo.betust.net"
-    skip-cert-verify: "false"
-  - name: "vmess-1973560000"
+    uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
+    network: "tcp"
+    tls: "true"
+    servername: "latvia-1.shared-download.vip"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "vmess-1983887615"
     type: vmess
     server: 62.93.166.184
     port: 1270
@@ -40,16 +65,6 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-2078008453"
-    type: vless
-    server: 88.216.130.34
-    port: 443
-    uuid: "0bd8c571-79e9-413a-8d82-e59ee8654834"
-    network: "grpc"
-    tls: "true"
-    servername: "push.shiftsforge.com"
-    udp: "true"
-    client-fingerprint: "ios"
   - name: "@ICV2RAY"
     type: ss
     server: 13.49.210.251
@@ -160,27 +175,17 @@ proxies:
     tls: "false"
     sni: "se-213-165-32-210.sslip.io"
     skip-cert-verify: "true"
-  - name: "🇸🇪 瑞典 | SWE 2"
-    type: vless
-    server: 2.26.124.209
-    port: 443
-    uuid: "848951d4-c5a5-484c-897d-d777929bcdc2"
-    network: "tcp"
-    tls: "true"
-    servername: "gateway.icloud.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "firefox"
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-2071159760"
-      - "vless-2008694964"
-      - "hysteria2-1903638912"
-      - "vmess-1973560000"
       - "vless-2078008453"
+      - "vless-2014769658"
+      - "vless-2078010087"
+      - "vless-2008694964"
+      - "vless-2074441977"
+      - "vmess-1983887615"
       - "@ICV2RAY"
       - "@appsooner"
       - "🇸🇪"
@@ -194,7 +199,6 @@ proxy-groups:
       - "瑞典 016"
       - "瑞典 017"
       - "🇸🇪29@exclavevpn"
-      - "🇸🇪 瑞典 | SWE 2"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

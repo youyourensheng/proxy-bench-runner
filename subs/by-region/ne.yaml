@@ -1,0 +1,74 @@
+# 地区-NE | 5 nodes
+proxies:
+  - name: "🇮🇱 以色列 | ISR"
+    type: vless
+    server: 196.196.148.247
+    port: 443
+    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
+    network: "tcp"
+    tls: "true"
+    servername: "6bab49t.pl4.h1clayd.click"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "塞舌尔"
+    type: vless
+    server: 196.196.148.76
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    tls: "true"
+    servername: "8a2e72t.nl20.h1clayd.shop"
+    sni: "8a2e72t.nl20.h1clayd.shop"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "塞舌尔 (3)"
+    type: vless
+    server: 196.196.148.85
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    tls: "true"
+    servername: "5d0319t.nl7.h1clayd.click"
+    sni: "5d0319t.nl7.h1clayd.click"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "塞舌尔 (21)"
+    type: vless
+    server: 196.196.148.90
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    tls: "true"
+    servername: "7aa271t.es9.h1clayd.click"
+    sni: "7aa271t.es9.h1clayd.click"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "塞舌尔 (34)"
+    type: vless
+    server: 196.196.148.211
+    port: 443
+    uuid: "cc7e05d4-33de-4fc5-862b-391484e5ae28"
+    tls: "true"
+    servername: "6583f4t.ge2.h1clayd.shop"
+    sni: "6583f4t.ge2.h1clayd.shop"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "firefox"
+
+proxy-groups:
+  - name: "地区-NE"
+    type: url-test
+    proxies:
+      - "🇮🇱 以色列 | ISR"
+      - "塞舌尔"
+      - "塞舌尔 (3)"
+      - "塞舌尔 (21)"
+      - "塞舌尔 (34)"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-NE

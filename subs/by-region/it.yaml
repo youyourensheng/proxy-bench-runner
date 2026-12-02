@@ -1,49 +1,28 @@
-# 地区-IT | 16 nodes
+# 地区-IT | 15 nodes
 proxies:
   - name: "未知 SS-02 | free-nodes"
     type: ss
     server: 202.50.253.81
     port: 19999
     # full params preserved via source subscription
-  - name: "vless-2074306575"
+  - name: "vless-2078012582"
     type: vless
     server: 217.60.57.76
     port: 8443
     uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
-    network: "tcp"
+    network: "raw"
     tls: "true"
     servername: "glyphs.larchstatic.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "firefox"
-  - name: "shadowsocks-1827147481"
+    client-fingerprint: "edge"
+  - name: "shadowsocks-1828228060"
     type: ss
-    server: 185.164.175.81
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    server: 91.201.65.122
+    port: 9050
+    cipher: "aes-256-cfb"
+    password: "FG5ddLsMPbV5CutE"
     udp: "true"
-  - name: "vless-2066778688"
-    type: vless
-    server: 57.131.38.163
-    port: 2053
-    uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f"
-    network: "tcp"
-    tls: "true"
-    servername: "www.cloudflare.com"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "vless-2075050852"
-    type: vless
-    server: 82.118.16.189
-    port: 443
-    uuid: "29f178f7-f96f-46ba-8fc0-bbcd690ba788"
-    network: "raw"
-    tls: "true"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "@EXPRESSVPN_420-New⁵"
     type: ss
     server: 57.131.21.102
@@ -54,7 +33,12 @@ proxies:
     server: 57.131.4.13
     port: 8080
     # full params preserved via source subscription
-  - name: "🇮🇹"
+  - name: "@VEGAAS_VPN"
+    type: ss
+    server: 185.164.175.81
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@V2rayNGVPN"
     type: ss
     server: 57.131.27.21
     port: 8388
@@ -134,13 +118,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "未知 SS-02 | free-nodes"
-      - "vless-2074306575"
-      - "shadowsocks-1827147481"
-      - "vless-2066778688"
-      - "vless-2075050852"
+      - "vless-2078012582"
+      - "shadowsocks-1828228060"
       - "@EXPRESSVPN_420-New⁵"
       - "@Shh_Proxy-New¹⁰"
-      - "🇮🇹"
+      - "@VEGAAS_VPN"
+      - "@V2rayNGVPN"
       - "法国 015"
       - "法国 016"
       - "法国 017"

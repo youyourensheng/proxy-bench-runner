@@ -1,9 +1,14 @@
-# 地区-CN | 8 nodes
+# 地区-CN | 9 nodes
 proxies:
   - name: "⚡08"
     type: ss
     server: 103.238.140.162
     port: 10002
+    # full params preserved via source subscription
+  - name: "📡聊天群:"
+    type: ss
+    server: 1.0.2.3
+    port: 1
     # full params preserved via source subscription
   - name: "📡电报频道:@clashv8"
     type: ss
@@ -70,6 +75,7 @@ proxy-groups:
     type: url-test
     proxies:
       - "⚡08"
+      - "📡聊天群:"
       - "📡电报频道:@clashv8"
       - "澳大利亚 012"
       - "中国 013"

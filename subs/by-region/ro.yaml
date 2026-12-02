@@ -59,6 +59,17 @@ proxies:
     tls: "true"
     skip-cert-verify: "true"
     udp: "true"
+  - name: "🇳🇱 荷兰 | NLD 7"
+    type: vless
+    server: 13.141.36.43
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "tcp"
+    tls: "true"
+    servername: "6bf329t.nl18.h1clayd.click"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "荷兰"
     type: vless
     server: 13.141.36.10
@@ -82,18 +93,6 @@ proxies:
     skip-cert-verify: "true"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "荷兰 (7)"
-    type: vless
-    server: 13.141.36.43
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    tls: "true"
-    servername: "6bf329t.nl18.h1clayd.click"
-    sni: "6bf329t.nl18.h1clayd.click"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "true"
-    udp: "true"
-    client-fingerprint: "firefox"
 
 proxy-groups:
   - name: "地区-RO"
@@ -107,9 +106,9 @@ proxy-groups:
       - "🇷🇴234390 | ⚡️Telegram = t.me/L..."
       - "🇷🇴RO_1|1.4MB/s"
       - "RO_speednode_0024"
+      - "🇳🇱 荷兰 | NLD 7"
       - "荷兰"
       - "荷兰 (3)"
-      - "荷兰 (7)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

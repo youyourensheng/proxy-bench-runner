@@ -1,13 +1,20 @@
-# 地区-ES | 16 nodes
+# 地区-ES | 17 nodes
 proxies:
-  - name: "vless-1863596837"
-    type: vless
-    server: 213.182.201.136
-    port: 3090
-    uuid: "97a70fd1-6a78-4671-a0e2-736f7f82e6bf"
-    network: "grpc"
+  - name: "shadowsocks-2072360304"
+    type: ss
+    server: 108.181.121.170
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
     udp: "true"
-  - name: "vless-2066778699"
+  - name: "shadowsocks-2064848398"
+    type: ss
+    server: 108.181.121.178
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "WSyL4XTwNsdv"
+    udp: "true"
+  - name: "vless-2078008236"
     type: vless
     server: 212.227.235.66
     port: 2053
@@ -16,7 +23,27 @@ proxies:
     tls: "true"
     servername: "www.apple.com"
     udp: "true"
-    client-fingerprint: "chrome"
+    client-fingerprint: "edge"
+  - name: "vless-2080638373"
+    type: vless
+    server: 194.87.45.247
+    port: 443
+    uuid: "7937f0f7-a291-4947-82fc-8b2a8e279667"
+    network: "grpc"
+    tls: "true"
+    servername: "4ad17eg.es17.h1clayd.shop"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "vless-2076208468"
+    type: vless
+    server: 194.87.45.35
+    port: 443
+    uuid: "7937f0f7-a291-4947-82fc-8b2a8e279667"
+    network: "grpc"
+    tls: "true"
+    servername: "4ad17eg.es17.h1clayd.shop"
+    udp: "true"
+    client-fingerprint: "firefox"
   - name: "vless-2078452387"
     type: vless
     server: 145.249.109.248
@@ -28,22 +55,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "vless-2076882007"
-    type: vless
-    server: 46.28.71.247
-    port: 443
-    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
-    network: "tcp"
-    tls: "true"
-    servername: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "qq"
-  - name: "🇪🇸"
-    type: ss
-    server: 108.181.121.170
-    port: 443
-    # full params preserved via source subscription
   - name: "configprxy"
     type: ss
     server: 140.174.184.5
@@ -53,11 +64,6 @@ proxies:
     type: ss
     server: 5.188.181.201
     port: 9001
-    # full params preserved via source subscription
-  - name: "𝗷𝗼𝗶𝗻:"
-    type: ss
-    server: 167.17.71.167
-    port: 19999
     # full params preserved via source subscription
   - name: "西班牙 001"
     type: trojan
@@ -128,6 +134,16 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
+  - name: "🇳🇱 荷兰 | NLD 3"
+    type: vless
+    server: 196.245.52.178
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: "xhttp"
+    tls: "true"
+    servername: "e60833x.nl7.h1clayd.click"
+    udp: "true"
+    client-fingerprint: "firefox"
   - name: "塞舌尔 (23)"
     type: vless
     server: 196.245.52.183
@@ -145,14 +161,14 @@ proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "vless-1863596837"
-      - "vless-2066778699"
+      - "shadowsocks-2072360304"
+      - "shadowsocks-2064848398"
+      - "vless-2078008236"
+      - "vless-2080638373"
+      - "vless-2076208468"
       - "vless-2078452387"
-      - "vless-2076882007"
-      - "🇪🇸"
       - "configprxy"
       - "🇮🇷02"
-      - "𝗷𝗼𝗶𝗻:"
       - "西班牙 001"
       - "乌克兰 002"
       - "乌克兰 003"
@@ -160,6 +176,7 @@ proxy-groups:
       - "西班牙 006"
       - "西班牙 007"
       - "西班牙 008"
+      - "🇳🇱 荷兰 | NLD 3"
       - "塞舌尔 (23)"
     url: http://www.gstatic.com/generate_204
     interval: 300

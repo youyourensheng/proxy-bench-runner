@@ -1,26 +1,12 @@
-# 地区-AE | 13 nodes
+# 地区-AE | 12 nodes
 proxies:
-  - name: "vless-1873476710"
+  - name: "vless-1888164789"
     type: vless
     server: 95.174.68.188
     port: 14430
     uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
     network: "ws"
     udp: "true"
-  - name: "hysteria2-2072390265"
-    type: hysteria2
-    server: 128.254.186.57
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    sni: "mother-earth.fyi"
-    skip-cert-verify: "true"
-  - name: "hysteria2-2078387483"
-    type: hysteria2
-    server: 128.254.186.113
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    sni: "mother-earth.fyi"
-    skip-cert-verify: "true"
   - name: "法国 002"
     type: vmess
     server: 94.140.0.110
@@ -86,6 +72,13 @@ proxies:
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     tls: "false"
     sni: "mother-earth.fyi"
+  - name: "@OutlineReleasedKey #5"
+    type: hysteria2
+    server: 128.254.186.57
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    tls: "false"
+    sni: "mother-earth.fyi"
   - name: "📲12@oneclickvpnkeys"
     type: hysteria2
     server: 128.254.186.82
@@ -109,9 +102,7 @@ proxy-groups:
   - name: "地区-AE"
     type: url-test
     proxies:
-      - "vless-1873476710"
-      - "hysteria2-2072390265"
-      - "hysteria2-2078387483"
+      - "vless-1888164789"
       - "法国 002"
       - "匈牙利 001"
       - "中国 021"
@@ -120,6 +111,7 @@ proxy-groups:
       - "📲9@oneclickvpnkeys"
       - "@VPsave #2"
       - "📲13@oneclickvpnkeys"
+      - "@OutlineReleasedKey #5"
       - "📲12@oneclickvpnkeys"
       - "🇫🇷 法国 | FRA #2"
     url: http://www.gstatic.com/generate_204
