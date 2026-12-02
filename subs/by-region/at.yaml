@@ -1,5 +1,12 @@
 # 地区-AT | 9 nodes
 proxies:
+  - name: "shadowsocks-1955228289"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    cipher: "chacha20-ietf-poly1305"
+    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    udp: "true"
   - name: "🇦🇹139728"
     type: ss
     server: 138.124.90.40
@@ -19,11 +26,6 @@ proxies:
     type: ss
     server: 89.58.16.116
     port: 2342
-    # full params preserved via source subscription
-  - name: "🇦🇹"
-    type: ss
-    server: 152.53.1.57
-    port: 8388
     # full params preserved via source subscription
   - name: "罗马尼亚 002"
     type: trojan
@@ -73,10 +75,10 @@ proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
+      - "shadowsocks-1955228289"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
-      - "🇦🇹"
       - "🇦🇹"
       - "罗马尼亚 002"
       - "欧洲 003"

@@ -33,17 +33,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "random"
-  - name: "vless-2074370520"
-    type: vless
-    server: 31.76.21.252
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "raw"
-    tls: "true"
-    servername: "lesson5.schoolpizorbz.xyz"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "firefox"
   - name: "@v2rayng3"
     type: ss
     server: 65.109.178.10
@@ -157,6 +146,18 @@ proxies:
     tls: "false"
     sni: "fiproxy1.lockdwn.com"
     skip-cert-verify: "false"
+  - name: "芬兰 (5)"
+    type: vless
+    server: 31.76.21.252
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    tls: "true"
+    servername: "/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/"
+    sni: "/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24/"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "true"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "芬兰 (7)"
     type: vless
     server: 185.242.247.252
@@ -177,7 +178,6 @@ proxy-groups:
       - "vless-2074412568"
       - "vless-2074415283"
       - "vless-2074160622"
-      - "vless-2074370520"
       - "@v2rayng3"
       - "ss-213.176.92.148"
       - "🇫🇮"
@@ -191,6 +191,7 @@ proxy-groups:
       - "芬兰 003"
       - "芬兰 004"
       - "Telegram:@v2rayng3"
+      - "芬兰 (5)"
       - "芬兰 (7)"
     url: http://www.gstatic.com/generate_204
     interval: 300

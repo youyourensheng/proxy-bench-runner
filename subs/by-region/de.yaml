@@ -50,13 +50,6 @@ proxies:
     server: 202.50.253.18
     port: 19999
     # full params preserved via source subscription
-  - name: "shadowsocks-1875023013"
-    type: ss
-    server: 185.176.204.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: "true"
   - name: "vless-2074451039"
     type: vless
     server: 77.90.161.15
@@ -89,7 +82,7 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "safari"
-  - name: "vless-2074130213"
+  - name: "vless-2077966596"
     type: vless
     server: 216.106.187.170
     port: 443
@@ -99,17 +92,6 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-2075854437"
-    type: vless
-    server: 153.52.84.118
-    port: 443
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    network: "tcp"
-    tls: "true"
-    servername: "mother-earth.fyi"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "vmess-1979660877"
     type: vmess
     server: 185.177.229.95
@@ -122,6 +104,13 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: "false"
     udp: "true"
+  - name: "shadowsocks-1875023013"
+    type: ss
+    server: 185.176.204.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: "true"
   - name: "vless-2074141957"
     type: vless
     server: 201.4.100.9
@@ -133,6 +122,32 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "firefox"
+  - name: "vmess-1961344246"
+    type: vmess
+    server: 193.108.119.87
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: "true"
+    servername: "xmfhlpy.com"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "shadowsocks-1827146722"
+    type: ss
+    server: 185.226.172.8
+    port: 8008
+    cipher: "aes-256-gcm"
+    password: "XKFKl2rULjIp74"
+    udp: "true"
+  - name: "shadowsocks-1870576356"
+    type: ss
+    server: 146.70.20.147
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
+    udp: "true"
   - name: "🐉68@oneclickvpnkeys"
     type: socks5
     server: 157.90.113.23
@@ -765,16 +780,6 @@ proxies:
   - name: "德国 024"
     type: vmess
     server: 193.108.117.61
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: "true"
-    skip-cert-verify: "true"
-  - name: "德国 025"
-    type: vmess
-    server: 193.108.119.87
     port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -2190,18 +2195,6 @@ proxies:
     tls: "true"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "德国 (47)"
-    type: vless
-    server: 48.103.231.2
-    port: 443
-    uuid: "a346c521-7a7f-452b-9356-a4893feb5982"
-    tls: "true"
-    servername: "ee1-r.bankai.party"
-    sni: "ee1-r.bankai.party"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "true"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "德国 (48)"
     type: vless
     server: 31.56.18.99
@@ -2387,14 +2380,16 @@ proxy-groups:
       - "DE SS-13 | free-nodes"
       - "DE SS-14 | free-nodes"
       - "DE SS-16 | free-nodes"
-      - "shadowsocks-1875023013"
       - "vless-2074451039"
       - "vless-2077256296"
       - "vless-2078010878"
-      - "vless-2074130213"
-      - "vless-2075854437"
+      - "vless-2077966596"
       - "vmess-1979660877"
+      - "shadowsocks-1875023013"
       - "vless-2074141957"
+      - "vmess-1961344246"
+      - "shadowsocks-1827146722"
+      - "shadowsocks-1870576356"
       - "🐉68@oneclickvpnkeys"
       - "🇩🇪All⁴"
       - "𝐂𝐡𝐚𝐧𝐧𝐞𝐥:"
@@ -2497,7 +2492,6 @@ proxy-groups:
       - "瑞士 006"
       - "德国 023"
       - "德国 024"
-      - "德国 025"
       - "德国 026"
       - "德国 027"
       - "德国 028"
@@ -2642,7 +2636,6 @@ proxy-groups:
       - "德国 (27)"
       - "德国 (31)"
       - "德国 (39)"
-      - "德国 (47)"
       - "德国 (48)"
       - "德国 (49)"
       - "德国 (58)"

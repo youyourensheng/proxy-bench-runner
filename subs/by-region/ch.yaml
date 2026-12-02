@@ -1,8 +1,8 @@
-# 地区-CH | 14 nodes
+# 地区-CH | 15 nodes
 proxies:
-  - name: "shadowsocks-1959069398"
+  - name: "shadowsocks-1959050517"
     type: ss
-    server: 186.190.215.251
+    server: 23.166.88.189
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -32,7 +32,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
-  - name: "vless-2078010003"
+  - name: "vless-2078009933"
     type: vless
     server: 186.190.215.12
     port: 52014
@@ -42,7 +42,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "safari"
+    client-fingerprint: "edge"
   - name: "vless-2008694960"
     type: vless
     server: 186.190.215.47
@@ -71,19 +71,33 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
+  - name: "vmess-2074373109"
+    type: vmess
+    server: 186.190.215.4
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: "true"
+    servername: "xmfhlpy.com"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "shadowsocks-1959069401"
+    type: ss
+    server: 79.127.184.104
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: "true"
   - name: "🩵+@Azarakhsh_Proxy+🩷"
     type: ss
     server: 156.146.62.162
     port: 443
     # full params preserved via source subscription
-  - name: "@HoosheMasnui"
+  - name: "🇨🇭"
     type: ss
-    server: 79.127.184.104
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@ICV2RAY"
-    type: ss
-    server: 23.166.88.189
+    server: 186.190.215.251
     port: 19999
     # full params preserved via source subscription
   - name: "瑞士 004"
@@ -120,17 +134,18 @@ proxy-groups:
   - name: "地区-CH"
     type: url-test
     proxies:
-      - "shadowsocks-1959069398"
+      - "shadowsocks-1959050517"
       - "shadowsocks-2072423676"
       - "vless-2008695949"
       - "shadowsocks-1959070398"
-      - "vless-2078010003"
+      - "vless-2078009933"
       - "vless-2008694960"
       - "vless-2075092229"
       - "shadowsocks-1957196916"
+      - "vmess-2074373109"
+      - "shadowsocks-1959069401"
       - "🩵+@Azarakhsh_Proxy+🩷"
-      - "@HoosheMasnui"
-      - "@ICV2RAY"
+      - "🇨🇭"
       - "瑞士 004"
       - "瑞士 007"
       - "瑞士 009"

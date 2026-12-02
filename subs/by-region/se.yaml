@@ -1,15 +1,5 @@
-# 地区-SE | 19 nodes
+# 地区-SE | 15 nodes
 proxies:
-  - name: "vless-2078008453"
-    type: vless
-    server: 88.216.130.34
-    port: 443
-    uuid: "0bd8c571-79e9-413a-8d82-e59ee8654834"
-    network: "grpc"
-    tls: "true"
-    servername: "push.shiftsforge.com"
-    udp: "true"
-    client-fingerprint: "ios"
   - name: "vless-2014769658"
     type: vless
     server: 138.124.86.230
@@ -20,39 +10,6 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-2078010087"
-    type: vless
-    server: 62.93.166.168
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: "true"
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "ios"
-  - name: "vless-2008694964"
-    type: vless
-    server: 138.199.55.246
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: "true"
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "random"
-  - name: "vless-2074441977"
-    type: vless
-    server: 150.241.75.79
-    port: 443
-    uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
-    network: "tcp"
-    tls: "true"
-    servername: "latvia-1.shared-download.vip"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "chrome"
   - name: "vmess-1983887615"
     type: vmess
     server: 62.93.166.184
@@ -180,11 +137,7 @@ proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-2078008453"
       - "vless-2014769658"
-      - "vless-2078010087"
-      - "vless-2008694964"
-      - "vless-2074441977"
       - "vmess-1983887615"
       - "@ICV2RAY"
       - "@appsooner"

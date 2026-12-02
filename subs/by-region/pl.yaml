@@ -1,4 +1,4 @@
-# 地区-PL | 20 nodes
+# 地区-PL | 19 nodes
 proxies:
   - name: "vless-2074964694"
     type: vless
@@ -10,28 +10,6 @@ proxies:
     servername: "pl4.mediacorp.fyi"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-2074046698"
-    type: vless
-    server: 45.194.66.177
-    port: 443
-    uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551"
-    network: "tcp"
-    tls: "true"
-    servername: "31tawwo0.virtual-network.lol"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "vless-2074021803"
-    type: vless
-    server: 201.58.178.236
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "tcp"
-    tls: "true"
-    servername: "lesson1.schoolpizorbz.xyz"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "firefox"
   - name: "vless-2075026794"
     type: vless
     server: 201.58.178.197
@@ -100,6 +78,18 @@ proxies:
     server: 51.83.192.80
     port: 8388
     # full params preserved via source subscription
+  - name: "中国 016"
+    type: vless
+    server: 45.194.66.177
+    port: 443
+    uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551"
+    network: "tcp"
+    tls: "true"
+    servername: "31tawwo0.virtual-network.lol"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
   - name: "伊朗 083"
     type: vless
     server: 31.59.190.52
@@ -174,8 +164,6 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2074964694"
-      - "vless-2074046698"
-      - "vless-2074021803"
       - "vless-2075026794"
       - "vless-2074130194"
       - "vless-2074464680"
@@ -186,6 +174,7 @@ proxy-groups:
       - "🇵🇱02"
       - "🔺@DemonVpn🔻"
       - "@Shh_Proxy-New⁸"
+      - "中国 016"
       - "伊朗 083"
       - "巴西 040"
       - "法国 035"

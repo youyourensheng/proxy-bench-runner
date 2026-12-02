@@ -1,12 +1,5 @@
-# 地区-ES | 17 nodes
+# 地区-ES | 16 nodes
 proxies:
-  - name: "shadowsocks-2072360304"
-    type: ss
-    server: 108.181.121.170
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "qItG8SueYQcP"
-    udp: "true"
   - name: "shadowsocks-2064848398"
     type: ss
     server: 108.181.121.178
@@ -44,17 +37,11 @@ proxies:
     servername: "4ad17eg.es17.h1clayd.shop"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "vless-2078452387"
-    type: vless
-    server: 145.249.109.248
+  - name: "🇪🇸"
+    type: ss
+    server: 108.181.121.170
     port: 443
-    uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
-    network: "tcp"
-    tls: "true"
-    servername: "mcsp.67resserv67.info"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "firefox"
+    # full params preserved via source subscription
   - name: "configprxy"
     type: ss
     server: 140.174.184.5
@@ -161,12 +148,11 @@ proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "shadowsocks-2072360304"
       - "shadowsocks-2064848398"
       - "vless-2078008236"
       - "vless-2080638373"
       - "vless-2076208468"
-      - "vless-2078452387"
+      - "🇪🇸"
       - "configprxy"
       - "🇮🇷02"
       - "西班牙 001"

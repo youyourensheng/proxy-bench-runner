@@ -14,16 +14,6 @@ proxies:
     uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
     network: "ws"
     udp: "true"
-  - name: "vless-2074037204"
-    type: vless
-    server: 66.70.179.198
-    port: 2053
-    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
-    network: "tcp"
-    tls: "true"
-    servername: "www.google.com"
-    udp: "true"
-    client-fingerprint: "firefox"
   - name: "vmess-2076324891"
     type: vmess
     server: 134.195.196.211
@@ -32,6 +22,13 @@ proxies:
     uuid: "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     alterId: "0"
     network: "tcp"
+    udp: "true"
+  - name: "shadowsocks-1827147564"
+    type: ss
+    server: 51.222.141.125
+    port: 445
+    cipher: "aes-256-gcm"
+    password: "zDNVedRFPQexG9v"
     udp: "true"
   - name: "vless-2077966352"
     type: vless
@@ -43,6 +40,16 @@ proxies:
     servername: "jp3.yohototo.top"
     skip-cert-verify: "false"
     udp: "true"
+  - name: "vless-2078009346"
+    type: vless
+    server: 66.70.179.198
+    port: 2053
+    uuid: "54e63e71-e69e-4955-ad51-20b8dcb23587"
+    network: "tcp"
+    tls: "true"
+    servername: "www.google.com"
+    udp: "true"
+    client-fingerprint: "safari"
   - name: "vless-2074043322"
     type: vless
     server: 66.163.113.197
@@ -62,13 +69,6 @@ proxies:
     alterId: "0"
     network: "tcp"
     udp: "true"
-  - name: "shadowsocks-1827147187"
-    type: ss
-    server: 51.222.136.236
-    port: 8882
-    cipher: "aes-256-gcm"
-    password: "kDWvXYZoTBcGkC4"
-    udp: "true"
   - name: "vless-2074464648"
     type: vless
     server: 104.17.70.206
@@ -77,16 +77,6 @@ proxies:
     network: "ws"
     tls: "true"
     servername: "highspeed.sahanwickramasinghe.com"
-    skip-cert-verify: "false"
-    udp: "true"
-  - name: "vless-2078922825"
-    type: vless
-    server: 104.26.0.1
-    port: 443
-    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
-    network: "ws"
-    tls: "true"
-    servername: "jp3.yohototo.top"
     skip-cert-verify: "false"
     udp: "true"
   - name: "vless-2078069076"
@@ -138,6 +128,14 @@ proxies:
     cipher: "rc4-md5"
     password: "14fFPrbezE3HDZzsMOr6"
     udp: "true"
+  - name: "trojan-1967726163"
+    type: trojan
+    server: 172.66.0.1
+    port: 2053
+    password: "gHQP0D7D15"
+    sni: "marvdasht.phonecomparisonblog.org"
+    skip-cert-verify: "false"
+    udp: "true"
   - name: "vless-2074463383"
     type: vless
     server: 172.66.0.1
@@ -154,6 +152,13 @@ proxies:
     port: 443
     cipher: "aes-128-gcm"
     password: "shadowsocks"
+    udp: "true"
+  - name: "shadowsocks-1827147187"
+    type: ss
+    server: 51.222.136.236
+    port: 8882
+    cipher: "aes-256-gcm"
+    password: "kDWvXYZoTBcGkC4"
     udp: "true"
   - name: "vmess-1950777716"
     type: vmess
@@ -252,11 +257,6 @@ proxies:
   - name: "🇨🇦"
     type: ss
     server: 51.222.12.127
-    port: 445
-    # full params preserved via source subscription
-  - name: "@Tarkshodeh"
-    type: ss
-    server: 51.222.141.125
     port: 445
     # full params preserved via source subscription
   - name: "巴西 002"
@@ -618,21 +618,22 @@ proxy-groups:
     proxies:
       - "shadowsocks-2059002721"
       - "vless-2076882018"
-      - "vless-2074037204"
       - "vmess-2076324891"
+      - "shadowsocks-1827147564"
       - "vless-2077966352"
+      - "vless-2078009346"
       - "vless-2074043322"
       - "vmess-1871753999"
-      - "shadowsocks-1827147187"
       - "vless-2074464648"
-      - "vless-2078922825"
       - "vless-2078069076"
       - "vless-2078555953"
       - "vless-2079847312"
       - "vmess-2007877127"
       - "shadowsocks-1827147479"
+      - "trojan-1967726163"
       - "vless-2074463383"
       - "shadowsocks-1827146224"
+      - "shadowsocks-1827147187"
       - "vmess-1950777716"
       - "vmess-1952779552"
       - "@Tarkshodeh"
@@ -650,7 +651,6 @@ proxy-groups:
       - "@i10VPN³"
       - "@i10VPN⁹"
       - "🇨🇦"
-      - "@Tarkshodeh"
       - "巴西 002"
       - "加拿大 002"
       - "加拿大 003"

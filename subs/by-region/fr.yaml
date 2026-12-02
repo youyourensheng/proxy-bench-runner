@@ -14,16 +14,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "ySGkGhr2sKHV"
     udp: "true"
-  - name: "vless-2079187358"
-    type: vless
-    server: 13.141.37.66
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "grpc"
-    tls: "true"
-    servername: "f5c43cg.nl2.h1clayd.click"
-    udp: "true"
-    client-fingerprint: "firefox"
   - name: "vless-1827152497"
     type: vless
     server: 152.228.139.33
@@ -63,16 +53,19 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
+  - name: "vless-2077292979"
+    type: vless
+    server: 13.141.37.66
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "grpc"
+    tls: "true"
+    servername: "1d5c51g.nl2.h1clayd.click"
+    udp: "true"
+    client-fingerprint: "firefox"
   - name: "shadowsocks-1959048535"
     type: ss
     server: 167.17.64.27
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: "true"
-  - name: "shadowsocks-1959020492"
-    type: ss
-    server: 23.162.152.22
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -120,7 +113,7 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "random"
-  - name: "vless-2078009928"
+  - name: "vless-2008695937"
     type: vless
     server: 167.17.64.176
     port: 52014
@@ -130,7 +123,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "edge"
+    client-fingerprint: "random"
   - name: "shadowsocks-1959050521"
     type: ss
     server: 172.99.189.142
@@ -148,18 +141,7 @@ proxies:
     servername: "9d8461g.nl18.h1clayd.click"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "vless-2008694947"
-    type: vless
-    server: 172.99.189.133
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: "true"
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "random"
-  - name: "vless-2078009965"
+  - name: "vless-2078010105"
     type: vless
     server: 167.17.64.42
     port: 52014
@@ -169,7 +151,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "ios"
+    client-fingerprint: "firefox"
   - name: "vless-2074614622"
     type: vless
     server: 163.245.42.56
@@ -198,6 +180,17 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
+  - name: "vless-2008694947"
+    type: vless
+    server: 172.99.189.133
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: "true"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: "true"
+    client-fingerprint: "random"
   - name: "@appsooner"
     type: ss
     server: 51.83.61.102
@@ -237,6 +230,11 @@ proxies:
     type: ss
     server: 2.5.2.1
     port: 4
+    # full params preserved via source subscription
+  - name: "🇫🇷"
+    type: ss
+    server: 23.162.152.22
+    port: 19999
     # full params preserved via source subscription
   - name: "🇫🇷"
     type: ss
@@ -549,25 +547,24 @@ proxy-groups:
     proxies:
       - "shadowsocks-2079514827"
       - "shadowsocks-2072372957"
-      - "vless-2079187358"
       - "vless-1827152497"
       - "vless-1831093772"
       - "vmess-2054454245"
       - "shadowsocks-1959023478"
+      - "vless-2077292979"
       - "shadowsocks-1959048535"
-      - "shadowsocks-1959020492"
       - "vless-2079257518"
       - "vless-1853341458"
       - "vless-2079591133"
       - "vless-1853341334"
-      - "vless-2078009928"
+      - "vless-2008695937"
       - "shadowsocks-1959050521"
       - "vless-2079187349"
-      - "vless-2008694947"
-      - "vless-2078009965"
+      - "vless-2078010105"
       - "vless-2074614622"
       - "vless-2074370447"
       - "shadowsocks-1959019489"
+      - "vless-2008694947"
       - "@appsooner"
       - "YFZ"
       - "@B2Hub"
@@ -576,6 +573,7 @@ proxy-groups:
       - "📡聊天群:"
       - "📡聊天群:"
       - "📡电报频道:@clashv8"
+      - "🇫🇷"
       - "🇫🇷"
       - "7"
       - "🇩🇪All⁷"
