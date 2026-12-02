@@ -1,4 +1,4 @@
-# 地区-TR | 16 nodes
+# 地区-TR | 17 nodes
 proxies:
   - name: "⚡️"
     type: ss
@@ -115,6 +115,18 @@ proxies:
     servername: "blog.worldoftanks.eu"
     udp: "true"
     client-fingerprint: "firefox"
+  - name: "🇹🇷_土耳其"
+    type: vless
+    server: 87.120.106.21
+    port: 443
+    uuid: "20a32ca4-ff35-48b8-8c8a-18a14faa9046"
+    tls: "true"
+    servername: "www.gr-cdn.com"
+    sni: "www.gr-cdn.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "firefox"
 
 proxy-groups:
   - name: "地区-TR"
@@ -136,6 +148,7 @@ proxy-groups:
       - "土耳其 004"
       - "印度 002"
       - "🇹🇷 土耳其 | TUR"
+      - "🇹🇷_土耳其"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
