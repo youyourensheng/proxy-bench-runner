@@ -495,6 +495,60 @@ def write_subs(nodes, outdir):
     emit("by-client/v2ray-all", nodes, "客户端-V2Ray全部", formats=("v2ray",))
     emit("by-client/singbox-all", nodes, "客户端-singbox全部", formats=("singbox",))
 
+    # ---- P3: plain-text scheme://host:port exports, split CN / global ----
+    # Reuse the same GeoIP data computed for by-region above.
+    def node_cc(n):
+        r = detect_region(n.get("provider"), n["name"])
+        if r == "CN":
+            return "CN"
+        if r != "OTHER":
+            return r
+        return CC_MAP.get(geo.get(n["server"]), geo.get(n["server"], ""))
+
+    def is_cn(n):
+        # name/provider explicit CN, or GeoIP country code == CN
+        if detect_region(n.get("provider"), n["name"]) == "CN":
+            return True
+        if re.search(r"(?i)中国|大陆|国内|china|mainland|\bCN\b", n.get("name") or ""):
+            return True
+        return geo.get(n["server"]) == "CN"
+
+    def to_scheme(n):
+        typ = n.get("type", "")
+        if "Socks5" in typ:
+            return "socks5"
+        if "Http" in typ:
+            return "http"
+        # encrypted protocols: emit their native scheme for clients that accept URIs
+        return {
+            "Vless": "vless", "Vmess": "vmess", "Shadowsocks": "ss",
+            "ShadowsocksR": "ssr", "Trojan": "trojan", "Hysteria2": "hysteria2",
+            "Hysteria": "hysteria", "AnyTLS": "anytls", "Tuic": "tuic",
+            "WireGuard": "wireguard",
+        }.get(typ, "http")
+
+    def write_plain(path, nodelist):
+        seen, lines = set(), []
+        for n in nodelist:
+            line = f"{to_scheme(n)}://{n['server']}:{n['port']}"
+            if line in seen:
+                continue
+            seen.add(line)
+            lines.append(line)
+        open(path, "w", encoding="utf-8").write("\n".join(lines) + ("\n" if lines else ""))
+        return len(lines)
+
+    cn_nodes = [n for n in nodes if is_cn(n)]
+    global_nodes = [n for n in nodes if not is_cn(n)]
+    n_cn = write_plain(os.path.join(outdir, "nodes-cn.txt"), cn_nodes)
+    n_gl = write_plain(os.path.join(outdir, "nodes-global.txt"), global_nodes)
+    # also put a copy inside subs/ for manifest exposure
+    write_plain(os.path.join(base, "nodes-cn.txt"), cn_nodes)
+    write_plain(os.path.join(base, "nodes-global.txt"), global_nodes)
+    manifest["categories"]["文本-国内节点"] = {"count": n_cn, "urls": {"txt": "subs/nodes-cn.txt"}}
+    manifest["categories"]["文本-国外节点"] = {"count": n_gl, "urls": {"txt": "subs/nodes-global.txt"}}
+    print(f"[export] plain txt: CN={n_cn} GLOBAL={n_gl}", flush=True)
+
     json.dump(manifest, open(os.path.join(outdir, "manifest.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     return manifest, proto_count
