@@ -198,7 +198,7 @@ def geoip_batch(servers, batch=100):
     cache = load_geo_cache()
     result = {}
     todo = [s for s in dict.fromkeys(servers)
-            if re.fullmatch(r"\d{1,3}(\.\d{1,3}){3}", s or "") and s not in cache][:2000]
+            if re.fullmatch(r"\d{1,3}(\.\d{1,3}){3}", s or "") and s not in cache][:8000]
     for i in range(0, len(todo), batch):
         chunk = todo[i:i+batch]
         payload = json.dumps([{"query": s, "fields": "status,countryCode"} for s in chunk]).encode()
@@ -251,7 +251,7 @@ def load_name_delay_map(outdir="out"):
     return dm
 
 
-def collect_nodes(delay_map, name_delay_map=None):
+def collect_nodes(delay_map, name_delay_map=None, layer1_results=None):
     """Download all sources, parse into unified node dicts, dedup by server:port."""
     name_delay_map = name_delay_map or {}
     nodes = {}
@@ -291,6 +291,31 @@ def collect_nodes(delay_map, name_delay_map=None):
                 parsed["provider"] = provider
                 parsed["delay"] = get_delay(delay_map, parsed["server"], parsed["port"]) or name_delay_map.get(parsed.get("name") or "")
                 nodes[key] = parsed
+
+    # Merge Layer1 (proxy_sources.txt) bare proxies that passed real HTTP verification.
+    # results.json entries have host/port/schemes/http_ok/tcp_ms and come from the
+    # newly added CN-focused sources (Dahono countries/CN.txt, proxmint, etc.)
+    if layer1_results:
+        added = 0
+        for r in layer1_results:
+            host, port = r.get("host"), r.get("port")
+            if not host or not port:
+                continue
+            # only include proxies that passed real HTTP check (or at least TCP)
+            if r.get("http_ok") is False:
+                continue
+            schemes = r.get("schemes") or [r.get("scheme", "http")]
+            bare = [s for s in schemes if s in ("http", "https", "socks5", "socks", "socks4")]
+            if not bare:
+                continue
+            typ = "Socks5" if any(s.startswith("socks") for s in bare) else "Http"
+            key = f"{host}:{port}"
+            if key not in nodes:
+                nodes[key] = {"server": host, "port": int(port), "type": typ,
+                              "name": f"{host}:{port}", "provider": "layer1",
+                              "delay": r.get("http_ms") or r.get("tcp_ms")}
+                added += 1
+        print(f"[export] merged {added} layer1 bare proxies", flush=True)
     return list(nodes.values())
 
 
@@ -590,7 +615,18 @@ def main():
     delay_map = load_delay_map(outdir)
     name_delay_map = load_name_delay_map(outdir)
     print(f"[export] host delay: {len(delay_map)}, name delay: {len(name_delay_map)}", flush=True)
-    nodes = collect_nodes(delay_map, name_delay_map)
+    # Load Layer1 verified bare proxies (from proxy_sources.txt, incl. CN-focused sources)
+    layer1_results = []
+    for candidate in [os.path.join(outdir, "results.json"), "results.json"]:
+        try:
+            data = json.load(open(candidate, encoding="utf-8"))
+            layer1_results = data.get("results", [])
+            if layer1_results:
+                break
+        except Exception:
+            pass
+    print(f"[export] layer1 results: {len(layer1_results)}", flush=True)
+    nodes = collect_nodes(delay_map, name_delay_map, layer1_results)
     print(f"[export] parsed {len(nodes)} unique nodes", flush=True)
     manifest, proto_count = write_subs(nodes, outdir)
     write_html(manifest, outdir)
