@@ -84,8 +84,15 @@ jobs:
               if pathlib.Path(src).exists():
                   (out/dst).write_bytes(pathlib.Path(src).read_bytes())
 
-          # history trend
-          hist = load('out/history.json', [])
+          # history trend — load from GitHub Pages (gh-pages branch, persistent via keep_files)
+          import urllib.request as _ur
+          hist = []
+          hist_url = 'https://youyourensheng.github.io/proxy-bench-runner/history.json'
+          try:
+              hist = json.loads(_ur.urlopen(hist_url, timeout=20).read().decode())
+              if not isinstance(hist, list): hist = []
+          except Exception:
+              hist = load('out/history.json', [])
           hist.append({'time': human, 'tcp_alive': l1.get('tcp_alive',0),
                        'tcp_total': l1.get('total',0), 'mihomo_alive': l2.get('alive',0),
                        'mihomo_total': l2.get('total',0)})
