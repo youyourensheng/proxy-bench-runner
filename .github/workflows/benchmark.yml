@@ -129,15 +129,15 @@ jobs:
           第一层（基础库）：<b>{l1.get("tcp_alive",0)}</b>/{l1.get("total",0)} 个 TCP 可用<br>
           第二层（mihomo 全协议）：<b>{l2.get("alive",0)}</b>/{l2.get("total",0)} 个节点可用</div>
           <div class="links">
-          <a href="subscriptions.html">订阅中心 (分类订阅)</a>
-          <a href="sorted_all_sub.txt">全协议订阅.yaml（推荐）</a>
-          <a href="sorted_proxies.yaml">HTTP/SOCKS 订阅（已验证）</a>
+          <a href="subscriptions.html">订阅中心 (分类订阅，全协议)</a>
+          <a href="sorted_proxies.yaml">HTTP/SOCKS 订阅（已验证，推荐）</a>
+          <a href="sorted_all_sub.txt">裸代理订阅（全部 URI）</a>
           <a href="mihomo_report.txt">全协议报告</a>
           <a href="results.json">结果.json</a>
           <a href="history.json">历史.json</a>
           <a href="layer1.txt">原始日志</a></div>
           <div style="font-size:12px;color:#8b949e;margin:-6px 0 12px">
-          说明：sorted_proxies.yaml 仅含已通过真实 HTTP 验证的 HTTP/SOCKS 裸代理；全协议节点请用「全协议订阅」或订阅中心。</div>
+          说明：HTTP/SOCKS 订阅已通过真实 HTTP 验证可直接导入；全协议（vless/ss/trojan 等）请用「订阅中心」按协议/地区分类导入；sorted_all_sub.txt 仅为 Layer1 裸代理 URI 汇总。</div>
           <h2>第一层 — TCP 延迟 / HTTP 连通 / 下载速度</h2>
           <table><thead><tr><th>#</th><th>地址:端口</th><th>协议</th><th>TCP</th><th>HTTP 毫秒</th><th>KB/s</th></tr></thead>
           <tbody>{rows1}</tbody></table>
