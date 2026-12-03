@@ -1,15 +1,5 @@
-# 地区-KZ | 12 nodes
+# 地区-KZ | 6 nodes
 proxies:
-  - name: "vless-2083718722"
-    type: vless
-    server: 31.43.179.0
-    port: 443
-    uuid: "1bc29b34-0a7d-4252-97bb-1cc3514e7d42"
-    network: "ws"
-    tls: "true"
-    servername: "worker3.xomoh98816.workers.dev"
-    skip-cert-verify: "false"
-    udp: "true"
   - name: "罗马尼亚 001"
     type: vmess
     server: 45.82.31.164
@@ -19,7 +9,7 @@ proxies:
     alterId: "0"
     network: "http"
     tls: "false"
-  - name: "哈萨克斯坦 001"
+  - name: "哈萨克斯坦 002"
     type: vmess
     server: 217.76.64.195
     port: 443
@@ -29,7 +19,7 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "哈萨克斯坦 002"
+  - name: "哈萨克斯坦 003"
     type: vmess
     server: 92.46.108.106
     port: 80
@@ -38,76 +28,40 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: "true"
-  - name: "🇰🇿 哈萨克斯坦 | KAZ"
-    type: vless
-    server: 45.8.98.88
-    port: 443
-    uuid: "403eb770-0355-4406-be4a-4f73ffc83b71"
-    network: "tcp"
-    tls: "true"
-    servername: "stats.vk-portal.net"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "safari"
-  - name: "🇰🇿_哈萨克斯坦"
-    type: vless
-    server: 95.57.50.157
-    port: 443
-    uuid: "63d90679-8c8d-4e13-9687-c544127b7db3"
-    tls: "true"
-    servername: "kz1.sky-vault.top"
-    sni: "kz1.sky-vault.top"
-    flow: "xtls-rprx-vision"
+  - name: "🇰🇿_哈萨克斯坦 (3)"
+    type: vmess
+    server: 38.107.234.57
+    port: 80
+    cipher: "auto"
+    uuid: "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
+    alterId: "64"
+    network: "ws"
+    tls: "false"
+    servername: "3h-kazakhstan1.09vpn.com"
+    sni: "3h-kazakhstan1.09vpn.com"
     skip-cert-verify: "false"
     udp: "true"
-    client-fingerprint: "firefox"
-  - name: "95.182.107.210:1080"
-    type: socks5
-    server: 95.182.107.210
-    port: 1080
-    # full params preserved via source subscription
-  - name: "89.126.195.243:3128"
-    type: http
-    server: 89.126.195.243
-    port: 3128
-    # full params preserved via source subscription
-  - name: "188.241.217.138:3128"
-    type: http
-    server: 188.241.217.138
-    port: 3128
-    # full params preserved via source subscription
   - name: "87.255.200.108:60080"
     type: http
     server: 87.255.200.108
     port: 60080
     # full params preserved via source subscription
-  - name: "37.151.124.215:3129"
-    type: http
-    server: 37.151.124.215
-    port: 3129
-    # full params preserved via source subscription
-  - name: "37.151.124.215:3128"
-    type: http
-    server: 37.151.124.215
-    port: 3128
+  - name: "188.0.153.235:1080"
+    type: socks5
+    server: 188.0.153.235
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KZ"
     type: url-test
     proxies:
-      - "vless-2083718722"
       - "罗马尼亚 001"
-      - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
-      - "🇰🇿 哈萨克斯坦 | KAZ"
-      - "🇰🇿_哈萨克斯坦"
-      - "95.182.107.210:1080"
-      - "89.126.195.243:3128"
-      - "188.241.217.138:3128"
+      - "哈萨克斯坦 003"
+      - "🇰🇿_哈萨克斯坦 (3)"
       - "87.255.200.108:60080"
-      - "37.151.124.215:3129"
-      - "37.151.124.215:3128"
+      - "188.0.153.235:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

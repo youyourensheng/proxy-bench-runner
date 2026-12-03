@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 5 nodes
+# 协议-AnyTLS | 9 nodes
 proxies:
   - name: "🇹🇼_TW_台湾_IPV4"
     type: anytls
@@ -20,6 +20,16 @@ proxies:
     sni: "docs.microsoft.com"
     skip-cert-verify: "true"
     client-fingerprint: "chrome"
+  - name: "🇭🇰_HK_香港_IPV4"
+    type: anytls
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: "0324fbc29561"
+    tls: "true"
+    servername: "images.ctfassets.net"
+    sni: "images.ctfassets.net"
+    skip-cert-verify: "true"
+    client-fingerprint: "chrome"
   - name: "🇹🇼_TW_台湾_IPV4 (3)"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
@@ -29,7 +39,7 @@ proxies:
     servername: "docs.microsoft.com"
     sni: "docs.microsoft.com"
     skip-cert-verify: "true"
-  - name: "🇭🇰_HK_香港_IPV4"
+  - name: "🇭🇰_HK_香港_IPV4 (2)"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: 443
@@ -37,6 +47,15 @@ proxies:
     tls: "true"
     servername: "docs.microsoft.com"
     sni: "docs.microsoft.com"
+    skip-cert-verify: "true"
+  - name: "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
+    type: anytls
+    server: sdf65h46wr.df6h451rh.xin
+    port: 443
+    password: "0324fbc29561"
+    tls: "true"
+    servername: "images.ctfassets.net"
+    sni: "images.ctfassets.net"
     skip-cert-verify: "true"
   - name: "🇹🇼 台湾3|@ripaojiedian"
     type: anytls
@@ -46,6 +65,22 @@ proxies:
     sni: "px.ads.linkedin.com"
     skip-cert-verify: "true"
     udp: "true"
+  - name: "🇭🇰 香港 | HKG 5"
+    type: anytls
+    server: sfu.gosthk.site
+    port: 57180
+    password: "8b29d12c-cba2-4024-9c2b-22852a2261ad"
+    sni: "sfu.gosthk.site"
+    skip-cert-verify: "true"
+    udp: "true"
+  - name: "🇯🇵 日本 | JPN 2"
+    type: anytls
+    server: im.frnhk.xyz
+    port: 443
+    password: "5d29cdae-ed6d-4db4-abc3-2e3eaa2e958a"
+    sni: "im.frnhk.xyz"
+    skip-cert-verify: "true"
+    udp: "true"
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -53,9 +88,13 @@ proxy-groups:
     proxies:
       - "🇹🇼_TW_台湾_IPV4"
       - "🇹🇼_TW_台湾_IPV4 (2)"
-      - "🇹🇼_TW_台湾_IPV4 (3)"
       - "🇭🇰_HK_香港_IPV4"
+      - "🇹🇼_TW_台湾_IPV4 (3)"
+      - "🇭🇰_HK_香港_IPV4 (2)"
+      - "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
       - "🇹🇼 台湾3|@ripaojiedian"
+      - "🇭🇰 香港 | HKG 5"
+      - "🇯🇵 日本 | JPN 2"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

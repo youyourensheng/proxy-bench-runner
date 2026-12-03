@@ -1,29 +1,17 @@
-# 地区-BG | 22 nodes
+# 地区-BG | 15 nodes
 proxies:
+  - name: "shadowsocks-1827969653"
+    type: ss
+    server: 213.183.63.60
+    port: 9085
+    cipher: "aes-256-cfb"
+    password: "9ej82EKe2gq7gLAM"
+    udp: "true"
   - name: "@sora1co"
     type: ss
     server: 213.183.63.60
     port: 9054
     # full params preserved via source subscription
-  - name: "乌克兰 007"
-    type: vmess
-    server: 95.164.69.27
-    port: 80
-    cipher: "auto"
-    uuid: "cd4a6d0d-4b26-4ee1-8a42-c2878b5c3b2a"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: "true"
-  - name: "乌克兰 009"
-    type: vmess
-    server: 95.164.37.67
-    port: 443
-    cipher: "auto"
-    uuid: "81594e2a-a2a1-4190-9a62-dc389f829807"
-    alterId: "0"
-    network: "grpc"
-    tls: "true"
-    skip-cert-verify: "true"
   - name: "保加利亚 003"
     type: vless
     server: 91.92.137.165
@@ -35,64 +23,59 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "194.182.178.90:3128"
-    type: http
-    server: 194.182.178.90
-    port: 3128
-    # full params preserved via source subscription
-  - name: "91.92.78.207:4145"
-    type: socks5
-    server: 91.92.78.207
-    port: 4145
-    # full params preserved via source subscription
-  - name: "213.149.154.213:5678"
-    type: socks5
-    server: 213.149.154.213
-    port: 5678
-    # full params preserved via source subscription
-  - name: "82.137.90.220:80"
-    type: http
-    server: 82.137.90.220
+  - name: "乌克兰 010"
+    type: vmess
+    server: 95.164.69.27
     port: 80
-    # full params preserved via source subscription
-  - name: "94.156.3.205:8080"
-    type: http
-    server: 94.156.3.205
-    port: 8080
+    cipher: "auto"
+    uuid: "cd4a6d0d-4b26-4ee1-8a42-c2878b5c3b2a"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "乌克兰 012"
+    type: vmess
+    server: 95.164.37.67
+    port: 443
+    cipher: "auto"
+    uuid: "81594e2a-a2a1-4190-9a62-dc389f829807"
+    alterId: "0"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "🇧🇬_保加利亚 (2)"
+    type: trojan
+    server: 193.239.160.134
+    port: 443
+    password: "humanity"
+    network: "ws"
+    tls: "true"
+    servername: "www.calmlunch.com"
+    sni: "www.calmlunch.com"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "194.182.178.90:1080"
+    type: socks5
+    server: 194.182.178.90
+    port: 1080
     # full params preserved via source subscription
   - name: "5.104.174.199:23500"
     type: http
     server: 5.104.174.199
     port: 23500
     # full params preserved via source subscription
-  - name: "78.154.10.164:3128"
-    type: http
-    server: 78.154.10.164
-    port: 3128
+  - name: "31.211.142.115:8192"
+    type: socks5
+    server: 31.211.142.115
+    port: 8192
+    # full params preserved via source subscription
+  - name: "109.160.97.49:4145"
+    type: socks5
+    server: 109.160.97.49
+    port: 4145
     # full params preserved via source subscription
   - name: "46.10.209.230:8080"
     type: http
     server: 46.10.209.230
-    port: 8080
-    # full params preserved via source subscription
-  - name: "82.137.90.192:80"
-    type: http
-    server: 82.137.90.192
-    port: 80
-    # full params preserved via source subscription
-  - name: "94.139.204.51:8081"
-    type: http
-    server: 94.139.204.51
-    port: 8081
-    # full params preserved via source subscription
-  - name: "87.126.65.11:1388"
-    type: http
-    server: 87.126.65.11
-    port: 1388
-    # full params preserved via source subscription
-  - name: "151.237.84.9:8080"
-    type: http
-    server: 151.237.84.9
     port: 8080
     # full params preserved via source subscription
   - name: "46.10.208.106:8192"
@@ -100,58 +83,41 @@ proxies:
     server: 46.10.208.106
     port: 8192
     # full params preserved via source subscription
-  - name: "77.238.79.111:8080"
+  - name: "82.137.90.220:80"
     type: http
-    server: 77.238.79.111
-    port: 8080
+    server: 82.137.90.220
+    port: 80
     # full params preserved via source subscription
   - name: "31.211.130.237:8192"
     type: http
     server: 31.211.130.237
     port: 8192
     # full params preserved via source subscription
-  - name: "194.182.178.90:1080"
+  - name: "46.10.198.10:4153"
     type: socks5
-    server: 194.182.178.90
-    port: 1080
-    # full params preserved via source subscription
-  - name: "109.160.97.49:4145"
-    type: socks5
-    server: 109.160.97.49
-    port: 4145
-    # full params preserved via source subscription
-  - name: "77.238.79.111:5678"
-    type: socks5
-    server: 77.238.79.111
-    port: 5678
+    server: 46.10.198.10
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BG"
     type: url-test
     proxies:
+      - "shadowsocks-1827969653"
       - "@sora1co"
-      - "乌克兰 007"
-      - "乌克兰 009"
       - "保加利亚 003"
-      - "194.182.178.90:3128"
-      - "91.92.78.207:4145"
-      - "213.149.154.213:5678"
-      - "82.137.90.220:80"
-      - "94.156.3.205:8080"
-      - "5.104.174.199:23500"
-      - "78.154.10.164:3128"
-      - "46.10.209.230:8080"
-      - "82.137.90.192:80"
-      - "94.139.204.51:8081"
-      - "87.126.65.11:1388"
-      - "151.237.84.9:8080"
-      - "46.10.208.106:8192"
-      - "77.238.79.111:8080"
-      - "31.211.130.237:8192"
+      - "乌克兰 010"
+      - "乌克兰 012"
+      - "🇧🇬_保加利亚 (2)"
       - "194.182.178.90:1080"
+      - "5.104.174.199:23500"
+      - "31.211.142.115:8192"
       - "109.160.97.49:4145"
-      - "77.238.79.111:5678"
+      - "46.10.209.230:8080"
+      - "46.10.208.106:8192"
+      - "82.137.90.220:80"
+      - "31.211.130.237:8192"
+      - "46.10.198.10:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

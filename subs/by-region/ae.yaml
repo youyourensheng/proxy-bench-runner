@@ -1,19 +1,12 @@
-# 地区-AE | 18 nodes
+# 地区-AE | 8 nodes
 proxies:
-  - name: "vless-1888164789"
+  - name: "vless-1873476710"
     type: vless
     server: 95.174.68.188
     port: 14430
     uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
     network: "ws"
     udp: "true"
-  - name: "hysteria2-2073976287"
-    type: hysteria2
-    server: 128.254.186.82
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    sni: "127.0.0.1"
-    skip-cert-verify: "true"
   - name: "法国 001"
     type: vmess
     server: 94.140.0.110
@@ -23,16 +16,7 @@ proxies:
     alterId: "0"
     network: "ws"
     tls: "false"
-  - name: "荷兰 011"
-    type: vmess
-    server: 185.215.235.21
-    port: 80
-    cipher: "auto"
-    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: "true"
-  - name: "匈牙利 002"
+  - name: "匈牙利 001"
     type: vmess
     server: 109.61.18.188
     port: 80
@@ -41,7 +25,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: "true"
-  - name: "中国 079"
+  - name: "中国 020"
     type: vless
     server: 46.8.100.46
     port: 35940
@@ -50,7 +34,7 @@ proxies:
     tls: "true"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "法国 032"
+  - name: "法国 022"
     type: vless
     server: 94.140.0.74
     port: 2087
@@ -60,94 +44,43 @@ proxies:
     servername: "aza002.vaslbash.site"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "📲4@oneclickvpnkeys"
-    type: hysteria2
-    server: 128.254.186.163
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    tls: "false"
-    sni: "mother-earth.fyi"
-  - name: "📲9@oneclickvpnkeys"
-    type: hysteria2
-    server: 128.254.186.213
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    tls: "false"
-    sni: "mother-earth.fyi"
-  - name: "📲61@oneclickvpnkeys"
-    type: hysteria2
-    server: 128.254.186.222
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    tls: "false"
-    sni: "mother-earth.fyi"
-  - name: "📲13@oneclickvpnkeys"
+  - name: "荷兰 037"
+    type: vmess
+    server: 185.215.235.21
+    port: 80
+    cipher: "auto"
+    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: "true"
+  - name: "@vasl_bashim #1"
     type: hysteria2
     server: 128.254.186.38
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     tls: "false"
     sni: "mother-earth.fyi"
-  - name: "@OutlineReleasedKey #5"
+    skip-cert-verify: "false"
+  - name: "@OutlineReleasedKey #6"
     type: hysteria2
     server: 128.254.186.57
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     tls: "false"
     sni: "mother-earth.fyi"
-  - name: "47.91.121.127:1234"
-    type: http
-    server: 47.91.121.127
-    port: 1234
-    # full params preserved via source subscription
-  - name: "47.91.109.17:80"
-    type: http
-    server: 47.91.109.17
-    port: 80
-    # full params preserved via source subscription
-  - name: "47.91.120.190:8089"
-    type: http
-    server: 47.91.120.190
-    port: 8089
-    # full params preserved via source subscription
-  - name: "47.91.110.148:8081"
-    type: http
-    server: 47.91.110.148
-    port: 8081
-    # full params preserved via source subscription
-  - name: "47.91.110.148:1024"
-    type: socks5
-    server: 47.91.110.148
-    port: 1024
-    # full params preserved via source subscription
-  - name: "151.253.146.146:8080"
-    type: http
-    server: 151.253.146.146
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AE"
     type: url-test
     proxies:
-      - "vless-1888164789"
-      - "hysteria2-2073976287"
+      - "vless-1873476710"
       - "法国 001"
-      - "荷兰 011"
-      - "匈牙利 002"
-      - "中国 079"
-      - "法国 032"
-      - "📲4@oneclickvpnkeys"
-      - "📲9@oneclickvpnkeys"
-      - "📲61@oneclickvpnkeys"
-      - "📲13@oneclickvpnkeys"
-      - "@OutlineReleasedKey #5"
-      - "47.91.121.127:1234"
-      - "47.91.109.17:80"
-      - "47.91.120.190:8089"
-      - "47.91.110.148:8081"
-      - "47.91.110.148:1024"
-      - "151.253.146.146:8080"
+      - "匈牙利 001"
+      - "中国 020"
+      - "法国 022"
+      - "荷兰 037"
+      - "@vasl_bashim #1"
+      - "@OutlineReleasedKey #6"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

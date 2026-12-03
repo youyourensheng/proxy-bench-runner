@@ -1,166 +1,70 @@
-# 地区-UA | 26 nodes
+# 地区-UA | 9 nodes
 proxies:
-  - name: "31.148.207.153:80"
+  - name: "荷兰 022"
+    type: vless
+    server: 45.135.235.255
+    port: 443
+    uuid: "4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b"
+    network: "ws"
+    tls: "true"
+    servername: "worker3.paneger955.workers.dev"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "95.182.78.10:5678"
     type: http
-    server: 31.148.207.153
-    port: 80
-    # full params preserved via source subscription
-  - name: "46.150.9.111:8123"
-    type: http
-    server: 46.150.9.111
-    port: 8123
-    # full params preserved via source subscription
-  - name: "80.92.227.185:5678"
-    type: socks5
-    server: 80.92.227.185
+    server: 95.182.78.10
     port: 5678
-    # full params preserved via source subscription
-  - name: "5.58.97.86:41641"
-    type: socks5
-    server: 5.58.97.86
-    port: 41641
-    # full params preserved via source subscription
-  - name: "193.24.30.50:37777"
-    type: http
-    server: 193.24.30.50
-    port: 37777
-    # full params preserved via source subscription
-  - name: "91.210.117.184:8080"
-    type: http
-    server: 91.210.117.184
-    port: 8080
-    # full params preserved via source subscription
-  - name: "176.105.220.74:3129"
-    type: http
-    server: 176.105.220.74
-    port: 3129
-    # full params preserved via source subscription
-  - name: "134.249.86.47:8080"
-    type: http
-    server: 134.249.86.47
-    port: 8080
-    # full params preserved via source subscription
-  - name: "93.175.204.173:8080"
-    type: http
-    server: 93.175.204.173
-    port: 8080
     # full params preserved via source subscription
   - name: "195.138.72.170:8080"
     type: http
     server: 195.138.72.170
     port: 8080
     # full params preserved via source subscription
-  - name: "77.52.246.198:1080"
+  - name: "94.179.153.218:8081"
     type: http
-    server: 77.52.246.198
-    port: 1080
+    server: 94.179.153.218
+    port: 8081
     # full params preserved via source subscription
-  - name: "95.182.78.30:5678"
-    type: socks5
-    server: 95.182.78.30
-    port: 5678
-    # full params preserved via source subscription
-  - name: "91.238.103.65:80"
+  - name: "176.105.220.74:3129"
     type: http
-    server: 91.238.103.65
-    port: 80
-    # full params preserved via source subscription
-  - name: "94.45.84.250:1080"
-    type: socks5
-    server: 94.45.84.250
-    port: 1080
+    server: 176.105.220.74
+    port: 3129
     # full params preserved via source subscription
   - name: "91.236.156.30:8282"
     type: http
     server: 91.236.156.30
     port: 8282
     # full params preserved via source subscription
-  - name: "95.182.78.7:5678"
-    type: http
-    server: 95.182.78.7
-    port: 5678
-    # full params preserved via source subscription
-  - name: "195.138.65.34:5678"
-    type: socks5
-    server: 195.138.65.34
-    port: 5678
-    # full params preserved via source subscription
-  - name: "91.225.109.154:1080"
-    type: socks5
-    server: 91.225.109.154
-    port: 1080
-    # full params preserved via source subscription
-  - name: "178.251.111.28:8080"
-    type: http
-    server: 178.251.111.28
-    port: 8080
-    # full params preserved via source subscription
-  - name: "95.182.78.10:5678"
-    type: http
-    server: 95.182.78.10
-    port: 5678
-    # full params preserved via source subscription
   - name: "46.174.120.163:8090"
     type: socks5
     server: 46.174.120.163
     port: 8090
     # full params preserved via source subscription
-  - name: "178.151.205.154:45099"
+  - name: "95.182.78.13:5678"
     type: http
-    server: 178.151.205.154
-    port: 45099
+    server: 95.182.78.13
+    port: 5678
     # full params preserved via source subscription
-  - name: "178.159.124.5:8080"
-    type: http
-    server: 178.159.124.5
-    port: 8080
-    # full params preserved via source subscription
-  - name: "178.212.196.177:9999"
-    type: http
-    server: 178.212.196.177
-    port: 9999
-    # full params preserved via source subscription
-  - name: "178.251.111.21:8080"
-    type: http
-    server: 178.251.111.21
-    port: 8080
-    # full params preserved via source subscription
-  - name: "178.151.205.154:38421"
-    type: http
-    server: 178.151.205.154
-    port: 38421
+  - name: "194.44.255.112:8090"
+    type: socks5
+    server: 194.44.255.112
+    port: 8090
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-UA"
     type: url-test
     proxies:
-      - "31.148.207.153:80"
-      - "46.150.9.111:8123"
-      - "80.92.227.185:5678"
-      - "5.58.97.86:41641"
-      - "193.24.30.50:37777"
-      - "91.210.117.184:8080"
-      - "176.105.220.74:3129"
-      - "134.249.86.47:8080"
-      - "93.175.204.173:8080"
-      - "195.138.72.170:8080"
-      - "77.52.246.198:1080"
-      - "95.182.78.30:5678"
-      - "91.238.103.65:80"
-      - "94.45.84.250:1080"
-      - "91.236.156.30:8282"
-      - "95.182.78.7:5678"
-      - "195.138.65.34:5678"
-      - "91.225.109.154:1080"
-      - "178.251.111.28:8080"
+      - "荷兰 022"
       - "95.182.78.10:5678"
+      - "195.138.72.170:8080"
+      - "94.179.153.218:8081"
+      - "176.105.220.74:3129"
+      - "91.236.156.30:8282"
       - "46.174.120.163:8090"
-      - "178.151.205.154:45099"
-      - "178.159.124.5:8080"
-      - "178.212.196.177:9999"
-      - "178.251.111.21:8080"
-      - "178.151.205.154:38421"
+      - "95.182.78.13:5678"
+      - "194.44.255.112:8090"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

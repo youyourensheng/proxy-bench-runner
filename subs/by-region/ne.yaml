@@ -1,30 +1,26 @@
-# 地区-NE | 6 nodes
+# 地区-NE | 7 nodes
 proxies:
-  - name: "🇸🇨_塞舌尔 (6)"
+  - name: "vless-2087534556"
     type: vless
-    server: 196.196.148.90
+    server: 196.196.148.225
     port: 443
-    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "grpc"
     tls: "true"
-    servername: "7aa271t.es9.h1clayd.click"
-    sni: "7aa271t.es9.h1clayd.click"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
+    servername: "e6d5a0g.nl10.h1clayd.click"
     udp: "true"
-    client-fingerprint: "chrome"
-  - name: "🇸🇨_塞舌尔 (7)"
+    client-fingerprint: "firefox"
+  - name: "🇵🇱 波兰 | POL"
     type: vless
-    server: 196.196.148.211
+    server: 196.196.148.247
     port: 443
-    uuid: "cc7e05d4-33de-4fc5-862b-391484e5ae28"
+    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
+    network: "tcp"
     tls: "true"
-    servername: "6583f4t.ge2.h1clayd.shop"
-    sni: "6583f4t.ge2.h1clayd.shop"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
+    servername: "6bab49t.pl4.h1clayd.click"
     udp: "true"
-    client-fingerprint: "safari"
-  - name: "🇸🇨_塞舌尔 (11)"
+    client-fingerprint: "firefox"
+  - name: "🇸🇨_塞舌尔 (12)"
     type: vless
     server: 196.196.148.85
     port: 443
@@ -35,9 +31,33 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "129.222.104.141:1080"
-    type: http
-    server: 129.222.104.141
+  - name: "🇸🇨_塞舌尔 (17)"
+    type: vless
+    server: 196.196.148.90
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    tls: "true"
+    servername: "7aa271t.es9.h1clayd.click"
+    sni: "7aa271t.es9.h1clayd.click"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "🇸🇨_塞舌尔 (19)"
+    type: vless
+    server: 196.196.148.211
+    port: 443
+    uuid: "cc7e05d4-33de-4fc5-862b-391484e5ae28"
+    tls: "true"
+    servername: "6583f4t.ge2.h1clayd.shop"
+    sni: "6583f4t.ge2.h1clayd.shop"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "129.222.104.125:1080"
+    type: socks5
+    server: 129.222.104.125
     port: 1080
     # full params preserved via source subscription
   - name: "129.222.104.186:1080"
@@ -45,22 +65,18 @@ proxies:
     server: 129.222.104.186
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.125:1080"
-    type: http
-    server: 129.222.104.125
-    port: 1080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NE"
     type: url-test
     proxies:
-      - "🇸🇨_塞舌尔 (6)"
-      - "🇸🇨_塞舌尔 (7)"
-      - "🇸🇨_塞舌尔 (11)"
-      - "129.222.104.141:1080"
-      - "129.222.104.186:1080"
+      - "vless-2087534556"
+      - "🇵🇱 波兰 | POL"
+      - "🇸🇨_塞舌尔 (12)"
+      - "🇸🇨_塞舌尔 (17)"
+      - "🇸🇨_塞舌尔 (19)"
       - "129.222.104.125:1080"
+      - "129.222.104.186:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

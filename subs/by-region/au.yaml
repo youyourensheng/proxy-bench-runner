@@ -1,24 +1,5 @@
-# 地区-AU | 18 nodes
+# 地区-AU | 8 nodes
 proxies:
-  - name: "vless-2082301783"
-    type: vless
-    server: 109.123.227.30
-    port: 443
-    uuid: "a2fe6247-e0af-33e4-ffc8-32102454c573"
-    network: "ws"
-    tls: "true"
-    servername: "xray-e2vfrajc-workspace-obdg27.cloady.io"
-    skip-cert-verify: "false"
-    udp: "true"
-  - name: "vmess-2086147005"
-    type: vmess
-    server: 15.135.210.138
-    port: 8080
-    cipher: "auto"
-    uuid: "7afb37ac-f83f-40f6-bd78-b22ec23b1b88"
-    alterId: "0"
-    network: "tcp"
-    udp: "true"
   - name: "vless-2079106498"
     type: vless
     server: 82.117.225.12
@@ -56,7 +37,7 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "澳大利亚 018"
+  - name: "澳大利亚 021"
     type: vmess
     server: 139.99.135.182
     port: 80
@@ -65,7 +46,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: "true"
-  - name: "澳大利亚 021"
+  - name: "澳大利亚 024"
     type: vmess
     server: 119.252.190.115
     port: 443
@@ -75,79 +56,41 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "114.111.151.41:80"
-    type: http
-    server: 114.111.151.41
-    port: 80
-    # full params preserved via source subscription
-  - name: "180.181.215.232:3128"
-    type: http
-    server: 180.181.215.232
-    port: 3128
-    # full params preserved via source subscription
-  - name: "159.196.182.72:8080"
-    type: http
-    server: 159.196.182.72
+  - name: "🇦🇺_澳大利亚"
+    type: vmess
+    server: 15.135.210.138
     port: 8080
-    # full params preserved via source subscription
-  - name: "61.29.96.146:80"
-    type: http
-    server: 61.29.96.146
-    port: 80
-    # full params preserved via source subscription
-  - name: "168.138.9.147:1080"
-    type: socks5
-    server: 168.138.9.147
-    port: 1080
-    # full params preserved via source subscription
-  - name: "172.105.166.114:31282"
-    type: http
-    server: 172.105.166.114
-    port: 31282
-    # full params preserved via source subscription
-  - name: "152.67.99.80:80"
-    type: http
-    server: 152.67.99.80
-    port: 80
-    # full params preserved via source subscription
-  - name: "103.248.47.230:1080"
-    type: socks5
-    server: 103.248.47.230
-    port: 1080
-    # full params preserved via source subscription
-  - name: "202.174.103.98:3129"
-    type: http
-    server: 202.174.103.98
-    port: 3129
-    # full params preserved via source subscription
-  - name: "61.29.96.146:8000"
-    type: http
-    server: 61.29.96.146
-    port: 8000
-    # full params preserved via source subscription
+    cipher: "auto"
+    uuid: "7afb37ac-f83f-40f6-bd78-b22ec23b1b88"
+    alterId: "0"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "🇦🇺_澳大利亚 (2)"
+    type: vless
+    server: 51.161.204.242
+    port: 443
+    uuid: "3c778768-d511-4221-8be3-3eba45640e9e"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    sni: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
 
 proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
-      - "vless-2082301783"
-      - "vmess-2086147005"
       - "vless-2079106498"
       - "🇦🇺139754"
       - "澳大利亚 001"
       - "澳大利亚 014"
-      - "澳大利亚 018"
       - "澳大利亚 021"
-      - "114.111.151.41:80"
-      - "180.181.215.232:3128"
-      - "159.196.182.72:8080"
-      - "61.29.96.146:80"
-      - "168.138.9.147:1080"
-      - "172.105.166.114:31282"
-      - "152.67.99.80:80"
-      - "103.248.47.230:1080"
-      - "202.174.103.98:3129"
-      - "61.29.96.146:8000"
+      - "澳大利亚 024"
+      - "🇦🇺_澳大利亚"
+      - "🇦🇺_澳大利亚 (2)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
