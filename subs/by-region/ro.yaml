@@ -1,4 +1,4 @@
-# 地区-RO | 12 nodes
+# 地区-RO | 13 nodes
 proxies:
   - name: "@Selinc"
     type: ss
@@ -10,40 +10,6 @@ proxies:
     server: 154.46.31.106
     port: 443
     # full params preserved via source subscription
-  - name: "🇷🇴RO_1|1.0MB/s"
-    type: http
-    server: 193.176.84.27
-    port: 9002
-    tls: "true"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "🇷🇴RO_2|1.1MB/s"
-    type: http
-    server: 193.176.84.26
-    port: 9002
-    password: "null"
-    tls: "true"
-    skip-cert-verify: "true"
-  - name: "🇷🇴RO_3|2.9MB/s"
-    type: http
-    server: 193.176.84.20
-    port: 9002
-    tls: "true"
-    skip-cert-verify: "true"
-  - name: "🇷🇴RO_4|2.6MB/s"
-    type: http
-    server: 193.176.84.21
-    port: 9002
-    tls: "true"
-    sni: "www.bing.com"
-    skip-cert-verify: "true"
-  - name: "🇷🇴RO_5|1.3MB/s"
-    type: http
-    server: 193.176.84.25
-    port: 9002
-    tls: "true"
-    sni: "www.bing.com"
-    skip-cert-verify: "true"
   - name: "RO_speednode_0024"
     type: http
     server: 193.176.84.24
@@ -52,32 +18,55 @@ proxies:
     tls: "true"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "🇷🇴_罗马尼亚"
-    type: vless
-    server: 46.28.67.55
-    port: 443
-    uuid: "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
-    tls: "true"
-    servername: "www.cloudflare.com"
-    sni: "www.cloudflare.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
+  - name: "194.50.50.100:1080"
+    type: socks5
+    server: 194.50.50.100
+    port: 1080
+    # full params preserved via source subscription
   - name: "81.18.90.43:4153"
     type: socks5
     server: 81.18.90.43
     port: 4153
+    # full params preserved via source subscription
+  - name: "185.128.240.2:3128"
+    type: http
+    server: 185.128.240.2
+    port: 3128
+    # full params preserved via source subscription
+  - name: "92.86.207.198:8080"
+    type: http
+    server: 92.86.207.198
+    port: 8080
+    # full params preserved via source subscription
+  - name: "188.211.30.65:8787"
+    type: http
+    server: 188.211.30.65
+    port: 8787
+    # full params preserved via source subscription
+  - name: "92.86.92.126:42740"
+    type: http
+    server: 92.86.92.126
+    port: 42740
     # full params preserved via source subscription
   - name: "93.115.174.1:1080"
     type: http
     server: 93.115.174.1
     port: 1080
     # full params preserved via source subscription
-  - name: "92.86.92.126:42740"
+  - name: "92.80.1.202:8082"
     type: http
-    server: 92.86.92.126
-    port: 42740
+    server: 92.80.1.202
+    port: 8082
+    # full params preserved via source subscription
+  - name: "82.79.29.12:8182"
+    type: http
+    server: 82.79.29.12
+    port: 8182
+    # full params preserved via source subscription
+  - name: "82.79.213.118:9812"
+    type: http
+    server: 82.79.213.118
+    port: 9812
     # full params preserved via source subscription
 
 proxy-groups:
@@ -86,16 +75,17 @@ proxy-groups:
     proxies:
       - "@Selinc"
       - "🇷🇴139787"
-      - "🇷🇴RO_1|1.0MB/s"
-      - "🇷🇴RO_2|1.1MB/s"
-      - "🇷🇴RO_3|2.9MB/s"
-      - "🇷🇴RO_4|2.6MB/s"
-      - "🇷🇴RO_5|1.3MB/s"
       - "RO_speednode_0024"
-      - "🇷🇴_罗马尼亚"
+      - "194.50.50.100:1080"
       - "81.18.90.43:4153"
-      - "93.115.174.1:1080"
+      - "185.128.240.2:3128"
+      - "92.86.207.198:8080"
+      - "188.211.30.65:8787"
       - "92.86.92.126:42740"
+      - "93.115.174.1:1080"
+      - "92.80.1.202:8082"
+      - "82.79.29.12:8182"
+      - "82.79.213.118:9812"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

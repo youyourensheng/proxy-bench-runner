@@ -1,4 +1,4 @@
-# 地区-UZ | 11 nodes
+# 地区-UZ | 10 nodes
 proxies:
   - name: "乌兹别克斯坦 001"
     type: vmess
@@ -9,11 +9,6 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: "true"
-  - name: "93.188.80.28:3128"
-    type: http
-    server: 93.188.80.28
-    port: 3128
-    # full params preserved via source subscription
   - name: "90.156.160.234:3128"
     type: http
     server: 90.156.160.234
@@ -24,15 +19,20 @@ proxies:
     server: 83.222.7.47
     port: 3333
     # full params preserved via source subscription
-  - name: "195.158.8.123:3128"
+  - name: "31.135.214.17:8026"
     type: http
-    server: 195.158.8.123
+    server: 31.135.214.17
+    port: 8026
+    # full params preserved via source subscription
+  - name: "93.188.80.28:3128"
+    type: http
+    server: 93.188.80.28
     port: 3128
     # full params preserved via source subscription
-  - name: "87.192.231.122:3128"
+  - name: "87.192.243.177:8080"
     type: http
-    server: 87.192.231.122
-    port: 3128
+    server: 87.192.243.177
+    port: 8080
     # full params preserved via source subscription
   - name: "94.158.53.145:3128"
     type: http
@@ -49,11 +49,6 @@ proxies:
     server: 195.158.8.123
     port: 3129
     # full params preserved via source subscription
-  - name: "87.192.243.177:8080"
-    type: http
-    server: 87.192.243.177
-    port: 8080
-    # full params preserved via source subscription
   - name: "90.156.160.234:3129"
     type: http
     server: 90.156.160.234
@@ -65,15 +60,14 @@ proxy-groups:
     type: url-test
     proxies:
       - "乌兹别克斯坦 001"
-      - "93.188.80.28:3128"
       - "90.156.160.234:3128"
       - "83.222.7.47:3333"
-      - "195.158.8.123:3128"
-      - "87.192.231.122:3128"
+      - "31.135.214.17:8026"
+      - "93.188.80.28:3128"
+      - "87.192.243.177:8080"
       - "94.158.53.145:3128"
       - "93.188.80.28:3129"
       - "195.158.8.123:3129"
-      - "87.192.243.177:8080"
       - "90.156.160.234:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300

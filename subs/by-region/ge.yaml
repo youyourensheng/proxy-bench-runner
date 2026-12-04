@@ -1,30 +1,18 @@
-# 地区-GE | 6 nodes
+# 地区-GE | 16 nodes
 proxies:
-  - name: "🇬🇪_格鲁吉亚"
-    type: vless
-    server: 185.104.192.15
-    port: 443
-    uuid: "cc7e05d4-33de-4fc5-862b-391484e5ae28"
-    tls: "true"
-    servername: "6583f4t.ge2.h1clayd.shop"
-    sni: "6583f4t.ge2.h1clayd.shop"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "edge"
-  - name: "85.117.56.104:8080"
+  - name: "85.117.32.166:4153"
+    type: socks5
+    server: 85.117.32.166
+    port: 4153
+    # full params preserved via source subscription
+  - name: "85.117.61.112:8080"
     type: http
-    server: 85.117.56.104
+    server: 85.117.61.112
     port: 8080
     # full params preserved via source subscription
-  - name: "85.117.56.147:8080"
+  - name: "2.57.218.131:8080"
     type: http
-    server: 85.117.56.147
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.117.61.108:8080"
-    type: http
-    server: 85.117.61.108
+    server: 2.57.218.131
     port: 8080
     # full params preserved via source subscription
   - name: "85.117.63.207:8080"
@@ -32,22 +20,87 @@ proxies:
     server: 85.117.63.207
     port: 8080
     # full params preserved via source subscription
+  - name: "80.241.251.54:8080"
+    type: http
+    server: 80.241.251.54
+    port: 8080
+    # full params preserved via source subscription
+  - name: "94.43.164.242:8080"
+    type: http
+    server: 94.43.164.242
+    port: 8080
+    # full params preserved via source subscription
+  - name: "2.57.218.130:8080"
+    type: http
+    server: 2.57.218.130
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.117.56.66:8080"
+    type: http
+    server: 85.117.56.66
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.117.56.104:8080"
+    type: http
+    server: 85.117.56.104
+    port: 8080
+    # full params preserved via source subscription
   - name: "5.187.9.10:8080"
     type: http
     server: 5.187.9.10
     port: 8080
+    # full params preserved via source subscription
+  - name: "31.146.116.18:8080"
+    type: http
+    server: 31.146.116.18
+    port: 8080
+    # full params preserved via source subscription
+  - name: "31.146.216.246:8080"
+    type: http
+    server: 31.146.216.246
+    port: 8080
+    # full params preserved via source subscription
+  - name: "62.3.30.26:8080"
+    type: http
+    server: 62.3.30.26
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.117.56.147:8080"
+    type: http
+    server: 85.117.56.147
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.118.105.20:41128"
+    type: http
+    server: 85.118.105.20
+    port: 41128
+    # full params preserved via source subscription
+  - name: "85.118.105.20:45227"
+    type: http
+    server: 85.118.105.20
+    port: 45227
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-GE"
     type: url-test
     proxies:
-      - "🇬🇪_格鲁吉亚"
-      - "85.117.56.104:8080"
-      - "85.117.56.147:8080"
-      - "85.117.61.108:8080"
+      - "85.117.32.166:4153"
+      - "85.117.61.112:8080"
+      - "2.57.218.131:8080"
       - "85.117.63.207:8080"
+      - "80.241.251.54:8080"
+      - "94.43.164.242:8080"
+      - "2.57.218.130:8080"
+      - "85.117.56.66:8080"
+      - "85.117.56.104:8080"
       - "5.187.9.10:8080"
+      - "31.146.116.18:8080"
+      - "31.146.216.246:8080"
+      - "62.3.30.26:8080"
+      - "85.117.56.147:8080"
+      - "85.118.105.20:41128"
+      - "85.118.105.20:45227"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

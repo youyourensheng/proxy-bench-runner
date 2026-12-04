@@ -1,18 +1,6 @@
-# 地区-CY | 5 nodes
+# 地区-CY | 6 nodes
 proxies:
-  - name: "乌克兰 001"
-    type: vless
-    server: 213.111.177.107
-    port: 443
-    uuid: "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
-    network: "ws"
-    tls: "true"
-    servername: "vlso5.1d.mom"
-    sni: "vlso5.1d.mom"
-    skip-cert-verify: "true"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "澳大利亚 022"
+  - name: "澳大利亚 025"
     type: vmess
     server: 203.24.108.10
     port: 443
@@ -22,7 +10,7 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "澳大利亚 023"
+  - name: "澳大利亚 026"
     type: vmess
     server: 203.24.108.8
     port: 443
@@ -32,20 +20,28 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "荷兰 036"
+  - name: "🇨🇾[www.v2nodes.com] vless-CY-1..."
     type: vless
-    server: 104.239.72.33
-    port: 2087
-    uuid: "71748931-046a-4b26-a61f-81f87950fda5"
+    server: 213.111.177.107
+    port: 443
+    uuid: "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
     network: "ws"
     tls: "true"
-    servername: "vpn.parsvisit.org"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "212.31.100.138:4153"
+    servername: "vlso5.1d.mom"
+    skip-cert-verify: "true"
+  - name: "109.110.227.231:32810"
+    type: http
+    server: 109.110.227.231
+    port: 32810
+    # full params preserved via source subscription
+  - name: "109.110.227.229:32810"
+    type: http
+    server: 109.110.227.229
+    port: 32810
+    # full params preserved via source subscription
+  - name: "213.7.196.26:4153"
     type: socks5
-    server: 212.31.100.138
+    server: 213.7.196.26
     port: 4153
     # full params preserved via source subscription
 
@@ -53,11 +49,12 @@ proxy-groups:
   - name: "地区-CY"
     type: url-test
     proxies:
-      - "乌克兰 001"
-      - "澳大利亚 022"
-      - "澳大利亚 023"
-      - "荷兰 036"
-      - "212.31.100.138:4153"
+      - "澳大利亚 025"
+      - "澳大利亚 026"
+      - "🇨🇾[www.v2nodes.com] vless-CY-1..."
+      - "109.110.227.231:32810"
+      - "109.110.227.229:32810"
+      - "213.7.196.26:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,5 +1,12 @@
-# 地区-MY | 12 nodes
+# 地区-MY | 26 nodes
 proxies:
+  - name: "shadowsocks-2095296576"
+    type: ss
+    server: 47.254.200.156
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: "true"
   - name: "📡电报频道:@clashv8"
     type: ss
     server: 1.9.6.3
@@ -28,19 +35,101 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: "true"
-  - name: "🇲🇾[www.v2nodes.com] trojan-MY-..."
+  - name: "🏳[www.v2nodes.com] trojan- #1"
     type: trojan
     server: 47.250.84.25
     port: 443
     password: "5931134d1cde66bf83a54acdfebe7ab2"
-  - name: "47.250.155.254:8443"
+  - name: "🇲🇾_马来西亚"
+    type: vless
+    server: 104.233.251.198
+    port: 443
+    uuid: "aceaa0fe-1328-408a-9ad9-b37b7ff8cb4e"
+    tls: "true"
+    servername: "www.17173.com"
+    sni: "www.17173.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "47.250.177.202:111"
+    type: http
+    server: 47.250.177.202
+    port: 111
+    # full params preserved via source subscription
+  - name: "47.250.155.254:8004"
     type: http
     server: 47.250.155.254
-    port: 8443
+    port: 8004
+    # full params preserved via source subscription
+  - name: "47.250.155.254:1080"
+    type: http
+    server: 47.250.155.254
+    port: 1080
+    # full params preserved via source subscription
+  - name: "47.250.155.254:3129"
+    type: http
+    server: 47.250.155.254
+    port: 3129
+    # full params preserved via source subscription
+  - name: "47.250.177.202:8080"
+    type: http
+    server: 47.250.177.202
+    port: 8080
+    # full params preserved via source subscription
+  - name: "47.250.11.111:80"
+    type: http
+    server: 47.250.11.111
+    port: 80
+    # full params preserved via source subscription
+  - name: "47.250.51.110:9000"
+    type: http
+    server: 47.250.51.110
+    port: 9000
+    # full params preserved via source subscription
+  - name: "219.93.101.60:80"
+    type: http
+    server: 219.93.101.60
+    port: 80
+    # full params preserved via source subscription
+  - name: "219.94.75.2:8080"
+    type: http
+    server: 219.94.75.2
+    port: 8080
+    # full params preserved via source subscription
+  - name: "219.93.101.63:80"
+    type: http
+    server: 219.93.101.63
+    port: 80
+    # full params preserved via source subscription
+  - name: "219.93.101.62:80"
+    type: http
+    server: 219.93.101.62
+    port: 80
+    # full params preserved via source subscription
+  - name: "103.58.16.106:4145"
+    type: http
+    server: 103.58.16.106
+    port: 4145
     # full params preserved via source subscription
   - name: "47.254.198.237:3128"
     type: http
     server: 47.254.198.237
+    port: 3128
+    # full params preserved via source subscription
+  - name: "47.254.213.60:1081"
+    type: socks5
+    server: 47.254.213.60
+    port: 1081
+    # full params preserved via source subscription
+  - name: "115.133.22.97:6666"
+    type: http
+    server: 115.133.22.97
+    port: 6666
+    # full params preserved via source subscription
+  - name: "175.145.12.9:3128"
+    type: http
+    server: 175.145.12.9
     port: 3128
     # full params preserved via source subscription
   - name: "113.23.200.86:8081"
@@ -48,43 +137,47 @@ proxies:
     server: 113.23.200.86
     port: 8081
     # full params preserved via source subscription
-  - name: "103.58.16.106:4145"
-    type: socks5
-    server: 103.58.16.106
-    port: 4145
-    # full params preserved via source subscription
-  - name: "47.254.213.60:1081"
-    type: socks5
-    server: 47.254.213.60
-    port: 1081
-    # full params preserved via source subscription
   - name: "47.250.56.98:19190"
     type: http
     server: 47.250.56.98
     port: 19190
     # full params preserved via source subscription
-  - name: "47.254.213.60:1082"
+  - name: "1.9.83.210:1337"
     type: http
-    server: 47.254.213.60
-    port: 1082
+    server: 1.9.83.210
+    port: 1337
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MY"
     type: url-test
     proxies:
+      - "shadowsocks-2095296576"
       - "📡电报频道:@clashv8"
       - "Channel"
       - "马来西亚 002"
       - "中国 080"
-      - "🇲🇾[www.v2nodes.com] trojan-MY-..."
-      - "47.250.155.254:8443"
-      - "47.254.198.237:3128"
-      - "113.23.200.86:8081"
+      - "🏳[www.v2nodes.com] trojan- #1"
+      - "🇲🇾_马来西亚"
+      - "47.250.177.202:111"
+      - "47.250.155.254:8004"
+      - "47.250.155.254:1080"
+      - "47.250.155.254:3129"
+      - "47.250.177.202:8080"
+      - "47.250.11.111:80"
+      - "47.250.51.110:9000"
+      - "219.93.101.60:80"
+      - "219.94.75.2:8080"
+      - "219.93.101.63:80"
+      - "219.93.101.62:80"
       - "103.58.16.106:4145"
+      - "47.254.198.237:3128"
       - "47.254.213.60:1081"
+      - "115.133.22.97:6666"
+      - "175.145.12.9:3128"
+      - "113.23.200.86:8081"
       - "47.250.56.98:19190"
-      - "47.254.213.60:1082"
+      - "1.9.83.210:1337"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

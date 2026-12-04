@@ -1,33 +1,28 @@
-# 地区-PR | 8 nodes
+# 地区-PR | 6 nodes
 proxies:
-  - name: "67.206.213.202:55555"
-    type: socks5
-    server: 67.206.213.202
-    port: 55555
+  - name: "104.238.232.210:999"
+    type: http
+    server: 104.238.232.210
+    port: 999
     # full params preserved via source subscription
   - name: "192.203.0.118:999"
     type: http
     server: 192.203.0.118
     port: 999
     # full params preserved via source subscription
-  - name: "200.5.26.3:8087"
-    type: http
-    server: 200.5.26.3
-    port: 8087
+  - name: "67.206.213.202:55555"
+    type: socks5
+    server: 67.206.213.202
+    port: 55555
     # full params preserved via source subscription
-  - name: "23.138.88.96:999"
-    type: http
-    server: 23.138.88.96
-    port: 999
+  - name: "172.99.187.33:4145"
+    type: socks5
+    server: 172.99.187.33
+    port: 4145
     # full params preserved via source subscription
-  - name: "192.203.0.166:999"
+  - name: "72.50.33.170:999"
     type: http
-    server: 192.203.0.166
-    port: 999
-    # full params preserved via source subscription
-  - name: "192.203.0.198:999"
-    type: http
-    server: 192.203.0.198
+    server: 72.50.33.170
     port: 999
     # full params preserved via source subscription
   - name: "67.206.213.202:3120"
@@ -35,24 +30,17 @@ proxies:
     server: 67.206.213.202
     port: 3120
     # full params preserved via source subscription
-  - name: "198.52.241.15:999"
-    type: http
-    server: 198.52.241.15
-    port: 999
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PR"
     type: url-test
     proxies:
-      - "67.206.213.202:55555"
+      - "104.238.232.210:999"
       - "192.203.0.118:999"
-      - "200.5.26.3:8087"
-      - "23.138.88.96:999"
-      - "192.203.0.166:999"
-      - "192.203.0.198:999"
+      - "67.206.213.202:55555"
+      - "172.99.187.33:4145"
+      - "72.50.33.170:999"
       - "67.206.213.202:3120"
-      - "198.52.241.15:999"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

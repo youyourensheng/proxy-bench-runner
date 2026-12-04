@@ -1,0 +1,48 @@
+# 地区-MM | 6 nodes
+proxies:
+  - name: "154.18.220.190:5678"
+    type: socks5
+    server: 154.18.220.190
+    port: 5678
+    # full params preserved via source subscription
+  - name: "74.50.211.190:8080"
+    type: http
+    server: 74.50.211.190
+    port: 8080
+    # full params preserved via source subscription
+  - name: "103.233.207.34:8080"
+    type: http
+    server: 103.233.207.34
+    port: 8080
+    # full params preserved via source subscription
+  - name: "204.157.171.42:8080"
+    type: http
+    server: 204.157.171.42
+    port: 8080
+    # full params preserved via source subscription
+  - name: "65.18.114.254:55443"
+    type: http
+    server: 65.18.114.254
+    port: 55443
+    # full params preserved via source subscription
+  - name: "103.25.79.162:32650"
+    type: http
+    server: 103.25.79.162
+    port: 32650
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-MM"
+    type: url-test
+    proxies:
+      - "154.18.220.190:5678"
+      - "74.50.211.190:8080"
+      - "103.233.207.34:8080"
+      - "204.157.171.42:8080"
+      - "65.18.114.254:55443"
+      - "103.25.79.162:32650"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-MM

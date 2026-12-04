@@ -1,4 +1,4 @@
-# 地区-ES | 17 nodes
+# 地区-ES | 27 nodes
 proxies:
   - name: "vless-2078008356"
     type: vless
@@ -10,11 +10,13 @@ proxies:
     servername: "www.apple.com"
     udp: "true"
     client-fingerprint: "safari"
-  - name: "🇪🇸"
+  - name: "shadowsocks-2072360304"
     type: ss
     server: 108.181.121.170
     port: 443
-    # full params preserved via source subscription
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
+    udp: "true"
   - name: "configprxy"
     type: ss
     server: 140.174.184.5
@@ -83,54 +85,111 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "🇸🇨_塞舌尔 (8)"
+  - name: "🇪🇸_西班牙 (5)"
     type: vless
-    server: 196.245.52.183
+    server: 93.93.119.91
     port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
+    uuid: "8fcbb453-717d-4b29-8645-7e195c8daa26"
+    network: "ws"
     tls: "true"
-    servername: "15b171g.nl7.h1clayd.click"
-    sni: "15b171g.nl7.h1clayd.click"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "firefox"
-  - name: "🇸🇨_塞舌尔 (10)"
-    type: vless
-    server: 196.245.52.178
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
-    tls: "true"
-    servername: "15b171g.nl7.h1clayd.click"
-    sni: "15b171g.nl7.h1clayd.click"
+    servername: "xzf.wzs.cs.do"
+    sni: "xzf.wzs.cs.do"
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
+  - name: "🇪🇸_西班牙 (2)"
+    type: vless
+    server: 194.87.45.118
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    tls: "true"
+    servername: "3146e2t.es15.h1clayd.shop"
+    sni: "3146e2t.es15.h1clayd.shop"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "🇪🇸_西班牙 (4)"
+    type: vless
+    server: 46.28.71.247
+    port: 443
+    uuid: "12c53e32-e589-47d6-b857-e4132294f767"
+    tls: "true"
+    servername: "www.cloudflare.com"
+    sni: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "195.114.209.50:80"
+    type: http
+    server: 195.114.209.50
+    port: 80
+    # full params preserved via source subscription
+  - name: "185.130.219.10:4153"
+    type: socks5
+    server: 185.130.219.10
+    port: 4153
+    # full params preserved via source subscription
+  - name: "45.13.185.217:3128"
+    type: http
+    server: 45.13.185.217
+    port: 3128
+    # full params preserved via source subscription
+  - name: "193.38.224.169:8081"
+    type: http
+    server: 193.38.224.169
+    port: 8081
+    # full params preserved via source subscription
+  - name: "81.34.115.5:3128"
+    type: http
+    server: 81.34.115.5
+    port: 3128
+    # full params preserved via source subscription
   - name: "79.116.43.39:80"
     type: http
     server: 79.116.43.39
     port: 80
     # full params preserved via source subscription
-  - name: "178.33.162.89:58574"
+  - name: "37.10.74.41:8080"
     type: http
-    server: 178.33.162.89
-    port: 58574
+    server: 37.10.74.41
+    port: 8080
     # full params preserved via source subscription
-  - name: "85.117.248.36:1080"
-    type: socks5
-    server: 85.117.248.36
-    port: 1080
+  - name: "185.202.165.1:53281"
+    type: http
+    server: 185.202.165.1
+    port: 53281
+    # full params preserved via source subscription
+  - name: "2.139.41.14:3129"
+    type: http
+    server: 2.139.41.14
+    port: 3129
     # full params preserved via source subscription
   - name: "188.164.199.199:36938"
     type: http
     server: 188.164.199.199
     port: 36938
     # full params preserved via source subscription
-  - name: "185.202.165.1:53281"
+  - name: "178.33.162.89:58574"
     type: http
-    server: 185.202.165.1
-    port: 53281
+    server: 178.33.162.89
+    port: 58574
+    # full params preserved via source subscription
+  - name: "83.56.15.57:5678"
+    type: socks5
+    server: 83.56.15.57
+    port: 5678
+    # full params preserved via source subscription
+  - name: "81.0.63.214:8080"
+    type: http
+    server: 81.0.63.214
+    port: 8080
+    # full params preserved via source subscription
+  - name: "2.139.41.14:3128"
+    type: http
+    server: 2.139.41.14
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -138,7 +197,7 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2078008356"
-      - "🇪🇸"
+      - "shadowsocks-2072360304"
       - "configprxy"
       - "🇮🇷02"
       - "西班牙 001"
@@ -147,13 +206,23 @@ proxy-groups:
       - "西班牙 004"
       - "西班牙 005"
       - "西班牙 007"
-      - "🇸🇨_塞舌尔 (8)"
-      - "🇸🇨_塞舌尔 (10)"
+      - "🇪🇸_西班牙 (5)"
+      - "🇪🇸_西班牙 (2)"
+      - "🇪🇸_西班牙 (4)"
+      - "195.114.209.50:80"
+      - "185.130.219.10:4153"
+      - "45.13.185.217:3128"
+      - "193.38.224.169:8081"
+      - "81.34.115.5:3128"
       - "79.116.43.39:80"
-      - "178.33.162.89:58574"
-      - "85.117.248.36:1080"
-      - "188.164.199.199:36938"
+      - "37.10.74.41:8080"
       - "185.202.165.1:53281"
+      - "2.139.41.14:3129"
+      - "188.164.199.199:36938"
+      - "178.33.162.89:58574"
+      - "83.56.15.57:5678"
+      - "81.0.63.214:8080"
+      - "2.139.41.14:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

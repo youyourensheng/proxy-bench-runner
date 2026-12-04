@@ -1,0 +1,78 @@
+# 地区-DK | 6 nodes
+proxies:
+  - name: "丹麦 001"
+    type: vless
+    server: 87.58.159.20
+    port: 443
+    uuid: "awlix_ir"
+    network: "tcp"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "罗马尼亚 005"
+    type: vmess
+    server: 193.29.107.237
+    port: 30000
+    cipher: "auto"
+    uuid: "2e967dd5-8d24-4099-a901-412dcb4024fd"
+    alterId: "64"
+    network: "ws"
+    tls: "true"
+    skip-cert-verify: "true"
+  - name: "🇩🇰_丹麦"
+    type: vless
+    server: 193.181.218.106
+    port: 8443
+    uuid: "b69cf773-da16-486e-afce-a45b94f998b3"
+    network: "ws"
+    tls: "true"
+    servername: "senflarelink-node-wj1gsa.pages.dev"
+    sni: "senflarelink-node-wj1gsa.pages.dev"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "🇩🇰_丹麦 (2)"
+    type: vless
+    server: 193.181.218.106
+    port: 443
+    uuid: "8fcbb453-717d-4b29-8645-7e195c8daa26"
+    network: "ws"
+    tls: "true"
+    servername: "xzf.wzs.cs.do"
+    sni: "xzf.wzs.cs.do"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "🇩🇰_丹麦 (3)"
+    type: vless
+    server: 92.113.150.35
+    port: 443
+    uuid: "8fcbb453-717d-4b29-8645-7e195c8daa26"
+    network: "ws"
+    tls: "true"
+    servername: "xzf.wzs.cs.do"
+    sni: "xzf.wzs.cs.do"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "91.132.92.231:80"
+    type: http
+    server: 91.132.92.231
+    port: 80
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-DK"
+    type: url-test
+    proxies:
+      - "丹麦 001"
+      - "罗马尼亚 005"
+      - "🇩🇰_丹麦"
+      - "🇩🇰_丹麦 (2)"
+      - "🇩🇰_丹麦 (3)"
+      - "91.132.92.231:80"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-DK

@@ -1,4 +1,4 @@
-# 地区-MD | 5 nodes
+# 地区-MD | 8 nodes
 proxies:
   - name: "乌克兰 005"
     type: vmess
@@ -37,10 +37,25 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
+  - name: "46.55.3.113:4145"
+    type: socks5
+    server: 46.55.3.113
+    port: 4145
+    # full params preserved via source subscription
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
     port: 3128
+    # full params preserved via source subscription
+  - name: "5.56.92.25:8090"
+    type: http
+    server: 5.56.92.25
+    port: 8090
+    # full params preserved via source subscription
+  - name: "87.248.171.0:49650"
+    type: http
+    server: 87.248.171.0
+    port: 49650
     # full params preserved via source subscription
 
 proxy-groups:
@@ -51,7 +66,10 @@ proxy-groups:
       - "伊朗 085"
       - "乌克兰 009"
       - "摩尔多瓦 001"
+      - "46.55.3.113:4145"
       - "45.86.86.179:3128"
+      - "5.56.92.25:8090"
+      - "87.248.171.0:49650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

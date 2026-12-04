@@ -1,6 +1,6 @@
-# 地区-SE | 23 nodes
+# 地区-SE | 24 nodes
 proxies:
-  - name: "vless-2077967442"
+  - name: "vless-2014769658"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -10,7 +10,7 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "vless-2080614540"
+  - name: "vless-2078009998"
     type: vless
     server: 138.199.55.246
     port: 52014
@@ -20,14 +20,18 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: "true"
-    client-fingerprint: "chrome"
-  - name: "shadowsocks-1959070397"
-    type: ss
-    server: 138.199.55.243
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    client-fingerprint: "safari"
+  - name: "vless-2008695909"
+    type: vless
+    server: 62.93.166.168
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: "true"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: "true"
+    client-fingerprint: "random"
   - name: "@ICV2RAY"
     type: ss
     server: 13.49.210.251
@@ -37,6 +41,11 @@ proxies:
     type: ss
     server: 51.21.253.12
     port: 58317
+    # full params preserved via source subscription
+  - name: "🇸🇪"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
     # full params preserved via source subscription
   - name: "@daredevill_404"
     type: ss
@@ -134,75 +143,64 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "🇸🇪29@exclavevpn"
-    type: hysteria2
-    server: 213.165.32.210
-    port: 8443
-    password: "6345ee32-7b62-4584-902d-07cfe588a02e"
-    tls: "false"
-    sni: "se-213-165-32-210.sslip.io"
-    skip-cert-verify: "true"
-  - name: "🇸🇪236214 | ⚡️Telegram = t.me/S..."
-    type: hysteria2
-    server: 172.238.255.24
-    port: 31443
-    password: "f8f87f99e9b828f9312359debb1a8f6e0d326e08d59c0661774a1603b822d98e"
-    tls: "false"
-    skip-cert-verify: "false"
-  - name: "🇸🇪_瑞典"
+  - name: "🇸🇪_瑞典 (4)"
     type: vless
-    server: 167.104.104.138
-    port: 8443
-    uuid: "a5194487-9b9a-462f-a047-ac7580d80201"
-    network: "ws"
-    tls: "true"
-    servername: "n.tmkkarss.online"
-    sni: "n.tmkkarss.online"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "🇸🇨_塞舌尔 (21)"
-    type: vless
-    server: 5.157.10.146
+    server: 31.207.7.198
     port: 443
-    uuid: "732255eb-8ce9-4cd5-8bdc-376bd3fa0b11"
+    uuid: "012c68c0-8f80-4f42-a6c3-1c30b775c2c1"
     tls: "true"
-    servername: "sweb1.loozerp.wiki"
-    sni: "sweb1.loozerp.wiki"
+    servername: "sub2.newvpnsubscribe.cfd"
+    sni: "sub2.newvpnsubscribe.cfd"
     flow: "xtls-rprx-vision"
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "172.232.155.226:8118"
-    type: http
-    server: 172.232.155.226
-    port: 8118
-    # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
-    type: http
-    server: 176.74.197.163
-    port: 36918
-    # full params preserved via source subscription
   - name: "194.14.207.87:80"
     type: http
     server: 194.14.207.87
     port: 80
+    # full params preserved via source subscription
+  - name: "62.60.186.155:8080"
+    type: http
+    server: 62.60.186.155
+    port: 8080
+    # full params preserved via source subscription
+  - name: "194.14.207.87:8001"
+    type: http
+    server: 194.14.207.87
+    port: 8001
+    # full params preserved via source subscription
+  - name: "176.74.192.44:24822"
+    type: http
+    server: 176.74.192.44
+    port: 24822
     # full params preserved via source subscription
   - name: "185.6.9.176:8072"
     type: http
     server: 185.6.9.176
     port: 8072
     # full params preserved via source subscription
+  - name: "176.74.197.163:36918"
+    type: http
+    server: 176.74.197.163
+    port: 36918
+    # full params preserved via source subscription
+  - name: "85.226.30.137:80"
+    type: http
+    server: 85.226.30.137
+    port: 80
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-2077967442"
-      - "vless-2080614540"
-      - "shadowsocks-1959070397"
+      - "vless-2014769658"
+      - "vless-2078009998"
+      - "vless-2008695909"
       - "@ICV2RAY"
       - "@appsooner"
+      - "🇸🇪"
       - "@daredevill_404"
       - "西班牙 002"
       - "瑞典 003"
@@ -213,14 +211,14 @@ proxy-groups:
       - "巴西 031"
       - "瑞典 018"
       - "瑞典 019"
-      - "🇸🇪29@exclavevpn"
-      - "🇸🇪236214 | ⚡️Telegram = t.me/S..."
-      - "🇸🇪_瑞典"
-      - "🇸🇨_塞舌尔 (21)"
-      - "172.232.155.226:8118"
-      - "176.74.197.163:36918"
+      - "🇸🇪_瑞典 (4)"
       - "194.14.207.87:80"
+      - "62.60.186.155:8080"
+      - "194.14.207.87:8001"
+      - "176.74.192.44:24822"
       - "185.6.9.176:8072"
+      - "176.74.197.163:36918"
+      - "85.226.30.137:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

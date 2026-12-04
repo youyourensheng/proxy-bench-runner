@@ -1,0 +1,81 @@
+# 地区-EE | 6 nodes
+proxies:
+  - name: "爱沙尼亚 001"
+    type: vless
+    server: 107.150.93.52
+    port: 443
+    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
+    network: "xhttp"
+    tls: "true"
+    servername: "30b206c7.ferrin.uk"
+    udp: "true"
+    client-fingerprint: "firefox"
+  - name: "捷克 003"
+    type: vless
+    server: 95.85.224.3
+    port: 8443
+    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
+    network: "grpc"
+    tls: "true"
+    skip-cert-verify: "false"
+    udp: "true"
+  - name: "@OutlineReleasedKey #3"
+    type: hysteria2
+    server: 94.183.170.54
+    port: 443
+    password: "89a4df1a-9b59-42e9-8dea-f859b0161d29"
+    tls: "false"
+    sni: "w2y31bt.codyone.ru"
+    skip-cert-verify: "true"
+  - name: "🇳🇱_荷兰 (23)"
+    type: vless
+    server: 193.3.189.14
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    tls: "true"
+    servername: "ea3933t.fi1.h1clayd.click"
+    sni: "ea3933t.fi1.h1clayd.click"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "🇦🇪_阿拉伯联合酋长国 (2)"
+    type: vless
+    server: 31.58.212.76
+    port: 8443
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    tls: "true"
+    servername: "frames.larchstatic.com"
+    sni: "frames.larchstatic.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "chrome"
+  - name: "🇨🇿_捷克"
+    type: vless
+    server: 87.232.116.50
+    port: 443
+    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
+    network: "grpc"
+    tls: "true"
+    servername: "7sc8q8kwlv0z9d5h.cdn.cachefleet.com"
+    sni: "7sc8q8kwlv0z9d5h.cdn.cachefleet.com"
+    skip-cert-verify: "false"
+    udp: "true"
+    client-fingerprint: "ios"
+
+proxy-groups:
+  - name: "地区-EE"
+    type: url-test
+    proxies:
+      - "爱沙尼亚 001"
+      - "捷克 003"
+      - "@OutlineReleasedKey #3"
+      - "🇳🇱_荷兰 (23)"
+      - "🇦🇪_阿拉伯联合酋长国 (2)"
+      - "🇨🇿_捷克"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-EE
