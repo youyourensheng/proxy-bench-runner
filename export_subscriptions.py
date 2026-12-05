@@ -366,7 +366,7 @@ def to_clash_yaml(nodes, group_name="AUTO"):
     for n in nodes:
         c = n.get("clash")
         # skip incomplete wireguard (missing keys => mihomo rejects whole config)
-        if c and c.get("type") == "wireguard" and not c.get("private-key"):
+        if (c and str(c.get("type","")).lower() == "wireguard") or str(n.get("type","")).lower() == "wireguard":
             continue
         if c:
             lines.append(f'  - name: "{sanitize(n["name"])}"')
