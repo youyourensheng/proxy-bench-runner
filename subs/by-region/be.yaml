@@ -1,4 +1,4 @@
-# 地区-BE | 7 nodes
+# 地区-BE | 6 nodes
 proxies:
   - name: "罗马尼亚 004"
     type: vmess
@@ -8,8 +8,8 @@ proxies:
     uuid: "ed162daa-ee20-44ed-830f-b522c501387a"
     alterId: "64"
     network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
+    tls: true
+    skip-cert-verify: true
   - name: "罗马尼亚 006"
     type: vmess
     server: 37.120.236.252
@@ -18,26 +18,26 @@ proxies:
     uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
     alterId: "64"
     network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
+    tls: true
+    skip-cert-verify: true
   - name: "BE_speednode_0001"
     type: http
     server: 146.70.123.98
     port: 443
-    tls: "true"
-    skip-cert-verify: "true"
-    udp: "true"
+    tls: true
+    skip-cert-verify: true
+    udp: true
   - name: "🇧🇪_比利时"
     type: vless
     server: 109.69.218.197
     port: 8443
     uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
     network: "grpc"
-    tls: "true"
+    tls: true
     servername: "fern-quarry.cdn.cachefleet.com"
     sni: "fern-quarry.cdn.cachefleet.com"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
     client-fingerprint: "edge"
   - name: "🇧🇪_比利时 (2)"
     type: vless
@@ -45,11 +45,11 @@ proxies:
     port: 443
     uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
     network: "grpc"
-    tls: "true"
+    tls: true
     servername: "fern-quarry.cdn.cachefleet.com"
     sni: "fern-quarry.cdn.cachefleet.com"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
     client-fingerprint: "ios"
   - name: "🇧🇪_比利时 (3)"
     type: vless
@@ -57,17 +57,12 @@ proxies:
     port: 443
     uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
     network: "grpc"
-    tls: "true"
+    tls: true
     servername: "juniper-flats.cdn.cachefleet.com"
     sni: "juniper-flats.cdn.cachefleet.com"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
     client-fingerprint: "edge"
-  - name: "34.140.137.151:80"
-    type: http
-    server: 34.140.137.151
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
@@ -79,7 +74,6 @@ proxy-groups:
       - "🇧🇪_比利时"
       - "🇧🇪_比利时 (2)"
       - "🇧🇪_比利时 (3)"
-      - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

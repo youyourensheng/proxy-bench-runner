@@ -1,4 +1,4 @@
-# 地区-CZ | 14 nodes
+# 地区-CZ | 9 nodes
 proxies:
   - name: "@Tarkshodeh"
     type: ss
@@ -9,45 +9,32 @@ proxies:
     type: http
     server: 185.216.35.66
     port: 443
-    tls: "true"
-    skip-cert-verify: "true"
-    udp: "true"
+    tls: true
+    skip-cert-verify: true
+    udp: true
   - name: "BR_speednode_0002"
     type: http
     server: 152.233.16.174
     port: 9443
     password: "None"
-    tls: "true"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "95.129.101.73:80"
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "每天更新，请加电报群防止失联"
+    type: vless
+    server: 103.119.18.30
+    port: 443
+    uuid: "8666ab45-8e3d-4988-841b-2561d91e32d5"
+    network: "ws"
+    tls: true
+    servername: "mianfei-73q.pages.dev"
+    sni: "mianfei-73q.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "213.151.79.84:8080"
     type: http
-    server: 95.129.101.73
-    port: 80
-    # full params preserved via source subscription
-  - name: "185.82.238.42:8888"
-    type: http
-    server: 185.82.238.42
-    port: 8888
-    # full params preserved via source subscription
-  - name: "147.231.163.133:80"
-    type: http
-    server: 147.231.163.133
-    port: 80
-    # full params preserved via source subscription
-  - name: "188.119.98.126:9999"
-    type: http
-    server: 188.119.98.126
-    port: 9999
-    # full params preserved via source subscription
-  - name: "185.40.80.143:4153"
-    type: http
-    server: 185.40.80.143
-    port: 4153
-    # full params preserved via source subscription
-  - name: "185.71.233.113:8080"
-    type: http
-    server: 185.71.233.113
+    server: 213.151.79.84
     port: 8080
     # full params preserved via source subscription
   - name: "176.62.237.51:1080"
@@ -55,25 +42,20 @@ proxies:
     server: 176.62.237.51
     port: 1080
     # full params preserved via source subscription
-  - name: "213.151.79.84:8080"
+  - name: "188.127.247.152:3128"
     type: http
-    server: 213.151.79.84
-    port: 8080
+    server: 188.127.247.152
+    port: 3128
     # full params preserved via source subscription
-  - name: "193.124.57.218:1080"
-    type: socks5
-    server: 193.124.57.218
-    port: 1080
-    # full params preserved via source subscription
-  - name: "78.80.149.106:1080"
-    type: socks5
-    server: 78.80.149.106
-    port: 1080
-    # full params preserved via source subscription
-  - name: "171.25.220.141:8080"
+  - name: "185.73.103.23:3128"
     type: http
-    server: 171.25.220.141
-    port: 8080
+    server: 185.73.103.23
+    port: 3128
+    # full params preserved via source subscription
+  - name: "185.40.80.143:4153"
+    type: http
+    server: 185.40.80.143
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
@@ -83,17 +65,12 @@ proxy-groups:
       - "@Tarkshodeh"
       - "🇨🇿CZ_1|3.4MB/s"
       - "BR_speednode_0002"
-      - "95.129.101.73:80"
-      - "185.82.238.42:8888"
-      - "147.231.163.133:80"
-      - "188.119.98.126:9999"
-      - "185.40.80.143:4153"
-      - "185.71.233.113:8080"
-      - "176.62.237.51:1080"
+      - "每天更新，请加电报群防止失联"
       - "213.151.79.84:8080"
-      - "193.124.57.218:1080"
-      - "78.80.149.106:1080"
-      - "171.25.220.141:8080"
+      - "176.62.237.51:1080"
+      - "188.127.247.152:3128"
+      - "185.73.103.23:3128"
+      - "185.40.80.143:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

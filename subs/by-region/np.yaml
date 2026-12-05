@@ -1,76 +1,40 @@
-# 地区-NP | 11 nodes
+# 地区-NP | 5 nodes
 proxies:
-  - name: "116.90.224.50:8080"
+  - name: "43.245.93.193:53805"
     type: http
-    server: 116.90.224.50
-    port: 8080
-    # full params preserved via source subscription
-  - name: "182.93.75.162:1080"
-    type: socks5
-    server: 182.93.75.162
-    port: 1080
-    # full params preserved via source subscription
-  - name: "110.44.115.83:8080"
-    type: http
-    server: 110.44.115.83
-    port: 8080
-    # full params preserved via source subscription
-  - name: "202.166.220.40:8080"
-    type: http
-    server: 202.166.220.40
-    port: 8080
+    server: 43.245.93.193
+    port: 53805
     # full params preserved via source subscription
   - name: "36.253.25.10:8181"
     type: http
     server: 36.253.25.10
     port: 8181
     # full params preserved via source subscription
-  - name: "103.124.97.12:8080"
+  - name: "110.34.2.225:1080"
     type: http
-    server: 103.124.97.12
-    port: 8080
-    # full params preserved via source subscription
-  - name: "110.34.8.110:8080"
-    type: http
-    server: 110.34.8.110
-    port: 8080
-    # full params preserved via source subscription
-  - name: "110.34.8.100:1080"
-    type: socks5
-    server: 110.34.8.100
+    server: 110.34.2.225
     port: 1080
     # full params preserved via source subscription
-  - name: "118.91.175.146:5678"
-    type: socks5
-    server: 118.91.175.146
-    port: 5678
-    # full params preserved via source subscription
-  - name: "36.253.25.11:8181"
+  - name: "110.34.2.197:1080"
     type: http
-    server: 36.253.25.11
-    port: 8181
+    server: 110.34.2.197
+    port: 1080
     # full params preserved via source subscription
-  - name: "182.93.82.191:8080"
+  - name: "43.245.93.193:3306"
     type: http
-    server: 182.93.82.191
-    port: 8080
+    server: 43.245.93.193
+    port: 3306
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
-      - "116.90.224.50:8080"
-      - "182.93.75.162:1080"
-      - "110.44.115.83:8080"
-      - "202.166.220.40:8080"
+      - "43.245.93.193:53805"
       - "36.253.25.10:8181"
-      - "103.124.97.12:8080"
-      - "110.34.8.110:8080"
-      - "110.34.8.100:1080"
-      - "118.91.175.146:5678"
-      - "36.253.25.11:8181"
-      - "182.93.82.191:8080"
+      - "110.34.2.225:1080"
+      - "110.34.2.197:1080"
+      - "43.245.93.193:3306"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

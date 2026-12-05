@@ -1,4 +1,4 @@
-# 地区-UZ | 11 nodes
+# 地区-UZ | 5 nodes
 proxies:
   - name: "乌兹别克斯坦 001"
     type: vmess
@@ -8,25 +8,10 @@ proxies:
     uuid: "ecba5b33-f768-4d8a-b004-b29e8e5c676f"
     alterId: "0"
     network: "ws"
-    skip-cert-verify: "true"
-  - name: "90.156.160.234:3128"
+    skip-cert-verify: true
+  - name: "94.158.53.145:3128"
     type: http
-    server: 90.156.160.234
-    port: 3128
-    # full params preserved via source subscription
-  - name: "93.188.80.28:3128"
-    type: http
-    server: 93.188.80.28
-    port: 3128
-    # full params preserved via source subscription
-  - name: "195.158.8.123:3128"
-    type: http
-    server: 195.158.8.123
-    port: 3128
-    # full params preserved via source subscription
-  - name: "87.192.231.122:3128"
-    type: http
-    server: 87.192.231.122
+    server: 94.158.53.145
     port: 3128
     # full params preserved via source subscription
   - name: "87.237.234.126:8080"
@@ -34,30 +19,15 @@ proxies:
     server: 87.237.234.126
     port: 8080
     # full params preserved via source subscription
-  - name: "87.192.243.177:8080"
-    type: http
-    server: 87.192.243.177
-    port: 8080
-    # full params preserved via source subscription
-  - name: "94.158.53.145:3128"
-    type: http
-    server: 94.158.53.145
-    port: 3128
-    # full params preserved via source subscription
-  - name: "90.156.160.234:3129"
-    type: http
-    server: 90.156.160.234
-    port: 3129
-    # full params preserved via source subscription
   - name: "195.158.8.123:3129"
     type: http
     server: 195.158.8.123
     port: 3129
     # full params preserved via source subscription
-  - name: "93.188.80.28:3129"
+  - name: "195.158.10.99:8080"
     type: http
-    server: 93.188.80.28
-    port: 3129
+    server: 195.158.10.99
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -65,16 +35,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "乌兹别克斯坦 001"
-      - "90.156.160.234:3128"
-      - "93.188.80.28:3128"
-      - "195.158.8.123:3128"
-      - "87.192.231.122:3128"
-      - "87.237.234.126:8080"
-      - "87.192.243.177:8080"
       - "94.158.53.145:3128"
-      - "90.156.160.234:3129"
+      - "87.237.234.126:8080"
       - "195.158.8.123:3129"
-      - "93.188.80.28:3129"
+      - "195.158.10.99:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-AU | 20 nodes
+# 地区-AU | 15 nodes
 proxies:
   - name: "vless-2079106498"
     type: vless
@@ -6,10 +6,10 @@ proxies:
     port: 443
     uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
     network: "tcp"
-    tls: "true"
+    tls: true
     servername: "kuruish.org"
-    skip-cert-verify: "true"
-    udp: "true"
+    skip-cert-verify: true
+    udp: true
   - name: "🇦🇺139754"
     type: ss
     server: 104.156.233.234
@@ -21,7 +21,7 @@ proxies:
     port: 443
     uuid: "8be20011-59b1-4118-91ed-83e8e6b662cd"
     network: "ws"
-    tls: "true"
+    tls: true
     servername: "f.yoptybla.ru"
     client-fingerprint: "chrome"
   - name: "澳大利亚 003"
@@ -32,20 +32,20 @@ proxies:
     uuid: "36f71b02-04bf-4ab6-8f17-850a002b448d"
     alterId: "0"
     network: "ws"
-    tls: "true"
+    tls: true
     servername: "usbk.cfip.top"
-    skip-cert-verify: "true"
-    udp: "true"
+    skip-cert-verify: true
+    udp: true
   - name: "澳大利亚 016"
     type: vless
     server: 172.105.169.70
     port: 443
     uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
     network: "tcp"
-    tls: "true"
+    tls: true
     servername: "172.105.169.70"
-    skip-cert-verify: "true"
-    udp: "true"
+    skip-cert-verify: true
+    udp: true
   - name: "澳大利亚 023"
     type: vmess
     server: 139.99.135.182
@@ -54,7 +54,7 @@ proxies:
     uuid: "e7df0582-d168-43af-bfff-90c25af7d085"
     alterId: "0"
     network: "ws"
-    skip-cert-verify: "true"
+    skip-cert-verify: true
   - name: "澳大利亚 026"
     type: vmess
     server: 119.252.190.115
@@ -63,44 +63,34 @@ proxies:
     uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
     alterId: "64"
     network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
+    tls: true
+    skip-cert-verify: true
   - name: "🇦🇺AU_1|1.3MB/s"
     type: http
     server: 103.62.50.130
     port: 443
-    tls: "true"
-    skip-cert-verify: "true"
-  - name: "🇸🇨_塞舌尔 (13)"
+    tls: true
+    skip-cert-verify: true
+  - name: "🇸🇨_塞舌尔 (6)"
     type: vless
     server: 196.242.10.38
     port: 443
     uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
     network: "grpc"
-    tls: "true"
+    tls: true
     servername: "15b171g.nl7.h1clayd.click"
     sni: "15b171g.nl7.h1clayd.click"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
     client-fingerprint: "chrome"
-  - name: "114.111.151.41:80"
-    type: http
-    server: 114.111.151.41
-    port: 80
+  - name: "168.138.9.147:1080"
+    type: socks5
+    server: 168.138.9.147
+    port: 1080
     # full params preserved via source subscription
-  - name: "144.139.247.178:58000"
-    type: http
-    server: 144.139.247.178
-    port: 58000
-    # full params preserved via source subscription
-  - name: "202.174.103.98:3128"
-    type: http
-    server: 202.174.103.98
-    port: 3128
-    # full params preserved via source subscription
-  - name: "61.29.96.146:80"
-    type: http
-    server: 61.29.96.146
+  - name: "159.196.163.64:80"
+    type: socks5
+    server: 159.196.163.64
     port: 80
     # full params preserved via source subscription
   - name: "172.105.166.114:31282"
@@ -108,35 +98,20 @@ proxies:
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
-  - name: "152.67.99.80:80"
+  - name: "134.199.160.93:8888"
     type: http
-    server: 152.67.99.80
-    port: 80
+    server: 134.199.160.93
+    port: 8888
     # full params preserved via source subscription
-  - name: "51.161.142.97:8080"
-    type: http
-    server: 51.161.142.97
-    port: 8080
-    # full params preserved via source subscription
-  - name: "159.196.182.72:8080"
-    type: http
-    server: 159.196.182.72
-    port: 8080
-    # full params preserved via source subscription
-  - name: "180.181.215.232:3129"
-    type: http
-    server: 180.181.215.232
-    port: 3129
-    # full params preserved via source subscription
-  - name: "168.138.9.147:1080"
+  - name: "103.248.47.230:1080"
     type: socks5
-    server: 168.138.9.147
+    server: 103.248.47.230
     port: 1080
     # full params preserved via source subscription
-  - name: "180.181.215.232:3128"
+  - name: "154.26.154.47:1080"
     type: http
-    server: 180.181.215.232
-    port: 3128
+    server: 154.26.154.47
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -151,18 +126,13 @@ proxy-groups:
       - "澳大利亚 023"
       - "澳大利亚 026"
       - "🇦🇺AU_1|1.3MB/s"
-      - "🇸🇨_塞舌尔 (13)"
-      - "114.111.151.41:80"
-      - "144.139.247.178:58000"
-      - "202.174.103.98:3128"
-      - "61.29.96.146:80"
-      - "172.105.166.114:31282"
-      - "152.67.99.80:80"
-      - "51.161.142.97:8080"
-      - "159.196.182.72:8080"
-      - "180.181.215.232:3129"
+      - "🇸🇨_塞舌尔 (6)"
       - "168.138.9.147:1080"
-      - "180.181.215.232:3128"
+      - "159.196.163.64:80"
+      - "172.105.166.114:31282"
+      - "134.199.160.93:8888"
+      - "103.248.47.230:1080"
+      - "154.26.154.47:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

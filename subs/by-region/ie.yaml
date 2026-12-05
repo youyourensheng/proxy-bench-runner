@@ -1,10 +1,5 @@
-# 地区-IE | 26 nodes
+# 地区-IE | 24 nodes
 proxies:
-  - name: "🇮🇪236952"
-    type: ss
-    server: 98.71.81.64
-    port: 443
-    # full params preserved via source subscription
   - name: "kurdconfig"
     type: ss
     server: 212.80.221.222
@@ -106,19 +101,19 @@ proxies:
     port: 31660
     uuid: "538d4749-33ba-435f-8fbb-57d7f22f996b"
     network: "tcp"
-    tls: "false"
-    skip-cert-verify: "false"
-    udp: "true"
+    tls: false
+    skip-cert-verify: false
+    udp: true
   - name: "爱尔兰 002"
     type: vless
     server: 54.170.137.127
     port: 443
     uuid: "fad6c240-14d0-47ce-9264-21c5f18689c1"
     network: "tcp"
-    tls: "true"
+    tls: true
     flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
   - name: "爱尔兰 003"
     type: vmess
     server: 185.108.128.57
@@ -127,33 +122,27 @@ proxies:
     uuid: "5aab3936-16d7-4377-8c33-0d77f2d295ee"
     alterId: "64"
     network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
+    tls: true
+    skip-cert-verify: true
   - name: "IE_speednode_0009"
     type: http
     server: 34.249.214.108
     port: 443
-    tls: "true"
-    skip-cert-verify: "true"
-    udp: "true"
+    tls: true
+    skip-cert-verify: true
+    udp: true
   - name: "IE_speednode_0010"
     type: http
     server: 18.200.158.139
     port: 443
-    tls: "true"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "45.94.73.133:8080"
-    type: http
-    server: 45.94.73.133
-    port: 8080
-    # full params preserved via source subscription
+    tls: true
+    skip-cert-verify: true
+    udp: true
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "🇮🇪236952"
       - "kurdconfig"
       - "@V2rayLs"
       - "@ghand_sheken"
@@ -178,7 +167,6 @@ proxy-groups:
       - "爱尔兰 003"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
-      - "45.94.73.133:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,38 +1,60 @@
-# 地区-ES | 34 nodes
+# 地区-ES | 20 nodes
 proxies:
-  - name: "vless-2074370448"
+  - name: "vless-2078008356"
     type: vless
     server: 212.227.235.66
     port: 2053
     uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a"
     network: "tcp"
-    tls: "true"
+    tls: true
     servername: "www.apple.com"
-    udp: "true"
-    client-fingerprint: "firefox"
-  - name: "shadowsocks-2064848398"
-    type: ss
-    server: 108.181.121.178
+    udp: true
+    client-fingerprint: "safari"
+  - name: "vless-2105522607"
+    type: vless
+    server: 145.249.109.248
     port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "WSyL4XTwNsdv"
-    udp: "true"
-  - name: "shadowsocks-2072360304"
+    uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
+    network: "tcp"
+    tls: true
+    servername: "mcsp.67resserv67.info"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇪🇸"
     type: ss
     server: 108.181.121.170
     port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "qItG8SueYQcP"
-    udp: "true"
+    # full params preserved via source subscription
   - name: "configprxy"
     type: ss
     server: 140.174.184.5
     port: 8388
     # full params preserved via source subscription
+  - name: "🇪🇸15"
+    type: ss
+    server: 5.188.181.201
+    port: 9031
+    # full params preserved via source subscription
+  - name: "🇪🇸03"
+    type: ss
+    server: 5.188.181.201
+    port: 9011
+    # full params preserved via source subscription
   - name: "🇮🇷02"
     type: ss
     server: 5.188.181.201
     port: 9001
+    # full params preserved via source subscription
+  - name: "🇪🇸05"
+    type: ss
+    server: 5.188.181.201
+    port: 9005
+    # full params preserved via source subscription
+  - name: "🇪🇸04"
+    type: ss
+    server: 5.188.181.201
+    port: 9040
     # full params preserved via source subscription
   - name: "西班牙 001"
     type: trojan
@@ -41,7 +63,7 @@ proxies:
     password: "humanity"
     network: "ws"
     sni: "www.calmlunch.com"
-    skip-cert-verify: "true"
+    skip-cert-verify: true
   - name: "乌克兰 003"
     type: vmess
     server: 85.90.217.42
@@ -50,37 +72,37 @@ proxies:
     uuid: "04621bae-ab36-11ec-b909-0242ac120002"
     alterId: "0"
     network: "tcp"
-    tls: "false"
+    tls: false
   - name: "乌克兰 004"
     type: vless
     server: 85.90.217.42
     port: 443
     uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
     network: "tcp"
-    tls: "true"
+    tls: true
     servername: "85.90.217.42"
-    skip-cert-verify: "true"
-    udp: "true"
+    skip-cert-verify: true
+    udp: true
   - name: "西班牙 004"
     type: vless
     server: 185.18.250.252
     port: 443
     uuid: "17540a16-a0dd-5694-7e1e-14e281ccc032"
     network: "ws"
-    tls: "true"
+    tls: true
     servername: "crm.lotussec.com"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
   - name: "西班牙 005"
     type: vless
     server: 185.18.250.127
     port: 2096
     uuid: "2ee26119-94e5-40b4-ba3a-16354021b600"
     network: "ws"
-    tls: "true"
+    tls: true
     servername: "69565ce3109804e7813f98ee.mmdbay.blog"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
     client-fingerprint: "chrome"
   - name: "西班牙 007"
     type: vmess
@@ -90,189 +112,72 @@ proxies:
     uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
     alterId: "64"
     network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
-  - name: "🇪🇸 西班牙 | ESP"
-    type: vless
-    server: 145.249.109.248
-    port: 443
-    uuid: "85efb161-05b3-4329-a061-4a9acf11cd0c"
-    network: "tcp"
-    tls: "true"
-    servername: "mcsp.67resserv67.info"
-    flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "firefox"
-  - name: "🇪🇸_西班牙 (5)"
-    type: vless
-    server: 93.93.119.91
-    port: 443
-    uuid: "8fcbb453-717d-4b29-8645-7e195c8daa26"
-    network: "ws"
-    tls: "true"
-    servername: "xzf.wzs.cs.do"
-    sni: "xzf.wzs.cs.do"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "🇪🇸_西班牙 (2)"
+    tls: true
+    skip-cert-verify: true
+  - name: "🇪🇸_西班牙"
     type: vless
     server: 194.87.45.118
     port: 443
     uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    tls: "true"
+    tls: true
     servername: "3146e2t.es15.h1clayd.shop"
     sni: "3146e2t.es15.h1clayd.shop"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
     client-fingerprint: "chrome"
-  - name: "🇪🇸_西班牙 (4)"
+  - name: "🇪🇸_西班牙 (2)"
     type: vless
     server: 46.28.71.247
     port: 443
     uuid: "12c53e32-e589-47d6-b857-e4132294f767"
-    tls: "true"
+    tls: true
     servername: "www.cloudflare.com"
     sni: "www.cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
     client-fingerprint: "chrome"
-  - name: "185.130.219.10:4153"
-    type: socks5
-    server: 185.130.219.10
-    port: 4153
-    # full params preserved via source subscription
-  - name: "35.43.246.3:31071"
-    type: http
-    server: 35.43.246.3
-    port: 31071
-    # full params preserved via source subscription
-  - name: "51.94.221.175:649"
-    type: http
-    server: 51.94.221.175
-    port: 649
-    # full params preserved via source subscription
-  - name: "35.43.246.3:47472"
-    type: http
-    server: 35.43.246.3
-    port: 47472
-    # full params preserved via source subscription
-  - name: "195.114.209.50:80"
-    type: http
-    server: 195.114.209.50
-    port: 80
-    # full params preserved via source subscription
-  - name: "185.44.232.30:53281"
-    type: http
-    server: 185.44.232.30
-    port: 53281
-    # full params preserved via source subscription
-  - name: "193.38.224.169:8081"
-    type: http
-    server: 193.38.224.169
-    port: 8081
-    # full params preserved via source subscription
-  - name: "81.34.115.5:3128"
-    type: http
-    server: 81.34.115.5
-    port: 3128
-    # full params preserved via source subscription
-  - name: "91.126.244.112:8080"
-    type: http
-    server: 91.126.244.112
-    port: 8080
-    # full params preserved via source subscription
-  - name: "37.10.74.41:8080"
-    type: http
-    server: 37.10.74.41
-    port: 8080
-    # full params preserved via source subscription
   - name: "79.116.43.39:80"
     type: http
     server: 79.116.43.39
     port: 80
     # full params preserved via source subscription
-  - name: "37.59.138.176:8080"
-    type: http
-    server: 37.59.138.176
-    port: 8080
-    # full params preserved via source subscription
-  - name: "90.161.186.147:3128"
-    type: http
-    server: 90.161.186.147
-    port: 3128
-    # full params preserved via source subscription
-  - name: "81.34.115.5:3129"
-    type: http
-    server: 81.34.115.5
-    port: 3129
-    # full params preserved via source subscription
-  - name: "185.130.219.11:4153"
-    type: http
-    server: 185.130.219.11
-    port: 4153
+  - name: "212.231.230.141:18500"
+    type: socks5
+    server: 212.231.230.141
+    port: 18500
     # full params preserved via source subscription
   - name: "178.33.162.89:58574"
     type: http
     server: 178.33.162.89
     port: 58574
     # full params preserved via source subscription
-  - name: "88.27.115.151:3128"
-    type: http
-    server: 88.27.115.151
-    port: 3128
-    # full params preserved via source subscription
-  - name: "188.164.199.199:36938"
-    type: http
-    server: 188.164.199.199
-    port: 36938
-    # full params preserved via source subscription
-  - name: "185.103.181.2:8080"
-    type: http
-    server: 185.103.181.2
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "vless-2074370448"
-      - "shadowsocks-2064848398"
-      - "shadowsocks-2072360304"
+      - "vless-2078008356"
+      - "vless-2105522607"
+      - "🇪🇸"
       - "configprxy"
+      - "🇪🇸15"
+      - "🇪🇸03"
       - "🇮🇷02"
+      - "🇪🇸05"
+      - "🇪🇸04"
       - "西班牙 001"
       - "乌克兰 003"
       - "乌克兰 004"
       - "西班牙 004"
       - "西班牙 005"
       - "西班牙 007"
-      - "🇪🇸 西班牙 | ESP"
-      - "🇪🇸_西班牙 (5)"
+      - "🇪🇸_西班牙"
       - "🇪🇸_西班牙 (2)"
-      - "🇪🇸_西班牙 (4)"
-      - "185.130.219.10:4153"
-      - "35.43.246.3:31071"
-      - "51.94.221.175:649"
-      - "35.43.246.3:47472"
-      - "195.114.209.50:80"
-      - "185.44.232.30:53281"
-      - "193.38.224.169:8081"
-      - "81.34.115.5:3128"
-      - "91.126.244.112:8080"
-      - "37.10.74.41:8080"
       - "79.116.43.39:80"
-      - "37.59.138.176:8080"
-      - "90.161.186.147:3128"
-      - "81.34.115.5:3129"
-      - "185.130.219.11:4153"
+      - "212.231.230.141:18500"
       - "178.33.162.89:58574"
-      - "88.27.115.151:3128"
-      - "188.164.199.199:36938"
-      - "185.103.181.2:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

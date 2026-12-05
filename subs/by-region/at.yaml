@@ -1,4 +1,4 @@
-# 地区-AT | 13 nodes
+# 地区-AT | 8 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -32,7 +32,7 @@ proxies:
     password: "BSs5IAVMQdYuykvDsOYZoa6gNPSGBjAbLL"
     network: "tcp"
     sni: "www.mesaly.click"
-    skip-cert-verify: "true"
+    skip-cert-verify: true
     client-fingerprint: "chrome"
   - name: "欧洲 002"
     type: vmess
@@ -42,51 +42,19 @@ proxies:
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
     network: "tcp"
-    tls: "true"
-    skip-cert-verify: "true"
+    tls: true
+    skip-cert-verify: true
   - name: "奥地利 001"
     type: vless
     server: 185.175.58.196
     port: 443
     uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
     network: "ws"
-    tls: "true"
+    tls: true
     servername: "v5-4b5.pages.dev"
-    skip-cert-verify: "false"
-    udp: "true"
+    skip-cert-verify: false
+    udp: true
     client-fingerprint: "chrome"
-  - name: "🇨🇾_塞浦路斯"
-    type: vless
-    server: 45.89.105.218
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    tls: "true"
-    servername: "e293c7t.us3.h1clayd.click"
-    sni: "e293c7t.us3.h1clayd.click"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
-    port: 80
-    # full params preserved via source subscription
-  - name: "62.99.138.162:80"
-    type: http
-    server: 62.99.138.162
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
-  - name: "90.146.196.18:8080"
-    type: http
-    server: 90.146.196.18
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
@@ -100,11 +68,6 @@ proxy-groups:
       - "罗马尼亚 002"
       - "欧洲 002"
       - "奥地利 001"
-      - "🇨🇾_塞浦路斯"
-      - "213.33.126.130:80"
-      - "62.99.138.162:80"
-      - "213.143.113.82:80"
-      - "90.146.196.18:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

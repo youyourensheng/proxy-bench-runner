@@ -8,16 +8,16 @@ proxies:
     uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
     alterId: "0"
     network: "tcp"
-    skip-cert-verify: "true"
+    skip-cert-verify: true
   - name: "伊朗 087"
     type: vless
     server: 85.133.228.198
     port: 41546
     uuid: "narcod_ping"
     network: "tcp"
-    tls: "true"
-    skip-cert-verify: "false"
-    udp: "true"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "乌克兰 010"
     type: vmess
     server: 94.131.14.177
@@ -26,7 +26,7 @@ proxies:
     uuid: "2c5fee13-f08b-4ba8-86db-27dd51cb9781"
     alterId: "0"
     network: "ws"
-    skip-cert-verify: "true"
+    skip-cert-verify: true
   - name: "摩尔多瓦 001"
     type: vmess
     server: 178.175.135.155
@@ -35,32 +35,32 @@ proxies:
     uuid: "7e4219ae-8bf1-4f79-902b-4f259c64533d"
     alterId: "64"
     network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
+    tls: true
+    skip-cert-verify: true
   - name: "🇳🇱 荷兰 | NLD 6"
     type: vless
     server: 94.103.2.48
     port: 443
     uuid: "ca416814-a49f-4994-8558-b0475df6b217"
     network: "grpc"
-    tls: "true"
+    tls: true
     servername: "www.nespresso.com"
-    udp: "true"
+    udp: true
     client-fingerprint: "firefox"
+  - name: "217.156.65.66:11080"
+    type: socks5
+    server: 217.156.65.66
+    port: 11080
+    # full params preserved via source subscription
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
     port: 3128
     # full params preserved via source subscription
-  - name: "5.56.92.25:8090"
-    type: http
-    server: 5.56.92.25
-    port: 8090
-    # full params preserved via source subscription
-  - name: "87.248.171.0:49650"
-    type: http
-    server: 87.248.171.0
-    port: 49650
+  - name: "217.156.65.66:1080"
+    type: socks5
+    server: 217.156.65.66
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -72,9 +72,9 @@ proxy-groups:
       - "乌克兰 010"
       - "摩尔多瓦 001"
       - "🇳🇱 荷兰 | NLD 6"
+      - "217.156.65.66:11080"
       - "45.86.86.179:3128"
-      - "5.56.92.25:8090"
-      - "87.248.171.0:49650"
+      - "217.156.65.66:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
