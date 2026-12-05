@@ -40,15 +40,20 @@ proxies:
     server: 194.182.178.90
     port: 3128
     # full params preserved via source subscription
-  - name: "82.137.90.220:80"
-    type: http
-    server: 82.137.90.220
-    port: 80
+  - name: "46.10.198.10:4153"
+    type: socks5
+    server: 46.10.198.10
+    port: 4153
     # full params preserved via source subscription
   - name: "213.169.33.10:8001"
     type: http
     server: 213.169.33.10
     port: 8001
+    # full params preserved via source subscription
+  - name: "82.137.90.220:80"
+    type: http
+    server: 82.137.90.220
+    port: 80
     # full params preserved via source subscription
   - name: "109.160.97.49:4145"
     type: http
@@ -80,25 +85,20 @@ proxies:
     server: 46.10.208.106
     port: 8192
     # full params preserved via source subscription
-  - name: "31.211.142.115:8192"
-    type: socks5
-    server: 31.211.142.115
-    port: 8192
-    # full params preserved via source subscription
   - name: "217.217.227.158:8081"
     type: http
     server: 217.217.227.158
     port: 8081
     # full params preserved via source subscription
+  - name: "213.149.156.87:5678"
+    type: http
+    server: 213.149.156.87
+    port: 5678
+    # full params preserved via source subscription
   - name: "31.211.130.237:8192"
     type: http
     server: 31.211.130.237
     port: 8192
-    # full params preserved via source subscription
-  - name: "85.196.179.34:8080"
-    type: http
-    server: 85.196.179.34
-    port: 8080
     # full params preserved via source subscription
   - name: "93.183.184.252:8080"
     type: http
@@ -120,18 +120,18 @@ proxy-groups:
       - "乌克兰 011"
       - "乌克兰 013"
       - "194.182.178.90:3128"
-      - "82.137.90.220:80"
+      - "46.10.198.10:4153"
       - "213.169.33.10:8001"
+      - "82.137.90.220:80"
       - "109.160.97.49:4145"
       - "46.10.209.230:8080"
       - "78.154.10.164:3128"
       - "212.5.132.74:5678"
       - "23.137.251.202:9050"
       - "46.10.208.106:8192"
-      - "31.211.142.115:8192"
       - "217.217.227.158:8081"
+      - "213.149.156.87:5678"
       - "31.211.130.237:8192"
-      - "85.196.179.34:8080"
       - "93.183.184.252:8080"
       - "194.182.178.90:1080"
     url: http://www.gstatic.com/generate_204

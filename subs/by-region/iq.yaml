@@ -1,19 +1,34 @@
-# 地区-IQ | 13 nodes
+# 地区-IQ | 17 nodes
 proxies:
   - name: "185.135.69.34:80"
     type: http
     server: 185.135.69.34
     port: 80
     # full params preserved via source subscription
+  - name: "185.166.24.221:1981"
+    type: http
+    server: 185.166.24.221
+    port: 1981
+    # full params preserved via source subscription
   - name: "62.201.217.194:8080"
     type: http
     server: 62.201.217.194
     port: 8080
     # full params preserved via source subscription
+  - name: "130.193.165.54:1080"
+    type: socks5
+    server: 130.193.165.54
+    port: 1080
+    # full params preserved via source subscription
   - name: "37.237.228.113:1080"
     type: socks5
     server: 37.237.228.113
     port: 1080
+    # full params preserved via source subscription
+  - name: "130.255.95.177:4080"
+    type: socks5
+    server: 130.255.95.177
+    port: 4080
     # full params preserved via source subscription
   - name: "62.201.217.243:40010"
     type: http
@@ -65,14 +80,22 @@ proxies:
     server: 65.20.171.253
     port: 8080
     # full params preserved via source subscription
+  - name: "185.166.24.221:1976"
+    type: http
+    server: 185.166.24.221
+    port: 1976
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IQ"
     type: url-test
     proxies:
       - "185.135.69.34:80"
+      - "185.166.24.221:1981"
       - "62.201.217.194:8080"
+      - "130.193.165.54:1080"
       - "37.237.228.113:1080"
+      - "130.255.95.177:4080"
       - "62.201.217.243:40010"
       - "159.255.160.90:5080"
       - "109.224.12.170:52015"
@@ -83,6 +106,7 @@ proxy-groups:
       - "95.170.219.13:8080"
       - "62.201.223.174:8186"
       - "65.20.171.253:8080"
+      - "185.166.24.221:1976"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

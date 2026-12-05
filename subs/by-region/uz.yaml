@@ -1,4 +1,4 @@
-# 地区-UZ | 7 nodes
+# 地区-UZ | 11 nodes
 proxies:
   - name: "乌兹别克斯坦 001"
     type: vmess
@@ -9,15 +9,35 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
+  - name: "90.156.160.234:3128"
+    type: http
+    server: 90.156.160.234
+    port: 3128
+    # full params preserved via source subscription
+  - name: "93.188.80.28:3128"
+    type: http
+    server: 93.188.80.28
+    port: 3128
+    # full params preserved via source subscription
+  - name: "195.158.8.123:3128"
+    type: http
+    server: 195.158.8.123
+    port: 3128
+    # full params preserved via source subscription
+  - name: "31.135.214.17:8026"
+    type: http
+    server: 31.135.214.17
+    port: 8026
+    # full params preserved via source subscription
+  - name: "83.222.7.47:3333"
+    type: http
+    server: 83.222.7.47
+    port: 3333
+    # full params preserved via source subscription
   - name: "94.158.53.145:3128"
     type: http
     server: 94.158.53.145
     port: 3128
-    # full params preserved via source subscription
-  - name: "87.237.234.126:8080"
-    type: http
-    server: 87.237.234.126
-    port: 8080
     # full params preserved via source subscription
   - name: "90.156.160.234:3129"
     type: http
@@ -45,8 +65,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "乌兹别克斯坦 001"
+      - "90.156.160.234:3128"
+      - "93.188.80.28:3128"
+      - "195.158.8.123:3128"
+      - "31.135.214.17:8026"
+      - "83.222.7.47:3333"
       - "94.158.53.145:3128"
-      - "87.237.234.126:8080"
       - "90.156.160.234:3129"
       - "93.188.80.28:3129"
       - "195.158.8.123:3129"

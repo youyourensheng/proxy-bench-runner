@@ -1,4 +1,4 @@
-# 地区-HU | 9 nodes
+# 地区-HU | 8 nodes
 proxies:
   - name: "匈牙利 002"
     type: vmess
@@ -10,11 +10,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "109.61.117.11:1080"
-    type: socks5
-    server: 109.61.117.11
-    port: 1080
-    # full params preserved via source subscription
   - name: "89.186.119.140:8080"
     type: http
     server: 89.186.119.140
@@ -56,7 +51,6 @@ proxy-groups:
     type: url-test
     proxies:
       - "匈牙利 002"
-      - "109.61.117.11:1080"
       - "89.186.119.140:8080"
       - "85.238.74.91:8080"
       - "92.249.221.91:8080"

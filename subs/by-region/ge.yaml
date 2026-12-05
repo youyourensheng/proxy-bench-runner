@@ -1,4 +1,4 @@
-# 地区-GE | 18 nodes
+# 地区-GE | 21 nodes
 proxies:
   - name: "80.241.251.54:8080"
     type: http
@@ -13,6 +13,16 @@ proxies:
   - name: "85.117.56.104:8080"
     type: http
     server: 85.117.56.104
+    port: 8080
+    # full params preserved via source subscription
+  - name: "178.134.100.66:8080"
+    type: http
+    server: 178.134.100.66
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.117.61.108:8080"
+    type: http
+    server: 85.117.61.108
     port: 8080
     # full params preserved via source subscription
   - name: "2.57.218.132:8080"
@@ -50,6 +60,11 @@ proxies:
     server: 92.51.97.3
     port: 8080
     # full params preserved via source subscription
+  - name: "85.117.32.166:4153"
+    type: socks5
+    server: 85.117.32.166
+    port: 4153
+    # full params preserved via source subscription
   - name: "5.187.9.10:8080"
     type: http
     server: 5.187.9.10
@@ -70,25 +85,25 @@ proxies:
     server: 62.3.30.26
     port: 8080
     # full params preserved via source subscription
+  - name: "81.16.245.179:53281"
+    type: http
+    server: 81.16.245.179
+    port: 53281
+    # full params preserved via source subscription
   - name: "85.118.105.20:41128"
     type: http
     server: 85.118.105.20
     port: 41128
-    # full params preserved via source subscription
-  - name: "134.19.254.2:21231"
-    type: http
-    server: 134.19.254.2
-    port: 21231
     # full params preserved via source subscription
   - name: "85.118.105.20:45227"
     type: http
     server: 85.118.105.20
     port: 45227
     # full params preserved via source subscription
-  - name: "134.19.254.2:4153"
+  - name: "178.134.100.66:80"
     type: http
-    server: 134.19.254.2
-    port: 4153
+    server: 178.134.100.66
+    port: 80
     # full params preserved via source subscription
 
 proxy-groups:
@@ -98,6 +113,8 @@ proxy-groups:
       - "80.241.251.54:8080"
       - "85.117.62.70:8080"
       - "85.117.56.104:8080"
+      - "178.134.100.66:8080"
+      - "85.117.61.108:8080"
       - "2.57.218.132:8080"
       - "85.117.61.111:8080"
       - "94.43.164.242:8080"
@@ -105,14 +122,15 @@ proxy-groups:
       - "2.57.218.130:8080"
       - "2.57.218.131:8080"
       - "92.51.97.3:8080"
+      - "85.117.32.166:4153"
       - "5.187.9.10:8080"
       - "31.146.116.18:8080"
       - "31.146.216.246:8080"
       - "62.3.30.26:8080"
+      - "81.16.245.179:53281"
       - "85.118.105.20:41128"
-      - "134.19.254.2:21231"
       - "85.118.105.20:45227"
-      - "134.19.254.2:4153"
+      - "178.134.100.66:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-IR | 65 nodes
+# 地区-IR | 70 nodes
 proxies:
   - name: "@meliproxyy"
     type: ss
@@ -187,6 +187,16 @@ proxies:
     server: 158.58.187.50
     port: 3128
     # full params preserved via source subscription
+  - name: "185.145.185.218:8080"
+    type: http
+    server: 185.145.185.218
+    port: 8080
+    # full params preserved via source subscription
+  - name: "46.209.207.158:8080"
+    type: http
+    server: 46.209.207.158
+    port: 8080
+    # full params preserved via source subscription
   - name: "46.209.30.11:8080"
     type: http
     server: 46.209.30.11
@@ -207,20 +217,25 @@ proxies:
     server: 185.83.182.197
     port: 443
     # full params preserved via source subscription
-  - name: "89.44.241.98:1080"
+  - name: "80.191.46.62:1090"
     type: http
-    server: 89.44.241.98
-    port: 1080
+    server: 80.191.46.62
+    port: 1090
+    # full params preserved via source subscription
+  - name: "5.63.9.218:10808"
+    type: http
+    server: 5.63.9.218
+    port: 10808
     # full params preserved via source subscription
   - name: "178.252.134.190:3128"
     type: http
     server: 178.252.134.190
     port: 3128
     # full params preserved via source subscription
-  - name: "195.181.40.34:8080"
+  - name: "89.44.241.98:1080"
     type: http
-    server: 195.181.40.34
-    port: 8080
+    server: 89.44.241.98
+    port: 1080
     # full params preserved via source subscription
   - name: "193.176.242.186:80"
     type: http
@@ -312,6 +327,11 @@ proxies:
     server: 80.191.46.61
     port: 1090
     # full params preserved via source subscription
+  - name: "5.63.9.218:10818"
+    type: http
+    server: 5.63.9.218
+    port: 10818
+    # full params preserved via source subscription
   - name: "158.58.187.50:3129"
     type: http
     server: 158.58.187.50
@@ -331,6 +351,11 @@ proxies:
     type: http
     server: 81.90.158.110
     port: 3128
+    # full params preserved via source subscription
+  - name: "151.233.50.238:1080"
+    type: http
+    server: 151.233.50.238
+    port: 1080
     # full params preserved via source subscription
   - name: "46.249.123.146:514"
     type: http
@@ -382,14 +407,14 @@ proxies:
     server: 94.74.131.234
     port: 80
     # full params preserved via source subscription
-  - name: "94.74.163.218:80"
-    type: http
-    server: 94.74.163.218
-    port: 80
-    # full params preserved via source subscription
   - name: "94.74.163.195:80"
     type: http
     server: 94.74.163.195
+    port: 80
+    # full params preserved via source subscription
+  - name: "94.74.163.218:80"
+    type: http
+    server: 94.74.163.218
     port: 80
     # full params preserved via source subscription
   - name: "94.74.163.220:80"
@@ -429,13 +454,16 @@ proxy-groups:
       - "伊朗 084"
       - "158.58.187.50:8080"
       - "158.58.187.50:3128"
+      - "185.145.185.218:8080"
+      - "46.209.207.158:8080"
       - "46.209.30.11:8080"
       - "94.183.6.226:9090"
       - "94.182.177.92:80"
       - "185.83.182.197:443"
-      - "89.44.241.98:1080"
+      - "80.191.46.62:1090"
+      - "5.63.9.218:10808"
       - "178.252.134.190:3128"
-      - "195.181.40.34:8080"
+      - "89.44.241.98:1080"
       - "193.176.242.186:80"
       - "193.151.130.114:8086"
       - "185.49.96.89:8080"
@@ -454,10 +482,12 @@ proxy-groups:
       - "5.200.72.62:3129"
       - "5.200.72.61:3129"
       - "80.191.46.61:1090"
+      - "5.63.9.218:10818"
       - "158.58.187.50:3129"
       - "78.38.67.95:4153"
       - "87.107.109.254:2180"
       - "81.90.158.110:3128"
+      - "151.233.50.238:1080"
       - "46.249.123.146:514"
       - "85.185.238.74:8080"
       - "46.209.196.146:8080"
@@ -468,8 +498,8 @@ proxy-groups:
       - "81.12.122.10:8080"
       - "84.241.8.234:8080"
       - "94.74.131.234:80"
-      - "94.74.163.218:80"
       - "94.74.163.195:80"
+      - "94.74.163.218:80"
       - "94.74.163.220:80"
       - "109.238.181.53:8083"
     url: http://www.gstatic.com/generate_204

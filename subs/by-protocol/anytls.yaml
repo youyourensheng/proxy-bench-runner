@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 9 nodes
+# 协议-AnyTLS | 10 nodes
 proxies:
   - name: "🇹🇼_TW_台湾_IPV4"
     type: anytls
@@ -75,6 +75,13 @@ proxies:
     server: 2902c46c8493@ibsdsf.df6h451rh.xin
     port: 443
     # full params preserved via source subscription
+  - name: "CA - zhuhai.uk"
+    type: anytls
+    server: im.lovehk.xyz
+    port: 443
+    password: "186f91b5-400a-40aa-9c47-d811865a358c"
+    sni: "im.lovehk.xyz"
+    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -89,6 +96,7 @@ proxy-groups:
       - "🇹🇼 🇨🇳 台湾 | TWN"
       - "CA - zhuhai.uk"
       - "HK - zhuhai.uk 03"
+      - "CA - zhuhai.uk"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

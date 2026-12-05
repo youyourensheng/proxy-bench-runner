@@ -1,4 +1,4 @@
-# 地区-ES | 29 nodes
+# 地区-ES | 32 nodes
 proxies:
   - name: "vless-2078008356"
     type: vless
@@ -138,6 +138,16 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "35.43.246.3:47472"
+    type: http
+    server: 35.43.246.3
+    port: 47472
+    # full params preserved via source subscription
+  - name: "35.43.246.3:17420"
+    type: http
+    server: 35.43.246.3
+    port: 17420
+    # full params preserved via source subscription
   - name: "195.114.209.50:80"
     type: http
     server: 195.114.209.50
@@ -167,6 +177,11 @@ proxies:
     type: http
     server: 79.116.43.39
     port: 80
+    # full params preserved via source subscription
+  - name: "2.139.41.14:3129"
+    type: http
+    server: 2.139.41.14
+    port: 3129
     # full params preserved via source subscription
   - name: "212.231.230.141:18500"
     type: socks5
@@ -220,12 +235,15 @@ proxy-groups:
       - "西班牙 007"
       - "🇪🇸_西班牙"
       - "🇪🇸_西班牙 (2)"
+      - "35.43.246.3:47472"
+      - "35.43.246.3:17420"
       - "195.114.209.50:80"
       - "91.126.244.112:8080"
       - "193.38.224.169:8081"
       - "185.202.165.1:53281"
       - "81.34.115.5:3128"
       - "79.116.43.39:80"
+      - "2.139.41.14:3129"
       - "212.231.230.141:18500"
       - "178.33.162.89:58574"
       - "188.164.199.199:36938"

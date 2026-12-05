@@ -1,0 +1,48 @@
+# 地区-YT | 6 nodes
+proxies:
+  - name: "41.242.119.123:50003"
+    type: http
+    server: 41.242.119.123
+    port: 50003
+    # full params preserved via source subscription
+  - name: "41.242.119.123:50002"
+    type: http
+    server: 41.242.119.123
+    port: 50002
+    # full params preserved via source subscription
+  - name: "41.242.117.3:50002"
+    type: http
+    server: 41.242.117.3
+    port: 50002
+    # full params preserved via source subscription
+  - name: "41.242.116.150:50000"
+    type: http
+    server: 41.242.116.150
+    port: 50000
+    # full params preserved via source subscription
+  - name: "41.242.118.200:50000"
+    type: http
+    server: 41.242.118.200
+    port: 50000
+    # full params preserved via source subscription
+  - name: "41.242.117.3:50003"
+    type: http
+    server: 41.242.117.3
+    port: 50003
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-YT"
+    type: url-test
+    proxies:
+      - "41.242.119.123:50003"
+      - "41.242.119.123:50002"
+      - "41.242.117.3:50002"
+      - "41.242.116.150:50000"
+      - "41.242.118.200:50000"
+      - "41.242.117.3:50003"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-YT

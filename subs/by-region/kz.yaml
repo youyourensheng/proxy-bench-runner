@@ -1,4 +1,4 @@
-# 地区-KZ | 17 nodes
+# 地区-KZ | 18 nodes
 proxies:
   - name: "罗马尼亚 001"
     type: vmess
@@ -28,6 +28,11 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
+  - name: "188.241.217.138:3128"
+    type: http
+    server: 188.241.217.138
+    port: 3128
+    # full params preserved via source subscription
   - name: "91.207.75.98:3128"
     type: http
     server: 91.207.75.98
@@ -106,6 +111,7 @@ proxy-groups:
       - "罗马尼亚 001"
       - "哈萨克斯坦 002"
       - "哈萨克斯坦 003"
+      - "188.241.217.138:3128"
       - "91.207.75.98:3128"
       - "92.46.70.174:1080"
       - "176.12.72.62:3128"
