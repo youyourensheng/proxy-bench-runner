@@ -1,6 +1,6 @@
-# 地区-DK | 6 nodes
+# 地区-DK | 9 nodes
 proxies:
-  - name: "丹麦 001"
+  - name: "丹麦 002"
     type: vless
     server: 87.58.159.20
     port: 443
@@ -55,22 +55,40 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
+  - name: "194.150.110.134:80"
+    type: http
+    server: 194.150.110.134
+    port: 80
+    # full params preserved via source subscription
   - name: "91.132.92.231:80"
     type: http
     server: 91.132.92.231
     port: 80
+    # full params preserved via source subscription
+  - name: "93.167.245.6:4145"
+    type: http
+    server: 93.167.245.6
+    port: 4145
+    # full params preserved via source subscription
+  - name: "2.110.43.58:1080"
+    type: socks5
+    server: 2.110.43.58
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-DK"
     type: url-test
     proxies:
-      - "丹麦 001"
+      - "丹麦 002"
       - "罗马尼亚 005"
       - "🇩🇰_丹麦"
       - "🇩🇰_丹麦 (2)"
       - "🇩🇰_丹麦 (3)"
+      - "194.150.110.134:80"
       - "91.132.92.231:80"
+      - "93.167.245.6:4145"
+      - "2.110.43.58:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

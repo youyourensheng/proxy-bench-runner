@@ -1,4 +1,4 @@
-# 地区-HU | 8 nodes
+# 地区-HU | 7 nodes
 proxies:
   - name: "匈牙利 002"
     type: vmess
@@ -10,40 +10,35 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "109.61.117.11:1080"
-    type: socks5
-    server: 109.61.117.11
-    port: 1080
-    # full params preserved via source subscription
-  - name: "89.135.59.65:8090"
+  - name: "85.238.74.91:8080"
     type: http
-    server: 89.135.59.65
-    port: 8090
+    server: 85.238.74.91
+    port: 8080
     # full params preserved via source subscription
   - name: "94.21.216.125:9999"
     type: http
     server: 94.21.216.125
     port: 9999
     # full params preserved via source subscription
-  - name: "85.238.74.91:8080"
+  - name: "79.172.212.71:1080"
     type: http
-    server: 85.238.74.91
+    server: 79.172.212.71
+    port: 1080
+    # full params preserved via source subscription
+  - name: "92.249.135.240:8080"
+    type: http
+    server: 92.249.135.240
     port: 8080
     # full params preserved via source subscription
-  - name: "46.107.230.122:1080"
+  - name: "79.120.167.70:8080"
     type: http
-    server: 46.107.230.122
-    port: 1080
+    server: 79.120.167.70
+    port: 8080
     # full params preserved via source subscription
   - name: "31.46.33.59:53281"
     type: http
     server: 31.46.33.59
     port: 53281
-    # full params preserved via source subscription
-  - name: "84.2.209.55:8080"
-    type: http
-    server: 84.2.209.55
-    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -51,13 +46,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "匈牙利 002"
-      - "109.61.117.11:1080"
-      - "89.135.59.65:8090"
-      - "94.21.216.125:9999"
       - "85.238.74.91:8080"
-      - "46.107.230.122:1080"
+      - "94.21.216.125:9999"
+      - "79.172.212.71:1080"
+      - "92.249.135.240:8080"
+      - "79.120.167.70:8080"
       - "31.46.33.59:53281"
-      - "84.2.209.55:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,24 +1,63 @@
-# 协议-AnyTLS | 11 nodes
+# 协议-AnyTLS | 7 nodes
 proxies:
-  - name: "🇭🇰 香港2|@ripaojiedian"
+  - name: "🇹🇼_TW_台湾_IPV4"
     type: anytls
-    server: ibsdsf.df6h451rh.xin
+    server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
-    password: "2902c46c8493"
-    sni: "docs.microsoft.com"
+    password: "0324fbc29561"
+    tls: "true"
+    servername: "px.ads.linkedin.com"
+    sni: "px.ads.linkedin.com"
     skip-cert-verify: "true"
-    udp: "true"
     client-fingerprint: "chrome"
-  - name: "🇹🇼 🇨🇳 台湾 | TWN"
+  - name: "🇹🇼_TW_台湾_IPV4 (2)"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: 443
     password: "0324fbc29561"
+    tls: "true"
+    servername: "docs.microsoft.com"
     sni: "docs.microsoft.com"
     skip-cert-verify: "true"
-    udp: "true"
     client-fingerprint: "chrome"
-  - name: "🇹🇼 🇨🇳 台湾 | TWN 2"
+  - name: "🇭🇰_HK_香港_IPV4"
+    type: anytls
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: "0324fbc29561"
+    tls: "true"
+    servername: "images.ctfassets.net"
+    sni: "images.ctfassets.net"
+    skip-cert-verify: "true"
+    client-fingerprint: "chrome"
+  - name: "🇹🇼_TW_台湾_IPV4 (3)"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: 443
+    password: "2902c46c8493"
+    tls: "true"
+    servername: "docs.microsoft.com"
+    sni: "docs.microsoft.com"
+    skip-cert-verify: "true"
+  - name: "🇭🇰_HK_香港_IPV4 (2)"
+    type: anytls
+    server: ibsdsf.df6h451rh.xin
+    port: 443
+    password: "2902c46c8493"
+    tls: "true"
+    servername: "docs.microsoft.com"
+    sni: "docs.microsoft.com"
+    skip-cert-verify: "true"
+  - name: "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
+    type: anytls
+    server: sdf65h46wr.df6h451rh.xin
+    port: 443
+    password: "0324fbc29561"
+    tls: "true"
+    servername: "images.ctfassets.net"
+    sni: "images.ctfassets.net"
+    skip-cert-verify: "true"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
@@ -26,83 +65,18 @@ proxies:
     sni: "px.ads.linkedin.com"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "🇹🇼 🇨🇳 台湾 | TWN 4"
-    type: anytls
-    server: mfjh645drfj1dr6j5.df6h451rh.xin
-    port: 443
-    password: "0324fbc29561"
-    sni: "px.ads.linkedin.com"
-    skip-cert-verify: "true"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "🇭🇰 香港 | HKG 28"
-    type: anytls
-    server: sfu.gosthk.site
-    port: 57180
-    password: "8b29d12c-cba2-4024-9c2b-22852a2261ad"
-    sni: "sfu.gosthk.site"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "🇹🇼 🇨🇳 台湾 | TWN 3"
-    type: anytls
-    server: sdf65h46wr.df6h451rh.xin
-    port: 443
-    password: "0324fbc29561"
-    sni: "images.ctfassets.net"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "🇭🇰 香港 | HKG 5"
-    type: anytls
-    server: 5641sdds.df6h451rh.xin
-    port: 443
-    password: "0324fbc29561"
-    sni: "images.ctfassets.net"
-    skip-cert-verify: "true"
-  - name: "🇯🇵 日本 | JPN 2"
-    type: anytls
-    server: media.gosthk.site
-    port: 57180
-    password: "cc9b1c36-62ea-4f92-91f6-db4fc0db8a7d"
-    sni: "media.gosthk.site"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "🇯🇵 日本 | JPN 3"
-    type: anytls
-    server: im.frnhk.xyz
-    port: 443
-    password: "0ae9d5b6-3130-4c5f-8a2c-09532b5f7cd1"
-    sni: "im.frnhk.xyz"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: 443
-    password: "2902c46c8493"
-    sni: "docs.microsoft.com"
-    skip-cert-verify: "true"
-    udp: "true"
-  - name: "US - zhuhai.uk 03"
-    type: http
-    server: 0324fbc29561@sdf65h46wr.df6h451rh.xin
-    port: 443
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "协议-AnyTLS"
     type: url-test
     proxies:
-      - "🇭🇰 香港2|@ripaojiedian"
+      - "🇹🇼_TW_台湾_IPV4"
+      - "🇹🇼_TW_台湾_IPV4 (2)"
+      - "🇭🇰_HK_香港_IPV4"
+      - "🇹🇼_TW_台湾_IPV4 (3)"
+      - "🇭🇰_HK_香港_IPV4 (2)"
+      - "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
       - "🇹🇼 🇨🇳 台湾 | TWN"
-      - "🇹🇼 🇨🇳 台湾 | TWN 2"
-      - "🇹🇼 🇨🇳 台湾 | TWN 4"
-      - "🇭🇰 香港 | HKG 28"
-      - "🇹🇼 🇨🇳 台湾 | TWN 3"
-      - "🇭🇰 香港 | HKG 5"
-      - "🇯🇵 日本 | JPN 2"
-      - "🇯🇵 日本 | JPN 3"
-      - "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3"
-      - "US - zhuhai.uk 03"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

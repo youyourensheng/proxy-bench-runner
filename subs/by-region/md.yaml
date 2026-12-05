@@ -1,6 +1,6 @@
 # 地区-MD | 8 nodes
 proxies:
-  - name: "乌克兰 005"
+  - name: "乌克兰 006"
     type: vmess
     server: 94.131.9.155
     port: 38854
@@ -9,7 +9,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: "true"
-  - name: "伊朗 085"
+  - name: "伊朗 087"
     type: vless
     server: 85.133.228.198
     port: 41546
@@ -18,7 +18,7 @@ proxies:
     tls: "true"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "乌克兰 009"
+  - name: "乌克兰 010"
     type: vmess
     server: 94.131.14.177
     port: 2082
@@ -37,11 +37,16 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "46.55.3.113:4145"
-    type: socks5
-    server: 46.55.3.113
-    port: 4145
-    # full params preserved via source subscription
+  - name: "🇳🇱 荷兰 | NLD 6"
+    type: vless
+    server: 94.103.2.48
+    port: 443
+    uuid: "ca416814-a49f-4994-8558-b0475df6b217"
+    network: "grpc"
+    tls: "true"
+    servername: "www.nespresso.com"
+    udp: "true"
+    client-fingerprint: "firefox"
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
@@ -62,11 +67,11 @@ proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "乌克兰 005"
-      - "伊朗 085"
-      - "乌克兰 009"
+      - "乌克兰 006"
+      - "伊朗 087"
+      - "乌克兰 010"
       - "摩尔多瓦 001"
-      - "46.55.3.113:4145"
+      - "🇳🇱 荷兰 | NLD 6"
       - "45.86.86.179:3128"
       - "5.56.92.25:8090"
       - "87.248.171.0:49650"

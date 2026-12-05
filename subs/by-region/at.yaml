@@ -44,7 +44,7 @@ proxies:
     network: "tcp"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "日期：12-04"
+  - name: "奥地利 001"
     type: vless
     server: 185.175.58.196
     port: 443
@@ -52,7 +52,6 @@ proxies:
     network: "ws"
     tls: "true"
     servername: "v5-4b5.pages.dev"
-    sni: "v5-4b5.pages.dev"
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
@@ -68,11 +67,6 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
   - name: "213.33.126.130:80"
     type: http
     server: 213.33.126.130
@@ -81,6 +75,11 @@ proxies:
   - name: "62.99.138.162:80"
     type: http
     server: 62.99.138.162
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
     port: 80
     # full params preserved via source subscription
   - name: "90.146.196.18:8080"
@@ -100,11 +99,11 @@ proxy-groups:
       - "🇦🇹"
       - "罗马尼亚 002"
       - "欧洲 002"
-      - "日期：12-04"
+      - "奥地利 001"
       - "🇨🇾_塞浦路斯"
-      - "213.143.113.82:80"
       - "213.33.126.130:80"
       - "62.99.138.162:80"
+      - "213.143.113.82:80"
       - "90.146.196.18:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

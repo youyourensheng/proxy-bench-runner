@@ -1,20 +1,23 @@
-# 地区-CH | 25 nodes
+# 地区-CH | 30 nodes
 proxies:
-  - name: "shadowsocks-1959069398"
+  - name: "shadowsocks-1959070398"
     type: ss
-    server: 186.190.215.251
+    server: 23.166.88.127
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: "true"
-  - name: "shadowsocks-2072423676"
-    type: ss
-    server: 208.69.78.133
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "ncIkubmoDGslAA"
+  - name: "vless-2078012477"
+    type: vless
+    server: 208.69.78.217
+    port: 2053
+    uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
+    network: "tcp"
+    tls: "true"
+    servername: "www.apple.com"
     udp: "true"
-  - name: "vless-2078009936"
+    client-fingerprint: "ios"
+  - name: "vless-2079257451"
     type: vless
     server: 134.195.199.16
     port: 52014
@@ -23,16 +26,6 @@ proxies:
     tls: "true"
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    udp: "true"
-    client-fingerprint: "edge"
-  - name: "vless-2079818386"
-    type: vless
-    server: 208.69.78.217
-    port: 2053
-    uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
-    network: "tcp"
-    tls: "true"
-    servername: "www.apple.com"
     udp: "true"
     client-fingerprint: "chrome"
   - name: "vless-2078010034"
@@ -46,6 +39,27 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "ios"
+  - name: "shadowsocks-1959069398"
+    type: ss
+    server: 186.190.215.251
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: "true"
+  - name: "shadowsocks-1957196916"
+    type: ss
+    server: 79.127.184.75
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: "true"
+  - name: "shadowsocks-1959050517"
+    type: ss
+    server: 23.166.88.189
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: "true"
   - name: "vless-2078010003"
     type: vless
     server: 186.190.215.12
@@ -57,25 +71,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "safari"
-  - name: "vmess-2094686997"
-    type: vmess
-    server: 186.190.215.4
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: "true"
-    servername: "xmfhlpy.com"
-    skip-cert-verify: "false"
-    udp: "true"
-  - name: "shadowsocks-1959069401"
-    type: ss
-    server: 79.127.184.104
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: "true"
   - name: "vless-2008694960"
     type: vless
     server: 186.190.215.47
@@ -87,24 +82,19 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: "true"
     client-fingerprint: "random"
+  - name: "@ICV2RAY"
+    type: ss
+    server: 208.69.78.133
+    port: 443
+    # full params preserved via source subscription
   - name: "🩵+@Azarakhsh_Proxy+🩷"
     type: ss
     server: 156.146.62.162
     port: 443
     # full params preserved via source subscription
-  - name: "@V2rayNGVPN"
+  - name: "🇨🇭"
     type: ss
-    server: 23.166.88.127
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@V2ray_Alpha🐮"
-    type: ss
-    server: 23.166.88.189
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@ICV2RAY"
-    type: ss
-    server: 79.127.184.75
+    server: 79.127.184.104
     port: 19999
     # full params preserved via source subscription
   - name: "瑞士 004"
@@ -116,7 +106,7 @@ proxies:
     tls: "false"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "瑞士 008"
+  - name: "瑞士 010"
     type: vless
     server: 179.43.187.67
     port: 443
@@ -175,66 +165,101 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "185.85.111.18:80"
+  - name: "194.182.163.117:3128"
     type: http
-    server: 185.85.111.18
-    port: 80
-    # full params preserved via source subscription
-  - name: "165.225.66.43:11588"
-    type: http
-    server: 165.225.66.43
-    port: 11588
-    # full params preserved via source subscription
-  - name: "62.220.129.81:8080"
-    type: http
-    server: 62.220.129.81
-    port: 8080
-    # full params preserved via source subscription
-  - name: "51.103.137.65:80"
-    type: http
-    server: 51.103.137.65
-    port: 80
-    # full params preserved via source subscription
-  - name: "185.195.71.218:18080"
-    type: socks5
-    server: 185.195.71.218
-    port: 18080
+    server: 194.182.163.117
+    port: 3128
     # full params preserved via source subscription
   - name: "217.162.8.134:80"
     type: http
     server: 217.162.8.134
     port: 80
     # full params preserved via source subscription
+  - name: "185.85.111.18:80"
+    type: http
+    server: 185.85.111.18
+    port: 80
+    # full params preserved via source subscription
+  - name: "165.225.66.41:11588"
+    type: http
+    server: 165.225.66.41
+    port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.42:11588"
+    type: http
+    server: 165.225.66.42
+    port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.43:11588"
+    type: http
+    server: 165.225.66.43
+    port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.41:11589"
+    type: http
+    server: 165.225.66.41
+    port: 11589
+    # full params preserved via source subscription
+  - name: "165.225.66.42:11589"
+    type: http
+    server: 165.225.66.42
+    port: 11589
+    # full params preserved via source subscription
+  - name: "62.220.129.81:8080"
+    type: http
+    server: 62.220.129.81
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.195.71.218:18080"
+    type: socks5
+    server: 185.195.71.218
+    port: 18080
+    # full params preserved via source subscription
+  - name: "51.103.137.65:80"
+    type: http
+    server: 51.103.137.65
+    port: 80
+    # full params preserved via source subscription
+  - name: "194.87.96.31:1080"
+    type: socks5
+    server: 194.87.96.31
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CH"
     type: url-test
     proxies:
-      - "shadowsocks-1959069398"
-      - "shadowsocks-2072423676"
-      - "vless-2078009936"
-      - "vless-2079818386"
+      - "shadowsocks-1959070398"
+      - "vless-2078012477"
+      - "vless-2079257451"
       - "vless-2078010034"
+      - "shadowsocks-1959069398"
+      - "shadowsocks-1957196916"
+      - "shadowsocks-1959050517"
       - "vless-2078010003"
-      - "vmess-2094686997"
-      - "shadowsocks-1959069401"
       - "vless-2008694960"
-      - "🩵+@Azarakhsh_Proxy+🩷"
-      - "@V2rayNGVPN"
-      - "@V2ray_Alpha🐮"
       - "@ICV2RAY"
+      - "🩵+@Azarakhsh_Proxy+🩷"
+      - "🇨🇭"
       - "瑞士 004"
-      - "瑞士 008"
+      - "瑞士 010"
       - "每天更新，请加电报群防止失联"
       - "🇨🇭_瑞士 (6)"
       - "🇨🇭_瑞士 (2)"
       - "🇨🇭_瑞士 (5)"
-      - "185.85.111.18:80"
-      - "165.225.66.43:11588"
-      - "62.220.129.81:8080"
-      - "51.103.137.65:80"
-      - "185.195.71.218:18080"
+      - "194.182.163.117:3128"
       - "217.162.8.134:80"
+      - "185.85.111.18:80"
+      - "165.225.66.41:11588"
+      - "165.225.66.42:11588"
+      - "165.225.66.43:11588"
+      - "165.225.66.41:11589"
+      - "165.225.66.42:11589"
+      - "62.220.129.81:8080"
+      - "185.195.71.218:18080"
+      - "51.103.137.65:80"
+      - "194.87.96.31:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

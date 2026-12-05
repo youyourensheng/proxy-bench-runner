@@ -1,0 +1,24 @@
+# 协议-WireGuard | 2 nodes
+proxies:
+  - name: "🇨🇳CN_2|2.4MB/s"
+    type: wireguard
+    server: 8.6.112.30
+    port: 1014
+    udp: "true"
+  - name: "❓Other_2|1.5MB/s"
+    type: wireguard
+    server: 8.6.112.51
+    port: 7559
+    udp: "true"
+
+proxy-groups:
+  - name: "协议-WireGuard"
+    type: url-test
+    proxies:
+      - "🇨🇳CN_2|2.4MB/s"
+      - "❓Other_2|1.5MB/s"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,协议-WireGuard

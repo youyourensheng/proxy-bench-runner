@@ -1,26 +1,6 @@
-# 地区-NE | 7 nodes
+# 地区-NE | 5 nodes
 proxies:
-  - name: "vless-2087534556"
-    type: vless
-    server: 196.196.148.225
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    network: "grpc"
-    tls: "true"
-    servername: "e6d5a0g.nl10.h1clayd.click"
-    udp: "true"
-    client-fingerprint: "firefox"
-  - name: "🇵🇱 波兰 | POL"
-    type: vless
-    server: 196.196.148.247
-    port: 443
-    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
-    network: "tcp"
-    tls: "true"
-    servername: "6bab49t.pl4.h1clayd.click"
-    udp: "true"
-    client-fingerprint: "firefox"
-  - name: "🇸🇨_塞舌尔 (12)"
+  - name: "🇸🇨_塞舌尔 (9)"
     type: vless
     server: 196.196.148.85
     port: 443
@@ -30,34 +10,26 @@ proxies:
     sni: "5d0319t.nl7.h1clayd.click"
     skip-cert-verify: "false"
     udp: "true"
-    client-fingerprint: "firefox"
-  - name: "🇸🇨_塞舌尔 (17)"
+    client-fingerprint: "chrome"
+  - name: "🇸🇨_塞舌尔 (22)"
     type: vless
-    server: 196.196.148.90
+    server: 196.196.148.227
     port: 443
-    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
     tls: "true"
-    servername: "7aa271t.es9.h1clayd.click"
-    sni: "7aa271t.es9.h1clayd.click"
-    flow: "xtls-rprx-vision"
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    sni: "6d0d3ct.se5.h1clayd.shop"
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "firefox"
-  - name: "🇸🇨_塞舌尔 (19)"
-    type: vless
-    server: 196.196.148.211
-    port: 443
-    uuid: "cc7e05d4-33de-4fc5-862b-391484e5ae28"
-    tls: "true"
-    servername: "6583f4t.ge2.h1clayd.shop"
-    sni: "6583f4t.ge2.h1clayd.shop"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "firefox"
-  - name: "129.222.104.125:1080"
-    type: socks5
-    server: 129.222.104.125
+  - name: "129.222.104.151:1080"
+    type: http
+    server: 129.222.104.151
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.141:1080"
+    type: http
+    server: 129.222.104.141
     port: 1080
     # full params preserved via source subscription
   - name: "129.222.104.186:1080"
@@ -70,12 +42,10 @@ proxy-groups:
   - name: "地区-NE"
     type: url-test
     proxies:
-      - "vless-2087534556"
-      - "🇵🇱 波兰 | POL"
-      - "🇸🇨_塞舌尔 (12)"
-      - "🇸🇨_塞舌尔 (17)"
-      - "🇸🇨_塞舌尔 (19)"
-      - "129.222.104.125:1080"
+      - "🇸🇨_塞舌尔 (9)"
+      - "🇸🇨_塞舌尔 (22)"
+      - "129.222.104.151:1080"
+      - "129.222.104.141:1080"
       - "129.222.104.186:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

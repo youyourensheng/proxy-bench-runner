@@ -1,0 +1,42 @@
+# 地区-SN | 5 nodes
+proxies:
+  - name: "154.65.39.8:80"
+    type: http
+    server: 154.65.39.8
+    port: 80
+    # full params preserved via source subscription
+  - name: "196.1.97.198:80"
+    type: http
+    server: 196.1.97.198
+    port: 80
+    # full params preserved via source subscription
+  - name: "196.1.93.16:80"
+    type: http
+    server: 196.1.93.16
+    port: 80
+    # full params preserved via source subscription
+  - name: "196.1.93.10:80"
+    type: http
+    server: 196.1.93.10
+    port: 80
+    # full params preserved via source subscription
+  - name: "196.1.95.124:80"
+    type: http
+    server: 196.1.95.124
+    port: 80
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-SN"
+    type: url-test
+    proxies:
+      - "154.65.39.8:80"
+      - "196.1.97.198:80"
+      - "196.1.93.16:80"
+      - "196.1.93.10:80"
+      - "196.1.95.124:80"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-SN

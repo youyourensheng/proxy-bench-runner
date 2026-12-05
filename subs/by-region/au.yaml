@@ -16,6 +16,15 @@ proxies:
     port: 27116
     # full params preserved via source subscription
   - name: "澳大利亚 001"
+    type: vless
+    server: 202.166.187.132
+    port: 443
+    uuid: "8be20011-59b1-4118-91ed-83e8e6b662cd"
+    network: "ws"
+    tls: "true"
+    servername: "f.yoptybla.ru"
+    client-fingerprint: "chrome"
+  - name: "澳大利亚 003"
     type: vmess
     server: 1.1.1.1
     port: 443
@@ -27,7 +36,7 @@ proxies:
     servername: "usbk.cfip.top"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "澳大利亚 014"
+  - name: "澳大利亚 016"
     type: vless
     server: 172.105.169.70
     port: 443
@@ -37,7 +46,7 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "澳大利亚 021"
+  - name: "澳大利亚 023"
     type: vmess
     server: 139.99.135.182
     port: 80
@@ -46,7 +55,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: "true"
-  - name: "澳大利亚 024"
+  - name: "澳大利亚 026"
     type: vmess
     server: 119.252.190.115
     port: 443
@@ -56,15 +65,12 @@ proxies:
     network: "ws"
     tls: "true"
     skip-cert-verify: "true"
-  - name: "🇫🇮[www.v2nodes.com] vless-FI-1... #2"
-    type: vless
-    server: 202.166.187.132
+  - name: "🇦🇺AU_1|1.3MB/s"
+    type: http
+    server: 103.62.50.130
     port: 443
-    uuid: "8be20011-59b1-4118-91ed-83e8e6b662cd"
-    network: "ws"
     tls: "true"
-    servername: "f.yoptybla.ru"
-    client-fingerprint: "chrome"
+    skip-cert-verify: "true"
   - name: "🇸🇨_塞舌尔 (13)"
     type: vless
     server: 196.242.10.38
@@ -77,20 +83,15 @@ proxies:
     skip-cert-verify: "false"
     udp: "true"
     client-fingerprint: "chrome"
-  - name: "3.26.199.107:21320"
-    type: http
-    server: 3.26.199.107
-    port: 21320
-    # full params preserved via source subscription
-  - name: "3.26.98.202:80"
-    type: http
-    server: 3.26.98.202
-    port: 80
-    # full params preserved via source subscription
   - name: "114.111.151.41:80"
     type: http
     server: 114.111.151.41
     port: 80
+    # full params preserved via source subscription
+  - name: "144.139.247.178:58000"
+    type: http
+    server: 144.139.247.178
+    port: 58000
     # full params preserved via source subscription
   - name: "202.174.103.98:3128"
     type: http
@@ -112,30 +113,30 @@ proxies:
     server: 152.67.99.80
     port: 80
     # full params preserved via source subscription
-  - name: "202.174.103.98:3129"
-    type: http
-    server: 202.174.103.98
-    port: 3129
-    # full params preserved via source subscription
   - name: "51.161.142.97:8080"
     type: http
     server: 51.161.142.97
     port: 8080
     # full params preserved via source subscription
-  - name: "103.83.19.126:80"
+  - name: "159.196.182.72:8080"
     type: http
-    server: 103.83.19.126
-    port: 80
-    # full params preserved via source subscription
-  - name: "115.42.2.71:53281"
-    type: http
-    server: 115.42.2.71
-    port: 53281
-    # full params preserved via source subscription
-  - name: "103.118.33.170:8080"
-    type: http
-    server: 103.118.33.170
+    server: 159.196.182.72
     port: 8080
+    # full params preserved via source subscription
+  - name: "180.181.215.232:3129"
+    type: http
+    server: 180.181.215.232
+    port: 3129
+    # full params preserved via source subscription
+  - name: "168.138.9.147:1080"
+    type: socks5
+    server: 168.138.9.147
+    port: 1080
+    # full params preserved via source subscription
+  - name: "180.181.215.232:3128"
+    type: http
+    server: 180.181.215.232
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -145,23 +146,23 @@ proxy-groups:
       - "vless-2079106498"
       - "🇦🇺139754"
       - "澳大利亚 001"
-      - "澳大利亚 014"
-      - "澳大利亚 021"
-      - "澳大利亚 024"
-      - "🇫🇮[www.v2nodes.com] vless-FI-1... #2"
+      - "澳大利亚 003"
+      - "澳大利亚 016"
+      - "澳大利亚 023"
+      - "澳大利亚 026"
+      - "🇦🇺AU_1|1.3MB/s"
       - "🇸🇨_塞舌尔 (13)"
-      - "3.26.199.107:21320"
-      - "3.26.98.202:80"
       - "114.111.151.41:80"
+      - "144.139.247.178:58000"
       - "202.174.103.98:3128"
       - "61.29.96.146:80"
       - "172.105.166.114:31282"
       - "152.67.99.80:80"
-      - "202.174.103.98:3129"
       - "51.161.142.97:8080"
-      - "103.83.19.126:80"
-      - "115.42.2.71:53281"
-      - "103.118.33.170:8080"
+      - "159.196.182.72:8080"
+      - "180.181.215.232:3129"
+      - "168.138.9.147:1080"
+      - "180.181.215.232:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

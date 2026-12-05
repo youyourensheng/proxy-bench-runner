@@ -1,12 +1,22 @@
-# 地区-AE | 15 nodes
+# 地区-AE | 17 nodes
 proxies:
-  - name: "vless-2095200542"
+  - name: "vless-1853352837"
     type: vless
     server: 95.174.68.188
     port: 14430
     uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
     network: "ws"
     udp: "true"
+  - name: "荷兰 003"
+    type: vmess
+    server: 185.215.235.21
+    port: 80
+    cipher: "auto"
+    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
+    alterId: "0"
+    network: "ws"
+    tls: "false"
+    skip-cert-verify: "false"
   - name: "法国 001"
     type: vmess
     server: 94.140.0.110
@@ -25,7 +35,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: "true"
-  - name: "中国 020"
+  - name: "中国 021"
     type: vless
     server: 46.8.100.46
     port: 35940
@@ -34,7 +44,7 @@ proxies:
     tls: "true"
     skip-cert-verify: "false"
     udp: "true"
-  - name: "法国 022"
+  - name: "法国 024"
     type: vless
     server: 94.140.0.74
     port: 2087
@@ -44,15 +54,6 @@ proxies:
     servername: "aza002.vaslbash.site"
     skip-cert-verify: "true"
     udp: "true"
-  - name: "荷兰 037"
-    type: vmess
-    server: 185.215.235.21
-    port: 80
-    cipher: "auto"
-    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: "true"
   - name: "🛜33@oneclickvpnkeys"
     type: hysteria2
     server: 128.254.186.146
@@ -69,35 +70,45 @@ proxies:
     tls: "false"
     sni: "mother-earth.fyi"
     skip-cert-verify: "false"
-  - name: "47.91.109.17:123"
+  - name: "47.91.109.17:8080"
     type: http
     server: 47.91.109.17
-    port: 123
+    port: 8080
     # full params preserved via source subscription
-  - name: "47.91.109.17:80"
-    type: http
-    server: 47.91.109.17
+  - name: "47.91.120.190:55443"
+    type: socks5
+    server: 47.91.120.190
+    port: 55443
+    # full params preserved via source subscription
+  - name: "47.91.110.148:80"
+    type: socks5
+    server: 47.91.110.148
     port: 80
+    # full params preserved via source subscription
+  - name: "47.91.110.148:8123"
+    type: socks5
+    server: 47.91.110.148
+    port: 8123
+    # full params preserved via source subscription
+  - name: "47.91.110.148:8888"
+    type: http
+    server: 47.91.110.148
+    port: 8888
     # full params preserved via source subscription
   - name: "47.91.120.190:80"
     type: http
     server: 47.91.120.190
     port: 80
     # full params preserved via source subscription
-  - name: "47.91.109.17:443"
+  - name: "47.91.121.127:8443"
     type: http
-    server: 47.91.109.17
-    port: 443
+    server: 47.91.121.127
+    port: 8443
     # full params preserved via source subscription
-  - name: "47.91.109.17:1337"
+  - name: "91.73.223.206:3128"
     type: http
-    server: 47.91.109.17
-    port: 1337
-    # full params preserved via source subscription
-  - name: "47.91.110.148:9091"
-    type: socks5
-    server: 47.91.110.148
-    port: 9091
+    server: 91.73.223.206
+    port: 3128
     # full params preserved via source subscription
   - name: "20.74.169.104:8118"
     type: http
@@ -109,20 +120,22 @@ proxy-groups:
   - name: "地区-AE"
     type: url-test
     proxies:
-      - "vless-2095200542"
+      - "vless-1853352837"
+      - "荷兰 003"
       - "法国 001"
       - "匈牙利 001"
-      - "中国 020"
-      - "法国 022"
-      - "荷兰 037"
+      - "中国 021"
+      - "法国 024"
       - "🛜33@oneclickvpnkeys"
       - "@OutlineReleasedKey #5"
-      - "47.91.109.17:123"
-      - "47.91.109.17:80"
+      - "47.91.109.17:8080"
+      - "47.91.120.190:55443"
+      - "47.91.110.148:80"
+      - "47.91.110.148:8123"
+      - "47.91.110.148:8888"
       - "47.91.120.190:80"
-      - "47.91.109.17:443"
-      - "47.91.109.17:1337"
-      - "47.91.110.148:9091"
+      - "47.91.121.127:8443"
+      - "91.73.223.206:3128"
       - "20.74.169.104:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300
