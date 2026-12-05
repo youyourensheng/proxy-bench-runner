@@ -1,13 +1,18 @@
-# 地区-ME | 6 nodes
+# 地区-ME | 7 nodes
 proxies:
-  - name: "109.72.100.113:48293"
-    type: socks5
-    server: 109.72.100.113
-    port: 48293
-    # full params preserved via source subscription
   - name: "94.102.235.131:32650"
     type: http
     server: 94.102.235.131
+    port: 32650
+    # full params preserved via source subscription
+  - name: "109.72.100.118:60606"
+    type: http
+    server: 109.72.100.118
+    port: 60606
+    # full params preserved via source subscription
+  - name: "94.102.224.132:32650"
+    type: http
+    server: 94.102.224.132
     port: 32650
     # full params preserved via source subscription
   - name: "94.102.234.186:32650"
@@ -35,8 +40,9 @@ proxy-groups:
   - name: "地区-ME"
     type: url-test
     proxies:
-      - "109.72.100.113:48293"
       - "94.102.235.131:32650"
+      - "109.72.100.118:60606"
+      - "94.102.224.132:32650"
       - "94.102.234.186:32650"
       - "94.102.228.97:32650"
       - "94.102.224.150:32650"

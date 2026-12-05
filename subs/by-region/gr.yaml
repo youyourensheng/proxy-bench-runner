@@ -1,0 +1,50 @@
+# 地区-GR | 6 nodes
+proxies:
+  - name: "罗马尼亚 003"
+    type: trojan
+    server: 185.126.238.84
+    port: 443
+    password: "UexGnX2+RhN8PB6GMyUL-8fNYvR1=JBzxm"
+    network: "tcp"
+    sni: "185.126.238.84"
+  - name: "150.140.148.235:80"
+    type: http
+    server: 150.140.148.235
+    port: 80
+    # full params preserved via source subscription
+  - name: "94.68.245.147:8080"
+    type: http
+    server: 94.68.245.147
+    port: 8080
+    # full params preserved via source subscription
+  - name: "84.205.229.213:8080"
+    type: socks5
+    server: 84.205.229.213
+    port: 8080
+    # full params preserved via source subscription
+  - name: "80.106.247.145:53410"
+    type: http
+    server: 80.106.247.145
+    port: 53410
+    # full params preserved via source subscription
+  - name: "84.205.229.213:80"
+    type: http
+    server: 84.205.229.213
+    port: 80
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-GR"
+    type: url-test
+    proxies:
+      - "罗马尼亚 003"
+      - "150.140.148.235:80"
+      - "94.68.245.147:8080"
+      - "84.205.229.213:8080"
+      - "80.106.247.145:53410"
+      - "84.205.229.213:80"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-GR

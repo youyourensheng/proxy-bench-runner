@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 10 nodes
+# 协议-AnyTLS | 13 nodes
 proxies:
   - name: "🇹🇼_TW_台湾_IPV4"
     type: anytls
@@ -30,15 +30,6 @@ proxies:
     sni: "images.ctfassets.net"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "🇹🇼_TW_台湾_IPV4 (3)"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: 443
-    password: "2902c46c8493"
-    tls: true
-    servername: "docs.microsoft.com"
-    sni: "docs.microsoft.com"
-    skip-cert-verify: true
   - name: "🇭🇰_HK_香港_IPV4 (2)"
     type: anytls
     server: ibsdsf.df6h451rh.xin
@@ -57,7 +48,7 @@ proxies:
     servername: "images.ctfassets.net"
     sni: "images.ctfassets.net"
     skip-cert-verify: true
-  - name: "🇹🇼 🇨🇳 台湾 | TWN"
+  - name: "🇹🇼 台湾3|@ripaojiedian"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
@@ -65,22 +56,55 @@ proxies:
     sni: "px.ads.linkedin.com"
     skip-cert-verify: true
     udp: true
-  - name: "CA - zhuhai.uk"
-    type: http
-    server: 186f91b5-400a-40aa-9c47-d811865a358c@im.lovehk.xyz
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 4"
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
     port: 443
-    # full params preserved via source subscription
-  - name: "HK - zhuhai.uk 03"
+    password: "2902c46c8493"
+    sni: "docs.microsoft.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵 日本 | JPN 3"
+    type: anytls
+    server: media.gosthk.site
+    port: 57180
+    password: "cc9b1c36-62ea-4f92-91f6-db4fc0db8a7d"
+    sni: "media.gosthk.site"
+    skip-cert-verify: true
+    udp: true
+  - name: "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 2"
+    type: anytls
+    server: theme.lovehk.xyz
+    port: 443
+    password: "4c5cde65-1d74-4657-9813-85fa09d0107f"
+    sni: "theme.lovehk.xyz"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 9"
+    type: anytls
+    server: 104.223.109.230
+    port: 35001
+    password: "0632de92-5f0c-495f-abd1-5b8f24805b4e"
+    sni: "bing.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "HK - zhuhai.uk"
     type: http
     server: 2902c46c8493@ibsdsf.df6h451rh.xin
     port: 443
     # full params preserved via source subscription
-  - name: "CA - zhuhai.uk"
-    type: anytls
-    server: im.lovehk.xyz
+  - name: "TW - zhuhai.uk"
+    type: http
+    server: 0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
-    password: "186f91b5-400a-40aa-9c47-d811865a358c"
-    sni: "im.lovehk.xyz"
+    # full params preserved via source subscription
+  - name: "US - zhuhai.uk 04"
+    type: anytls
+    server: signal.lovehk.xyz
+    port: 443
+    password: "b7258092-f3c8-4e60-84a0-4277f8f50141"
+    sni: "signal.lovehk.xyz"
+    skip-cert-verify: true
     udp: true
 
 proxy-groups:
@@ -90,13 +114,16 @@ proxy-groups:
       - "🇹🇼_TW_台湾_IPV4"
       - "🇹🇼_TW_台湾_IPV4 (2)"
       - "🇭🇰_HK_香港_IPV4"
-      - "🇹🇼_TW_台湾_IPV4 (3)"
       - "🇭🇰_HK_香港_IPV4 (2)"
       - "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
-      - "🇹🇼 🇨🇳 台湾 | TWN"
-      - "CA - zhuhai.uk"
-      - "HK - zhuhai.uk 03"
-      - "CA - zhuhai.uk"
+      - "🇹🇼 台湾3|@ripaojiedian"
+      - "🇹🇼 🇨🇳 台湾 | TWN 4"
+      - "🇯🇵 日本 | JPN 3"
+      - "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 2"
+      - "🇺🇸 美国 | USA 9"
+      - "HK - zhuhai.uk"
+      - "TW - zhuhai.uk"
+      - "US - zhuhai.uk 04"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,19 +1,24 @@
-# 地区-IL | 5 nodes
+# 地区-IL | 6 nodes
 proxies:
-  - name: "147.236.181.86:50009"
+  - name: "51.85.44.162:28124"
     type: http
-    server: 147.236.181.86
-    port: 50009
+    server: 51.85.44.162
+    port: 28124
     # full params preserved via source subscription
-  - name: "83.229.73.113:13554"
+  - name: "51.17.99.116:51247"
     type: http
-    server: 83.229.73.113
-    port: 13554
+    server: 51.17.99.116
+    port: 51247
     # full params preserved via source subscription
-  - name: "93.184.8.22:1080"
-    type: socks5
-    server: 93.184.8.22
-    port: 1080
+  - name: "51.85.44.162:966"
+    type: http
+    server: 51.85.44.162
+    port: 966
+    # full params preserved via source subscription
+  - name: "2.54.100.184:8080"
+    type: http
+    server: 2.54.100.184
+    port: 8080
     # full params preserved via source subscription
   - name: "45.130.99.42:8080"
     type: http
@@ -30,9 +35,10 @@ proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
-      - "147.236.181.86:50009"
-      - "83.229.73.113:13554"
-      - "93.184.8.22:1080"
+      - "51.85.44.162:28124"
+      - "51.17.99.116:51247"
+      - "51.85.44.162:966"
+      - "2.54.100.184:8080"
       - "45.130.99.42:8080"
       - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204

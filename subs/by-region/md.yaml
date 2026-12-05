@@ -1,4 +1,4 @@
-# 地区-MD | 11 nodes
+# 地区-MD | 7 nodes
 proxies:
   - name: "乌克兰 006"
     type: vmess
@@ -37,26 +37,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇳🇱 荷兰 | NLD 6"
-    type: vless
-    server: 94.103.2.48
-    port: 443
-    uuid: "ca416814-a49f-4994-8558-b0475df6b217"
-    network: "grpc"
-    tls: true
-    servername: "www.nespresso.com"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "85.120.255.185:8899"
-    type: http
-    server: 85.120.255.185
-    port: 8899
-    # full params preserved via source subscription
-  - name: "217.156.65.66:11080"
-    type: socks5
-    server: 217.156.65.66
-    port: 11080
-    # full params preserved via source subscription
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
@@ -72,11 +52,6 @@ proxies:
     server: 87.248.171.0
     port: 49650
     # full params preserved via source subscription
-  - name: "217.156.65.66:1080"
-    type: socks5
-    server: 217.156.65.66
-    port: 1080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MD"
@@ -86,13 +61,9 @@ proxy-groups:
       - "伊朗 087"
       - "乌克兰 010"
       - "摩尔多瓦 001"
-      - "🇳🇱 荷兰 | NLD 6"
-      - "85.120.255.185:8899"
-      - "217.156.65.66:11080"
       - "45.86.86.179:3128"
       - "5.56.92.25:8090"
       - "87.248.171.0:49650"
-      - "217.156.65.66:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

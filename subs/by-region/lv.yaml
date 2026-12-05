@@ -24,31 +24,30 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "🇱🇻LV_1|1.2MB/s"
-    type: http
-    server: 185.219.159.15
-    port: 443
-    tls: true
-    skip-cert-verify: true
   - name: "188.112.131.195:80"
     type: http
     server: 188.112.131.195
     port: 80
     # full params preserved via source subscription
-  - name: "77.38.244.214:80"
+  - name: "178.16.16.17:3128"
     type: http
-    server: 77.38.244.214
-    port: 80
+    server: 178.16.16.17
+    port: 3128
     # full params preserved via source subscription
-  - name: "188.253.22.75:1081"
+  - name: "188.130.206.22:3129"
+    type: http
+    server: 188.130.206.22
+    port: 3129
+    # full params preserved via source subscription
+  - name: "31.170.18.129:4153"
+    type: http
+    server: 31.170.18.129
+    port: 4153
+    # full params preserved via source subscription
+  - name: "31.58.78.147:1080"
     type: socks5
-    server: 188.253.22.75
-    port: 1081
-    # full params preserved via source subscription
-  - name: "195.123.212.87:3056"
-    type: http
-    server: 195.123.212.87
-    port: 3056
+    server: 31.58.78.147
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -59,11 +58,11 @@ proxy-groups:
       - "⚡03"
       - "⚡02"
       - "拉脱维亚 001"
-      - "🇱🇻LV_1|1.2MB/s"
       - "188.112.131.195:80"
-      - "77.38.244.214:80"
-      - "188.253.22.75:1081"
-      - "195.123.212.87:3056"
+      - "178.16.16.17:3128"
+      - "188.130.206.22:3129"
+      - "31.170.18.129:4153"
+      - "31.58.78.147:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

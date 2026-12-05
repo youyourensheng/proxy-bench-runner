@@ -1,4 +1,4 @@
-# 地区-CR | 6 nodes
+# 地区-CR | 5 nodes
 proxies:
   - name: "哥斯达黎加 001"
     type: vmess
@@ -30,15 +30,10 @@ proxies:
     server: 186.15.187.158
     port: 999
     # full params preserved via source subscription
-  - name: "181.78.182.149:999"
+  - name: "190.61.84.166:9812"
     type: http
-    server: 181.78.182.149
-    port: 999
-    # full params preserved via source subscription
-  - name: "200.192.236.242:1080"
-    type: http
-    server: 200.192.236.242
-    port: 1080
+    server: 190.61.84.166
+    port: 9812
     # full params preserved via source subscription
 
 proxy-groups:
@@ -49,8 +44,7 @@ proxy-groups:
       - "哥斯达黎加 002"
       - "38.210.160.159:8080"
       - "186.15.187.158:999"
-      - "181.78.182.149:999"
-      - "200.192.236.242:1080"
+      - "190.61.84.166:9812"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

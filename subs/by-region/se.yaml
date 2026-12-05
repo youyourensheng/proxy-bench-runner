@@ -1,6 +1,6 @@
-# 地区-SE | 25 nodes
+# 地区-SE | 31 nodes
 proxies:
-  - name: "vless-1965801601"
+  - name: "vless-1967725468"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -10,7 +10,14 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: false
     udp: true
-  - name: "vless-2093600111"
+  - name: "hysteria2-1908518020"
+    type: hysteria2
+    server: 50.7.38.243
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    skip-cert-verify: true
+  - name: "vless-2008695918"
     type: vless
     server: 62.93.166.155
     port: 52014
@@ -18,6 +25,50 @@ proxies:
     network: "tcp"
     tls: true
     servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "vless-2078010041"
+    type: vless
+    server: 138.199.55.246
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "edge"
+  - name: "vless-2080614550"
+    type: vless
+    server: 62.93.166.168
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vless-2097203613"
+    type: vless
+    server: 94.185.83.38
+    port: 443
+    uuid: "e7fcb8cf-318b-0002-bf77-890dda2ca769"
+    network: "tcp"
+    tls: true
+    servername: "key-master-saver.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "vless-2074060457"
+    type: vless
+    server: 150.241.75.79
+    port: 443
+    uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
+    network: "tcp"
+    tls: true
+    servername: "latvia-1.shared-download.vip"
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "firefox"
@@ -115,73 +166,73 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇸🇪 瑞典 | SWE"
-    type: vless
-    server: 94.185.83.38
+  - name: "@VPsave #1"
+    type: hysteria2
+    server: 2.27.23.242
     port: 443
-    uuid: "e7fcb8cf-318b-0002-bf77-890dda2ca769"
-    network: "tcp"
-    tls: true
-    servername: "key-master-saver.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇦🇪_阿拉伯联合酋长国 (25)"
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    tls: false
+    sni: "se-reserv.alderfield.apruxdomain.xyz"
+  - name: "🇸🇪 瑞典 | SWE 2"
     type: vless
     server: 31.57.211.76
     port: 8443
     uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    network: "tcp"
     tls: true
     servername: "thumbs.larchstatic.com"
-    sni: "thumbs.larchstatic.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "193.181.35.170:8118"
-    type: http
-    server: 193.181.35.170
-    port: 8118
-    # full params preserved via source subscription
   - name: "194.14.207.87:8001"
     type: http
     server: 194.14.207.87
     port: 8001
     # full params preserved via source subscription
-  - name: "213.165.46.180:1080"
-    type: socks5
-    server: 213.165.46.180
-    port: 1080
-    # full params preserved via source subscription
-  - name: "91.198.92.153:8080"
+  - name: "194.14.207.87:80"
     type: http
-    server: 91.198.92.153
-    port: 8080
+    server: 194.14.207.87
+    port: 80
+    # full params preserved via source subscription
+  - name: "109.120.156.237:3128"
+    type: http
+    server: 109.120.156.237
+    port: 3128
+    # full params preserved via source subscription
+  - name: "109.120.133.180:1443"
+    type: http
+    server: 109.120.133.180
+    port: 1443
     # full params preserved via source subscription
   - name: "188.150.28.166:3128"
     type: http
     server: 188.150.28.166
     port: 3128
     # full params preserved via source subscription
-  - name: "194.154.25.145:8081"
+  - name: "81.228.44.187:65530"
     type: http
-    server: 194.154.25.145
-    port: 8081
+    server: 81.228.44.187
+    port: 65530
+    # full params preserved via source subscription
+  - name: "46.59.120.87:81"
+    type: http
+    server: 46.59.120.87
+    port: 81
     # full params preserved via source subscription
   - name: "176.74.192.44:24822"
     type: http
     server: 176.74.192.44
     port: 24822
     # full params preserved via source subscription
+  - name: "46.246.92.224:1080"
+    type: http
+    server: 46.246.92.224
+    port: 1080
+    # full params preserved via source subscription
   - name: "176.74.197.163:36918"
     type: http
     server: 176.74.197.163
     port: 36918
-    # full params preserved via source subscription
-  - name: "81.228.44.187:65530"
-    type: socks5
-    server: 81.228.44.187
-    port: 65530
     # full params preserved via source subscription
   - name: "185.6.9.176:8072"
     type: http
@@ -193,8 +244,13 @@ proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-1965801601"
-      - "vless-2093600111"
+      - "vless-1967725468"
+      - "hysteria2-1908518020"
+      - "vless-2008695918"
+      - "vless-2078010041"
+      - "vless-2080614550"
+      - "vless-2097203613"
+      - "vless-2074060457"
       - "@appsooner"
       - "🇸🇪"
       - "@daredevill_404"
@@ -206,17 +262,18 @@ proxy-groups:
       - "巴西 033"
       - "瑞典 017"
       - "瑞典 018"
-      - "🇸🇪 瑞典 | SWE"
-      - "🇦🇪_阿拉伯联合酋长国 (25)"
-      - "193.181.35.170:8118"
+      - "@VPsave #1"
+      - "🇸🇪 瑞典 | SWE 2"
       - "194.14.207.87:8001"
-      - "213.165.46.180:1080"
-      - "91.198.92.153:8080"
+      - "194.14.207.87:80"
+      - "109.120.156.237:3128"
+      - "109.120.133.180:1443"
       - "188.150.28.166:3128"
-      - "194.154.25.145:8081"
-      - "176.74.192.44:24822"
-      - "176.74.197.163:36918"
       - "81.228.44.187:65530"
+      - "46.59.120.87:81"
+      - "176.74.192.44:24822"
+      - "46.246.92.224:1080"
+      - "176.74.197.163:36918"
       - "185.6.9.176:8072"
     url: http://www.gstatic.com/generate_204
     interval: 300

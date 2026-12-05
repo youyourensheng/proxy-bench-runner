@@ -1,39 +1,21 @@
-# 地区-IT | 33 nodes
+# 地区-IT | 31 nodes
 proxies:
   - name: "未知 SS-01 | free-nodes"
     type: ss
     server: 202.50.253.63
     port: 19999
     # full params preserved via source subscription
-  - name: "vless-2104402751"
-    type: vless
-    server: 217.60.56.76
-    port: 8443
-    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
-    network: "raw"
-    tls: true
-    servername: "maps.larchstatic.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "vless-2075660337"
+  - name: "vless-2078012485"
     type: vless
     server: 217.60.57.76
     port: 8443
     uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
-    network: "tcp"
+    network: "raw"
     tls: true
     servername: "glyphs.larchstatic.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
-  - name: "shadowsocks-1827147481"
-    type: ss
-    server: 185.164.175.81
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
+    client-fingerprint: "safari"
   - name: "@EXPRESSVPN_420-New⁵"
     type: ss
     server: 57.131.21.102
@@ -43,6 +25,11 @@ proxies:
     type: ss
     server: 57.131.4.13
     port: 8080
+    # full params preserved via source subscription
+  - name: "@V2rayNGVPN"
+    type: ss
+    server: 185.164.175.81
+    port: 19999
     # full params preserved via source subscription
   - name: "🇮🇹"
     type: ss
@@ -112,50 +99,72 @@ proxies:
     alterId: "0"
     network: "http"
     skip-cert-verify: true
-  - name: "149.86.206.27:8080"
+  - name: "🇦🇪_阿拉伯联合酋长国 (24)"
+    type: vless
+    server: 217.60.56.76
+    port: 8443
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    tls: true
+    servername: "maps.larchstatic.com"
+    sni: "maps.larchstatic.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "93.187.26.134:58080"
     type: http
-    server: 149.86.206.27
+    server: 93.187.26.134
+    port: 58080
+    # full params preserved via source subscription
+  - name: "77.242.177.57:3128"
+    type: http
+    server: 77.242.177.57
+    port: 3128
+    # full params preserved via source subscription
+  - name: "78.134.20.48:8080"
+    type: http
+    server: 78.134.20.48
     port: 8080
     # full params preserved via source subscription
-  - name: "46.21.186.252:1080"
-    type: socks5
-    server: 46.21.186.252
-    port: 1080
-    # full params preserved via source subscription
-  - name: "84.8.248.36:8686"
+  - name: "79.52.108.2:8080"
     type: http
-    server: 84.8.248.36
-    port: 8686
-    # full params preserved via source subscription
-  - name: "2.237.63.228:80"
-    type: http
-    server: 2.237.63.228
-    port: 80
-    # full params preserved via source subscription
-  - name: "185.191.106.0:8081"
-    type: http
-    server: 185.191.106.0
-    port: 8081
-    # full params preserved via source subscription
-  - name: "93.55.126.190:8080"
-    type: http
-    server: 93.55.126.190
+    server: 79.52.108.2
     port: 8080
+    # full params preserved via source subscription
+  - name: "79.59.124.55:8080"
+    type: http
+    server: 79.59.124.55
+    port: 8080
+    # full params preserved via source subscription
+  - name: "80.211.24.177:3128"
+    type: http
+    server: 80.211.24.177
+    port: 3128
+    # full params preserved via source subscription
+  - name: "83.136.106.85:3128"
+    type: http
+    server: 83.136.106.85
+    port: 3128
+    # full params preserved via source subscription
+  - name: "213.82.87.21:443"
+    type: http
+    server: 213.82.87.21
+    port: 443
+    # full params preserved via source subscription
+  - name: "91.192.25.158:4145"
+    type: http
+    server: 91.192.25.158
+    port: 4145
     # full params preserved via source subscription
   - name: "77.89.35.50:8080"
     type: http
     server: 77.89.35.50
     port: 8080
     # full params preserved via source subscription
-  - name: "185.195.129.116:4153"
+  - name: "85.235.150.219:3128"
     type: http
-    server: 185.195.129.116
-    port: 4153
-    # full params preserved via source subscription
-  - name: "213.82.87.21:443"
-    type: http
-    server: 213.82.87.21
-    port: 443
+    server: 85.235.150.219
+    port: 3128
     # full params preserved via source subscription
   - name: "84.8.248.36:3128"
     type: http
@@ -166,26 +175,6 @@ proxies:
     type: http
     server: 77.242.177.57
     port: 3129
-    # full params preserved via source subscription
-  - name: "93.55.126.162:8080"
-    type: http
-    server: 93.55.126.162
-    port: 8080
-    # full params preserved via source subscription
-  - name: "149.86.203.217:8080"
-    type: http
-    server: 149.86.203.217
-    port: 8080
-    # full params preserved via source subscription
-  - name: "91.192.25.158:4145"
-    type: http
-    server: 91.192.25.158
-    port: 4145
-    # full params preserved via source subscription
-  - name: "79.50.32.102:1080"
-    type: http
-    server: 79.50.32.102
-    port: 1080
     # full params preserved via source subscription
   - name: "81.174.11.159:61743"
     type: http
@@ -213,11 +202,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "未知 SS-01 | free-nodes"
-      - "vless-2104402751"
-      - "vless-2075660337"
-      - "shadowsocks-1827147481"
+      - "vless-2078012485"
       - "@EXPRESSVPN_420-New⁵"
       - "@Shh_Proxy-New¹⁰"
+      - "@V2rayNGVPN"
       - "🇮🇹"
       - "法国 017"
       - "法国 018"
@@ -226,21 +214,20 @@ proxy-groups:
       - "法国 021"
       - "法国 022"
       - "伊朗 089"
-      - "149.86.206.27:8080"
-      - "46.21.186.252:1080"
-      - "84.8.248.36:8686"
-      - "2.237.63.228:80"
-      - "185.191.106.0:8081"
-      - "93.55.126.190:8080"
-      - "77.89.35.50:8080"
-      - "185.195.129.116:4153"
+      - "🇦🇪_阿拉伯联合酋长国 (24)"
+      - "93.187.26.134:58080"
+      - "77.242.177.57:3128"
+      - "78.134.20.48:8080"
+      - "79.52.108.2:8080"
+      - "79.59.124.55:8080"
+      - "80.211.24.177:3128"
+      - "83.136.106.85:3128"
       - "213.82.87.21:443"
+      - "91.192.25.158:4145"
+      - "77.89.35.50:8080"
+      - "85.235.150.219:3128"
       - "84.8.248.36:3128"
       - "77.242.177.57:3129"
-      - "93.55.126.162:8080"
-      - "149.86.203.217:8080"
-      - "91.192.25.158:4145"
-      - "79.50.32.102:1080"
       - "81.174.11.159:61743"
       - "93.41.142.213:8080"
       - "94.198.215.22:8080"

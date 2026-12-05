@@ -1,0 +1,42 @@
+# 地区-SK | 5 nodes
+proxies:
+  - name: "188.121.168.60:8080"
+    type: http
+    server: 188.121.168.60
+    port: 8080
+    # full params preserved via source subscription
+  - name: "91.217.33.161:8080"
+    type: http
+    server: 91.217.33.161
+    port: 8080
+    # full params preserved via source subscription
+  - name: "80.87.213.45:8080"
+    type: http
+    server: 80.87.213.45
+    port: 8080
+    # full params preserved via source subscription
+  - name: "80.87.217.6:8080"
+    type: http
+    server: 80.87.217.6
+    port: 8080
+    # full params preserved via source subscription
+  - name: "46.175.1.65:8080"
+    type: http
+    server: 46.175.1.65
+    port: 8080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-SK"
+    type: url-test
+    proxies:
+      - "188.121.168.60:8080"
+      - "91.217.33.161:8080"
+      - "80.87.213.45:8080"
+      - "80.87.217.6:8080"
+      - "46.175.1.65:8080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-SK

@@ -1,5 +1,16 @@
-# 地区-BR | 90 nodes
+# 地区-BR | 143 nodes
 proxies:
+  - name: "vless-2099579276"
+    type: vless
+    server: 103.119.15.175
+    port: 443
+    uuid: "89be587f-0e93-4c67-822e-98ad0a56c29e"
+    network: "tcp"
+    tls: true
+    servername: "www.amazon.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
   - name: "土耳其 001"
     type: vmess
     server: 78.111.102.232
@@ -29,10 +40,35 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "138.59.233.59:8080"
+  - name: "131.0.245.82:60606"
+    type: socks5
+    server: 131.0.245.82
+    port: 60606
+    # full params preserved via source subscription
+  - name: "15.229.149.81:3128"
     type: http
-    server: 138.59.233.59
-    port: 8080
+    server: 15.229.149.81
+    port: 3128
+    # full params preserved via source subscription
+  - name: "15.229.149.81:1080"
+    type: http
+    server: 15.229.149.81
+    port: 1080
+    # full params preserved via source subscription
+  - name: "18.231.126.121:38025"
+    type: http
+    server: 18.231.126.121
+    port: 38025
+    # full params preserved via source subscription
+  - name: "179.189.248.121:5432"
+    type: socks5
+    server: 179.189.248.121
+    port: 5432
+    # full params preserved via source subscription
+  - name: "187.85.150.54:5432"
+    type: socks5
+    server: 187.85.150.54
+    port: 5432
     # full params preserved via source subscription
   - name: "170.244.27.58:8888"
     type: http
@@ -44,30 +80,95 @@ proxies:
     server: 170.244.26.206
     port: 8888
     # full params preserved via source subscription
-  - name: "179.189.242.5:5432"
+  - name: "179.189.249.61:5432"
     type: socks5
-    server: 179.189.242.5
+    server: 179.189.249.61
     port: 5432
     # full params preserved via source subscription
-  - name: "170.81.102.168:6666"
-    type: http
-    server: 170.81.102.168
-    port: 6666
+  - name: "179.189.249.249:5432"
+    type: socks5
+    server: 179.189.249.249
+    port: 5432
     # full params preserved via source subscription
-  - name: "177.37.167.172:3900"
-    type: http
-    server: 177.37.167.172
-    port: 3900
+  - name: "179.189.246.165:5432"
+    type: socks5
+    server: 179.189.246.165
+    port: 5432
     # full params preserved via source subscription
-  - name: "45.71.15.2:8080"
+  - name: "170.80.221.192:4153"
+    type: socks5
+    server: 170.80.221.192
+    port: 4153
+    # full params preserved via source subscription
+  - name: "206.84.38.164:3128"
     type: http
-    server: 45.71.15.2
+    server: 206.84.38.164
+    port: 3128
+    # full params preserved via source subscription
+  - name: "200.215.160.210:5678"
+    type: socks5
+    server: 200.215.160.210
+    port: 5678
+    # full params preserved via source subscription
+  - name: "201.28.68.138:8080"
+    type: http
+    server: 201.28.68.138
     port: 8080
+    # full params preserved via source subscription
+  - name: "177.152.106.74:1080"
+    type: socks5
+    server: 177.152.106.74
+    port: 1080
+    # full params preserved via source subscription
+  - name: "179.189.243.245:5432"
+    type: socks5
+    server: 179.189.243.245
+    port: 5432
+    # full params preserved via source subscription
+  - name: "186.65.104.52:2024"
+    type: http
+    server: 186.65.104.52
+    port: 2024
+    # full params preserved via source subscription
+  - name: "186.250.202.104:8080"
+    type: http
+    server: 186.250.202.104
+    port: 8080
+    # full params preserved via source subscription
+  - name: "168.181.151.168:8081"
+    type: http
+    server: 168.181.151.168
+    port: 8081
+    # full params preserved via source subscription
+  - name: "143.0.203.173:8080"
+    type: http
+    server: 143.0.203.173
+    port: 8080
+    # full params preserved via source subscription
+  - name: "45.233.90.10:443"
+    type: http
+    server: 45.233.90.10
+    port: 443
+    # full params preserved via source subscription
+  - name: "206.42.16.94:8080"
+    type: http
+    server: 206.42.16.94
+    port: 8080
+    # full params preserved via source subscription
+  - name: "177.130.104.106:33333"
+    type: http
+    server: 177.130.104.106
+    port: 33333
     # full params preserved via source subscription
   - name: "131.0.207.3:8080"
     type: http
     server: 131.0.207.3
     port: 8080
+    # full params preserved via source subscription
+  - name: "186.250.161.33:8090"
+    type: http
+    server: 186.250.161.33
+    port: 8090
     # full params preserved via source subscription
   - name: "168.196.214.187:80"
     type: http
@@ -79,24 +180,29 @@ proxies:
     server: 177.139.193.9
     port: 8080
     # full params preserved via source subscription
-  - name: "187.19.200.121:8080"
+  - name: "168.197.104.45:8080"
     type: http
-    server: 187.19.200.121
+    server: 168.197.104.45
     port: 8080
     # full params preserved via source subscription
-  - name: "170.81.131.70:3128"
+  - name: "138.204.95.193:8989"
     type: http
-    server: 170.81.131.70
-    port: 3128
+    server: 138.204.95.193
+    port: 8989
+    # full params preserved via source subscription
+  - name: "45.229.9.137:8402"
+    type: http
+    server: 45.229.9.137
+    port: 8402
     # full params preserved via source subscription
   - name: "177.139.174.81:8080"
     type: http
     server: 177.139.174.81
     port: 8080
     # full params preserved via source subscription
-  - name: "45.4.192.225:8080"
+  - name: "186.235.255.220:8080"
     type: http
-    server: 45.4.192.225
+    server: 186.235.255.220
     port: 8080
     # full params preserved via source subscription
   - name: "189.90.248.95:8080"
@@ -104,159 +210,154 @@ proxies:
     server: 189.90.248.95
     port: 8080
     # full params preserved via source subscription
+  - name: "170.81.131.70:3128"
+    type: http
+    server: 170.81.131.70
+    port: 3128
+    # full params preserved via source subscription
+  - name: "201.76.9.115:8080"
+    type: http
+    server: 201.76.9.115
+    port: 8080
+    # full params preserved via source subscription
   - name: "179.48.11.6:8085"
     type: http
     server: 179.48.11.6
     port: 8085
     # full params preserved via source subscription
-  - name: "187.44.188.238:4040"
+  - name: "201.91.248.67:20183"
     type: http
-    server: 187.44.188.238
-    port: 4040
-    # full params preserved via source subscription
-  - name: "189.124.85.233:7171"
-    type: http
-    server: 189.124.85.233
-    port: 7171
-    # full params preserved via source subscription
-  - name: "189.46.228.84:9010"
-    type: http
-    server: 189.46.228.84
-    port: 9010
-    # full params preserved via source subscription
-  - name: "191.160.36.7:8080"
-    type: http
-    server: 191.160.36.7
-    port: 8080
-    # full params preserved via source subscription
-  - name: "201.49.196.225:7171"
-    type: http
-    server: 201.49.196.225
-    port: 7171
-    # full params preserved via source subscription
-  - name: "177.55.68.68:8080"
-    type: http
-    server: 177.55.68.68
-    port: 8080
-    # full params preserved via source subscription
-  - name: "186.233.119.183:3128"
-    type: http
-    server: 186.233.119.183
-    port: 3128
-    # full params preserved via source subscription
-  - name: "179.48.25.1:8095"
-    type: http
-    server: 179.48.25.1
-    port: 8095
-    # full params preserved via source subscription
-  - name: "186.65.104.52:2024"
-    type: http
-    server: 186.65.104.52
-    port: 2024
-    # full params preserved via source subscription
-  - name: "187.19.201.217:8080"
-    type: http
-    server: 187.19.201.217
-    port: 8080
-    # full params preserved via source subscription
-  - name: "206.84.38.164:3128"
-    type: http
-    server: 206.84.38.164
-    port: 3128
-    # full params preserved via source subscription
-  - name: "164.163.237.196:9091"
-    type: http
-    server: 164.163.237.196
-    port: 9091
-    # full params preserved via source subscription
-  - name: "131.0.120.162:9292"
-    type: http
-    server: 131.0.120.162
-    port: 9292
-    # full params preserved via source subscription
-  - name: "131.161.68.38:35944"
-    type: socks5
-    server: 131.161.68.38
-    port: 35944
-    # full params preserved via source subscription
-  - name: "201.87.250.16:5050"
-    type: http
-    server: 201.87.250.16
-    port: 5050
-    # full params preserved via source subscription
-  - name: "189.1.14.130:3128"
-    type: http
-    server: 189.1.14.130
-    port: 3128
-    # full params preserved via source subscription
-  - name: "186.194.127.41:4153"
-    type: http
-    server: 186.194.127.41
-    port: 4153
-    # full params preserved via source subscription
-  - name: "177.12.140.108:8080"
-    type: http
-    server: 177.12.140.108
-    port: 8080
+    server: 201.91.248.67
+    port: 20183
     # full params preserved via source subscription
   - name: "186.208.81.214:3129"
     type: http
     server: 186.208.81.214
     port: 3129
     # full params preserved via source subscription
-  - name: "190.109.72.17:33633"
+  - name: "201.87.244.226:5050"
     type: http
-    server: 190.109.72.17
-    port: 33633
+    server: 201.87.244.226
+    port: 5050
     # full params preserved via source subscription
-  - name: "168.197.104.45:8080"
+  - name: "187.108.238.122:8080"
     type: http
-    server: 168.197.104.45
+    server: 187.108.238.122
     port: 8080
     # full params preserved via source subscription
-  - name: "189.50.138.10:5678"
-    type: socks5
-    server: 189.50.138.10
-    port: 5678
-    # full params preserved via source subscription
-  - name: "177.69.200.8:1080"
-    type: socks5
-    server: 177.69.200.8
-    port: 1080
-    # full params preserved via source subscription
-  - name: "191.5.126.28:8080"
+  - name: "179.184.163.133:44443"
     type: http
-    server: 191.5.126.28
+    server: 179.184.163.133
+    port: 44443
+    # full params preserved via source subscription
+  - name: "177.20.167.139:8080"
+    type: http
+    server: 177.20.167.139
     port: 8080
     # full params preserved via source subscription
-  - name: "189.90.118.105:4153"
+  - name: "187.19.200.217:8090"
     type: http
-    server: 189.90.118.105
-    port: 4153
+    server: 187.19.200.217
+    port: 8090
     # full params preserved via source subscription
-  - name: "138.94.236.71:8080"
+  - name: "201.182.204.18:9999"
     type: http
-    server: 138.94.236.71
+    server: 201.182.204.18
+    port: 9999
+    # full params preserved via source subscription
+  - name: "191.36.128.66:8080"
+    type: http
+    server: 191.36.128.66
     port: 8080
     # full params preserved via source subscription
-  - name: "177.23.156.0:18800"
+  - name: "186.65.106.90:2024"
     type: http
-    server: 177.23.156.0
+    server: 186.65.106.90
+    port: 2024
+    # full params preserved via source subscription
+  - name: "186.233.119.183:3128"
+    type: http
+    server: 186.233.119.183
+    port: 3128
+    # full params preserved via source subscription
+  - name: "187.94.16.59:39665"
+    type: http
+    server: 187.94.16.59
+    port: 39665
+    # full params preserved via source subscription
+  - name: "177.23.152.230:18800"
+    type: http
+    server: 177.23.152.230
     port: 18800
+    # full params preserved via source subscription
+  - name: "177.136.44.194:54443"
+    type: http
+    server: 177.136.44.194
+    port: 54443
+    # full params preserved via source subscription
+  - name: "45.71.15.2:8080"
+    type: http
+    server: 45.71.15.2
+    port: 8080
+    # full params preserved via source subscription
+  - name: "45.229.9.142:8402"
+    type: http
+    server: 45.229.9.142
+    port: 8402
+    # full params preserved via source subscription
+  - name: "131.0.120.162:9292"
+    type: http
+    server: 131.0.120.162
+    port: 9292
+    # full params preserved via source subscription
+  - name: "187.110.232.118:8080"
+    type: http
+    server: 187.110.232.118
+    port: 8080
+    # full params preserved via source subscription
+  - name: "201.49.193.249:7171"
+    type: http
+    server: 201.49.193.249
+    port: 7171
+    # full params preserved via source subscription
+  - name: "177.10.202.115:35452"
+    type: http
+    server: 177.10.202.115
+    port: 35452
+    # full params preserved via source subscription
+  - name: "45.236.65.201:8520"
+    type: http
+    server: 45.236.65.201
+    port: 8520
+    # full params preserved via source subscription
+  - name: "201.77.14.239:50806"
+    type: http
+    server: 201.77.14.239
+    port: 50806
+    # full params preserved via source subscription
+  - name: "131.100.19.5:4321"
+    type: http
+    server: 131.100.19.5
+    port: 4321
     # full params preserved via source subscription
   - name: "177.69.198.219:1080"
     type: socks5
     server: 177.69.198.219
     port: 1080
     # full params preserved via source subscription
-  - name: "201.48.235.33:4153"
+  - name: "201.87.250.16:5050"
     type: http
-    server: 201.48.235.33
-    port: 4153
+    server: 201.87.250.16
+    port: 5050
     # full params preserved via source subscription
-  - name: "138.186.187.196:8080"
+  - name: "201.140.209.33:3128"
     type: http
-    server: 138.186.187.196
+    server: 201.140.209.33
+    port: 3128
+    # full params preserved via source subscription
+  - name: "138.0.143.119:8080"
+    type: http
+    server: 138.0.143.119
     port: 8080
     # full params preserved via source subscription
   - name: "187.32.78.133:1080"
@@ -264,9 +365,14 @@ proxies:
     server: 187.32.78.133
     port: 1080
     # full params preserved via source subscription
-  - name: "138.0.143.120:8080"
+  - name: "190.89.104.76:5432"
+    type: socks5
+    server: 190.89.104.76
+    port: 5432
+    # full params preserved via source subscription
+  - name: "177.39.109.1:8080"
     type: http
-    server: 138.0.143.120
+    server: 177.39.109.1
     port: 8080
     # full params preserved via source subscription
   - name: "177.67.176.91:4153"
@@ -274,105 +380,150 @@ proxies:
     server: 177.67.176.91
     port: 4153
     # full params preserved via source subscription
-  - name: "187.49.83.163:53000"
+  - name: "189.50.138.10:5678"
+    type: socks5
+    server: 189.50.138.10
+    port: 5678
+    # full params preserved via source subscription
+  - name: "168.227.40.119:8084"
     type: http
-    server: 187.49.83.163
-    port: 53000
+    server: 168.227.40.119
+    port: 8084
+    # full params preserved via source subscription
+  - name: "200.196.63.134:4145"
+    type: socks5
+    server: 200.196.63.134
+    port: 4145
+    # full params preserved via source subscription
+  - name: "190.89.104.48:5432"
+    type: socks5
+    server: 190.89.104.48
+    port: 5432
+    # full params preserved via source subscription
+  - name: "189.1.14.130:3129"
+    type: http
+    server: 189.1.14.130
+    port: 3129
+    # full params preserved via source subscription
+  - name: "170.81.102.168:6666"
+    type: http
+    server: 170.81.102.168
+    port: 6666
+    # full params preserved via source subscription
+  - name: "168.227.158.89:4145"
+    type: http
+    server: 168.227.158.89
+    port: 4145
+    # full params preserved via source subscription
+  - name: "177.130.104.118:33333"
+    type: http
+    server: 177.130.104.118
+    port: 33333
+    # full params preserved via source subscription
+  - name: "177.130.104.86:33333"
+    type: http
+    server: 177.130.104.86
+    port: 33333
+    # full params preserved via source subscription
+  - name: "206.84.38.164:3129"
+    type: http
+    server: 206.84.38.164
+    port: 3129
+    # full params preserved via source subscription
+  - name: "45.227.195.121:8082"
+    type: http
+    server: 45.227.195.121
+    port: 8082
+    # full params preserved via source subscription
+  - name: "186.211.194.21:8080"
+    type: http
+    server: 186.211.194.21
+    port: 8080
+    # full params preserved via source subscription
+  - name: "187.49.178.237:8080"
+    type: http
+    server: 187.49.178.237
+    port: 8080
     # full params preserved via source subscription
   - name: "177.11.151.185:12323"
     type: http
     server: 177.11.151.185
     port: 12323
     # full params preserved via source subscription
-  - name: "177.136.44.194:54443"
-    type: http
-    server: 177.136.44.194
-    port: 54443
-    # full params preserved via source subscription
-  - name: "200.165.99.86:8080"
-    type: http
-    server: 200.165.99.86
-    port: 8080
-    # full params preserved via source subscription
-  - name: "179.126.56.97:8080"
-    type: http
-    server: 179.126.56.97
-    port: 8080
-    # full params preserved via source subscription
-  - name: "177.10.66.14:1080"
-    type: http
-    server: 177.10.66.14
-    port: 1080
-    # full params preserved via source subscription
-  - name: "168.194.226.178:4153"
-    type: http
-    server: 168.194.226.178
-    port: 4153
-    # full params preserved via source subscription
-  - name: "131.161.68.41:35944"
-    type: socks5
-    server: 131.161.68.41
-    port: 35944
-    # full params preserved via source subscription
-  - name: "138.186.133.161:4153"
-    type: socks5
-    server: 138.186.133.161
-    port: 4153
-    # full params preserved via source subscription
-  - name: "177.184.72.22:4145"
-    type: http
-    server: 177.184.72.22
-    port: 4145
-    # full params preserved via source subscription
-  - name: "186.224.225.82:42648"
-    type: http
-    server: 186.224.225.82
-    port: 42648
-    # full params preserved via source subscription
-  - name: "177.221.220.130:4145"
-    type: http
-    server: 177.221.220.130
-    port: 4145
-    # full params preserved via source subscription
-  - name: "131.0.245.82:60606"
-    type: socks5
-    server: 131.0.245.82
-    port: 60606
-    # full params preserved via source subscription
-  - name: "131.108.112.222:4153"
-    type: http
-    server: 131.108.112.222
-    port: 4153
-    # full params preserved via source subscription
   - name: "186.219.210.133:7080"
     type: socks5
     server: 186.219.210.133
     port: 7080
     # full params preserved via source subscription
-  - name: "138.0.143.119:8080"
+  - name: "177.136.242.21:8118"
     type: http
-    server: 138.0.143.119
-    port: 8080
+    server: 177.136.242.21
+    port: 8118
     # full params preserved via source subscription
-  - name: "186.26.95.249:61445"
+  - name: "45.6.13.4:1080"
     type: socks5
-    server: 186.26.95.249
-    port: 61445
-    # full params preserved via source subscription
-  - name: "190.89.4.182:1080"
-    type: socks5
-    server: 190.89.4.182
+    server: 45.6.13.4
     port: 1080
     # full params preserved via source subscription
-  - name: "45.184.73.16:40033"
+  - name: "167.250.141.73:8080"
     type: http
-    server: 45.184.73.16
-    port: 40033
+    server: 167.250.141.73
+    port: 8080
+    # full params preserved via source subscription
+  - name: "177.136.124.45:56113"
+    type: http
+    server: 177.136.124.45
+    port: 56113
+    # full params preserved via source subscription
+  - name: "168.227.158.81:4145"
+    type: http
+    server: 168.227.158.81
+    port: 4145
+    # full params preserved via source subscription
+  - name: "170.81.108.153:4153"
+    type: http
+    server: 170.81.108.153
+    port: 4153
+    # full params preserved via source subscription
+  - name: "201.150.148.227:8080"
+    type: http
+    server: 201.150.148.227
+    port: 8080
+    # full params preserved via source subscription
+  - name: "186.219.210.17:7080"
+    type: socks5
+    server: 186.219.210.17
+    port: 7080
+    # full params preserved via source subscription
+  - name: "138.36.188.49:8787"
+    type: http
+    server: 138.36.188.49
+    port: 8787
+    # full params preserved via source subscription
+  - name: "45.162.225.114:59341"
+    type: socks5
+    server: 45.162.225.114
+    port: 59341
+    # full params preserved via source subscription
+  - name: "45.164.249.244:5566"
+    type: http
+    server: 45.164.249.244
+    port: 5566
+    # full params preserved via source subscription
+  - name: "45.231.101.97:9999"
+    type: http
+    server: 45.231.101.97
+    port: 9999
     # full params preserved via source subscription
   - name: "45.184.73.114:40033"
     type: http
     server: 45.184.73.114
     port: 40033
+    # full params preserved via source subscription
+  - name: "170.239.18.157:1830"
+    type: http
+    server: 170.239.18.157
+    port: 1830
     # full params preserved via source subscription
   - name: "45.184.130.16:8181"
     type: http
@@ -389,6 +540,11 @@ proxies:
     server: 45.234.0.46
     port: 9352
     # full params preserved via source subscription
+  - name: "45.184.73.16:40033"
+    type: http
+    server: 45.184.73.16
+    port: 40033
+    # full params preserved via source subscription
   - name: "45.5.145.165:8090"
     type: http
     server: 45.5.145.165
@@ -398,6 +554,11 @@ proxies:
     type: http
     server: 45.5.147.22
     port: 8090
+    # full params preserved via source subscription
+  - name: "45.6.38.24:8080"
+    type: http
+    server: 45.6.38.24
+    port: 8080
     # full params preserved via source subscription
   - name: "45.6.201.255:8080"
     type: http
@@ -424,11 +585,6 @@ proxies:
     server: 45.160.78.37
     port: 999
     # full params preserved via source subscription
-  - name: "45.164.249.244:5566"
-    type: http
-    server: 45.164.249.244
-    port: 5566
-    # full params preserved via source subscription
   - name: "45.174.11.2:3021"
     type: http
     server: 45.174.11.2
@@ -454,14 +610,129 @@ proxies:
     server: 45.235.46.94
     port: 8080
     # full params preserved via source subscription
+  - name: "187.17.232.6:8089"
+    type: http
+    server: 187.17.232.6
+    port: 8089
+    # full params preserved via source subscription
+  - name: "187.19.203.67:8080"
+    type: http
+    server: 187.19.203.67
+    port: 8080
+    # full params preserved via source subscription
+  - name: "187.45.127.87:20183"
+    type: http
+    server: 187.45.127.87
+    port: 20183
+    # full params preserved via source subscription
+  - name: "187.62.64.156:45005"
+    type: http
+    server: 187.62.64.156
+    port: 45005
+    # full params preserved via source subscription
+  - name: "187.73.188.35:8080"
+    type: http
+    server: 187.73.188.35
+    port: 8080
+    # full params preserved via source subscription
+  - name: "187.94.211.214:8080"
+    type: http
+    server: 187.94.211.214
+    port: 8080
+    # full params preserved via source subscription
+  - name: "187.109.40.9:20183"
+    type: http
+    server: 187.109.40.9
+    port: 20183
+    # full params preserved via source subscription
+  - name: "187.115.10.50:20183"
+    type: http
+    server: 187.115.10.50
+    port: 20183
+    # full params preserved via source subscription
+  - name: "189.90.255.208:3128"
+    type: http
+    server: 189.90.255.208
+    port: 3128
+    # full params preserved via source subscription
+  - name: "191.7.208.34:8080"
+    type: http
+    server: 191.7.208.34
+    port: 8080
+    # full params preserved via source subscription
+  - name: "191.37.55.182:8989"
+    type: http
+    server: 191.37.55.182
+    port: 8989
+    # full params preserved via source subscription
+  - name: "191.53.112.170:45619"
+    type: http
+    server: 191.53.112.170
+    port: 45619
+    # full params preserved via source subscription
+  - name: "192.141.196.129:8080"
+    type: http
+    server: 192.141.196.129
+    port: 8080
+    # full params preserved via source subscription
+  - name: "200.7.10.158:8080"
+    type: http
+    server: 200.7.10.158
+    port: 8080
+    # full params preserved via source subscription
+  - name: "200.170.210.237:8080"
+    type: http
+    server: 200.170.210.237
+    port: 8080
+    # full params preserved via source subscription
+  - name: "200.217.165.114:8080"
+    type: http
+    server: 200.217.165.114
+    port: 8080
+    # full params preserved via source subscription
+  - name: "201.30.192.149:8080"
+    type: http
+    server: 201.30.192.149
+    port: 8080
+    # full params preserved via source subscription
+  - name: "201.54.176.13:8080"
+    type: http
+    server: 201.54.176.13
+    port: 8080
+    # full params preserved via source subscription
+  - name: "201.76.218.220:9898"
+    type: http
+    server: 201.76.218.220
+    port: 9898
+    # full params preserved via source subscription
+  - name: "201.91.82.155:3128"
+    type: http
+    server: 201.91.82.155
+    port: 3128
+    # full params preserved via source subscription
+  - name: "201.157.254.26:8080"
+    type: http
+    server: 201.157.254.26
+    port: 8080
+    # full params preserved via source subscription
+  - name: "45.6.200.2:8080"
+    type: http
+    server: 45.6.200.2
+    port: 8080
+    # full params preserved via source subscription
+  - name: "206.62.64.34:8080"
+    type: http
+    server: 206.62.64.34
+    port: 8080
+    # full params preserved via source subscription
   - name: "45.7.176.126:39867"
     type: http
     server: 45.7.176.126
     port: 39867
     # full params preserved via source subscription
-  - name: "45.71.15.2:1080"
+  - name: "186.233.119.183:1080"
     type: socks5
-    server: 45.71.15.2
+    server: 186.233.119.183
     port: 1080
     # full params preserved via source subscription
 
@@ -469,96 +740,149 @@ proxy-groups:
   - name: "地区-BR"
     type: url-test
     proxies:
+      - "vless-2099579276"
       - "土耳其 001"
       - "孟加拉 001"
       - "孟加拉 002"
-      - "138.59.233.59:8080"
+      - "131.0.245.82:60606"
+      - "15.229.149.81:3128"
+      - "15.229.149.81:1080"
+      - "18.231.126.121:38025"
+      - "179.189.248.121:5432"
+      - "187.85.150.54:5432"
       - "170.244.27.58:8888"
       - "170.244.26.206:8888"
-      - "179.189.242.5:5432"
-      - "170.81.102.168:6666"
-      - "177.37.167.172:3900"
-      - "45.71.15.2:8080"
+      - "179.189.249.61:5432"
+      - "179.189.249.249:5432"
+      - "179.189.246.165:5432"
+      - "170.80.221.192:4153"
+      - "206.84.38.164:3128"
+      - "200.215.160.210:5678"
+      - "201.28.68.138:8080"
+      - "177.152.106.74:1080"
+      - "179.189.243.245:5432"
+      - "186.65.104.52:2024"
+      - "186.250.202.104:8080"
+      - "168.181.151.168:8081"
+      - "143.0.203.173:8080"
+      - "45.233.90.10:443"
+      - "206.42.16.94:8080"
+      - "177.130.104.106:33333"
       - "131.0.207.3:8080"
+      - "186.250.161.33:8090"
       - "168.196.214.187:80"
       - "177.139.193.9:8080"
-      - "187.19.200.121:8080"
-      - "170.81.131.70:3128"
-      - "177.139.174.81:8080"
-      - "45.4.192.225:8080"
-      - "189.90.248.95:8080"
-      - "179.48.11.6:8085"
-      - "187.44.188.238:4040"
-      - "189.124.85.233:7171"
-      - "189.46.228.84:9010"
-      - "191.160.36.7:8080"
-      - "201.49.196.225:7171"
-      - "177.55.68.68:8080"
-      - "186.233.119.183:3128"
-      - "179.48.25.1:8095"
-      - "186.65.104.52:2024"
-      - "187.19.201.217:8080"
-      - "206.84.38.164:3128"
-      - "164.163.237.196:9091"
-      - "131.0.120.162:9292"
-      - "131.161.68.38:35944"
-      - "201.87.250.16:5050"
-      - "189.1.14.130:3128"
-      - "186.194.127.41:4153"
-      - "177.12.140.108:8080"
-      - "186.208.81.214:3129"
-      - "190.109.72.17:33633"
       - "168.197.104.45:8080"
-      - "189.50.138.10:5678"
-      - "177.69.200.8:1080"
-      - "191.5.126.28:8080"
-      - "189.90.118.105:4153"
-      - "138.94.236.71:8080"
-      - "177.23.156.0:18800"
-      - "177.69.198.219:1080"
-      - "201.48.235.33:4153"
-      - "138.186.187.196:8080"
-      - "187.32.78.133:1080"
-      - "138.0.143.120:8080"
-      - "177.67.176.91:4153"
-      - "187.49.83.163:53000"
-      - "177.11.151.185:12323"
+      - "138.204.95.193:8989"
+      - "45.229.9.137:8402"
+      - "177.139.174.81:8080"
+      - "186.235.255.220:8080"
+      - "189.90.248.95:8080"
+      - "170.81.131.70:3128"
+      - "201.76.9.115:8080"
+      - "179.48.11.6:8085"
+      - "201.91.248.67:20183"
+      - "186.208.81.214:3129"
+      - "201.87.244.226:5050"
+      - "187.108.238.122:8080"
+      - "179.184.163.133:44443"
+      - "177.20.167.139:8080"
+      - "187.19.200.217:8090"
+      - "201.182.204.18:9999"
+      - "191.36.128.66:8080"
+      - "186.65.106.90:2024"
+      - "186.233.119.183:3128"
+      - "187.94.16.59:39665"
+      - "177.23.152.230:18800"
       - "177.136.44.194:54443"
-      - "200.165.99.86:8080"
-      - "179.126.56.97:8080"
-      - "177.10.66.14:1080"
-      - "168.194.226.178:4153"
-      - "131.161.68.41:35944"
-      - "138.186.133.161:4153"
-      - "177.184.72.22:4145"
-      - "186.224.225.82:42648"
-      - "177.221.220.130:4145"
-      - "131.0.245.82:60606"
-      - "131.108.112.222:4153"
-      - "186.219.210.133:7080"
+      - "45.71.15.2:8080"
+      - "45.229.9.142:8402"
+      - "131.0.120.162:9292"
+      - "187.110.232.118:8080"
+      - "201.49.193.249:7171"
+      - "177.10.202.115:35452"
+      - "45.236.65.201:8520"
+      - "201.77.14.239:50806"
+      - "131.100.19.5:4321"
+      - "177.69.198.219:1080"
+      - "201.87.250.16:5050"
+      - "201.140.209.33:3128"
       - "138.0.143.119:8080"
-      - "186.26.95.249:61445"
-      - "190.89.4.182:1080"
-      - "45.184.73.16:40033"
+      - "187.32.78.133:1080"
+      - "190.89.104.76:5432"
+      - "177.39.109.1:8080"
+      - "177.67.176.91:4153"
+      - "189.50.138.10:5678"
+      - "168.227.40.119:8084"
+      - "200.196.63.134:4145"
+      - "190.89.104.48:5432"
+      - "189.1.14.130:3129"
+      - "170.81.102.168:6666"
+      - "168.227.158.89:4145"
+      - "177.130.104.118:33333"
+      - "177.130.104.86:33333"
+      - "206.84.38.164:3129"
+      - "45.227.195.121:8082"
+      - "186.211.194.21:8080"
+      - "187.49.178.237:8080"
+      - "177.11.151.185:12323"
+      - "186.219.210.133:7080"
+      - "177.136.242.21:8118"
+      - "45.6.13.4:1080"
+      - "167.250.141.73:8080"
+      - "177.136.124.45:56113"
+      - "168.227.158.81:4145"
+      - "170.81.108.153:4153"
+      - "201.150.148.227:8080"
+      - "186.219.210.17:7080"
+      - "138.36.188.49:8787"
+      - "45.162.225.114:59341"
+      - "45.164.249.244:5566"
+      - "45.231.101.97:9999"
       - "45.184.73.114:40033"
+      - "170.239.18.157:1830"
       - "45.184.130.16:8181"
       - "45.230.225.8:666"
       - "45.234.0.46:9352"
+      - "45.184.73.16:40033"
       - "45.5.145.165:8090"
       - "45.5.147.22:8090"
+      - "45.6.38.24:8080"
       - "45.6.201.255:8080"
       - "45.7.176.126:34234"
       - "45.7.177.238:34234"
       - "45.70.6.223:8082"
       - "45.160.78.37:999"
-      - "45.164.249.244:5566"
       - "45.174.11.2:3021"
       - "45.179.69.42:3180"
       - "45.179.187.24:8083"
       - "45.186.60.31:8085"
       - "45.235.46.94:8080"
+      - "187.17.232.6:8089"
+      - "187.19.203.67:8080"
+      - "187.45.127.87:20183"
+      - "187.62.64.156:45005"
+      - "187.73.188.35:8080"
+      - "187.94.211.214:8080"
+      - "187.109.40.9:20183"
+      - "187.115.10.50:20183"
+      - "189.90.255.208:3128"
+      - "191.7.208.34:8080"
+      - "191.37.55.182:8989"
+      - "191.53.112.170:45619"
+      - "192.141.196.129:8080"
+      - "200.7.10.158:8080"
+      - "200.170.210.237:8080"
+      - "200.217.165.114:8080"
+      - "201.30.192.149:8080"
+      - "201.54.176.13:8080"
+      - "201.76.218.220:9898"
+      - "201.91.82.155:3128"
+      - "201.157.254.26:8080"
+      - "45.6.200.2:8080"
+      - "206.62.64.34:8080"
       - "45.7.176.126:39867"
-      - "45.71.15.2:1080"
+      - "186.233.119.183:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
