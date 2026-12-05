@@ -365,6 +365,9 @@ def to_clash_yaml(nodes, group_name="AUTO"):
     lines = ["proxies:"]
     for n in nodes:
         c = n.get("clash")
+        # skip incomplete wireguard (missing keys => mihomo rejects whole config)
+        if c and c.get("type") == "wireguard" and not c.get("private-key"):
+            continue
         if c:
             lines.append(f'  - name: "{sanitize(n["name"])}"')
             lines.append(f'    type: {c.get("type","http")}')
