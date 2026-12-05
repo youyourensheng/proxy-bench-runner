@@ -1,4 +1,4 @@
-# 地区-AL | 7 nodes
+# 地区-AL | 14 nodes
 proxies:
   - name: "@cnetvpn"
     type: ss
@@ -13,6 +13,21 @@ proxies:
     network: "tcp"
     sni: "🔒"
     skip-cert-verify: true
+  - name: "79.106.170.158:4145"
+    type: socks5
+    server: 79.106.170.158
+    port: 4145
+    # full params preserved via source subscription
+  - name: "79.106.44.66:2095"
+    type: http
+    server: 79.106.44.66
+    port: 2095
+    # full params preserved via source subscription
+  - name: "84.22.48.28:8080"
+    type: http
+    server: 84.22.48.28
+    port: 8080
+    # full params preserved via source subscription
   - name: "185.196.182.22:8080"
     type: http
     server: 185.196.182.22
@@ -38,6 +53,26 @@ proxies:
     server: 77.242.21.133
     port: 8080
     # full params preserved via source subscription
+  - name: "80.78.74.56:65530"
+    type: http
+    server: 80.78.74.56
+    port: 65530
+    # full params preserved via source subscription
+  - name: "79.106.33.26:8079"
+    type: http
+    server: 79.106.33.26
+    port: 8079
+    # full params preserved via source subscription
+  - name: "80.91.116.129:8081"
+    type: http
+    server: 80.91.116.129
+    port: 8081
+    # full params preserved via source subscription
+  - name: "80.91.125.115:8088"
+    type: http
+    server: 80.91.125.115
+    port: 8088
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AL"
@@ -45,11 +80,18 @@ proxy-groups:
     proxies:
       - "@cnetvpn"
       - "保加利亚 001"
+      - "79.106.170.158:4145"
+      - "79.106.44.66:2095"
+      - "84.22.48.28:8080"
       - "185.196.182.22:8080"
       - "80.78.73.142:65530"
       - "79.106.165.246:8989"
       - "217.24.245.58:8079"
       - "77.242.21.133:8080"
+      - "80.78.74.56:65530"
+      - "79.106.33.26:8079"
+      - "80.91.116.129:8081"
+      - "80.91.125.115:8088"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

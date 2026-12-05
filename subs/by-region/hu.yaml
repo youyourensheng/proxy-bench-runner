@@ -1,4 +1,4 @@
-# 地区-HU | 7 nodes
+# 地区-HU | 9 nodes
 proxies:
   - name: "匈牙利 002"
     type: vmess
@@ -8,31 +8,41 @@ proxies:
     uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
     alterId: "64"
     network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
+    tls: true
+    skip-cert-verify: true
+  - name: "109.61.117.11:1080"
+    type: socks5
+    server: 109.61.117.11
+    port: 1080
+    # full params preserved via source subscription
+  - name: "89.186.119.140:8080"
+    type: http
+    server: 89.186.119.140
+    port: 8080
+    # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
     server: 85.238.74.91
     port: 8080
     # full params preserved via source subscription
-  - name: "94.21.216.125:9999"
+  - name: "92.249.221.91:8080"
     type: http
-    server: 94.21.216.125
-    port: 9999
+    server: 92.249.221.91
+    port: 8080
+    # full params preserved via source subscription
+  - name: "89.135.59.77:8090"
+    type: http
+    server: 89.135.59.77
+    port: 8090
     # full params preserved via source subscription
   - name: "79.172.212.71:1080"
     type: http
     server: 79.172.212.71
     port: 1080
     # full params preserved via source subscription
-  - name: "92.249.135.240:8080"
+  - name: "84.236.15.216:8080"
     type: http
-    server: 92.249.135.240
-    port: 8080
-    # full params preserved via source subscription
-  - name: "79.120.167.70:8080"
-    type: http
-    server: 79.120.167.70
+    server: 84.236.15.216
     port: 8080
     # full params preserved via source subscription
   - name: "31.46.33.59:53281"
@@ -46,11 +56,13 @@ proxy-groups:
     type: url-test
     proxies:
       - "匈牙利 002"
+      - "109.61.117.11:1080"
+      - "89.186.119.140:8080"
       - "85.238.74.91:8080"
-      - "94.21.216.125:9999"
+      - "92.249.221.91:8080"
+      - "89.135.59.77:8090"
       - "79.172.212.71:1080"
-      - "92.249.135.240:8080"
-      - "79.120.167.70:8080"
+      - "84.236.15.216:8080"
       - "31.46.33.59:53281"
     url: http://www.gstatic.com/generate_204
     interval: 300

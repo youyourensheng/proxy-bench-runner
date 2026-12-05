@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 7 nodes
+# 协议-AnyTLS | 9 nodes
 proxies:
   - name: "🇹🇼_TW_台湾_IPV4"
     type: anytls
@@ -65,6 +65,16 @@ proxies:
     sni: "px.ads.linkedin.com"
     skip-cert-verify: true
     udp: true
+  - name: "CA - zhuhai.uk"
+    type: http
+    server: 186f91b5-400a-40aa-9c47-d811865a358c@im.lovehk.xyz
+    port: 443
+    # full params preserved via source subscription
+  - name: "HK - zhuhai.uk 03"
+    type: http
+    server: 2902c46c8493@ibsdsf.df6h451rh.xin
+    port: 443
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -77,6 +87,8 @@ proxy-groups:
       - "🇭🇰_HK_香港_IPV4 (2)"
       - "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
       - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "CA - zhuhai.uk"
+      - "HK - zhuhai.uk 03"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

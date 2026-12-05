@@ -1,4 +1,4 @@
-# 地区-TW | 37 nodes
+# 地区-TW | 44 nodes
 proxies:
   - name: "hysteria2-1854030061"
     type: hysteria2
@@ -244,10 +244,20 @@ proxies:
     sni: "lesnoy-cherdak.duckdns.org"
     skip-cert-verify: false
     udp: true
-  - name: "34.81.160.132:80"
+  - name: "182.155.254.159:80"
     type: http
-    server: 34.81.160.132
+    server: 182.155.254.159
     port: 80
+    # full params preserved via source subscription
+  - name: "122.116.125.115:8888"
+    type: http
+    server: 122.116.125.115
+    port: 8888
+    # full params preserved via source subscription
+  - name: "211.22.151.163:60808"
+    type: http
+    server: 211.22.151.163
+    port: 60808
     # full params preserved via source subscription
   - name: "106.104.177.158:60808"
     type: http
@@ -264,6 +274,11 @@ proxies:
     server: 35.194.228.247
     port: 3128
     # full params preserved via source subscription
+  - name: "164.52.11.194:18080"
+    type: http
+    server: 164.52.11.194
+    port: 18080
+    # full params preserved via source subscription
   - name: "35.189.183.169:3128"
     type: http
     server: 35.189.183.169
@@ -273,11 +288,6 @@ proxies:
     type: socks5
     server: 125.228.94.199
     port: 4145
-    # full params preserved via source subscription
-  - name: "103.136.250.154:8080"
-    type: http
-    server: 103.136.250.154
-    port: 8080
     # full params preserved via source subscription
   - name: "220.128.223.136:8082"
     type: http
@@ -298,6 +308,31 @@ proxies:
     type: http
     server: 220.128.223.136
     port: 8085
+    # full params preserved via source subscription
+  - name: "125.227.225.157:3389"
+    type: http
+    server: 125.227.225.157
+    port: 3389
+    # full params preserved via source subscription
+  - name: "85.237.207.49:50161"
+    type: http
+    server: 85.237.207.49
+    port: 50161
+    # full params preserved via source subscription
+  - name: "118.163.13.200:8080"
+    type: http
+    server: 118.163.13.200
+    port: 8080
+    # full params preserved via source subscription
+  - name: "118.163.120.181:58837"
+    type: http
+    server: 118.163.120.181
+    port: 58837
+    # full params preserved via source subscription
+  - name: "211.22.151.163:60909"
+    type: socks5
+    server: 211.22.151.163
+    port: 60909
     # full params preserved via source subscription
 
 proxy-groups:
@@ -330,17 +365,24 @@ proxy-groups:
       - "🇹🇼_台湾 (4)"
       - "🇹🇼_台湾 (9)"
       - "🇹🇼_台湾 (17)"
-      - "34.81.160.132:80"
+      - "182.155.254.159:80"
+      - "122.116.125.115:8888"
+      - "211.22.151.163:60808"
       - "106.104.177.158:60808"
       - "104.199.219.13:3128"
       - "35.194.228.247:3128"
+      - "164.52.11.194:18080"
       - "35.189.183.169:3128"
       - "125.228.94.199:4145"
-      - "103.136.250.154:8080"
       - "220.128.223.136:8082"
       - "203.73.62.104:60808"
       - "37.128.252.5:1080"
       - "220.128.223.136:8085"
+      - "125.227.225.157:3389"
+      - "85.237.207.49:50161"
+      - "118.163.13.200:8080"
+      - "118.163.120.181:58837"
+      - "211.22.151.163:60909"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

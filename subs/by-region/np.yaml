@@ -1,5 +1,40 @@
-# 地区-NP | 5 nodes
+# 地区-NP | 18 nodes
 proxies:
+  - name: "124.41.252.48:1080"
+    type: socks5
+    server: 124.41.252.48
+    port: 1080
+    # full params preserved via source subscription
+  - name: "202.166.196.105:48293"
+    type: socks5
+    server: 202.166.196.105
+    port: 48293
+    # full params preserved via source subscription
+  - name: "202.79.35.143:4153"
+    type: socks5
+    server: 202.79.35.143
+    port: 4153
+    # full params preserved via source subscription
+  - name: "110.44.115.83:8080"
+    type: http
+    server: 110.44.115.83
+    port: 8080
+    # full params preserved via source subscription
+  - name: "118.91.175.146:5678"
+    type: socks5
+    server: 118.91.175.146
+    port: 5678
+    # full params preserved via source subscription
+  - name: "202.79.47.159:10800"
+    type: socks5
+    server: 202.79.47.159
+    port: 10800
+    # full params preserved via source subscription
+  - name: "110.34.13.4:8080"
+    type: http
+    server: 110.34.13.4
+    port: 8080
+    # full params preserved via source subscription
   - name: "43.245.93.193:53805"
     type: http
     server: 43.245.93.193
@@ -20,6 +55,36 @@ proxies:
     server: 110.34.2.197
     port: 1080
     # full params preserved via source subscription
+  - name: "103.1.93.184:55443"
+    type: http
+    server: 103.1.93.184
+    port: 55443
+    # full params preserved via source subscription
+  - name: "103.1.93.46:80"
+    type: http
+    server: 103.1.93.46
+    port: 80
+    # full params preserved via source subscription
+  - name: "103.153.232.241:8080"
+    type: http
+    server: 103.153.232.241
+    port: 8080
+    # full params preserved via source subscription
+  - name: "103.153.233.12:8080"
+    type: http
+    server: 103.153.233.12
+    port: 8080
+    # full params preserved via source subscription
+  - name: "139.5.73.71:8080"
+    type: http
+    server: 139.5.73.71
+    port: 8080
+    # full params preserved via source subscription
+  - name: "182.93.65.239:8080"
+    type: http
+    server: 182.93.65.239
+    port: 8080
+    # full params preserved via source subscription
   - name: "43.245.93.193:3306"
     type: http
     server: 43.245.93.193
@@ -30,10 +95,23 @@ proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
+      - "124.41.252.48:1080"
+      - "202.166.196.105:48293"
+      - "202.79.35.143:4153"
+      - "110.44.115.83:8080"
+      - "118.91.175.146:5678"
+      - "202.79.47.159:10800"
+      - "110.34.13.4:8080"
       - "43.245.93.193:53805"
       - "36.253.25.10:8181"
       - "110.34.2.225:1080"
       - "110.34.2.197:1080"
+      - "103.1.93.184:55443"
+      - "103.1.93.46:80"
+      - "103.153.232.241:8080"
+      - "103.153.233.12:8080"
+      - "139.5.73.71:8080"
+      - "182.93.65.239:8080"
       - "43.245.93.193:3306"
     url: http://www.gstatic.com/generate_204
     interval: 300

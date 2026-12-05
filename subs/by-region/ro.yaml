@@ -1,4 +1,4 @@
-# 地区-RO | 15 nodes
+# 地区-RO | 22 nodes
 proxies:
   - name: "@Selinc"
     type: ss
@@ -93,10 +93,45 @@ proxies:
     tls: true
     sni: "www.bing.com"
     skip-cert-verify: true
-  - name: "93.115.174.1:1080"
+  - name: "86.125.19.21:8080"
     type: http
-    server: 93.115.174.1
+    server: 86.125.19.21
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.128.240.2:3128"
+    type: http
+    server: 185.128.240.2
+    port: 3128
+    # full params preserved via source subscription
+  - name: "185.128.240.2:3129"
+    type: http
+    server: 185.128.240.2
+    port: 3129
+    # full params preserved via source subscription
+  - name: "185.248.138.201:1080"
+    type: socks5
+    server: 185.248.138.201
     port: 1080
+    # full params preserved via source subscription
+  - name: "81.18.90.43:4153"
+    type: http
+    server: 81.18.90.43
+    port: 4153
+    # full params preserved via source subscription
+  - name: "92.80.1.202:8082"
+    type: http
+    server: 92.80.1.202
+    port: 8082
+    # full params preserved via source subscription
+  - name: "82.79.29.12:8182"
+    type: http
+    server: 82.79.29.12
+    port: 8182
+    # full params preserved via source subscription
+  - name: "82.79.213.118:9812"
+    type: http
+    server: 82.79.213.118
+    port: 9812
     # full params preserved via source subscription
 
 proxy-groups:
@@ -117,7 +152,14 @@ proxy-groups:
       - "🇷🇴RO_11|3.9MB/s"
       - "🇷🇴RO_12|3.4MB/s"
       - "🇷🇴RO_13|2.7MB/s"
-      - "93.115.174.1:1080"
+      - "86.125.19.21:8080"
+      - "185.128.240.2:3128"
+      - "185.128.240.2:3129"
+      - "185.248.138.201:1080"
+      - "81.18.90.43:4153"
+      - "92.80.1.202:8082"
+      - "82.79.29.12:8182"
+      - "82.79.213.118:9812"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

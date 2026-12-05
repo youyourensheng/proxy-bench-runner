@@ -1,4 +1,4 @@
-# 地区-IT | 22 nodes
+# 地区-IT | 29 nodes
 proxies:
   - name: "未知 SS-01 | free-nodes"
     type: ss
@@ -112,15 +112,20 @@ proxies:
     alterId: "0"
     network: "http"
     skip-cert-verify: true
+  - name: "46.21.186.252:1080"
+    type: socks5
+    server: 46.21.186.252
+    port: 1080
+    # full params preserved via source subscription
   - name: "77.242.177.57:3128"
     type: http
     server: 77.242.177.57
     port: 3128
     # full params preserved via source subscription
-  - name: "84.8.248.36:8686"
+  - name: "185.191.106.0:8081"
     type: http
-    server: 84.8.248.36
-    port: 8686
+    server: 185.191.106.0
+    port: 8081
     # full params preserved via source subscription
   - name: "77.89.35.50:8080"
     type: http
@@ -137,20 +142,50 @@ proxies:
     server: 213.82.87.21
     port: 443
     # full params preserved via source subscription
+  - name: "84.8.248.36:3128"
+    type: http
+    server: 84.8.248.36
+    port: 3128
+    # full params preserved via source subscription
   - name: "77.242.177.57:3129"
     type: http
     server: 77.242.177.57
     port: 3129
     # full params preserved via source subscription
-  - name: "93.55.126.162:8080"
-    type: http
-    server: 93.55.126.162
-    port: 8080
-    # full params preserved via source subscription
   - name: "149.86.203.217:8080"
     type: http
     server: 149.86.203.217
     port: 8080
+    # full params preserved via source subscription
+  - name: "91.192.25.158:4145"
+    type: http
+    server: 91.192.25.158
+    port: 4145
+    # full params preserved via source subscription
+  - name: "79.50.32.102:1080"
+    type: http
+    server: 79.50.32.102
+    port: 1080
+    # full params preserved via source subscription
+  - name: "81.174.11.159:61743"
+    type: http
+    server: 81.174.11.159
+    port: 61743
+    # full params preserved via source subscription
+  - name: "93.41.142.213:8080"
+    type: http
+    server: 93.41.142.213
+    port: 8080
+    # full params preserved via source subscription
+  - name: "94.198.215.22:8080"
+    type: http
+    server: 94.198.215.22
+    port: 8080
+    # full params preserved via source subscription
+  - name: "81.174.11.159:43516"
+    type: http
+    server: 81.174.11.159
+    port: 43516
     # full params preserved via source subscription
 
 proxy-groups:
@@ -171,14 +206,21 @@ proxy-groups:
       - "法国 021"
       - "法国 022"
       - "伊朗 089"
+      - "46.21.186.252:1080"
       - "77.242.177.57:3128"
-      - "84.8.248.36:8686"
+      - "185.191.106.0:8081"
       - "77.89.35.50:8080"
       - "185.195.129.116:4153"
       - "213.82.87.21:443"
+      - "84.8.248.36:3128"
       - "77.242.177.57:3129"
-      - "93.55.126.162:8080"
       - "149.86.203.217:8080"
+      - "91.192.25.158:4145"
+      - "79.50.32.102:1080"
+      - "81.174.11.159:61743"
+      - "93.41.142.213:8080"
+      - "94.198.215.22:8080"
+      - "81.174.11.159:43516"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

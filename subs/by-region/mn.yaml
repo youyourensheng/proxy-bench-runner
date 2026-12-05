@@ -8,27 +8,27 @@ proxies:
     uuid: "f5c137d1-ca89-42c0-b604-db39aef60a73"
     alterId: "0"
     network: "ws"
-    tls: "true"
-    skip-cert-verify: "true"
+    tls: true
+    skip-cert-verify: true
+  - name: "202.21.124.132:1011"
+    type: http
+    server: 202.21.124.132
+    port: 1011
+    # full params preserved via source subscription
+  - name: "180.149.95.214:4153"
+    type: http
+    server: 180.149.95.214
+    port: 4153
+    # full params preserved via source subscription
   - name: "202.21.101.37:8088"
     type: http
     server: 202.21.101.37
     port: 8088
     # full params preserved via source subscription
-  - name: "203.174.26.141:4153"
-    type: socks5
-    server: 203.174.26.141
-    port: 4153
-    # full params preserved via source subscription
-  - name: "202.21.106.35:8080"
+  - name: "202.21.124.132:1010"
     type: http
-    server: 202.21.106.35
-    port: 8080
-    # full params preserved via source subscription
-  - name: "202.131.235.138:4153"
-    type: socks5
-    server: 202.131.235.138
-    port: 4153
+    server: 202.21.124.132
+    port: 1010
     # full params preserved via source subscription
 
 proxy-groups:
@@ -36,10 +36,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "蒙古 001"
+      - "202.21.124.132:1011"
+      - "180.149.95.214:4153"
       - "202.21.101.37:8088"
-      - "203.174.26.141:4153"
-      - "202.21.106.35:8080"
-      - "202.131.235.138:4153"
+      - "202.21.124.132:1010"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

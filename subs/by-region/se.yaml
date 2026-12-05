@@ -1,4 +1,4 @@
-# 地区-SE | 19 nodes
+# 地区-SE | 25 nodes
 proxies:
   - name: "vless-1965801601"
     type: vless
@@ -138,6 +138,11 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
+  - name: "194.14.207.87:8001"
+    type: http
+    server: 194.14.207.87
+    port: 8001
+    # full params preserved via source subscription
   - name: "213.165.46.180:1080"
     type: socks5
     server: 213.165.46.180
@@ -157,6 +162,31 @@ proxies:
     type: http
     server: 194.154.25.145
     port: 8081
+    # full params preserved via source subscription
+  - name: "176.74.192.44:24822"
+    type: http
+    server: 176.74.192.44
+    port: 24822
+    # full params preserved via source subscription
+  - name: "193.181.35.213:8118"
+    type: http
+    server: 193.181.35.213
+    port: 8118
+    # full params preserved via source subscription
+  - name: "176.74.197.163:36918"
+    type: http
+    server: 176.74.197.163
+    port: 36918
+    # full params preserved via source subscription
+  - name: "81.228.44.187:65530"
+    type: socks5
+    server: 81.228.44.187
+    port: 65530
+    # full params preserved via source subscription
+  - name: "185.6.9.176:8072"
+    type: http
+    server: 185.6.9.176
+    port: 8072
     # full params preserved via source subscription
 
 proxy-groups:
@@ -178,10 +208,16 @@ proxy-groups:
       - "瑞典 018"
       - "🇸🇪 瑞典 | SWE"
       - "🇦🇪_阿拉伯联合酋长国 (25)"
+      - "194.14.207.87:8001"
       - "213.165.46.180:1080"
       - "91.198.92.153:8080"
       - "188.150.28.166:3128"
       - "194.154.25.145:8081"
+      - "176.74.192.44:24822"
+      - "193.181.35.213:8118"
+      - "176.74.197.163:36918"
+      - "81.228.44.187:65530"
+      - "185.6.9.176:8072"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

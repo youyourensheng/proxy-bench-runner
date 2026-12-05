@@ -1,4 +1,4 @@
-# 地区-MD | 8 nodes
+# 地区-MD | 10 nodes
 proxies:
   - name: "乌克兰 006"
     type: vmess
@@ -57,6 +57,16 @@ proxies:
     server: 45.86.86.179
     port: 3128
     # full params preserved via source subscription
+  - name: "5.56.92.25:8090"
+    type: http
+    server: 5.56.92.25
+    port: 8090
+    # full params preserved via source subscription
+  - name: "87.248.171.0:49650"
+    type: http
+    server: 87.248.171.0
+    port: 49650
+    # full params preserved via source subscription
   - name: "217.156.65.66:1080"
     type: socks5
     server: 217.156.65.66
@@ -74,6 +84,8 @@ proxy-groups:
       - "🇳🇱 荷兰 | NLD 6"
       - "217.156.65.66:11080"
       - "45.86.86.179:3128"
+      - "5.56.92.25:8090"
+      - "87.248.171.0:49650"
       - "217.156.65.66:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
