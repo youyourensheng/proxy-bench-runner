@@ -370,11 +370,18 @@ def to_clash_yaml(nodes, group_name="AUTO"):
             lines.append(f'    type: {c.get("type","http")}')
             lines.append(f'    server: {c.get("server")}')
             lines.append(f'    port: {c.get("port")}')
+            bool_fields = {"tls", "skip-cert-verify", "udp"}
             for k in ("cipher", "password", "uuid", "alterId", "network", "tls", "servername",
                       "sni", "flow", "skip-cert-verify", "udp", "ws-path", "ws-opts", "headers",
                       "reality-opts", "client-fingerprint", "up", "down", "op", "plugin", "token"):
                 if k in c and c[k] not in (None, ""):
-                    lines.append(f"    {k}: {json.dumps(c[k], ensure_ascii=False)}")
+                    v = c[k]
+                    if k in bool_fields or (isinstance(v, str) and v.lower() in ("true", "false")):
+                        bv = (v.lower() == "true") if isinstance(v, str) else bool(v)
+                        bstr = "true" if bv else "false"
+                        lines.append("    " + k + ": " + bstr)
+                    else:
+                        lines.append(f"    {k}: {json.dumps(v, ensure_ascii=False)}")
         else:
             typ = {"Shadowsocks": "ss", "Vless": "vless", "Vmess": "vmess", "Trojan": "trojan",
                    "Hysteria2": "hysteria2", "Socks5": "socks5", "Http": "http"}.get(n["type"], "http")
