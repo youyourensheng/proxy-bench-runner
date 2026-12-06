@@ -1,22 +1,20 @@
-# 地区-EE | 5 nodes
+# 地区-EE | 6 nodes
 proxies:
-  - name: "爱沙尼亚 001"
-    type: vless
-    server: 107.150.93.52
+  - name: "hysteria2-2105675086"
+    type: hysteria2
+    server: 31.56.187.52
     port: 443
-    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
-    network: "xhttp"
-    tls: true
-    servername: "30b206c7.ferrin.uk"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "捷克 002"
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    sni: "ex.physics.rest"
+    skip-cert-verify: false
+  - name: "法国 015"
     type: vless
-    server: 95.85.224.3
-    port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    network: "grpc"
+    server: 45.80.108.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
     tls: true
+    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
   - name: "@OutlineReleasedKey #1"
@@ -27,40 +25,53 @@ proxies:
     tls: false
     sni: "w2y31bt.codyone.ru"
     skip-cert-verify: true
-  - name: "🇦🇪_阿拉伯联合酋长国 (2)"
-    type: vless
-    server: 31.58.212.76
+  - name: "🇪🇪_爱沙尼亚"
+    type: trojan
+    server: 46.36.219.229
     port: 8443
-    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
     tls: true
-    servername: "frames.larchstatic.com"
-    sni: "frames.larchstatic.com"
-    flow: "xtls-rprx-vision"
+    servername: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "firefox"
-  - name: "🇨🇿_捷克 (2)"
-    type: vless
-    server: 87.232.116.50
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪_爱沙尼亚 (2)"
+    type: trojan
+    server: 5.101.180.125
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
     tls: true
-    servername: "7sc8q8kwlv0z9d5h.cdn.cachefleet.com"
-    sni: "7sc8q8kwlv0z9d5h.cdn.cachefleet.com"
+    servername: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "ios"
+    client-fingerprint: "chrome"
+  - name: "🇪🇪_爱沙尼亚 (3)"
+    type: trojan
+    server: 5.45.119.170
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    tls: true
+    servername: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "爱沙尼亚 001"
-      - "捷克 002"
+      - "hysteria2-2105675086"
+      - "法国 015"
       - "@OutlineReleasedKey #1"
-      - "🇦🇪_阿拉伯联合酋长国 (2)"
-      - "🇨🇿_捷克 (2)"
+      - "🇪🇪_爱沙尼亚"
+      - "🇪🇪_爱沙尼亚 (2)"
+      - "🇪🇪_爱沙尼亚 (3)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

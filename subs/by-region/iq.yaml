@@ -1,100 +1,40 @@
-# 地区-IQ | 15 nodes
+# 地区-IQ | 5 nodes
 proxies:
-  - name: "109.224.2.58:8080"
-    type: http
-    server: 109.224.2.58
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.135.69.34:80"
-    type: http
-    server: 185.135.69.34
-    port: 80
-    # full params preserved via source subscription
-  - name: "159.255.164.163:1080"
+  - name: "85.31.41.9:1080"
     type: socks5
-    server: 159.255.164.163
+    server: 85.31.41.9
     port: 1080
+    # full params preserved via source subscription
+  - name: "109.224.22.35:51372"
+    type: http
+    server: 109.224.22.35
+    port: 51372
+    # full params preserved via source subscription
+  - name: "31.25.139.82:21"
+    type: socks5
+    server: 31.25.139.82
+    port: 21
     # full params preserved via source subscription
   - name: "62.201.217.194:8080"
     type: http
     server: 62.201.217.194
     port: 8080
     # full params preserved via source subscription
-  - name: "109.224.12.170:52015"
-    type: socks5
-    server: 109.224.12.170
-    port: 52015
-    # full params preserved via source subscription
-  - name: "85.31.41.9:1080"
-    type: socks5
-    server: 85.31.41.9
-    port: 1080
-    # full params preserved via source subscription
-  - name: "62.201.217.243:40010"
+  - name: "185.34.17.72:60606"
     type: http
-    server: 62.201.217.243
-    port: 40010
-    # full params preserved via source subscription
-  - name: "95.170.205.202:8080"
-    type: http
-    server: 95.170.205.202
-    port: 8080
-    # full params preserved via source subscription
-  - name: "62.201.233.59:4145"
-    type: http
-    server: 62.201.233.59
-    port: 4145
-    # full params preserved via source subscription
-  - name: "45.81.144.23:8080"
-    type: http
-    server: 45.81.144.23
-    port: 8080
-    # full params preserved via source subscription
-  - name: "95.170.219.13:8080"
-    type: http
-    server: 95.170.219.13
-    port: 8080
-    # full params preserved via source subscription
-  - name: "62.201.223.174:8186"
-    type: http
-    server: 62.201.223.174
-    port: 8186
-    # full params preserved via source subscription
-  - name: "65.20.171.253:8080"
-    type: http
-    server: 65.20.171.253
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.194.11.180:8080"
-    type: http
-    server: 185.194.11.180
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.194.11.178:8080"
-    type: http
-    server: 185.194.11.178
-    port: 8080
+    server: 185.34.17.72
+    port: 60606
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IQ"
     type: url-test
     proxies:
-      - "109.224.2.58:8080"
-      - "185.135.69.34:80"
-      - "159.255.164.163:1080"
-      - "62.201.217.194:8080"
-      - "109.224.12.170:52015"
       - "85.31.41.9:1080"
-      - "62.201.217.243:40010"
-      - "95.170.205.202:8080"
-      - "62.201.233.59:4145"
-      - "45.81.144.23:8080"
-      - "95.170.219.13:8080"
-      - "62.201.223.174:8186"
-      - "65.20.171.253:8080"
-      - "185.194.11.180:8080"
-      - "185.194.11.178:8080"
+      - "109.224.22.35:51372"
+      - "31.25.139.82:21"
+      - "62.201.217.194:8080"
+      - "185.34.17.72:60606"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,12 +1,5 @@
-# 地区-IE | 30 nodes
+# 地区-IE | 27 nodes
 proxies:
-  - name: "shadowsocks-2112507356"
-    type: ss
-    server: 54.217.18.41
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
   - name: "kurdconfig"
     type: ss
     server: 212.80.221.222
@@ -148,37 +141,26 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "52.214.92.206:20380"
-    type: http
-    server: 52.214.92.206
-    port: 20380
-    # full params preserved via source subscription
   - name: "108.131.152.118:5050"
     type: http
     server: 108.131.152.118
     port: 5050
     # full params preserved via source subscription
-  - name: "198.55.103.45:1080"
+  - name: "34.241.241.59:80"
     type: http
-    server: 198.55.103.45
-    port: 1080
-    # full params preserved via source subscription
-  - name: "45.94.73.133:8080"
-    type: http
-    server: 45.94.73.133
-    port: 8080
-    # full params preserved via source subscription
-  - name: "137.135.187.185:80"
-    type: http
-    server: 137.135.187.185
+    server: 34.241.241.59
     port: 80
+    # full params preserved via source subscription
+  - name: "20.166.235.122:3129"
+    type: http
+    server: 20.166.235.122
+    port: 3129
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "shadowsocks-2112507356"
       - "kurdconfig"
       - "@V2rayLs"
       - "@ghand_sheken"
@@ -203,11 +185,9 @@ proxy-groups:
       - "爱尔兰 002"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
-      - "52.214.92.206:20380"
       - "108.131.152.118:5050"
-      - "198.55.103.45:1080"
-      - "45.94.73.133:8080"
-      - "137.135.187.185:80"
+      - "34.241.241.59:80"
+      - "20.166.235.122:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

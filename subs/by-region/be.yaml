@@ -1,4 +1,4 @@
-# 地区-BE | 9 nodes
+# 地区-BE | 7 nodes
 proxies:
   - name: "罗马尼亚 004"
     type: vmess
@@ -46,41 +46,16 @@ proxies:
     skip-cert-verify: true
     udp: true
   - name: "🇧🇪_比利时"
-    type: vless
-    server: 109.69.218.197
-    port: 8443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    tls: true
-    servername: "fern-quarry.cdn.cachefleet.com"
-    sni: "fern-quarry.cdn.cachefleet.com"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "edge"
-  - name: "🇧🇪_比利时 (2)"
-    type: vless
-    server: 109.69.218.185
+    type: trojan
+    server: 35.241.172.224
     port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
     tls: true
-    servername: "fern-quarry.cdn.cachefleet.com"
-    sni: "fern-quarry.cdn.cachefleet.com"
+    servername: "0o3vr2n5k2.bpuk2026.top"
+    sni: "0o3vr2n5k2.bpuk2026.top"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "ios"
-  - name: "🇧🇪_比利时 (3)"
-    type: vless
-    server: 109.69.218.75
-    port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
-    tls: true
-    servername: "juniper-flats.cdn.cachefleet.com"
-    sni: "juniper-flats.cdn.cachefleet.com"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "edge"
   - name: "34.140.137.151:80"
     type: http
     server: 34.140.137.151
@@ -97,8 +72,6 @@ proxy-groups:
       - "罗马尼亚 007"
       - "BE_speednode_0001"
       - "🇧🇪_比利时"
-      - "🇧🇪_比利时 (2)"
-      - "🇧🇪_比利时 (3)"
       - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

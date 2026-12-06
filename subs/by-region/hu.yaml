@@ -1,4 +1,4 @@
-# 地区-HU | 12 nodes
+# 地区-HU | 6 nodes
 proxies:
   - name: "法国 026"
     type: vless
@@ -20,20 +20,22 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "85.66.19.69:18080"
+  - name: "🇭🇺_匈牙利"
+    type: vless
+    server: 45.9.168.17
+    port: 443
+    uuid: "5d4a87fa-16f1-4b65-b217-225a31e36239"
+    tls: true
+    servername: "hu.convert-flow.net"
+    sni: "hu.convert-flow.net"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "89.186.119.50:8080"
     type: http
-    server: 85.66.19.69
-    port: 18080
-    # full params preserved via source subscription
-  - name: "89.135.59.77:8090"
-    type: http
-    server: 89.135.59.77
-    port: 8090
-    # full params preserved via source subscription
-  - name: "79.172.212.71:1080"
-    type: http
-    server: 79.172.212.71
-    port: 1080
+    server: 89.186.119.50
+    port: 8080
     # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
@@ -45,31 +47,6 @@ proxies:
     server: 84.236.15.216
     port: 8080
     # full params preserved via source subscription
-  - name: "89.132.170.211:4145"
-    type: socks5
-    server: 89.132.170.211
-    port: 4145
-    # full params preserved via source subscription
-  - name: "91.82.68.145:18080"
-    type: http
-    server: 91.82.68.145
-    port: 18080
-    # full params preserved via source subscription
-  - name: "87.97.94.229:18080"
-    type: http
-    server: 87.97.94.229
-    port: 18080
-    # full params preserved via source subscription
-  - name: "92.249.135.240:8080"
-    type: http
-    server: 92.249.135.240
-    port: 8080
-    # full params preserved via source subscription
-  - name: "31.46.33.59:53281"
-    type: http
-    server: 31.46.33.59
-    port: 53281
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-HU"
@@ -77,16 +54,10 @@ proxy-groups:
     proxies:
       - "法国 026"
       - "匈牙利 001"
-      - "85.66.19.69:18080"
-      - "89.135.59.77:8090"
-      - "79.172.212.71:1080"
+      - "🇭🇺_匈牙利"
+      - "89.186.119.50:8080"
       - "85.238.74.91:8080"
       - "84.236.15.216:8080"
-      - "89.132.170.211:4145"
-      - "91.82.68.145:18080"
-      - "87.97.94.229:18080"
-      - "92.249.135.240:8080"
-      - "31.46.33.59:53281"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

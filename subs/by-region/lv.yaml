@@ -24,30 +24,37 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
+  - name: "日期：12-06"
+    type: trojan
+    server: 94.183.191.227
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    tls: true
+    servername: "hkk-2-8hhh.ccc3cosmo.top"
+    sni: "hkk-2-8hhh.ccc3cosmo.top"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "safari"
   - name: "188.112.131.195:80"
     type: http
     server: 188.112.131.195
     port: 80
     # full params preserved via source subscription
-  - name: "195.123.212.87:3056"
-    type: http
-    server: 195.123.212.87
-    port: 3056
+  - name: "31.58.78.147:1080"
+    type: socks5
+    server: 31.58.78.147
+    port: 1080
     # full params preserved via source subscription
-  - name: "31.58.79.229:8081"
+  - name: "178.16.16.17:3128"
     type: http
-    server: 31.58.79.229
+    server: 178.16.16.17
+    port: 3128
+    # full params preserved via source subscription
+  - name: "31.57.27.86:8081"
+    type: http
+    server: 31.57.27.86
     port: 8081
-    # full params preserved via source subscription
-  - name: "195.13.182.210:8080"
-    type: socks5
-    server: 195.13.182.210
-    port: 8080
-    # full params preserved via source subscription
-  - name: "195.13.182.210:443"
-    type: socks5
-    server: 195.13.182.210
-    port: 443
     # full params preserved via source subscription
 
 proxy-groups:
@@ -58,11 +65,11 @@ proxy-groups:
       - "@V2rayNPVTConfig"
       - "⚡02"
       - "拉脱维亚 001"
+      - "日期：12-06"
       - "188.112.131.195:80"
-      - "195.123.212.87:3056"
-      - "31.58.79.229:8081"
-      - "195.13.182.210:8080"
-      - "195.13.182.210:443"
+      - "31.58.78.147:1080"
+      - "178.16.16.17:3128"
+      - "31.57.27.86:8081"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
