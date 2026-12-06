@@ -1,26 +1,17 @@
 # 地区-CH | 23 nodes
 proxies:
-  - name: "hysteria2-1853331477"
-    type: hysteria2
-    server: 140.238.213.114
-    port: 50160
-    password: "84a506ca5aca505696a454d828420b3f"
-    skip-cert-verify: true
-  - name: "shadowsocks-1959069398"
-    type: ss
-    server: 186.190.215.251
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-2078009951"
+    type: vless
+    server: 186.190.215.12
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
-  - name: "shadowsocks-2072423676"
-    type: ss
-    server: 208.69.78.133
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "ncIkubmoDGslAA"
-    udp: true
-  - name: "vless-2078009994"
+    client-fingerprint: "firefox"
+  - name: "vless-2008694993"
     type: vless
     server: 23.166.88.229
     port: 52014
@@ -30,28 +21,49 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "safari"
-  - name: "shadowsocks-1957196916"
-    type: ss
-    server: 79.127.184.75
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    client-fingerprint: "random"
+  - name: "vless-2079818386"
+    type: vless
+    server: 208.69.78.217
+    port: 2053
+    uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
+    network: "tcp"
+    tls: true
+    servername: "www.apple.com"
     udp: true
-  - name: "vless-2102310339"
+    client-fingerprint: "chrome"
+  - name: "shadowsocks-2072423676"
+    type: ss
+    server: 208.69.78.133
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "ncIkubmoDGslAA"
+    udp: true
+  - name: "vless-2008695949"
     type: vless
     server: 134.195.199.16
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "raw"
+    network: "tcp"
     tls: true
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
-  - name: "shadowsocks-1959070398"
+    client-fingerprint: "random"
+  - name: "vless-2008694960"
+    type: vless
+    server: 186.190.215.47
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "shadowsocks-1957196916"
     type: ss
-    server: 23.166.88.127
+    server: 79.127.184.75
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -60,6 +72,16 @@ proxies:
     type: ss
     server: 156.146.62.162
     port: 443
+    # full params preserved via source subscription
+  - name: "@VPsave"
+    type: ss
+    server: 186.190.215.251
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@v2rayyng7Irancell💛"
+    type: ss
+    server: 23.166.88.127
+    port: 19999
     # full params preserved via source subscription
   - name: "🇨🇭"
     type: ss
@@ -107,15 +129,6 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇲🇾 马来西亚 | MYS 3"
-    type: trojan
-    server: 179.43.156.121
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    network: "ws"
-    sni: "44-ml-2.ccc4vortex.top"
-    skip-cert-verify: true
-    udp: true
   - name: "🇨🇭_瑞士"
     type: vless
     server: 194.147.173.117
@@ -128,9 +141,9 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "165.225.66.41:11588"
+  - name: "165.225.66.40:11588"
     type: http
-    server: 165.225.66.41
+    server: 165.225.66.40
     port: 11588
     # full params preserved via source subscription
   - name: "165.225.66.41:11589"
@@ -138,25 +151,20 @@ proxies:
     server: 165.225.66.41
     port: 11589
     # full params preserved via source subscription
-  - name: "185.85.111.18:80"
+  - name: "165.225.66.41:11588"
     type: http
-    server: 185.85.111.18
-    port: 80
+    server: 165.225.66.41
+    port: 11588
     # full params preserved via source subscription
-  - name: "194.182.163.117:3128"
+  - name: "165.225.66.42:11588"
     type: http
-    server: 194.182.163.117
-    port: 3128
+    server: 165.225.66.42
+    port: 11588
     # full params preserved via source subscription
-  - name: "178.83.75.60:9050"
+  - name: "165.225.66.42:11589"
     type: http
-    server: 178.83.75.60
-    port: 9050
-    # full params preserved via source subscription
-  - name: "194.87.96.195:8081"
-    type: socks5
-    server: 194.87.96.195
-    port: 8081
+    server: 165.225.66.42
+    port: 11589
     # full params preserved via source subscription
   - name: "194.182.163.117:1080"
     type: socks5
@@ -168,28 +176,28 @@ proxy-groups:
   - name: "地区-CH"
     type: url-test
     proxies:
-      - "hysteria2-1853331477"
-      - "shadowsocks-1959069398"
+      - "vless-2078009951"
+      - "vless-2008694993"
+      - "vless-2079818386"
       - "shadowsocks-2072423676"
-      - "vless-2078009994"
+      - "vless-2008695949"
+      - "vless-2008694960"
       - "shadowsocks-1957196916"
-      - "vless-2102310339"
-      - "shadowsocks-1959070398"
       - "🩵+@Azarakhsh_Proxy+🩷"
+      - "@VPsave"
+      - "@v2rayyng7Irancell💛"
       - "🇨🇭"
       - "@ConfigV2RayNG"
       - "瑞士 002"
       - "法国 029"
       - "法国 058"
       - "法国 085"
-      - "🇲🇾 马来西亚 | MYS 3"
       - "🇨🇭_瑞士"
-      - "165.225.66.41:11588"
+      - "165.225.66.40:11588"
       - "165.225.66.41:11589"
-      - "185.85.111.18:80"
-      - "194.182.163.117:3128"
-      - "178.83.75.60:9050"
-      - "194.87.96.195:8081"
+      - "165.225.66.41:11588"
+      - "165.225.66.42:11588"
+      - "165.225.66.42:11589"
       - "194.182.163.117:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

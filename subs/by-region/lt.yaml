@@ -1,5 +1,15 @@
-# 地区-LT | 14 nodes
+# 地区-LT | 13 nodes
 proxies:
+  - name: "vless-2109575628"
+    type: vless
+    server: 89.40.1.66
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    network: "grpc"
+    tls: true
+    servername: "4f008dg.pl9.nodegate.club"
+    udp: true
+    client-fingerprint: "firefox"
   - name: "⚡03"
     type: ss
     server: 195.238.126.20
@@ -69,43 +79,27 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "🇱🇹_立陶宛 (3)"
-    type: vless
-    server: 89.40.1.66
-    port: 443
-    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
-    network: "grpc"
-    tls: true
-    servername: "4f008dg.pl9.nodegate.club"
-    sni: "4f008dg.pl9.nodegate.club"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "84.55.46.85:8000"
-    type: http
-    server: 84.55.46.85
-    port: 8000
-    # full params preserved via source subscription
   - name: "84.55.46.85:8080"
     type: http
     server: 84.55.46.85
     port: 8080
     # full params preserved via source subscription
-  - name: "78.63.115.20:8899"
-    type: socks5
-    server: 78.63.115.20
-    port: 8899
-    # full params preserved via source subscription
-  - name: "46.166.167.60:8080"
+  - name: "88.119.139.237:53281"
     type: http
-    server: 46.166.167.60
-    port: 8080
+    server: 88.119.139.237
+    port: 53281
+    # full params preserved via source subscription
+  - name: "84.55.46.85:8000"
+    type: http
+    server: 84.55.46.85
+    port: 8000
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
+      - "vless-2109575628"
       - "⚡03"
       - "⚡01"
       - "⚡02"
@@ -115,11 +109,9 @@ proxy-groups:
       - "立陶宛 008"
       - "立陶宛 009"
       - "🇱🇹_立陶宛"
-      - "🇱🇹_立陶宛 (3)"
-      - "84.55.46.85:8000"
       - "84.55.46.85:8080"
-      - "78.63.115.20:8899"
-      - "46.166.167.60:8080"
+      - "88.119.139.237:53281"
+      - "84.55.46.85:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

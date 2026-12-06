@@ -1,6 +1,6 @@
-# 地区-MY | 10 nodes
+# 地区-MY | 9 nodes
 proxies:
-  - name: "@VPsave"
+  - name: "⚡02"
     type: ss
     server: 47.254.200.156
     port: 443
@@ -19,35 +19,41 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
-  - name: "🇲🇾[www.v2nodes.com] trojan-MY-..."
+  - name: "🇲🇾[www.v2nodes.com] trojan-MY-... #1"
     type: trojan
     server: 47.250.84.25
     port: 443
     password: "5931134d1cde66bf83a54acdfebe7ab2"
-  - name: "47.254.213.60:1082"
-    type: http
-    server: 47.254.213.60
-    port: 1082
-    # full params preserved via source subscription
-  - name: "47.254.213.60:1081"
-    type: socks5
-    server: 47.254.213.60
-    port: 1081
-    # full params preserved via source subscription
-  - name: "115.133.22.97:6666"
-    type: http
-    server: 115.133.22.97
-    port: 6666
-    # full params preserved via source subscription
+  - name: "🇲🇾MY_1|2.7MB/s"
+    type: hysteria2
+    server: 156.59.62.115
+    port: 443
+    password: "N1_cT1DWTo8QV5q0GckpOynd"
+    tls: false
+    sni: "my.zen.fastline0927.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇲🇾_马来西亚"
+    type: trojan
+    server: 47.250.81.46
+    port: 2087
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    tls: true
+    servername: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "47.254.198.237:3128"
     type: http
     server: 47.254.198.237
     port: 3128
     # full params preserved via source subscription
-  - name: "47.250.137.200:3128"
+  - name: "115.133.22.97:6666"
     type: http
-    server: 47.250.137.200
-    port: 3128
+    server: 115.133.22.97
+    port: 6666
     # full params preserved via source subscription
   - name: "47.250.56.98:19190"
     type: http
@@ -59,15 +65,14 @@ proxy-groups:
   - name: "地区-MY"
     type: url-test
     proxies:
-      - "@VPsave"
+      - "⚡02"
       - "📡电报频道:@clashv8"
       - "中国 013"
-      - "🇲🇾[www.v2nodes.com] trojan-MY-..."
-      - "47.254.213.60:1082"
-      - "47.254.213.60:1081"
-      - "115.133.22.97:6666"
+      - "🇲🇾[www.v2nodes.com] trojan-MY-... #1"
+      - "🇲🇾MY_1|2.7MB/s"
+      - "🇲🇾_马来西亚"
       - "47.254.198.237:3128"
-      - "47.250.137.200:3128"
+      - "115.133.22.97:6666"
       - "47.250.56.98:19190"
     url: http://www.gstatic.com/generate_204
     interval: 300

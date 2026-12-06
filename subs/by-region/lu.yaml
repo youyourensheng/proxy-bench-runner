@@ -1,0 +1,58 @@
+# 地区-LU | 5 nodes
+proxies:
+  - name: "卢森堡 001"
+    type: vless
+    server: 107.189.5.203
+    port: 444
+    uuid: "2bbcaede-7820-4a21-8357-c86aec278c4e"
+    network: "ws"
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 021"
+    type: vless
+    server: 141.227.168.52
+    port: 33288
+    uuid: "2d0c13f6-5b99-4ed8-9f88-3a6972f85e9f"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 031"
+    type: vless
+    server: 141.227.168.93
+    port: 40114
+    uuid: "4e3c4cb5-325b-495d-aa6b-b1ad09ed72d0"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 084"
+    type: vless
+    server: 141.227.168.52
+    port: 33287
+    uuid: "e2e4de5e-bd0a-4f68-a63e-93efb5b933ad"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "104.244.78.150:5555"
+    type: http
+    server: 104.244.78.150
+    port: 5555
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-LU"
+    type: url-test
+    proxies:
+      - "卢森堡 001"
+      - "法国 021"
+      - "法国 031"
+      - "法国 084"
+      - "104.244.78.150:5555"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-LU

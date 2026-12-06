@@ -1,35 +1,5 @@
-# 地区-IT | 31 nodes
+# 地区-IT | 18 nodes
 proxies:
-  - name: "未知 SS-03 | free-nodes"
-    type: ss
-    server: 202.50.253.54
-    port: 19999
-    # full params preserved via source subscription
-  - name: "未知 SS-04 | free-nodes"
-    type: ss
-    server: 202.50.253.45
-    port: 19999
-    # full params preserved via source subscription
-  - name: "未知 SS-05 | free-nodes"
-    type: ss
-    server: 202.50.253.18
-    port: 19999
-    # full params preserved via source subscription
-  - name: "未知 SS-11 | free-nodes"
-    type: ss
-    server: 202.50.253.27
-    port: 19999
-    # full params preserved via source subscription
-  - name: "未知 SS-12 | free-nodes"
-    type: ss
-    server: 202.50.253.72
-    port: 19999
-    # full params preserved via source subscription
-  - name: "未知 SS-13 | free-nodes"
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
     type: ss
     server: 57.131.21.102
@@ -134,11 +104,6 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇮🇹IT_7|2.4MB/s"
-    type: socks5
-    server: 69.16.157.244
-    port: 1080
-    password: "JdFlrZhqHP"
   - name: "🇮🇹_意大利"
     type: trojan
     server: 89.36.211.90
@@ -168,57 +133,21 @@ proxies:
     server: 84.8.248.36
     port: 8686
     # full params preserved via source subscription
-  - name: "77.242.177.57:3128"
-    type: http
-    server: 77.242.177.57
-    port: 3128
-    # full params preserved via source subscription
-  - name: "91.192.25.37:80"
+  - name: "79.19.165.134:1080"
     type: socks5
-    server: 91.192.25.37
-    port: 80
+    server: 79.19.165.134
+    port: 1080
     # full params preserved via source subscription
-  - name: "78.134.20.48:8080"
+  - name: "109.73.177.160:7080"
     type: http
-    server: 78.134.20.48
-    port: 8080
-    # full params preserved via source subscription
-  - name: "84.8.248.36:3128"
-    type: http
-    server: 84.8.248.36
-    port: 3128
-    # full params preserved via source subscription
-  - name: "213.82.87.21:443"
-    type: http
-    server: 213.82.87.21
-    port: 443
-    # full params preserved via source subscription
-  - name: "77.89.35.50:8080"
-    type: http
-    server: 77.89.35.50
-    port: 8080
-    # full params preserved via source subscription
-  - name: "77.242.177.57:3129"
-    type: http
-    server: 77.242.177.57
-    port: 3129
-    # full params preserved via source subscription
-  - name: "84.8.248.36:3129"
-    type: http
-    server: 84.8.248.36
-    port: 3129
+    server: 109.73.177.160
+    port: 7080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IT"
     type: url-test
     proxies:
-      - "未知 SS-03 | free-nodes"
-      - "未知 SS-04 | free-nodes"
-      - "未知 SS-05 | free-nodes"
-      - "未知 SS-11 | free-nodes"
-      - "未知 SS-12 | free-nodes"
-      - "未知 SS-13 | free-nodes"
       - "@ConfigV2RayNG"
       - "@Shh_Proxy-New¹⁰"
       - "@VPsave"
@@ -232,18 +161,11 @@ proxy-groups:
       - "法国 048"
       - "瑞典 006"
       - "法国 062"
-      - "🇮🇹IT_7|2.4MB/s"
       - "🇮🇹_意大利"
       - "🇦🇪_阿拉伯联合酋长国 (2)"
       - "84.8.248.36:8686"
-      - "77.242.177.57:3128"
-      - "91.192.25.37:80"
-      - "78.134.20.48:8080"
-      - "84.8.248.36:3128"
-      - "213.82.87.21:443"
-      - "77.89.35.50:8080"
-      - "77.242.177.57:3129"
-      - "84.8.248.36:3129"
+      - "79.19.165.134:1080"
+      - "109.73.177.160:7080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

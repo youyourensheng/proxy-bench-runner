@@ -1,5 +1,20 @@
-# 地区-IE | 27 nodes
+# 地区-IE | 31 nodes
 proxies:
+  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
+    type: ss
+    server: 3.252.166.204
+    port: 443
+    # full params preserved via source subscription
+  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
+    type: ss
+    server: 34.245.79.222
+    port: 443
+    # full params preserved via source subscription
+  - name: "تلگرام"
+    type: ss
+    server: 54.75.77.67
+    port: 443
+    # full params preserved via source subscription
   - name: "kurdconfig"
     type: ss
     server: 212.80.221.222
@@ -127,6 +142,12 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "🇮🇪IE_1|2.4MB/s"
+    type: http
+    server: 149.88.96.12
+    port: 443
+    tls: true
+    skip-cert-verify: true
   - name: "IE_speednode_0009"
     type: http
     server: 34.249.214.108
@@ -141,26 +162,29 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
+  - name: "52.214.92.206:50437"
+    type: http
+    server: 52.214.92.206
+    port: 50437
+    # full params preserved via source subscription
+  - name: "52.214.92.206:1194"
+    type: http
+    server: 52.214.92.206
+    port: 1194
+    # full params preserved via source subscription
   - name: "108.131.152.118:5050"
     type: http
     server: 108.131.152.118
     port: 5050
-    # full params preserved via source subscription
-  - name: "34.241.241.59:80"
-    type: http
-    server: 34.241.241.59
-    port: 80
-    # full params preserved via source subscription
-  - name: "20.166.235.122:3129"
-    type: http
-    server: 20.166.235.122
-    port: 3129
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
+      - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "تلگرام"
       - "kurdconfig"
       - "@V2rayLs"
       - "@ghand_sheken"
@@ -183,11 +207,12 @@ proxy-groups:
       - "法国 042"
       - "法国 061"
       - "爱尔兰 002"
+      - "🇮🇪IE_1|2.4MB/s"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
+      - "52.214.92.206:50437"
+      - "52.214.92.206:1194"
       - "108.131.152.118:5050"
-      - "34.241.241.59:80"
-      - "20.166.235.122:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

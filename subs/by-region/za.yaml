@@ -1,5 +1,12 @@
-# 地区-ZA | 18 nodes
+# 地区-ZA | 17 nodes
 proxies:
+  - name: "shadowsocks-1827146619"
+    type: ss
+    server: 102.37.156.224
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "aduB9HGxQHjA2SBMRjkHX6"
+    udp: true
   - name: "@leviconfigs🪐-15"
     type: ss
     server: 20.164.205.35
@@ -45,49 +52,39 @@ proxies:
     server: 102.133.165.160
     port: 16233
     # full params preserved via source subscription
-  - name: "🇿🇦"
-    type: ss
-    server: 102.37.156.224
-    port: 443
-    # full params preserved via source subscription
   - name: "@appsooner"
     type: ss
     server: 4.168.233.69
     port: 443
     # full params preserved via source subscription
-  - name: "165.3.2.136:3128"
+  - name: "169.159.128.73:1080"
     type: http
-    server: 165.3.2.136
-    port: 3128
+    server: 169.159.128.73
+    port: 1080
     # full params preserved via source subscription
-  - name: "105.214.90.100:5678"
+  - name: "169.255.77.150:8865"
     type: http
-    server: 105.214.90.100
+    server: 169.255.77.150
+    port: 8865
+    # full params preserved via source subscription
+  - name: "20.33.10.132:80"
+    type: http
+    server: 20.33.10.132
+    port: 80
+    # full params preserved via source subscription
+  - name: "196.251.213.192:8081"
+    type: http
+    server: 196.251.213.192
+    port: 8081
+    # full params preserved via source subscription
+  - name: "105.214.51.178:5678"
+    type: http
+    server: 105.214.51.178
     port: 5678
     # full params preserved via source subscription
-  - name: "168.253.92.93:10808"
+  - name: "102.36.127.231:1080"
     type: socks5
-    server: 168.253.92.93
-    port: 10808
-    # full params preserved via source subscription
-  - name: "160.19.112.15:8080"
-    type: http
-    server: 160.19.112.15
-    port: 8080
-    # full params preserved via source subscription
-  - name: "160.19.112.18:8080"
-    type: http
-    server: 160.19.112.18
-    port: 8080
-    # full params preserved via source subscription
-  - name: "105.214.111.172:5678"
-    type: http
-    server: 105.214.111.172
-    port: 5678
-    # full params preserved via source subscription
-  - name: "102.211.125.232:1080"
-    type: http
-    server: 102.211.125.232
+    server: 102.36.127.231
     port: 1080
     # full params preserved via source subscription
 
@@ -95,6 +92,7 @@ proxy-groups:
   - name: "地区-ZA"
     type: url-test
     proxies:
+      - "shadowsocks-1827146619"
       - "@leviconfigs🪐-15"
       - "@V2rayng_market_1378"
       - "@daredevill_404"
@@ -104,15 +102,13 @@ proxy-groups:
       - "@appsooner"
       - "@daredevill_404"
       - "@proxy_online_net"
-      - "🇿🇦"
       - "@appsooner"
-      - "165.3.2.136:3128"
-      - "105.214.90.100:5678"
-      - "168.253.92.93:10808"
-      - "160.19.112.15:8080"
-      - "160.19.112.18:8080"
-      - "105.214.111.172:5678"
-      - "102.211.125.232:1080"
+      - "169.159.128.73:1080"
+      - "169.255.77.150:8865"
+      - "20.33.10.132:80"
+      - "196.251.213.192:8081"
+      - "105.214.51.178:5678"
+      - "102.36.127.231:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

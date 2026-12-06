@@ -1,12 +1,5 @@
-# 地区-EE | 6 nodes
+# 地区-EE | 5 nodes
 proxies:
-  - name: "hysteria2-2105675086"
-    type: hysteria2
-    server: 31.56.187.52
-    port: 443
-    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
-    sni: "ex.physics.rest"
-    skip-cert-verify: false
   - name: "法国 015"
     type: vless
     server: 45.80.108.54
@@ -17,14 +10,13 @@ proxies:
     servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
-  - name: "@OutlineReleasedKey #1"
+  - name: "@OutlineReleasedKey #2"
     type: hysteria2
     server: 94.183.170.54
     port: 443
     password: "89a4df1a-9b59-42e9-8dea-f859b0161d29"
     tls: false
     sni: "w2y31bt.codyone.ru"
-    skip-cert-verify: true
   - name: "🇪🇪_爱沙尼亚"
     type: trojan
     server: 46.36.219.229
@@ -66,9 +58,8 @@ proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "hysteria2-2105675086"
       - "法国 015"
-      - "@OutlineReleasedKey #1"
+      - "@OutlineReleasedKey #2"
       - "🇪🇪_爱沙尼亚"
       - "🇪🇪_爱沙尼亚 (2)"
       - "🇪🇪_爱沙尼亚 (3)"

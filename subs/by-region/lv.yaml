@@ -1,11 +1,11 @@
-# 地区-LV | 9 nodes
+# 地区-LV | 10 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
     server: 109.248.148.141
     port: 11471
     # full params preserved via source subscription
-  - name: "@V2rayNPVTConfig"
+  - name: "⚡03"
     type: ss
     server: 185.135.86.175
     port: 9033
@@ -41,20 +41,25 @@ proxies:
     server: 188.112.131.195
     port: 80
     # full params preserved via source subscription
+  - name: "195.123.212.87:3056"
+    type: http
+    server: 195.123.212.87
+    port: 3056
+    # full params preserved via source subscription
+  - name: "195.13.182.211:8080"
+    type: socks5
+    server: 195.13.182.211
+    port: 8080
+    # full params preserved via source subscription
+  - name: "46.8.64.58:1080"
+    type: http
+    server: 46.8.64.58
+    port: 1080
+    # full params preserved via source subscription
   - name: "31.58.78.147:1080"
     type: socks5
     server: 31.58.78.147
     port: 1080
-    # full params preserved via source subscription
-  - name: "178.16.16.17:3128"
-    type: http
-    server: 178.16.16.17
-    port: 3128
-    # full params preserved via source subscription
-  - name: "31.57.27.86:8081"
-    type: http
-    server: 31.57.27.86
-    port: 8081
     # full params preserved via source subscription
 
 proxy-groups:
@@ -62,14 +67,15 @@ proxy-groups:
     type: url-test
     proxies:
       - "ss-109.248.148.141"
-      - "@V2rayNPVTConfig"
+      - "⚡03"
       - "⚡02"
       - "拉脱维亚 001"
       - "日期：12-06"
       - "188.112.131.195:80"
+      - "195.123.212.87:3056"
+      - "195.13.182.211:8080"
+      - "46.8.64.58:1080"
       - "31.58.78.147:1080"
-      - "178.16.16.17:3128"
-      - "31.57.27.86:8081"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

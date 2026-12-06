@@ -1,6 +1,13 @@
-# 地区-SE | 23 nodes
+# 地区-SE | 26 nodes
 proxies:
-  - name: "vless-2014769658"
+  - name: "shadowsocks-1959070397"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "vless-2092013899"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -10,25 +17,43 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: false
     udp: true
-  - name: "vless-2111860493"
+  - name: "vless-2093600111"
     type: vless
-    server: 136.148.213.89
-    port: 443
-    uuid: "400a220c-4092-4a6c-96e5-55d63d88eb67"
-    network: "grpc"
+    server: 62.93.166.155
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
     tls: true
-    servername: "0ec80ag.se-p1.hopnode.icu"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "firefox"
+  - name: "vless-2080614550"
+    type: vless
+    server: 62.93.166.168
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vless-2008694964"
+    type: vless
+    server: 138.199.55.246
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
   - name: "@appsooner"
     type: ss
     server: 51.21.253.12
     port: 58317
-    # full params preserved via source subscription
-  - name: "🇸🇪"
-    type: ss
-    server: 138.199.55.243
-    port: 19999
     # full params preserved via source subscription
   - name: "@daredevill_404"
     type: ss
@@ -90,13 +115,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "@VPsave #1"
-    type: hysteria2
-    server: 2.27.23.242
-    port: 443
-    password: "96c05d38-f509-4968-8970-4a11918983ec"
-    tls: false
-    sni: "se-reserv.alderfield.apruxdomain.xyz"
   - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #1"
     type: vless
     server: 5.178.109.174
@@ -104,17 +122,6 @@ proxies:
     uuid: "80de563a-cac8-40ea-8cb0-4cb082dd92f9"
     network: "ws"
     tls: false
-  - name: "🇸🇪 瑞典 | SWE"
-    type: vless
-    server: 94.185.83.38
-    port: 443
-    uuid: "e7fcb8cf-318b-0002-bf77-890dda2ca769"
-    network: "tcp"
-    tls: true
-    servername: "key-master-saver.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
   - name: "🇸🇪_瑞典"
     type: vless
     server: 167.104.104.138
@@ -124,6 +131,30 @@ proxies:
     tls: true
     servername: "n.tmkkarss.online"
     sni: "n.tmkkarss.online"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇸🇪_瑞典 (4)"
+    type: trojan
+    server: 89.22.233.52
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    tls: true
+    servername: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇸🇨_塞舌尔 (18)"
+    type: trojan
+    server: 37.203.209.18
+    port: 8443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    tls: true
+    servername: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
@@ -150,45 +181,59 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "56.228.13.15:10805"
+  - name: "🇸🇪_瑞典 (2)"
+    type: vless
+    server: 94.185.83.38
+    port: 443
+    uuid: "e7fcb8cf-318b-0002-bf77-890dda2ca769"
+    tls: true
+    servername: "key-master-saver.com"
+    sni: "key-master-saver.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "2.248.72.25:1080"
     type: http
-    server: 56.228.13.15
-    port: 10805
+    server: 2.248.72.25
+    port: 1080
     # full params preserved via source subscription
-  - name: "56.228.13.15:8097"
+  - name: "176.74.192.44:24822"
     type: http
-    server: 56.228.13.15
-    port: 8097
+    server: 176.74.192.44
+    port: 24822
     # full params preserved via source subscription
-  - name: "56.228.13.15:2183"
+  - name: "194.154.25.145:8081"
     type: http
-    server: 56.228.13.15
-    port: 2183
-    # full params preserved via source subscription
-  - name: "109.120.156.237:3128"
-    type: http
-    server: 109.120.156.237
-    port: 3128
+    server: 194.154.25.145
+    port: 8081
     # full params preserved via source subscription
   - name: "46.246.92.224:1080"
     type: http
     server: 46.246.92.224
     port: 1080
     # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
+  - name: "185.6.9.176:8072"
     type: http
-    server: 176.74.197.163
-    port: 36918
+    server: 185.6.9.176
+    port: 8072
+    # full params preserved via source subscription
+  - name: "77.221.136.153:1080"
+    type: http
+    server: 77.221.136.153
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-2014769658"
-      - "vless-2111860493"
+      - "shadowsocks-1959070397"
+      - "vless-2092013899"
+      - "vless-2093600111"
+      - "vless-2080614550"
+      - "vless-2008694964"
       - "@appsooner"
-      - "🇸🇪"
       - "@daredevill_404"
       - "中国 018"
       - "法国 034"
@@ -196,18 +241,19 @@ proxy-groups:
       - "法国 076"
       - "瑞典 009"
       - "瑞典 010"
-      - "@VPsave #1"
       - "🇸🇪[www.v2nodes.com] vless-SE-1... #1"
-      - "🇸🇪 瑞典 | SWE"
       - "🇸🇪_瑞典"
+      - "🇸🇪_瑞典 (4)"
+      - "🇸🇨_塞舌尔 (18)"
       - "🇸🇪_瑞典 (6)"
       - "🇸🇨_塞舌尔 (6)"
-      - "56.228.13.15:10805"
-      - "56.228.13.15:8097"
-      - "56.228.13.15:2183"
-      - "109.120.156.237:3128"
+      - "🇸🇪_瑞典 (2)"
+      - "2.248.72.25:1080"
+      - "176.74.192.44:24822"
+      - "194.154.25.145:8081"
       - "46.246.92.224:1080"
-      - "176.74.197.163:36918"
+      - "185.6.9.176:8072"
+      - "77.221.136.153:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

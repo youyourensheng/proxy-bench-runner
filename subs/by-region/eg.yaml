@@ -1,34 +1,49 @@
-# 地区-EG | 16 nodes
+# 地区-EG | 13 nodes
 proxies:
   - name: "🇪🇬"
     type: ss
     server: 38.54.59.102
     port: 443
     # full params preserved via source subscription
-  - name: "41.33.203.238:1975"
+  - name: "41.196.16.232:1981"
     type: http
-    server: 41.33.203.238
-    port: 1975
+    server: 41.196.16.232
+    port: 1981
     # full params preserved via source subscription
-  - name: "41.65.103.16:1976"
+  - name: "41.196.16.232:1976"
     type: http
-    server: 41.65.103.16
+    server: 41.196.16.232
     port: 1976
+    # full params preserved via source subscription
+  - name: "217.52.247.77:1976"
+    type: http
+    server: 217.52.247.77
+    port: 1976
+    # full params preserved via source subscription
+  - name: "41.65.160.171:1981"
+    type: http
+    server: 41.65.160.171
+    port: 1981
+    # full params preserved via source subscription
+  - name: "41.128.72.138:1981"
+    type: http
+    server: 41.128.72.138
+    port: 1981
     # full params preserved via source subscription
   - name: "41.65.55.10:1976"
     type: http
     server: 41.65.55.10
     port: 1976
     # full params preserved via source subscription
-  - name: "154.236.189.10:1974"
+  - name: "62.193.108.138:1976"
     type: http
-    server: 154.236.189.10
-    port: 1974
+    server: 62.193.108.138
+    port: 1976
     # full params preserved via source subscription
-  - name: "196.204.26.243:1981"
+  - name: "197.45.109.146:1976"
     type: http
-    server: 196.204.26.243
-    port: 1981
+    server: 197.45.109.146
+    port: 1976
     # full params preserved via source subscription
   - name: "217.52.247.85:1976"
     type: http
@@ -40,45 +55,15 @@ proxies:
     server: 41.65.227.103
     port: 1981
     # full params preserved via source subscription
-  - name: "154.236.179.226:1975"
-    type: http
-    server: 154.236.179.226
-    port: 1975
-    # full params preserved via source subscription
-  - name: "62.193.108.138:1976"
-    type: http
-    server: 62.193.108.138
-    port: 1976
-    # full params preserved via source subscription
   - name: "62.193.108.140:1981"
     type: http
     server: 62.193.108.140
     port: 1981
     # full params preserved via source subscription
-  - name: "197.45.109.146:1976"
+  - name: "154.236.179.226:1975"
     type: http
-    server: 197.45.109.146
-    port: 1976
-    # full params preserved via source subscription
-  - name: "41.65.236.37:1981"
-    type: http
-    server: 41.65.236.37
-    port: 1981
-    # full params preserved via source subscription
-  - name: "154.236.191.44:1981"
-    type: http
-    server: 154.236.191.44
-    port: 1981
-    # full params preserved via source subscription
-  - name: "196.204.24.251:8080"
-    type: http
-    server: 196.204.24.251
-    port: 8080
-    # full params preserved via source subscription
-  - name: "41.128.72.139:1981"
-    type: http
-    server: 41.128.72.139
-    port: 1981
+    server: 154.236.179.226
+    port: 1975
     # full params preserved via source subscription
 
 proxy-groups:
@@ -86,21 +71,18 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇪🇬"
-      - "41.33.203.238:1975"
-      - "41.65.103.16:1976"
+      - "41.196.16.232:1981"
+      - "41.196.16.232:1976"
+      - "217.52.247.77:1976"
+      - "41.65.160.171:1981"
+      - "41.128.72.138:1981"
       - "41.65.55.10:1976"
-      - "154.236.189.10:1974"
-      - "196.204.26.243:1981"
+      - "62.193.108.138:1976"
+      - "197.45.109.146:1976"
       - "217.52.247.85:1976"
       - "41.65.227.103:1981"
-      - "154.236.179.226:1975"
-      - "62.193.108.138:1976"
       - "62.193.108.140:1981"
-      - "197.45.109.146:1976"
-      - "41.65.236.37:1981"
-      - "154.236.191.44:1981"
-      - "196.204.24.251:8080"
-      - "41.128.72.139:1981"
+      - "154.236.179.226:1975"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

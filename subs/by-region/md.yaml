@@ -1,4 +1,4 @@
-# 地区-MD | 18 nodes
+# 地区-MD | 19 nodes
 proxies:
   - name: "乌克兰 005"
     type: vmess
@@ -156,9 +156,21 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "45.86.86.179:3128"
+  - name: "🇲🇩_摩尔多瓦"
+    type: trojan
+    server: 5.181.158.96
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    tls: true
+    servername: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "143.246.222.184:3128"
     type: http
-    server: 45.86.86.179
+    server: 143.246.222.184
     port: 3128
     # full params preserved via source subscription
 
@@ -183,7 +195,8 @@ proxy-groups:
       - "乌克兰 023"
       - "乌克兰 024"
       - "摩尔多瓦 001"
-      - "45.86.86.179:3128"
+      - "🇲🇩_摩尔多瓦"
+      - "143.246.222.184:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

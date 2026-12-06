@@ -1,4 +1,4 @@
-# 地区-PL | 23 nodes
+# 地区-PL | 27 nodes
 proxies:
   - name: "vless-2112052616"
     type: vless
@@ -7,14 +7,28 @@ proxies:
     uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
     network: "ws"
     udp: true
-  - name: "trojan-2111533124"
-    type: trojan
-    server: 151.115.101.137
+  - name: "vless-2097460646"
+    type: vless
+    server: 45.194.66.177
     port: 443
-    password: "2t19P7BWJYGjA-e6JWJre37YC4REvxuS"
-    sni: "static.24ip.me"
+    uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551"
+    network: "tcp"
+    tls: true
+    servername: "31tawwo0.virtual-network.lol"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
+  - name: "vless-2074464680"
+    type: vless
+    server: 201.58.190.223
+    port: 443
+    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+    network: "tcp"
+    tls: true
+    servername: "lesson7.schoolpizorbz.xyz"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
   - name: "🇵🇱139902"
     type: ss
     server: 54.36.174.134
@@ -40,7 +54,7 @@ proxies:
     server: 217.30.10.44
     port: 9076
     # full params preserved via source subscription
-  - name: "@V2rayNPVTConfig"
+  - name: "🇵🇱01"
     type: ss
     server: 217.30.10.44
     port: 9062
@@ -122,35 +136,52 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "37.247.58.246:8888"
+  - name: "@OutlineReleasedKey"
+    type: hysteria2
+    server: 91.211.27.231
+    port: 42848
+    password: "04920673-035c-410d-94e4-5b1469d3fb6f"
+    tls: false
+    skip-cert-verify: false
+  - name: "79.110.202.131:8081"
     type: http
-    server: 37.247.58.246
-    port: 8888
+    server: 79.110.202.131
+    port: 8081
     # full params preserved via source subscription
-  - name: "217.182.203.68:10808"
-    type: http
-    server: 217.182.203.68
-    port: 10808
+  - name: "185.79.243.153:38431"
+    type: socks5
+    server: 185.79.243.153
+    port: 38431
     # full params preserved via source subscription
-  - name: "51.68.153.51:3128"
+  - name: "78.9.232.205:8080"
     type: http
-    server: 51.68.153.51
-    port: 3128
+    server: 78.9.232.205
+    port: 8080
     # full params preserved via source subscription
-  - name: "31.76.82.152:1080"
+  - name: "31.77.228.84:8080"
     type: http
-    server: 31.76.82.152
-    port: 1080
-    # full params preserved via source subscription
-  - name: "37.128.107.102:4145"
-    type: http
-    server: 37.128.107.102
-    port: 4145
+    server: 31.77.228.84
+    port: 8080
     # full params preserved via source subscription
   - name: "194.177.28.66:10808"
     type: socks5
     server: 194.177.28.66
     port: 10808
+    # full params preserved via source subscription
+  - name: "51.38.155.24:46069"
+    type: http
+    server: 51.38.155.24
+    port: 46069
+    # full params preserved via source subscription
+  - name: "83.14.246.42:1080"
+    type: http
+    server: 83.14.246.42
+    port: 1080
+    # full params preserved via source subscription
+  - name: "92.62.251.177:1080"
+    type: socks5
+    server: 92.62.251.177
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -158,13 +189,14 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2112052616"
-      - "trojan-2111533124"
+      - "vless-2097460646"
+      - "vless-2074464680"
       - "🇵🇱139902"
       - "@v2rayng3"
       - "T.me/Vpn_Mafia"
       - "🇵🇱01"
       - "🇵🇱01"
-      - "@V2rayNPVTConfig"
+      - "🇵🇱01"
       - "🔺@DemonVpn🔻"
       - "@Shh_Proxy-New⁸"
       - "法国 053"
@@ -174,12 +206,15 @@ proxy-groups:
       - "法国 095"
       - "法国 096"
       - "法国 097"
-      - "37.247.58.246:8888"
-      - "217.182.203.68:10808"
-      - "51.68.153.51:3128"
-      - "31.76.82.152:1080"
-      - "37.128.107.102:4145"
+      - "@OutlineReleasedKey"
+      - "79.110.202.131:8081"
+      - "185.79.243.153:38431"
+      - "78.9.232.205:8080"
+      - "31.77.228.84:8080"
       - "194.177.28.66:10808"
+      - "51.38.155.24:46069"
+      - "83.14.246.42:1080"
+      - "92.62.251.177:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

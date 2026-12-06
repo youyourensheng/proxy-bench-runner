@@ -1,4 +1,4 @@
-# 地区-AT | 9 nodes
+# 地区-AT | 12 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -61,6 +61,28 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "🇦🇹_奥地利"
+    type: trojan
+    server: 193.219.97.183
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "ws"
+    tls: true
+    servername: "uuu-2-8uuu.ccc3cosmo.top"
+    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "178.189.56.158:4153"
+    type: http
+    server: 178.189.56.158
+    port: 4153
+    # full params preserved via source subscription
+  - name: "185.196.178.238:60606"
+    type: socks5
+    server: 185.196.178.238
+    port: 60606
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
@@ -75,6 +97,9 @@ proxy-groups:
       - "荷兰 012"
       - "法国 019"
       - "荷兰 036"
+      - "🇦🇹_奥地利"
+      - "178.189.56.158:4153"
+      - "185.196.178.238:60606"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

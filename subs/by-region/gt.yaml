@@ -1,38 +1,23 @@
-# 地区-GT | 8 nodes
+# 地区-GT | 5 nodes
 proxies:
-  - name: "148.230.17.254:999"
+  - name: "190.14.5.164:5678"
+    type: socks5
+    server: 190.14.5.164
+    port: 5678
+    # full params preserved via source subscription
+  - name: "190.61.88.147:8080"
     type: http
-    server: 148.230.17.254
+    server: 190.61.88.147
+    port: 8080
+    # full params preserved via source subscription
+  - name: "148.230.17.253:999"
+    type: http
+    server: 148.230.17.253
     port: 999
     # full params preserved via source subscription
-  - name: "181.189.27.158:999"
+  - name: "181.119.105.158:999"
     type: http
-    server: 181.189.27.158
-    port: 999
-    # full params preserved via source subscription
-  - name: "186.33.0.11:999"
-    type: http
-    server: 186.33.0.11
-    port: 999
-    # full params preserved via source subscription
-  - name: "24.152.53.68:999"
-    type: http
-    server: 24.152.53.68
-    port: 999
-    # full params preserved via source subscription
-  - name: "190.122.185.170:999"
-    type: http
-    server: 190.122.185.170
-    port: 999
-    # full params preserved via source subscription
-  - name: "181.119.111.239:999"
-    type: http
-    server: 181.119.111.239
-    port: 999
-    # full params preserved via source subscription
-  - name: "181.119.111.59:999"
-    type: http
-    server: 181.119.111.59
+    server: 181.119.105.158
     port: 999
     # full params preserved via source subscription
   - name: "38.190.1.70:1085"
@@ -45,13 +30,10 @@ proxy-groups:
   - name: "地区-GT"
     type: url-test
     proxies:
-      - "148.230.17.254:999"
-      - "181.189.27.158:999"
-      - "186.33.0.11:999"
-      - "24.152.53.68:999"
-      - "190.122.185.170:999"
-      - "181.119.111.239:999"
-      - "181.119.111.59:999"
+      - "190.14.5.164:5678"
+      - "190.61.88.147:8080"
+      - "148.230.17.253:999"
+      - "181.119.105.158:999"
       - "38.190.1.70:1085"
     url: http://www.gstatic.com/generate_204
     interval: 300

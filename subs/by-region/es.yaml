@@ -1,5 +1,15 @@
-# 地区-ES | 23 nodes
+# 地区-ES | 17 nodes
 proxies:
+  - name: "vless-2078008386"
+    type: vless
+    server: 212.227.235.66
+    port: 2053
+    uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a"
+    network: "tcp"
+    tls: true
+    servername: "www.apple.com"
+    udp: true
+    client-fingerprint: "ios"
   - name: "🇪🇸"
     type: ss
     server: 108.181.121.170
@@ -10,10 +20,20 @@ proxies:
     server: 140.174.184.5
     port: 8388
     # full params preserved via source subscription
+  - name: "🇪🇸238514"
+    type: ss
+    server: 5.188.181.201
+    port: 9041
+    # full params preserved via source subscription
   - name: "🇮🇷02"
     type: ss
     server: 5.188.181.201
     port: 9001
+    # full params preserved via source subscription
+  - name: "@V2rayNPVTConfig"
+    type: ss
+    server: 5.188.181.201
+    port: 9054
     # full params preserved via source subscription
   - name: "西班牙 001"
     type: trojan
@@ -70,7 +90,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇪🇸237929 | ⚡️Telegram = t.me/S..."
+  - name: "✅45@oneclickvpnkeys"
     type: hysteria2
     server: 212.227.235.66
     port: 443
@@ -78,99 +98,48 @@ proxies:
     tls: false
     sni: "vpn.local"
     skip-cert-verify: true
-  - name: "15.217.214.40:41890"
-    type: http
-    server: 15.217.214.40
-    port: 41890
-    # full params preserved via source subscription
-  - name: "35.43.246.3:47472"
-    type: http
-    server: 35.43.246.3
-    port: 47472
-    # full params preserved via source subscription
-  - name: "35.43.85.195:46393"
-    type: http
-    server: 35.43.85.195
-    port: 46393
-    # full params preserved via source subscription
-  - name: "35.43.85.195:57678"
-    type: http
-    server: 35.43.85.195
-    port: 57678
-    # full params preserved via source subscription
-  - name: "35.43.246.3:11079"
-    type: http
-    server: 35.43.246.3
-    port: 11079
-    # full params preserved via source subscription
-  - name: "15.217.214.40:2648"
-    type: http
-    server: 15.217.214.40
-    port: 2648
-    # full params preserved via source subscription
-  - name: "35.43.246.3:53124"
-    type: http
-    server: 35.43.246.3
-    port: 53124
-    # full params preserved via source subscription
-  - name: "35.43.85.195:8686"
-    type: http
-    server: 35.43.85.195
-    port: 8686
-    # full params preserved via source subscription
-  - name: "35.43.85.195:8888"
-    type: http
-    server: 35.43.85.195
-    port: 8888
-    # full params preserved via source subscription
   - name: "37.10.74.41:8080"
     type: http
     server: 37.10.74.41
     port: 8080
-    # full params preserved via source subscription
-  - name: "84.236.185.247:61710"
-    type: socks5
-    server: 84.236.185.247
-    port: 61710
     # full params preserved via source subscription
   - name: "79.116.43.39:80"
     type: http
     server: 79.116.43.39
     port: 80
     # full params preserved via source subscription
-  - name: "2.139.41.14:3129"
-    type: http
-    server: 2.139.41.14
-    port: 3129
+  - name: "88.148.18.101:1081"
+    type: socks5
+    server: 88.148.18.101
+    port: 1081
+    # full params preserved via source subscription
+  - name: "85.117.248.36:1080"
+    type: socks5
+    server: 85.117.248.36
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
+      - "vless-2078008386"
       - "🇪🇸"
       - "configprxy"
+      - "🇪🇸238514"
       - "🇮🇷02"
+      - "@V2rayNPVTConfig"
       - "西班牙 001"
       - "乌克兰 002"
       - "乌克兰 003"
       - "法国 024"
       - "法国 075"
       - "西班牙 003"
-      - "🇪🇸237929 | ⚡️Telegram = t.me/S..."
-      - "15.217.214.40:41890"
-      - "35.43.246.3:47472"
-      - "35.43.85.195:46393"
-      - "35.43.85.195:57678"
-      - "35.43.246.3:11079"
-      - "15.217.214.40:2648"
-      - "35.43.246.3:53124"
-      - "35.43.85.195:8686"
-      - "35.43.85.195:8888"
+      - "✅45@oneclickvpnkeys"
       - "37.10.74.41:8080"
-      - "84.236.185.247:61710"
       - "79.116.43.39:80"
-      - "2.139.41.14:3129"
+      - "88.148.18.101:1081"
+      - "85.117.248.36:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

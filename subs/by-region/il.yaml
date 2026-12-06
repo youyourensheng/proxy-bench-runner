@@ -1,52 +1,43 @@
-# 地区-IL | 6 nodes
+# 地区-IL | 5 nodes
 proxies:
-  - name: "vless-2074279505"
-    type: vless
-    server: 170.168.12.18
-    port: 8443
-    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
-    network: "tcp"
-    tls: true
-    servername: "betmenvpn.store"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "129.159.137.234:80"
+  - name: "🇮🇱238133 | ⚡️Telegram = t.me/S..."
+    type: hysteria2
+    server: 129.159.156.109
+    port: 50160
+    password: "f25f19f29ce3fb53a35bf1b35b452a43"
+    tls: false
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "51.17.99.116:51247"
     type: http
-    server: 129.159.137.234
-    port: 80
+    server: 51.17.99.116
+    port: 51247
     # full params preserved via source subscription
-  - name: "147.236.181.86:50009"
+  - name: "51.17.99.116:54053"
     type: http
-    server: 147.236.181.86
-    port: 50009
+    server: 51.17.99.116
+    port: 54053
+    # full params preserved via source subscription
+  - name: "51.85.44.149:17583"
+    type: http
+    server: 51.85.44.149
+    port: 17583
     # full params preserved via source subscription
   - name: "93.184.8.22:1080"
     type: socks5
     server: 93.184.8.22
     port: 1080
     # full params preserved via source subscription
-  - name: "45.130.99.42:8080"
-    type: http
-    server: 45.130.99.42
-    port: 8080
-    # full params preserved via source subscription
-  - name: "62.219.20.3:8111"
-    type: http
-    server: 62.219.20.3
-    port: 8111
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
-      - "vless-2074279505"
-      - "129.159.137.234:80"
-      - "147.236.181.86:50009"
+      - "🇮🇱238133 | ⚡️Telegram = t.me/S..."
+      - "51.17.99.116:51247"
+      - "51.17.99.116:54053"
+      - "51.85.44.149:17583"
       - "93.184.8.22:1080"
-      - "45.130.99.42:8080"
-      - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

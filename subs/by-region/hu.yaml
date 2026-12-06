@@ -1,4 +1,4 @@
-# 地区-HU | 6 nodes
+# 地区-HU | 9 nodes
 proxies:
   - name: "法国 026"
     type: vless
@@ -32,19 +32,34 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "89.186.119.50:8080"
+  - name: "46.107.230.122:1080"
+    type: socks5
+    server: 46.107.230.122
+    port: 1080
+    # full params preserved via source subscription
+  - name: "87.97.94.229:18080"
     type: http
-    server: 89.186.119.50
-    port: 8080
+    server: 87.97.94.229
+    port: 18080
     # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
     server: 85.238.74.91
     port: 8080
     # full params preserved via source subscription
-  - name: "84.236.15.216:8080"
+  - name: "92.249.135.240:8080"
     type: http
-    server: 84.236.15.216
+    server: 92.249.135.240
+    port: 8080
+    # full params preserved via source subscription
+  - name: "92.249.168.82:8080"
+    type: http
+    server: 92.249.168.82
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.234.86.72:8080"
+    type: http
+    server: 77.234.86.72
     port: 8080
     # full params preserved via source subscription
 
@@ -55,9 +70,12 @@ proxy-groups:
       - "法国 026"
       - "匈牙利 001"
       - "🇭🇺_匈牙利"
-      - "89.186.119.50:8080"
+      - "46.107.230.122:1080"
+      - "87.97.94.229:18080"
       - "85.238.74.91:8080"
-      - "84.236.15.216:8080"
+      - "92.249.135.240:8080"
+      - "92.249.168.82:8080"
+      - "77.234.86.72:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
