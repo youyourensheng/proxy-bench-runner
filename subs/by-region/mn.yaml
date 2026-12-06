@@ -1,4 +1,4 @@
-# 地区-MN | 10 nodes
+# 地区-MN | 8 nodes
 proxies:
   - name: "蒙古 001"
     type: vmess
@@ -10,50 +10,40 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "202.21.115.178:8080"
+  - name: "203.174.26.141:4153"
+    type: socks5
+    server: 203.174.26.141
+    port: 4153
+    # full params preserved via source subscription
+  - name: "202.21.124.132:1011"
     type: http
-    server: 202.21.115.178
-    port: 8080
+    server: 202.21.124.132
+    port: 1011
     # full params preserved via source subscription
   - name: "202.21.101.37:8088"
     type: http
     server: 202.21.101.37
     port: 8088
     # full params preserved via source subscription
-  - name: "49.0.156.20:32000"
-    type: socks5
-    server: 49.0.156.20
-    port: 32000
-    # full params preserved via source subscription
-  - name: "202.21.113.86:4153"
-    type: http
-    server: 202.21.113.86
-    port: 4153
-    # full params preserved via source subscription
-  - name: "202.21.116.210:4153"
-    type: http
-    server: 202.21.116.210
-    port: 4153
-    # full params preserved via source subscription
-  - name: "202.131.246.250:5678"
-    type: http
-    server: 202.131.246.250
-    port: 5678
-    # full params preserved via source subscription
   - name: "202.131.235.138:4153"
     type: socks5
     server: 202.131.235.138
     port: 4153
     # full params preserved via source subscription
-  - name: "192.82.66.83:8080"
-    type: http
-    server: 192.82.66.83
-    port: 8080
+  - name: "202.131.246.250:5678"
+    type: socks5
+    server: 202.131.246.250
+    port: 5678
     # full params preserved via source subscription
-  - name: "49.0.156.20:6114"
+  - name: "203.174.26.137:4153"
+    type: socks5
+    server: 203.174.26.137
+    port: 4153
+    # full params preserved via source subscription
+  - name: "202.21.124.132:1010"
     type: http
-    server: 49.0.156.20
-    port: 6114
+    server: 202.21.124.132
+    port: 1010
     # full params preserved via source subscription
 
 proxy-groups:
@@ -61,15 +51,13 @@ proxy-groups:
     type: url-test
     proxies:
       - "蒙古 001"
-      - "202.21.115.178:8080"
+      - "203.174.26.141:4153"
+      - "202.21.124.132:1011"
       - "202.21.101.37:8088"
-      - "49.0.156.20:32000"
-      - "202.21.113.86:4153"
-      - "202.21.116.210:4153"
-      - "202.131.246.250:5678"
       - "202.131.235.138:4153"
-      - "192.82.66.83:8080"
-      - "49.0.156.20:6114"
+      - "202.131.246.250:5678"
+      - "203.174.26.137:4153"
+      - "202.21.124.132:1010"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

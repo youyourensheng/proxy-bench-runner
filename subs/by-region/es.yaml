@@ -1,13 +1,13 @@
-# 地区-ES | 33 nodes
+# 地区-ES | 30 nodes
 proxies:
-  - name: "shadowsocks-2072360304"
+  - name: "shadowsocks-2064848398"
     type: ss
-    server: 108.181.121.170
+    server: 108.181.121.178
     port: 443
     cipher: "chacha20-ietf-poly1305"
-    password: "qItG8SueYQcP"
+    password: "WSyL4XTwNsdv"
     udp: true
-  - name: "vless-2088630664"
+  - name: "vless-2074370448"
     type: vless
     server: 212.227.235.66
     port: 2053
@@ -16,36 +16,16 @@ proxies:
     tls: true
     servername: "www.apple.com"
     udp: true
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
   - name: "configprxy"
     type: ss
     server: 140.174.184.5
     port: 8388
     # full params preserved via source subscription
-  - name: "🇪🇸15"
-    type: ss
-    server: 5.188.181.201
-    port: 9031
-    # full params preserved via source subscription
-  - name: "🇪🇸03"
-    type: ss
-    server: 5.188.181.201
-    port: 9011
-    # full params preserved via source subscription
   - name: "🇮🇷02"
     type: ss
     server: 5.188.181.201
     port: 9001
-    # full params preserved via source subscription
-  - name: "🇪🇸05"
-    type: ss
-    server: 5.188.181.201
-    port: 9005
-    # full params preserved via source subscription
-  - name: "🇪🇸04"
-    type: ss
-    server: 5.188.181.201
-    port: 9040
     # full params preserved via source subscription
   - name: "西班牙 001"
     type: trojan
@@ -55,7 +35,7 @@ proxies:
     network: "ws"
     sni: "www.calmlunch.com"
     skip-cert-verify: true
-  - name: "乌克兰 003"
+  - name: "乌克兰 002"
     type: vmess
     server: 85.90.217.42
     port: 22324
@@ -64,7 +44,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: false
-  - name: "乌克兰 004"
+  - name: "乌克兰 003"
     type: vless
     server: 85.90.217.42
     port: 443
@@ -74,28 +54,25 @@ proxies:
     servername: "85.90.217.42"
     skip-cert-verify: true
     udp: true
-  - name: "西班牙 004"
+  - name: "法国 024"
     type: vless
-    server: 185.18.250.252
-    port: 443
-    uuid: "17540a16-a0dd-5694-7e1e-14e281ccc032"
-    network: "ws"
+    server: 141.227.128.139
+    port: 80
+    uuid: "3e8b4c43-1f06-42bb-a1e5-dbd83261e636"
+    network: "grpc"
     tls: true
-    servername: "crm.lotussec.com"
     skip-cert-verify: false
     udp: true
-  - name: "西班牙 005"
+  - name: "法国 075"
     type: vless
-    server: 185.18.250.127
-    port: 2096
-    uuid: "2ee26119-94e5-40b4-ba3a-16354021b600"
-    network: "ws"
+    server: 141.227.128.48
+    port: 54214
+    uuid: "d90a5ec5-e25f-4080-9a77-be1a621dfd7e"
+    network: "grpc"
     tls: true
-    servername: "69565ce3109804e7813f98ee.mmdbay.blog"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "西班牙 007"
+  - name: "西班牙 003"
     type: vmess
     server: 37.120.142.250
     port: 443
@@ -105,6 +82,12 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "🇪🇸[www.v2nodes.com] ss-ES-1443..."
+    type: ss
+    server: 108.181.121.170
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
   - name: "🇪🇸_西班牙"
     type: vless
     server: 194.87.45.118
@@ -134,14 +117,14 @@ proxies:
     server: 195.114.209.50
     port: 80
     # full params preserved via source subscription
-  - name: "37.152.91.187:8080"
+  - name: "37.59.138.176:8080"
     type: http
-    server: 37.152.91.187
+    server: 37.59.138.176
     port: 8080
     # full params preserved via source subscription
-  - name: "81.34.115.5:3128"
+  - name: "185.174.80.7:3128"
     type: http
-    server: 81.34.115.5
+    server: 185.174.80.7
     port: 3128
     # full params preserved via source subscription
   - name: "193.38.224.169:8081"
@@ -149,9 +132,9 @@ proxies:
     server: 193.38.224.169
     port: 8081
     # full params preserved via source subscription
-  - name: "2.139.41.14:3128"
+  - name: "81.34.115.5:3128"
     type: http
-    server: 2.139.41.14
+    server: 81.34.115.5
     port: 3128
     # full params preserved via source subscription
   - name: "37.10.74.41:8080"
@@ -159,99 +142,96 @@ proxies:
     server: 37.10.74.41
     port: 8080
     # full params preserved via source subscription
-  - name: "88.27.115.151:3128"
+  - name: "92.118.127.93:1080"
+    type: socks5
+    server: 92.118.127.93
+    port: 1080
+    # full params preserved via source subscription
+  - name: "194.164.160.216:1080"
     type: http
-    server: 88.27.115.151
+    server: 194.164.160.216
+    port: 1080
+    # full params preserved via source subscription
+  - name: "90.161.220.67:3128"
+    type: http
+    server: 90.161.220.67
     port: 3128
+    # full params preserved via source subscription
+  - name: "81.34.115.5:3129"
+    type: http
+    server: 81.34.115.5
+    port: 3129
     # full params preserved via source subscription
   - name: "185.44.232.30:53281"
     type: http
     server: 185.44.232.30
     port: 53281
     # full params preserved via source subscription
-  - name: "79.116.43.39:80"
+  - name: "91.126.244.112:8080"
     type: http
-    server: 79.116.43.39
-    port: 80
+    server: 91.126.244.112
+    port: 8080
     # full params preserved via source subscription
   - name: "188.164.199.199:36938"
     type: http
     server: 188.164.199.199
     port: 36938
     # full params preserved via source subscription
-  - name: "178.33.162.89:58574"
-    type: http
-    server: 178.33.162.89
-    port: 58574
-    # full params preserved via source subscription
-  - name: "84.236.185.247:61710"
-    type: socks5
-    server: 84.236.185.247
-    port: 61710
-    # full params preserved via source subscription
-  - name: "185.202.165.1:53281"
-    type: http
-    server: 185.202.165.1
-    port: 53281
-    # full params preserved via source subscription
   - name: "85.117.248.36:1080"
     type: socks5
     server: 85.117.248.36
     port: 1080
+    # full params preserved via source subscription
+  - name: "178.33.162.89:58574"
+    type: http
+    server: 178.33.162.89
+    port: 58574
     # full params preserved via source subscription
   - name: "81.0.63.214:8080"
     type: http
     server: 81.0.63.214
     port: 8080
     # full params preserved via source subscription
-  - name: "188.240.192.92:8090"
+  - name: "185.103.181.2:8080"
     type: http
-    server: 188.240.192.92
-    port: 8090
-    # full params preserved via source subscription
-  - name: "2.138.28.204:3128"
-    type: http
-    server: 2.138.28.204
-    port: 3128
+    server: 185.103.181.2
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "shadowsocks-2072360304"
-      - "vless-2088630664"
+      - "shadowsocks-2064848398"
+      - "vless-2074370448"
       - "configprxy"
-      - "🇪🇸15"
-      - "🇪🇸03"
       - "🇮🇷02"
-      - "🇪🇸05"
-      - "🇪🇸04"
       - "西班牙 001"
+      - "乌克兰 002"
       - "乌克兰 003"
-      - "乌克兰 004"
-      - "西班牙 004"
-      - "西班牙 005"
-      - "西班牙 007"
+      - "法国 024"
+      - "法国 075"
+      - "西班牙 003"
+      - "🇪🇸[www.v2nodes.com] ss-ES-1443..."
       - "🇪🇸_西班牙"
       - "🇪🇸_西班牙 (2)"
       - "195.114.209.50:80"
-      - "37.152.91.187:8080"
-      - "81.34.115.5:3128"
+      - "37.59.138.176:8080"
+      - "185.174.80.7:3128"
       - "193.38.224.169:8081"
-      - "2.139.41.14:3128"
+      - "81.34.115.5:3128"
       - "37.10.74.41:8080"
-      - "88.27.115.151:3128"
+      - "92.118.127.93:1080"
+      - "194.164.160.216:1080"
+      - "90.161.220.67:3128"
+      - "81.34.115.5:3129"
       - "185.44.232.30:53281"
-      - "79.116.43.39:80"
+      - "91.126.244.112:8080"
       - "188.164.199.199:36938"
-      - "178.33.162.89:58574"
-      - "84.236.185.247:61710"
-      - "185.202.165.1:53281"
       - "85.117.248.36:1080"
+      - "178.33.162.89:58574"
       - "81.0.63.214:8080"
-      - "188.240.192.92:8090"
-      - "2.138.28.204:3128"
+      - "185.103.181.2:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

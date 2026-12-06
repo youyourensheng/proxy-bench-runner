@@ -21,19 +21,19 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "129.222.104.186:1080"
+  - name: "129.222.104.118:1080"
     type: socks5
-    server: 129.222.104.186
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.141:1080"
-    type: http
-    server: 129.222.104.141
+    server: 129.222.104.118
     port: 1080
     # full params preserved via source subscription
   - name: "129.222.104.231:1080"
-    type: http
+    type: socks5
     server: 129.222.104.231
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.151:1080"
+    type: http
+    server: 129.222.104.151
     port: 1080
     # full params preserved via source subscription
 
@@ -43,9 +43,9 @@ proxy-groups:
     proxies:
       - "🇸🇪 瑞典 | SWE"
       - "🇸🇨_塞舌尔"
-      - "129.222.104.186:1080"
-      - "129.222.104.141:1080"
+      - "129.222.104.118:1080"
       - "129.222.104.231:1080"
+      - "129.222.104.151:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,0 +1,42 @@
+# 地区-AF | 5 nodes
+proxies:
+  - name: "103.96.233.10:1080"
+    type: socks5
+    server: 103.96.233.10
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.112.177.114:80"
+    type: http
+    server: 103.112.177.114
+    port: 80
+    # full params preserved via source subscription
+  - name: "103.112.177.114:8080"
+    type: http
+    server: 103.112.177.114
+    port: 8080
+    # full params preserved via source subscription
+  - name: "180.94.64.58:8080"
+    type: http
+    server: 180.94.64.58
+    port: 8080
+    # full params preserved via source subscription
+  - name: "180.94.64.58:5678"
+    type: http
+    server: 180.94.64.58
+    port: 5678
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-AF"
+    type: url-test
+    proxies:
+      - "103.96.233.10:1080"
+      - "103.112.177.114:80"
+      - "103.112.177.114:8080"
+      - "180.94.64.58:8080"
+      - "180.94.64.58:5678"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-AF

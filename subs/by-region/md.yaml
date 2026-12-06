@@ -1,24 +1,6 @@
-# 地区-MD | 7 nodes
+# 地区-MD | 21 nodes
 proxies:
-  - name: "乌克兰 006"
-    type: vmess
-    server: 94.131.9.155
-    port: 38854
-    cipher: "auto"
-    uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "伊朗 087"
-    type: vless
-    server: 85.133.228.198
-    port: 41546
-    uuid: "narcod_ping"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 010"
+  - name: "乌克兰 005"
     type: vmess
     server: 94.131.14.177
     port: 2082
@@ -27,6 +9,143 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
+  - name: "荷兰 024"
+    type: vless
+    server: 195.42.233.105
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "荷兰 025"
+    type: vless
+    server: 195.42.233.107
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 026"
+    type: vless
+    server: 195.42.233.124
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 027"
+    type: vless
+    server: 195.42.233.125
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 028"
+    type: vless
+    server: 195.42.233.47
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 029"
+    type: vless
+    server: 195.42.233.69
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "荷兰 030"
+    type: vless
+    server: 195.42.233.82
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 031"
+    type: vless
+    server: 195.42.233.94
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "乌克兰 018"
+    type: vless
+    server: 94.131.13.163
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "乌克兰 019"
+    type: vless
+    server: 94.131.13.164
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "乌克兰 020"
+    type: vless
+    server: 94.131.13.181
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "乌克兰 021"
+    type: vless
+    server: 94.131.13.207
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "乌克兰 022"
+    type: vless
+    server: 94.131.14.195
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "乌克兰 023"
+    type: vless
+    server: 94.131.14.28
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "乌克兰 024"
+    type: vless
+    server: 94.131.9.172
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "摩尔多瓦 001"
     type: vmess
     server: 178.175.135.155
@@ -41,6 +160,11 @@ proxies:
     type: http
     server: 45.86.86.179
     port: 3128
+    # full params preserved via source subscription
+  - name: "85.120.255.185:8899"
+    type: http
+    server: 85.120.255.185
+    port: 8899
     # full params preserved via source subscription
   - name: "5.56.92.25:8090"
     type: http
@@ -57,11 +181,25 @@ proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "乌克兰 006"
-      - "伊朗 087"
-      - "乌克兰 010"
+      - "乌克兰 005"
+      - "荷兰 024"
+      - "荷兰 025"
+      - "荷兰 026"
+      - "荷兰 027"
+      - "荷兰 028"
+      - "荷兰 029"
+      - "荷兰 030"
+      - "荷兰 031"
+      - "乌克兰 018"
+      - "乌克兰 019"
+      - "乌克兰 020"
+      - "乌克兰 021"
+      - "乌克兰 022"
+      - "乌克兰 023"
+      - "乌克兰 024"
       - "摩尔多瓦 001"
       - "45.86.86.179:3128"
+      - "85.120.255.185:8899"
       - "5.56.92.25:8090"
       - "87.248.171.0:49650"
     url: http://www.gstatic.com/generate_204

@@ -30,17 +30,34 @@ proxies:
     server: 195.238.126.20
     port: 9012
     # full params preserved via source subscription
-  - name: "立陶宛 006"
+  - name: "立陶宛 004"
     type: vless
-    server: 84.32.209.103
-    port: 443
-    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
-    network: "grpc"
+    server: 88.216.69.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
     tls: true
-    servername: "edge-lt.lindenpixel.com"
+    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
+  - name: "立陶宛 005"
+    type: vless
+    server: 185.8.105.254
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "立陶宛 008"
+    type: vless
+    server: 84.32.9.86
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "立陶宛 009"
     type: vmess
     server: 85.206.168.71
@@ -63,30 +80,20 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "93.93.61.153:1080"
-    type: socks5
-    server: 93.93.61.153
-    port: 1080
-    # full params preserved via source subscription
-  - name: "88.222.65.45:3128"
+  - name: "84.55.46.85:8000"
     type: http
-    server: 88.222.65.45
-    port: 3128
-    # full params preserved via source subscription
-  - name: "78.63.115.20:8899"
-    type: socks5
-    server: 78.63.115.20
-    port: 8899
-    # full params preserved via source subscription
-  - name: "185.193.25.181:9050"
-    type: socks5
-    server: 185.193.25.181
-    port: 9050
+    server: 84.55.46.85
+    port: 8000
     # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
+    # full params preserved via source subscription
+  - name: "81.7.112.174:4145"
+    type: socks5
+    server: 81.7.112.174
+    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
@@ -98,14 +105,14 @@ proxy-groups:
       - "⚡01"
       - "⚡02"
       - "⚡03"
-      - "立陶宛 006"
+      - "立陶宛 004"
+      - "立陶宛 005"
+      - "立陶宛 008"
       - "立陶宛 009"
       - "🇱🇹_立陶宛"
-      - "93.93.61.153:1080"
-      - "88.222.65.45:3128"
-      - "78.63.115.20:8899"
-      - "185.193.25.181:9050"
+      - "84.55.46.85:8000"
       - "193.216.224.108:8192"
+      - "81.7.112.174:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

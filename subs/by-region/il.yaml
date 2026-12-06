@@ -1,24 +1,30 @@
 # 地区-IL | 6 nodes
 proxies:
-  - name: "51.85.44.162:28124"
+  - name: "vless-2074279505"
+    type: vless
+    server: 170.168.12.18
+    port: 8443
+    uuid: "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+    network: "tcp"
+    tls: true
+    servername: "betmenvpn.store"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "129.159.137.234:80"
     type: http
-    server: 51.85.44.162
-    port: 28124
+    server: 129.159.137.234
+    port: 80
     # full params preserved via source subscription
-  - name: "51.17.99.116:51247"
+  - name: "147.236.181.86:50009"
     type: http
-    server: 51.17.99.116
-    port: 51247
+    server: 147.236.181.86
+    port: 50009
     # full params preserved via source subscription
-  - name: "51.85.44.162:966"
-    type: http
-    server: 51.85.44.162
-    port: 966
-    # full params preserved via source subscription
-  - name: "2.54.100.184:8080"
-    type: http
-    server: 2.54.100.184
-    port: 8080
+  - name: "93.184.8.22:1080"
+    type: socks5
+    server: 93.184.8.22
+    port: 1080
     # full params preserved via source subscription
   - name: "45.130.99.42:8080"
     type: http
@@ -35,10 +41,10 @@ proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
-      - "51.85.44.162:28124"
-      - "51.17.99.116:51247"
-      - "51.85.44.162:966"
-      - "2.54.100.184:8080"
+      - "vless-2074279505"
+      - "129.159.137.234:80"
+      - "147.236.181.86:50009"
+      - "93.184.8.22:1080"
       - "45.130.99.42:8080"
       - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204

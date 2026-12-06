@@ -1,0 +1,42 @@
+# 地区-PA | 5 nodes
+proxies:
+  - name: "45.229.58.33:999"
+    type: http
+    server: 45.229.58.33
+    port: 999
+    # full params preserved via source subscription
+  - name: "186.73.227.202:999"
+    type: http
+    server: 186.73.227.202
+    port: 999
+    # full params preserved via source subscription
+  - name: "200.108.50.254:4145"
+    type: http
+    server: 200.108.50.254
+    port: 4145
+    # full params preserved via source subscription
+  - name: "186.72.101.86:999"
+    type: http
+    server: 186.72.101.86
+    port: 999
+    # full params preserved via source subscription
+  - name: "200.108.50.254:1080"
+    type: socks5
+    server: 200.108.50.254
+    port: 1080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-PA"
+    type: url-test
+    proxies:
+      - "45.229.58.33:999"
+      - "186.73.227.202:999"
+      - "200.108.50.254:4145"
+      - "186.72.101.86:999"
+      - "200.108.50.254:1080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-PA

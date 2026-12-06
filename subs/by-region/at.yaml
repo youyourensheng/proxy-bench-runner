@@ -1,12 +1,5 @@
-# 地区-AT | 15 nodes
+# 地区-AT | 14 nodes
 proxies:
-  - name: "shadowsocks-1955228289"
-    type: ss
-    server: 152.53.1.57
-    port: 8388
-    cipher: "chacha20-ietf-poly1305"
-    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    udp: true
   - name: "🇦🇹139728"
     type: ss
     server: 138.124.90.40
@@ -27,6 +20,11 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
+  - name: "🇦🇹"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    # full params preserved via source subscription
   - name: "罗马尼亚 002"
     type: trojan
     server: 185.126.236.44
@@ -36,40 +34,46 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "欧洲 002"
-    type: vmess
-    server: 154.47.19.225
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "荷兰 012"
+    type: vless
+    server: 45.88.183.156
+    port: 12794
+    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
     network: "tcp"
     tls: true
-    skip-cert-verify: true
-  - name: "奥地利 001"
-    type: vless
-    server: 185.175.58.196
-    port: 443
-    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
-    network: "ws"
-    tls: true
-    servername: "v5-4b5.pages.dev"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
+  - name: "法国 019"
+    type: vless
+    server: 141.227.164.187
+    port: 57923
+    uuid: "1ede815e-b941-4232-9a43-57821d473ec4"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 036"
+    type: vless
+    server: 45.88.183.164
+    port: 49355
+    uuid: "ef246c6f-6e7d-4286-af33-5485544b0ba8"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "62.99.138.162:80"
     type: http
     server: 62.99.138.162
     port: 80
     # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
   - name: "213.33.126.130:80"
     type: http
     server: 213.33.126.130
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
     port: 80
     # full params preserved via source subscription
   - name: "90.146.196.18:8080"
@@ -82,36 +86,25 @@ proxies:
     server: 83.218.186.22
     port: 5678
     # full params preserved via source subscription
-  - name: "212.89.188.115:21231"
-    type: http
-    server: 212.89.188.115
-    port: 21231
-    # full params preserved via source subscription
-  - name: "62.40.157.231:32650"
-    type: http
-    server: 62.40.157.231
-    port: 32650
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "shadowsocks-1955228289"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
+      - "🇦🇹"
       - "罗马尼亚 002"
-      - "欧洲 002"
-      - "奥地利 001"
+      - "荷兰 012"
+      - "法国 019"
+      - "荷兰 036"
       - "62.99.138.162:80"
-      - "213.143.113.82:80"
       - "213.33.126.130:80"
+      - "213.143.113.82:80"
       - "90.146.196.18:8080"
       - "83.218.186.22:5678"
-      - "212.89.188.115:21231"
-      - "62.40.157.231:32650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
