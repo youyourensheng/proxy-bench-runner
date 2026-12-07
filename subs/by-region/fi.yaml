@@ -1,5 +1,15 @@
-# 地区-FI | 36 nodes
+# 地区-FI | 57 nodes
 proxies:
+  - name: "vless-2121085283"
+    type: vless
+    server: 144.31.18.183
+    port: 8443
+    uuid: "868f8edb-1dad-4ce5-bb3a-57eee507650b"
+    network: "grpc"
+    tls: true
+    servername: "lv1front.alexdevtool.com"
+    udp: true
+    client-fingerprint: "firefox"
   - name: "VEGAAS_VPN"
     type: ss
     server: 157.180.117.29
@@ -115,38 +125,97 @@ proxies:
     tls: false
     sni: "fiproxy1.lockdwn.com"
     skip-cert-verify: false
-  - name: "🇫🇮FI_2|2.3MB/s"
+  - name: "🚹62@oneclickvpnkeys"
     type: hysteria2
-    server: 138.124.241.81
+    server: 177.202.65.183
     port: 443
-    password: "8bc569d4-ecad-4e0a-adda-4aabf731e1b0"
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
     tls: false
-    sni: "media.embrofree.org"
-    skip-cert-verify: false
-  - name: "🇫🇮_芬兰"
-    type: vmess
-    server: 95.81.126.119
-    port: 443
-    cipher: "auto"
-    uuid: "db50a20e-7ff5-4e70-948f-17cc9ca7c154"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    servername: "renderer-stream-2-62.mirra.now"
-    sni: "renderer-stream-2-62.mirra.now"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇦🇪_阿拉伯联合酋长国 (15)"
+    sni: "fi.alderfield.apruxdomain.xyz"
+    skip-cert-verify: true
+  - name: "🇳🇱 荷兰 | NLD"
     type: vless
-    server: 157.228.172.171
-    port: 8443
-    uuid: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    server: 164.5.225.125
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    network: "tcp"
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇫🇮_芬兰 (3)"
+    type: vless
+    server: 185.232.204.31
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
     network: "ws"
     tls: true
-    servername: "eeeccc.tkgogocsgo.top"
-    sni: "eeeccc.tkgogocsgo.top"
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
     skip-cert-verify: false
     udp: true
+    client-fingerprint: "firefox"
+  - name: "🇫🇮_芬兰 (4)"
+    type: vless
+    server: 82.117.84.74
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇫🇮_芬兰 (9)"
+    type: vless
+    server: 109.107.171.204
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇫🇮_芬兰 (5)"
+    type: vless
+    server: 164.5.225.105
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    tls: true
+    servername: "03e488t.es10.nodegate.club"
+    sni: "03e488t.es10.nodegate.club"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "77.42.95.221:8889"
+    type: http
+    server: 77.42.95.221
+    port: 8889
+    # full params preserved via source subscription
+  - name: "77.42.95.221:8888"
+    type: http
+    server: 77.42.95.221
+    port: 8888
+    # full params preserved via source subscription
+  - name: "204.168.225.55:8888"
+    type: http
+    server: 204.168.225.55
+    port: 8888
+    # full params preserved via source subscription
+  - name: "65.108.103.19:80"
+    type: http
+    server: 65.108.103.19
+    port: 80
+    # full params preserved via source subscription
+  - name: "95.216.49.153:80"
+    type: http
+    server: 95.216.49.153
+    port: 80
+    # full params preserved via source subscription
   - name: "65.109.230.25:8080"
     type: http
     server: 65.109.230.25
@@ -162,24 +231,19 @@ proxies:
     server: 144.31.66.195
     port: 8888
     # full params preserved via source subscription
-  - name: "95.143.111.49:8888"
-    type: http
-    server: 95.143.111.49
-    port: 8888
-    # full params preserved via source subscription
   - name: "46.62.172.245:3128"
     type: http
     server: 46.62.172.245
     port: 3128
     # full params preserved via source subscription
+  - name: "95.143.111.49:8888"
+    type: http
+    server: 95.143.111.49
+    port: 8888
+    # full params preserved via source subscription
   - name: "2.26.97.76:1080"
     type: socks5
     server: 2.26.97.76
-    port: 1080
-    # full params preserved via source subscription
-  - name: "85.92.153.132:1080"
-    type: socks5
-    server: 85.92.153.132
     port: 1080
     # full params preserved via source subscription
   - name: "193.35.17.228:18080"
@@ -222,6 +286,11 @@ proxies:
     server: 37.27.134.55
     port: 3128
     # full params preserved via source subscription
+  - name: "85.92.153.122:1080"
+    type: socks5
+    server: 85.92.153.122
+    port: 1080
+    # full params preserved via source subscription
   - name: "95.216.230.239:80"
     type: http
     server: 95.216.230.239
@@ -237,6 +306,66 @@ proxies:
     server: 65.109.231.48
     port: 8080
     # full params preserved via source subscription
+  - name: "82.26.171.189:1081"
+    type: socks5
+    server: 82.26.171.189
+    port: 1081
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10802"
+    type: http
+    server: 65.21.252.66
+    port: 10802
+    # full params preserved via source subscription
+  - name: "194.53.54.214:10000"
+    type: socks5
+    server: 194.53.54.214
+    port: 10000
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10807"
+    type: http
+    server: 65.21.252.66
+    port: 10807
+    # full params preserved via source subscription
+  - name: "95.217.167.252:11104"
+    type: http
+    server: 95.217.167.252
+    port: 11104
+    # full params preserved via source subscription
+  - name: "2.29.110.194:1080"
+    type: socks5
+    server: 2.29.110.194
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.38.170.123:80"
+    type: http
+    server: 45.38.170.123
+    port: 80
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10811"
+    type: http
+    server: 65.21.252.66
+    port: 10811
+    # full params preserved via source subscription
+  - name: "65.21.201.149:8081"
+    type: http
+    server: 65.21.201.149
+    port: 8081
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10805"
+    type: socks5
+    server: 65.21.252.66
+    port: 10805
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10813"
+    type: socks5
+    server: 65.21.252.66
+    port: 10813
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10806"
+    type: socks5
+    server: 65.21.252.66
+    port: 10806
+    # full params preserved via source subscription
   - name: "185.247.141.86:1080"
     type: socks5
     server: 185.247.141.86
@@ -247,6 +376,7 @@ proxy-groups:
   - name: "地区-FI"
     type: url-test
     proxies:
+      - "vless-2121085283"
       - "VEGAAS_VPN"
       - "@v2rayng3"
       - "ss-213.176.92.148"
@@ -261,16 +391,23 @@ proxy-groups:
       - "伊朗 135"
       - "芬兰 004"
       - "Telegram:@v2rayng3"
-      - "🇫🇮FI_2|2.3MB/s"
-      - "🇫🇮_芬兰"
-      - "🇦🇪_阿拉伯联合酋长国 (15)"
+      - "🚹62@oneclickvpnkeys"
+      - "🇳🇱 荷兰 | NLD"
+      - "🇫🇮_芬兰 (3)"
+      - "🇫🇮_芬兰 (4)"
+      - "🇫🇮_芬兰 (9)"
+      - "🇫🇮_芬兰 (5)"
+      - "77.42.95.221:8889"
+      - "77.42.95.221:8888"
+      - "204.168.225.55:8888"
+      - "65.108.103.19:80"
+      - "95.216.49.153:80"
       - "65.109.230.25:8080"
       - "185.247.141.86:3128"
       - "144.31.66.195:8888"
-      - "95.143.111.49:8888"
       - "46.62.172.245:3128"
+      - "95.143.111.49:8888"
       - "2.26.97.76:1080"
-      - "85.92.153.132:1080"
       - "193.35.17.228:18080"
       - "85.92.153.14:1080"
       - "95.217.104.21:17942"
@@ -279,9 +416,22 @@ proxy-groups:
       - "65.21.194.253:9050"
       - "144.31.226.71:5555"
       - "37.27.134.55:3128"
+      - "85.92.153.122:1080"
       - "95.216.230.239:80"
       - "185.230.191.85:1080"
       - "65.109.231.48:8080"
+      - "82.26.171.189:1081"
+      - "65.21.252.66:10802"
+      - "194.53.54.214:10000"
+      - "65.21.252.66:10807"
+      - "95.217.167.252:11104"
+      - "2.29.110.194:1080"
+      - "45.38.170.123:80"
+      - "65.21.252.66:10811"
+      - "65.21.201.149:8081"
+      - "65.21.252.66:10805"
+      - "65.21.252.66:10813"
+      - "65.21.252.66:10806"
       - "185.247.141.86:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

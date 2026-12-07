@@ -1,4 +1,4 @@
-# 地区-AU | 12 nodes
+# 地区-AU | 21 nodes
 proxies:
   - name: "vless-2079106498"
     type: vless
@@ -10,18 +10,18 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: true
     udp: true
-  - name: "hysteria2-2115442924"
-    type: hysteria2
-    server: 192.9.179.140
-    port: 51000
-    password: "8b1faf91-b14b-49fb-8b48-5e836d1969ce"
-    sni: "cn.cremedelamer.com"
-    skip-cert-verify: true
   - name: "hysteria2-2114093516"
     type: hysteria2
     server: 140.238.201.8
     port: 51000
     password: "89a3f2e7-5746-437f-8bb7-0739928a4c05"
+    sni: "cn.cremedelamer.com"
+    skip-cert-verify: true
+  - name: "hysteria2-2115442924"
+    type: hysteria2
+    server: 192.9.179.140
+    port: 51000
+    password: "8b1faf91-b14b-49fb-8b48-5e836d1969ce"
     sni: "cn.cremedelamer.com"
     skip-cert-verify: true
   - name: "🇦🇺139754"
@@ -61,27 +61,63 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇫🇮[www.v2nodes.com] vless-FI-1... #1"
-    type: vless
-    server: 202.166.187.132
-    port: 443
-    uuid: "8be20011-59b1-4118-91ed-83e8e6b662cd"
-    network: "ws"
-    tls: true
-    servername: "f.yoptybla.ru"
-    client-fingerprint: "chrome"
-  - name: "🇸🇨_塞舌尔 (27)"
+  - name: "🇮🇱 以色列 | ISR"
     type: vless
     server: 196.242.10.64
     port: 443
     uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    network: "tcp"
+    tls: true
+    servername: "805c0et.il1.safetunn.shop"
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "firefox"
+  - name: "🇸🇨_塞舌尔 (9)"
+    type: vless
+    server: 196.242.10.38
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
     network: "grpc"
     tls: true
-    servername: "00a70eg.il1.safetunn.shop"
-    sni: "00a70eg.il1.safetunn.shop"
+    servername: "15b171g.nl7.h1clayd.click"
+    sni: "15b171g.nl7.h1clayd.click"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
+  - name: "3.26.98.202:5323"
+    type: http
+    server: 3.26.98.202
+    port: 5323
+    # full params preserved via source subscription
+  - name: "3.26.98.202:6821"
+    type: http
+    server: 3.26.98.202
+    port: 6821
+    # full params preserved via source subscription
+  - name: "13.239.253.213:20000"
+    type: http
+    server: 13.239.253.213
+    port: 20000
+    # full params preserved via source subscription
+  - name: "16.51.53.116:37101"
+    type: http
+    server: 16.51.53.116
+    port: 37101
+    # full params preserved via source subscription
+  - name: "61.29.96.146:8000"
+    type: http
+    server: 61.29.96.146
+    port: 8000
+    # full params preserved via source subscription
+  - name: "202.174.103.98:3128"
+    type: http
+    server: 202.174.103.98
+    port: 3128
+    # full params preserved via source subscription
+  - name: "61.29.96.146:80"
+    type: http
+    server: 61.29.96.146
+    port: 80
+    # full params preserved via source subscription
   - name: "3.24.8.138:7890"
     type: http
     server: 3.24.8.138
@@ -97,23 +133,42 @@ proxies:
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
+  - name: "114.111.151.41:80"
+    type: http
+    server: 114.111.151.41
+    port: 80
+    # full params preserved via source subscription
+  - name: "168.138.9.147:1080"
+    type: socks5
+    server: 168.138.9.147
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
       - "vless-2079106498"
-      - "hysteria2-2115442924"
       - "hysteria2-2114093516"
+      - "hysteria2-2115442924"
       - "🇦🇺139754"
       - "澳大利亚 002"
       - "澳大利亚 015"
       - "澳大利亚 023"
-      - "🇫🇮[www.v2nodes.com] vless-FI-1... #1"
-      - "🇸🇨_塞舌尔 (27)"
+      - "🇮🇱 以色列 | ISR"
+      - "🇸🇨_塞舌尔 (9)"
+      - "3.26.98.202:5323"
+      - "3.26.98.202:6821"
+      - "13.239.253.213:20000"
+      - "16.51.53.116:37101"
+      - "61.29.96.146:8000"
+      - "202.174.103.98:3128"
+      - "61.29.96.146:80"
       - "3.24.8.138:7890"
       - "152.67.99.80:80"
       - "172.105.166.114:31282"
+      - "114.111.151.41:80"
+      - "168.138.9.147:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

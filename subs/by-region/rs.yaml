@@ -1,4 +1,4 @@
-# 地区-RS | 13 nodes
+# 地区-RS | 17 nodes
 proxies:
   - name: "荷兰 005"
     type: trojan
@@ -109,10 +109,30 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "212.200.223.89:8080"
+    type: http
+    server: 212.200.223.89
+    port: 8080
+    # full params preserved via source subscription
+  - name: "95.140.113.74:6666"
+    type: http
+    server: 95.140.113.74
+    port: 6666
+    # full params preserved via source subscription
+  - name: "77.46.138.233:8080"
+    type: http
+    server: 77.46.138.233
+    port: 8080
+    # full params preserved via source subscription
   - name: "87.250.63.90:8080"
     type: http
     server: 87.250.63.90
     port: 8080
+    # full params preserved via source subscription
+  - name: "109.245.231.73:8192"
+    type: http
+    server: 109.245.231.73
+    port: 8192
     # full params preserved via source subscription
   - name: "87.250.63.90:80"
     type: http
@@ -135,7 +155,11 @@ proxy-groups:
       - "荷兰 056"
       - "荷兰 058"
       - "荷兰 060"
+      - "212.200.223.89:8080"
+      - "95.140.113.74:6666"
+      - "77.46.138.233:8080"
       - "87.250.63.90:8080"
+      - "109.245.231.73:8192"
       - "87.250.63.90:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

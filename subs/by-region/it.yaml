@@ -1,4 +1,4 @@
-# 地区-IT | 23 nodes
+# 地区-IT | 34 nodes
 proxies:
   - name: "未知 SS-01 | free-nodes"
     type: ss
@@ -32,16 +32,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vless-2108243936"
-    type: vless
-    server: 57.131.38.163
-    port: 2053
-    uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f"
-    network: "raw"
-    tls: true
-    servername: "www.cloudflare.com"
-    udp: true
-    client-fingerprint: "chrome"
   - name: "@ConfigV2RayNG"
     type: ss
     server: 57.131.21.102
@@ -120,30 +110,53 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇮🇹_意大利"
-    type: trojan
-    server: 89.36.211.90
+  - name: "🇮🇹_意大利 (7)"
+    type: vless
+    server: 158.180.231.216
     port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
     network: "ws"
     tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "🇦🇪_阿拉伯联合酋长国 (2)"
-    type: vless
-    server: 217.60.57.76
-    port: 8443
-    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
-    tls: true
-    servername: "glyphs.larchstatic.com"
-    sni: "glyphs.larchstatic.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
+  - name: "84.8.248.36:8686"
+    type: http
+    server: 84.8.248.36
+    port: 8686
+    # full params preserved via source subscription
+  - name: "84.8.248.36:3128"
+    type: http
+    server: 84.8.248.36
+    port: 3128
+    # full params preserved via source subscription
+  - name: "77.242.177.57:3128"
+    type: http
+    server: 77.242.177.57
+    port: 3128
+    # full params preserved via source subscription
+  - name: "93.55.126.162:8080"
+    type: http
+    server: 93.55.126.162
+    port: 8080
+    # full params preserved via source subscription
+  - name: "45.142.134.5:8080"
+    type: http
+    server: 45.142.134.5
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.8.148.81:8085"
+    type: http
+    server: 185.8.148.81
+    port: 8085
+    # full params preserved via source subscription
+  - name: "185.213.20.105:3128"
+    type: http
+    server: 185.213.20.105
+    port: 3128
+    # full params preserved via source subscription
   - name: "77.89.35.50:8080"
     type: http
     server: 77.89.35.50
@@ -164,6 +177,36 @@ proxies:
     server: 213.82.87.21
     port: 443
     # full params preserved via source subscription
+  - name: "79.59.124.55:8080"
+    type: http
+    server: 79.59.124.55
+    port: 8080
+    # full params preserved via source subscription
+  - name: "149.86.203.217:8080"
+    type: http
+    server: 149.86.203.217
+    port: 8080
+    # full params preserved via source subscription
+  - name: "83.136.106.85:3128"
+    type: http
+    server: 83.136.106.85
+    port: 3128
+    # full params preserved via source subscription
+  - name: "78.134.20.48:8080"
+    type: http
+    server: 78.134.20.48
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.242.177.57:3129"
+    type: http
+    server: 77.242.177.57
+    port: 3129
+    # full params preserved via source subscription
+  - name: "79.50.32.102:1080"
+    type: http
+    server: 79.50.32.102
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IT"
@@ -175,7 +218,6 @@ proxy-groups:
       - "未知 SS-06 | free-nodes"
       - "未知 SS-07 | free-nodes"
       - "shadowsocks-1827147481"
-      - "vless-2108243936"
       - "@ConfigV2RayNG"
       - "@Shh_Proxy-New¹⁰"
       - "@v2ray_phoenix"
@@ -186,12 +228,24 @@ proxy-groups:
       - "法国 035"
       - "法国 036"
       - "法国 037"
-      - "🇮🇹_意大利"
-      - "🇦🇪_阿拉伯联合酋长国 (2)"
+      - "🇮🇹_意大利 (7)"
+      - "84.8.248.36:8686"
+      - "84.8.248.36:3128"
+      - "77.242.177.57:3128"
+      - "93.55.126.162:8080"
+      - "45.142.134.5:8080"
+      - "185.8.148.81:8085"
+      - "185.213.20.105:3128"
       - "77.89.35.50:8080"
       - "79.19.165.134:1080"
       - "109.73.177.160:7080"
       - "213.82.87.21:443"
+      - "79.59.124.55:8080"
+      - "149.86.203.217:8080"
+      - "83.136.106.85:3128"
+      - "78.134.20.48:8080"
+      - "77.242.177.57:3129"
+      - "79.50.32.102:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

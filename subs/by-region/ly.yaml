@@ -1,13 +1,53 @@
-# 地区-LY | 5 nodes
+# 地区-LY | 24 nodes
 proxies:
-  - name: "102.38.13.8:19000"
+  - name: "154.73.28.89:8080"
     type: http
-    server: 102.38.13.8
-    port: 19000
+    server: 154.73.28.89
+    port: 8080
+    # full params preserved via source subscription
+  - name: "160.19.103.182:8080"
+    type: http
+    server: 160.19.103.182
+    port: 8080
+    # full params preserved via source subscription
+  - name: "165.16.2.234:9999"
+    type: http
+    server: 165.16.2.234
+    port: 9999
+    # full params preserved via source subscription
+  - name: "154.73.28.241:8080"
+    type: http
+    server: 154.73.28.241
+    port: 8080
     # full params preserved via source subscription
   - name: "165.16.58.124:8080"
     type: http
     server: 165.16.58.124
+    port: 8080
+    # full params preserved via source subscription
+  - name: "154.127.70.1:1981"
+    type: http
+    server: 154.127.70.1
+    port: 1981
+    # full params preserved via source subscription
+  - name: "154.73.29.129:8080"
+    type: http
+    server: 154.73.29.129
+    port: 8080
+    # full params preserved via source subscription
+  - name: "154.73.29.205:8080"
+    type: http
+    server: 154.73.29.205
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.68.128.218:8080"
+    type: http
+    server: 102.68.128.218
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.38.15.44:8080"
+    type: http
+    server: 102.38.15.44
     port: 8080
     # full params preserved via source subscription
   - name: "102.68.128.212:8080"
@@ -15,26 +55,100 @@ proxies:
     server: 102.68.128.212
     port: 8080
     # full params preserved via source subscription
-  - name: "165.16.2.250:9999"
+  - name: "102.38.30.240:8080"
     type: http
-    server: 165.16.2.250
-    port: 9999
-    # full params preserved via source subscription
-  - name: "102.38.30.245:8080"
-    type: http
-    server: 102.38.30.245
+    server: 102.38.30.240
     port: 8080
+    # full params preserved via source subscription
+  - name: "102.38.29.36:8080"
+    type: http
+    server: 102.38.29.36
+    port: 8080
+    # full params preserved via source subscription
+  - name: "154.73.28.161:8080"
+    type: http
+    server: 154.73.28.161
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.68.128.211:8080"
+    type: http
+    server: 102.68.128.211
+    port: 8080
+    # full params preserved via source subscription
+  - name: "165.16.27.43:1976"
+    type: http
+    server: 165.16.27.43
+    port: 1976
+    # full params preserved via source subscription
+  - name: "102.68.128.215:8080"
+    type: http
+    server: 102.68.128.215
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.38.21.1:19000"
+    type: http
+    server: 102.38.21.1
+    port: 19000
+    # full params preserved via source subscription
+  - name: "154.73.29.65:8080"
+    type: http
+    server: 154.73.29.65
+    port: 8080
+    # full params preserved via source subscription
+  - name: "154.73.28.49:8080"
+    type: http
+    server: 154.73.28.49
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.68.128.214:8080"
+    type: http
+    server: 102.68.128.214
+    port: 8080
+    # full params preserved via source subscription
+  - name: "165.16.99.209:1080"
+    type: http
+    server: 165.16.99.209
+    port: 1080
+    # full params preserved via source subscription
+  - name: "165.16.27.43:1981"
+    type: http
+    server: 165.16.27.43
+    port: 1981
+    # full params preserved via source subscription
+  - name: "154.127.70.1:1976"
+    type: http
+    server: 154.127.70.1
+    port: 1976
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LY"
     type: url-test
     proxies:
-      - "102.38.13.8:19000"
+      - "154.73.28.89:8080"
+      - "160.19.103.182:8080"
+      - "165.16.2.234:9999"
+      - "154.73.28.241:8080"
       - "165.16.58.124:8080"
+      - "154.127.70.1:1981"
+      - "154.73.29.129:8080"
+      - "154.73.29.205:8080"
+      - "102.68.128.218:8080"
+      - "102.38.15.44:8080"
       - "102.68.128.212:8080"
-      - "165.16.2.250:9999"
-      - "102.38.30.245:8080"
+      - "102.38.30.240:8080"
+      - "102.38.29.36:8080"
+      - "154.73.28.161:8080"
+      - "102.68.128.211:8080"
+      - "165.16.27.43:1976"
+      - "102.68.128.215:8080"
+      - "102.38.21.1:19000"
+      - "154.73.29.65:8080"
+      - "154.73.28.49:8080"
+      - "102.68.128.214:8080"
+      - "165.16.99.209:1080"
+      - "165.16.27.43:1981"
+      - "154.127.70.1:1976"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

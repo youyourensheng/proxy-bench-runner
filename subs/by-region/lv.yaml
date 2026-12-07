@@ -1,4 +1,4 @@
-# 地区-LV | 9 nodes
+# 地区-LV | 15 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -24,22 +24,51 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "日期：12-06"
-    type: trojan
-    server: 94.183.191.227
+  - name: "🇱🇻_拉脱维亚 (2)"
+    type: vless
+    server: 31.56.117.64
     port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
     network: "ws"
     tls: true
-    servername: "hkk-2-8hhh.ccc3cosmo.top"
-    sni: "hkk-2-8hhh.ccc3cosmo.top"
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "safari"
-  - name: "195.13.182.211:8080"
-    type: socks5
-    server: 195.13.182.211
-    port: 8080
+    client-fingerprint: "firefox"
+  - name: "🇱🇻_拉脱维亚 (3)"
+    type: vless
+    server: 31.56.227.187
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇱🇻_拉脱维亚 (4)"
+    type: vless
+    server: 94.183.234.29
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "87.226.22.225:80"
+    type: http
+    server: 87.226.22.225
+    port: 80
+    # full params preserved via source subscription
+  - name: "77.38.244.214:80"
+    type: http
+    server: 77.38.244.214
+    port: 80
     # full params preserved via source subscription
   - name: "46.8.64.58:1080"
     type: http
@@ -56,6 +85,21 @@ proxies:
     server: 159.148.146.65
     port: 5678
     # full params preserved via source subscription
+  - name: "195.13.182.210:443"
+    type: socks5
+    server: 195.13.182.210
+    port: 443
+    # full params preserved via source subscription
+  - name: "85.31.96.14:9150"
+    type: http
+    server: 85.31.96.14
+    port: 9150
+    # full params preserved via source subscription
+  - name: "195.13.182.210:8080"
+    type: socks5
+    server: 195.13.182.210
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LV"
@@ -65,11 +109,17 @@ proxy-groups:
       - "⚡03"
       - "⚡02"
       - "拉脱维亚 001"
-      - "日期：12-06"
-      - "195.13.182.211:8080"
+      - "🇱🇻_拉脱维亚 (2)"
+      - "🇱🇻_拉脱维亚 (3)"
+      - "🇱🇻_拉脱维亚 (4)"
+      - "87.226.22.225:80"
+      - "77.38.244.214:80"
       - "46.8.64.58:1080"
       - "31.58.78.147:1080"
       - "159.148.146.65:5678"
+      - "195.13.182.210:443"
+      - "85.31.96.14:9150"
+      - "195.13.182.210:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,15 +1,5 @@
-# 地区-LT | 9 nodes
+# 地区-LT | 10 nodes
 proxies:
-  - name: "vless-2109575628"
-    type: vless
-    server: 89.40.1.66
-    port: 443
-    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
-    network: "grpc"
-    tls: true
-    servername: "4f008dg.pl9.nodegate.club"
-    udp: true
-    client-fingerprint: "firefox"
   - name: "⚡03"
     type: ss
     server: 195.238.126.20
@@ -51,36 +41,41 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇱🇹_立陶宛"
-    type: vless
-    server: 89.40.0.183
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    tls: true
-    servername: "bdc5a0t.lt3.h1clayd.click"
-    sni: "bdc5a0t.lt3.h1clayd.click"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
+  - name: "88.119.139.237:53281"
+    type: http
+    server: 88.119.139.237
+    port: 53281
+    # full params preserved via source subscription
+  - name: "84.55.46.85:8080"
+    type: http
+    server: 84.55.46.85
+    port: 8080
+    # full params preserved via source subscription
   - name: "78.63.115.20:8899"
     type: socks5
     server: 78.63.115.20
     port: 8899
+    # full params preserved via source subscription
+  - name: "193.216.224.108:8192"
+    type: http
+    server: 193.216.224.108
+    port: 8192
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
-      - "vless-2109575628"
       - "⚡03"
       - "⚡01"
       - "⚡02"
       - "⚡03"
       - "立陶宛 004"
       - "立陶宛 006"
-      - "🇱🇹_立陶宛"
+      - "88.119.139.237:53281"
+      - "84.55.46.85:8080"
       - "78.63.115.20:8899"
+      - "193.216.224.108:8192"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

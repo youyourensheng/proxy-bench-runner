@@ -1,15 +1,5 @@
-# 地区-ES | 17 nodes
+# 地区-ES | 23 nodes
 proxies:
-  - name: "vless-2078008236"
-    type: vless
-    server: 212.227.235.66
-    port: 2053
-    uuid: "06b21aa9-65fe-4896-b0b6-a72182e1ed8a"
-    network: "tcp"
-    tls: true
-    servername: "www.apple.com"
-    udp: true
-    client-fingerprint: "edge"
   - name: "🇪🇸"
     type: ss
     server: 108.181.121.170
@@ -88,27 +78,54 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "✅45@oneclickvpnkeys"
-    type: hysteria2
-    server: 212.227.235.66
+  - name: "🇪🇸_西班牙"
+    type: vless
+    server: 217.154.185.87
     port: 443
-    password: "capadm912be8e6"
-    tls: false
-    sni: "vpn.local"
-    skip-cert-verify: true
-  - name: "45.13.185.217:3128"
+    uuid: "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962"
+    tls: true
+    servername: "app-base-njw3ky.pages.dev"
+    sni: "app-base-njw3ky.pages.dev"
+    skip-cert-verify: false
+    udp: true
+  - name: "15.217.214.40:1081"
     type: http
-    server: 45.13.185.217
-    port: 3128
+    server: 15.217.214.40
+    port: 1081
+    # full params preserved via source subscription
+  - name: "35.43.246.3:7631"
+    type: http
+    server: 35.43.246.3
+    port: 7631
+    # full params preserved via source subscription
+  - name: "35.43.246.3:47472"
+    type: http
+    server: 35.43.246.3
+    port: 47472
+    # full params preserved via source subscription
+  - name: "195.114.209.50:80"
+    type: http
+    server: 195.114.209.50
+    port: 80
+    # full params preserved via source subscription
+  - name: "80.78.128.94:8080"
+    type: http
+    server: 80.78.128.94
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.44.232.30:53281"
+    type: http
+    server: 185.44.232.30
+    port: 53281
     # full params preserved via source subscription
   - name: "37.10.74.41:8080"
     type: http
     server: 37.10.74.41
     port: 8080
     # full params preserved via source subscription
-  - name: "81.34.115.5:3128"
+  - name: "45.13.185.217:3128"
     type: http
-    server: 81.34.115.5
+    server: 45.13.185.217
     port: 3128
     # full params preserved via source subscription
   - name: "79.116.43.39:80"
@@ -121,12 +138,21 @@ proxies:
     server: 185.130.219.12
     port: 4153
     # full params preserved via source subscription
+  - name: "188.164.199.199:36938"
+    type: http
+    server: 188.164.199.199
+    port: 36938
+    # full params preserved via source subscription
+  - name: "178.33.162.89:58574"
+    type: http
+    server: 178.33.162.89
+    port: 58574
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "vless-2078008236"
       - "🇪🇸"
       - "configprxy"
       - "🇮🇷02"
@@ -137,12 +163,19 @@ proxy-groups:
       - "西班牙 002"
       - "西班牙 007"
       - "西班牙 008"
-      - "✅45@oneclickvpnkeys"
-      - "45.13.185.217:3128"
+      - "🇪🇸_西班牙"
+      - "15.217.214.40:1081"
+      - "35.43.246.3:7631"
+      - "35.43.246.3:47472"
+      - "195.114.209.50:80"
+      - "80.78.128.94:8080"
+      - "185.44.232.30:53281"
       - "37.10.74.41:8080"
-      - "81.34.115.5:3128"
+      - "45.13.185.217:3128"
       - "79.116.43.39:80"
       - "185.130.219.12:4153"
+      - "188.164.199.199:36938"
+      - "178.33.162.89:58574"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,23 +1,53 @@
-# 地区-PY | 10 nodes
+# 地区-PY | 17 nodes
 proxies:
-  - name: "181.94.197.37:8080"
+  - name: "37.230.57.106:999"
     type: http
-    server: 181.94.197.37
-    port: 8080
+    server: 37.230.57.106
+    port: 999
+    # full params preserved via source subscription
+  - name: "45.177.16.137:999"
+    type: http
+    server: 45.177.16.137
+    port: 999
+    # full params preserved via source subscription
+  - name: "181.121.65.62:999"
+    type: http
+    server: 181.121.65.62
+    port: 999
     # full params preserved via source subscription
   - name: "181.78.95.73:999"
     type: http
     server: 181.78.95.73
     port: 999
     # full params preserved via source subscription
-  - name: "170.83.243.40:9991"
+  - name: "170.245.132.83:999"
     type: http
-    server: 170.83.243.40
-    port: 9991
+    server: 170.245.132.83
+    port: 999
     # full params preserved via source subscription
-  - name: "181.78.94.157:999"
+  - name: "181.94.197.37:8080"
     type: http
-    server: 181.78.94.157
+    server: 181.94.197.37
+    port: 8080
+    # full params preserved via source subscription
+  - name: "45.177.16.130:999"
+    type: http
+    server: 45.177.16.130
+    port: 999
+    # full params preserved via source subscription
+  - name: "45.184.111.68:999"
+    type: http
+    server: 45.184.111.68
+    port: 999
+    # full params preserved via source subscription
+  - name: "45.177.16.136:999"
+    type: http
+    server: 45.177.16.136
+    port: 999
+    # full params preserved via source subscription
+  - name: "181.78.94.42:999"
+    type: http
+    server: 181.78.94.42
     port: 999
     # full params preserved via source subscription
   - name: "170.83.242.250:999"
@@ -45,6 +75,11 @@ proxies:
     server: 138.186.63.138
     port: 80
     # full params preserved via source subscription
+  - name: "45.184.111.71:999"
+    type: http
+    server: 45.184.111.71
+    port: 999
+    # full params preserved via source subscription
   - name: "181.94.197.37:13049"
     type: socks5
     server: 181.94.197.37
@@ -55,15 +90,22 @@ proxy-groups:
   - name: "地区-PY"
     type: url-test
     proxies:
-      - "181.94.197.37:8080"
+      - "37.230.57.106:999"
+      - "45.177.16.137:999"
+      - "181.121.65.62:999"
       - "181.78.95.73:999"
-      - "170.83.243.40:9991"
-      - "181.78.94.157:999"
+      - "170.245.132.83:999"
+      - "181.94.197.37:8080"
+      - "45.177.16.130:999"
+      - "45.184.111.68:999"
+      - "45.177.16.136:999"
+      - "181.78.94.42:999"
       - "170.83.242.250:999"
       - "190.128.228.182:80"
       - "181.120.28.228:80"
       - "190.128.131.126:8080"
       - "138.186.63.138:80"
+      - "45.184.111.71:999"
       - "181.94.197.37:13049"
     url: http://www.gstatic.com/generate_204
     interval: 300

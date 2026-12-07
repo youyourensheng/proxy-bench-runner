@@ -1,32 +1,47 @@
-# 地区-AE | 11 nodes
+# 地区-AE | 20 nodes
 proxies:
-  - name: "vless-1873476710"
+  - name: "hysteria2-2074045885"
+    type: hysteria2
+    server: 128.254.186.213
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi#"
+    skip-cert-verify: true
+  - name: "vless-1853499825"
     type: vless
     server: 95.174.68.188
     port: 14430
     uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
     network: "ws"
     udp: true
-  - name: "hysteria2-2074413414"
+  - name: "hysteria2-2074433174"
     type: hysteria2
-    server: 128.254.186.163
+    server: 128.254.186.80
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "uk-tube-01.stre4m.net"
     skip-cert-verify: true
-  - name: "hysteria2-2107011878"
+  - name: "hysteria2-2074045867"
+    type: hysteria2
+    server: 128.254.186.38
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+    skip-cert-verify: true
+  - name: "hysteria2-2095297313"
+    type: hysteria2
+    server: 128.254.186.82
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "off"
+    skip-cert-verify: true
+  - name: "hysteria2-2098014146"
     type: hysteria2
     server: 128.254.186.146
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
-    skip-cert-verify: true
-  - name: "hysteria2-2074045875"
-    type: hysteria2
-    server: 128.254.186.222
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    sni: "mother-earth.fyi"
-    skip-cert-verify: true
+    skip-cert-verify: false
   - name: "法国 002"
     type: vmess
     server: 94.140.0.110
@@ -81,29 +96,77 @@ proxies:
     tls: false
     sni: "mother-earth.fyi"
     skip-cert-verify: false
-  - name: "@OutlineReleasedKey #4"
-    type: hysteria2
-    server: 128.254.186.38
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    tls: false
-    sni: "mother-earth.fyi"
+  - name: "🇦🇪 阿联酋 | ARE"
+    type: vless
+    server: 144.31.130.140
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    network: "tcp"
+    tls: true
+    servername: "ae1.nfnpx.online"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "47.91.110.148:8443"
+    type: http
+    server: 47.91.110.148
+    port: 8443
+    # full params preserved via source subscription
+  - name: "47.91.121.127:10000"
+    type: http
+    server: 47.91.121.127
+    port: 10000
+    # full params preserved via source subscription
+  - name: "47.91.110.148:8888"
+    type: http
+    server: 47.91.110.148
+    port: 8888
+    # full params preserved via source subscription
+  - name: "47.91.121.127:8443"
+    type: http
+    server: 47.91.121.127
+    port: 8443
+    # full params preserved via source subscription
+  - name: "47.91.120.190:8880"
+    type: http
+    server: 47.91.120.190
+    port: 8880
+    # full params preserved via source subscription
+  - name: "47.91.115.179:7890"
+    type: http
+    server: 47.91.115.179
+    port: 7890
+    # full params preserved via source subscription
+  - name: "129.151.130.247:1111"
+    type: socks5
+    server: 129.151.130.247
+    port: 1111
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AE"
     type: url-test
     proxies:
-      - "vless-1873476710"
-      - "hysteria2-2074413414"
-      - "hysteria2-2107011878"
-      - "hysteria2-2074045875"
+      - "hysteria2-2074045885"
+      - "vless-1853499825"
+      - "hysteria2-2074433174"
+      - "hysteria2-2074045867"
+      - "hysteria2-2095297313"
+      - "hysteria2-2098014146"
       - "法国 002"
       - "荷兰 012"
       - "匈牙利 002"
       - "中国 074"
       - "法国 041"
       - "@vasl_bashim #1"
-      - "@OutlineReleasedKey #4"
+      - "🇦🇪 阿联酋 | ARE"
+      - "47.91.110.148:8443"
+      - "47.91.121.127:10000"
+      - "47.91.110.148:8888"
+      - "47.91.121.127:8443"
+      - "47.91.120.190:8880"
+      - "47.91.115.179:7890"
+      - "129.151.130.247:1111"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

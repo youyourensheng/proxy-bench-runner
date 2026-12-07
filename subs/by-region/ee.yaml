@@ -31,49 +31,47 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "@OutlineReleasedKey #2"
-    type: hysteria2
-    server: 94.183.170.54
-    port: 443
-    password: "89a4df1a-9b59-42e9-8dea-f859b0161d29"
-    tls: false
-    sni: "w2y31bt.codyone.ru"
   - name: "🇪🇪_爱沙尼亚"
-    type: trojan
-    server: 46.36.219.229
-    port: 8443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    type: vless
+    server: 45.12.28.202
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
     network: "ws"
     tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
   - name: "🇪🇪_爱沙尼亚 (2)"
-    type: trojan
-    server: 5.101.180.125
-    port: 8443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    type: vless
+    server: 5.101.118.146
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
     network: "ws"
     tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇳🇱_荷兰 (17)"
+    type: vless
+    server: 193.3.189.14
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    tls: true
+    servername: "ea3933t.fi1.h1clayd.click"
+    sni: "ea3933t.fi1.h1clayd.click"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇪🇪_爱沙尼亚 (3)"
-    type: trojan
-    server: 5.45.119.170
-    port: 8443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    network: "ws"
-    tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
+  - name: "45.67.128.75:1080"
+    type: http
+    server: 45.67.128.75
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
@@ -82,10 +80,10 @@ proxy-groups:
       - "爱沙尼亚 001"
       - "爱沙尼亚 002"
       - "捷克 011"
-      - "@OutlineReleasedKey #2"
       - "🇪🇪_爱沙尼亚"
       - "🇪🇪_爱沙尼亚 (2)"
-      - "🇪🇪_爱沙尼亚 (3)"
+      - "🇳🇱_荷兰 (17)"
+      - "45.67.128.75:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

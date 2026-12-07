@@ -1,4 +1,4 @@
-# 地区-KZ | 7 nodes
+# 地区-KZ | 14 nodes
 proxies:
   - name: "罗马尼亚 001"
     type: vmess
@@ -28,6 +28,24 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
+  - name: "🇰🇿_哈萨克斯坦"
+    type: vmess
+    server: 38.107.234.57
+    port: 80
+    cipher: "auto"
+    uuid: "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
+    alterId: "64"
+    network: "ws"
+    tls: false
+    servername: "3h-kazakhstan1.09vpn.com"
+    sni: "3h-kazakhstan1.09vpn.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "82.115.62.140:81"
+    type: http
+    server: 82.115.62.140
+    port: 81
+    # full params preserved via source subscription
   - name: "92.240.243.117:81"
     type: http
     server: 92.240.243.117
@@ -38,14 +56,39 @@ proxies:
     server: 87.255.200.108
     port: 60080
     # full params preserved via source subscription
-  - name: "37.151.124.215:3128"
-    type: http
-    server: 37.151.124.215
-    port: 3128
-    # full params preserved via source subscription
   - name: "31.169.30.214:1080"
     type: socks5
     server: 31.169.30.214
+    port: 1080
+    # full params preserved via source subscription
+  - name: "91.231.67.219:1080"
+    type: socks5
+    server: 91.231.67.219
+    port: 1080
+    # full params preserved via source subscription
+  - name: "91.229.151.118:8080"
+    type: http
+    server: 91.229.151.118
+    port: 8080
+    # full params preserved via source subscription
+  - name: "91.207.75.98:3128"
+    type: http
+    server: 91.207.75.98
+    port: 3128
+    # full params preserved via source subscription
+  - name: "212.154.248.46:1080"
+    type: socks5
+    server: 212.154.248.46
+    port: 1080
+    # full params preserved via source subscription
+  - name: "88.204.134.234:1080"
+    type: http
+    server: 88.204.134.234
+    port: 1080
+    # full params preserved via source subscription
+  - name: "5.180.40.55:1080"
+    type: socks5
+    server: 5.180.40.55
     port: 1080
     # full params preserved via source subscription
 
@@ -56,10 +99,17 @@ proxy-groups:
       - "罗马尼亚 001"
       - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
+      - "🇰🇿_哈萨克斯坦"
+      - "82.115.62.140:81"
       - "92.240.243.117:81"
       - "87.255.200.108:60080"
-      - "37.151.124.215:3128"
       - "31.169.30.214:1080"
+      - "91.231.67.219:1080"
+      - "91.229.151.118:8080"
+      - "91.207.75.98:3128"
+      - "212.154.248.46:1080"
+      - "88.204.134.234:1080"
+      - "5.180.40.55:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

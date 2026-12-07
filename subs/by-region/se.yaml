@@ -1,27 +1,5 @@
 # 地区-SE | 25 nodes
 proxies:
-  - name: "vless-2008695918"
-    type: vless
-    server: 62.93.166.155
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "vless-2098366284"
-    type: vless
-    server: 62.93.166.168
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
   - name: "vless-1960820239"
     type: vless
     server: 138.124.86.230
@@ -32,7 +10,14 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: false
     udp: true
-  - name: "vless-2078010041"
+  - name: "hysteria2-2119467294"
+    type: hysteria2
+    server: 31.77.158.10
+    port: 5442
+    password: "e2deb670-12ed-400b-b962-a8d7bedc4c25"
+    sni: "fi.stopurban.ru"
+    skip-cert-verify: false
+  - name: "vless-2080614540"
     type: vless
     server: 138.199.55.246
     port: 52014
@@ -42,7 +27,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "edge"
+    client-fingerprint: "chrome"
   - name: "@appsooner"
     type: ss
     server: 51.21.253.12
@@ -126,66 +111,39 @@ proxies:
     servername: "AERo.SHoKR.DE"
     skip-cert-verify: false
     udp: true
+  - name: "@vpnbaz"
+    type: hysteria2
+    server: 50.7.38.243
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    tls: false
+    sni: "promo.betust.net"
+    skip-cert-verify: false
+  - name: "🇸🇪_瑞典 (8)"
+    type: vless
+    server: 77.221.138.243
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇸🇪_瑞典 (10)"
+    type: vless
+    server: 5.175.236.36
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
   - name: "🇸🇪_瑞典"
-    type: vless
-    server: 167.104.104.138
-    port: 8443
-    uuid: "a5194487-9b9a-462f-a047-ac7580d80201"
-    network: "ws"
-    tls: true
-    servername: "n.tmkkarss.online"
-    sni: "n.tmkkarss.online"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇸🇪_瑞典 (4)"
-    type: trojan
-    server: 89.22.233.52
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    network: "ws"
-    tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇸🇨_塞舌尔 (18)"
-    type: trojan
-    server: 37.203.209.18
-    port: 8443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    network: "ws"
-    tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇸🇪_瑞典 (6)"
-    type: vless
-    server: 70.34.214.205
-    port: 443
-    uuid: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    network: "ws"
-    tls: true
-    servername: "eeeccc.ttttlefjljl.xyz"
-    sni: "eeeccc.ttttlefjljl.xyz"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇸🇨_塞舌尔 (6)"
-    type: vless
-    server: 5.157.10.146
-    port: 443
-    uuid: "732255eb-8ce9-4cd5-8bdc-376bd3fa0b11"
-    tls: true
-    servername: "sweb1.loozerp.wiki"
-    sni: "sweb1.loozerp.wiki"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇸🇪_瑞典 (2)"
     type: vless
     server: 94.185.83.38
     port: 443
@@ -196,12 +154,7 @@ proxies:
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "193.181.35.74:8118"
-    type: http
-    server: 193.181.35.74
-    port: 8118
-    # full params preserved via source subscription
+    client-fingerprint: "firefox"
   - name: "194.154.25.145:8081"
     type: http
     server: 194.154.25.145
@@ -222,15 +175,34 @@ proxies:
     server: 89.169.35.179
     port: 10800
     # full params preserved via source subscription
+  - name: "176.74.197.163:36918"
+    type: http
+    server: 176.74.197.163
+    port: 36918
+    # full params preserved via source subscription
+  - name: "185.6.9.176:8072"
+    type: http
+    server: 185.6.9.176
+    port: 8072
+    # full params preserved via source subscription
+  - name: "176.74.192.44:24822"
+    type: http
+    server: 176.74.192.44
+    port: 24822
+    # full params preserved via source subscription
+  - name: "213.21.254.26:1081"
+    type: http
+    server: 213.21.254.26
+    port: 1081
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-2008695918"
-      - "vless-2098366284"
       - "vless-1960820239"
-      - "vless-2078010041"
+      - "hysteria2-2119467294"
+      - "vless-2080614540"
       - "@appsooner"
       - "🇸🇪"
       - "@daredevill_404"
@@ -241,17 +213,18 @@ proxy-groups:
       - "伊朗 093"
       - "瑞典 014"
       - "瑞典 016"
+      - "@vpnbaz"
+      - "🇸🇪_瑞典 (8)"
+      - "🇸🇪_瑞典 (10)"
       - "🇸🇪_瑞典"
-      - "🇸🇪_瑞典 (4)"
-      - "🇸🇨_塞舌尔 (18)"
-      - "🇸🇪_瑞典 (6)"
-      - "🇸🇨_塞舌尔 (6)"
-      - "🇸🇪_瑞典 (2)"
-      - "193.181.35.74:8118"
       - "194.154.25.145:8081"
       - "46.246.92.224:1080"
       - "77.221.136.153:1080"
       - "89.169.35.179:10800"
+      - "176.74.197.163:36918"
+      - "185.6.9.176:8072"
+      - "176.74.192.44:24822"
+      - "213.21.254.26:1081"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

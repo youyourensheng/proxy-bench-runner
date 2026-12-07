@@ -1,24 +1,24 @@
-# 地区-GT | 10 nodes
+# 地区-GT | 14 nodes
 proxies:
   - name: "38.199.88.1:999"
     type: http
     server: 38.199.88.1
     port: 999
     # full params preserved via source subscription
-  - name: "45.5.117.77:999"
+  - name: "186.33.5.13:8080"
     type: http
-    server: 45.5.117.77
+    server: 186.33.5.13
+    port: 8080
+    # full params preserved via source subscription
+  - name: "24.152.53.68:999"
+    type: http
+    server: 24.152.53.68
     port: 999
     # full params preserved via source subscription
-  - name: "181.119.111.59:999"
+  - name: "148.230.27.77:999"
     type: http
-    server: 181.119.111.59
+    server: 148.230.27.77
     port: 999
-    # full params preserved via source subscription
-  - name: "181.189.132.74:5678"
-    type: socks5
-    server: 181.189.132.74
-    port: 5678
     # full params preserved via source subscription
   - name: "181.119.105.158:999"
     type: http
@@ -50,21 +50,45 @@ proxies:
     server: 138.117.231.133
     port: 999
     # full params preserved via source subscription
+  - name: "181.119.109.10:999"
+    type: http
+    server: 181.119.109.10
+    port: 999
+    # full params preserved via source subscription
+  - name: "181.174.115.9:1994"
+    type: http
+    server: 181.174.115.9
+    port: 1994
+    # full params preserved via source subscription
+  - name: "143.208.57.165:999"
+    type: http
+    server: 143.208.57.165
+    port: 999
+    # full params preserved via source subscription
+  - name: "148.230.17.255:999"
+    type: http
+    server: 148.230.17.255
+    port: 999
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-GT"
     type: url-test
     proxies:
       - "38.199.88.1:999"
-      - "45.5.117.77:999"
-      - "181.119.111.59:999"
-      - "181.189.132.74:5678"
+      - "186.33.5.13:8080"
+      - "24.152.53.68:999"
+      - "148.230.27.77:999"
       - "181.119.105.158:999"
       - "190.61.88.147:8080"
       - "138.118.107.29:999"
       - "38.190.1.70:1085"
       - "186.33.3.209:999"
       - "138.117.231.133:999"
+      - "181.119.109.10:999"
+      - "181.174.115.9:1994"
+      - "143.208.57.165:999"
+      - "148.230.17.255:999"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

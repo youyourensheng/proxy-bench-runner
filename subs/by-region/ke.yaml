@@ -1,39 +1,69 @@
-# 地区-KE | 16 nodes
+# 地区-KE | 23 nodes
 proxies:
-  - name: "102.0.22.52:8080"
+  - name: "102.0.35.122:8080"
     type: http
-    server: 102.0.22.52
+    server: 102.0.35.122
     port: 8080
     # full params preserved via source subscription
-  - name: "102.216.85.18:8080"
+  - name: "102.203.101.155:8080"
     type: http
-    server: 102.216.85.18
+    server: 102.203.101.155
     port: 8080
     # full params preserved via source subscription
-  - name: "102.220.13.208:8080"
+  - name: "102.210.40.125:8080"
     type: http
-    server: 102.220.13.208
+    server: 102.210.40.125
     port: 8080
     # full params preserved via source subscription
-  - name: "102.213.179.113:8080"
+  - name: "102.0.42.178:1080"
+    type: socks5
+    server: 102.0.42.178
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.208.166.30:8082"
     type: http
-    server: 102.213.179.113
+    server: 102.208.166.30
+    port: 8082
+    # full params preserved via source subscription
+  - name: "197.248.193.143:8080"
+    type: http
+    server: 197.248.193.143
     port: 8080
+    # full params preserved via source subscription
+  - name: "102.201.110.207:8080"
+    type: http
+    server: 102.201.110.207
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.0.25.36:8080"
+    type: http
+    server: 102.0.25.36
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.210.125.2:8080"
+    type: http
+    server: 102.210.125.2
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.207.191.161:8081"
+    type: http
+    server: 102.207.191.161
+    port: 8081
     # full params preserved via source subscription
   - name: "102.0.28.78:8083"
     type: http
     server: 102.0.28.78
     port: 8083
     # full params preserved via source subscription
+  - name: "102.209.18.96:8080"
+    type: http
+    server: 102.209.18.96
+    port: 8080
+    # full params preserved via source subscription
   - name: "80.240.201.62:83"
     type: http
     server: 80.240.201.62
     port: 83
-    # full params preserved via source subscription
-  - name: "102.68.78.175:8080"
-    type: http
-    server: 102.68.78.175
-    port: 8080
     # full params preserved via source subscription
   - name: "196.202.215.143:41890"
     type: http
@@ -41,7 +71,7 @@ proxies:
     port: 41890
     # full params preserved via source subscription
   - name: "102.0.42.244:1080"
-    type: http
+    type: socks5
     server: 102.0.42.244
     port: 1080
     # full params preserved via source subscription
@@ -49,6 +79,11 @@ proxies:
     type: http
     server: 196.202.210.35
     port: 32650
+    # full params preserved via source subscription
+  - name: "41.139.147.86:5678"
+    type: socks5
+    server: 41.139.147.86
+    port: 5678
     # full params preserved via source subscription
   - name: "197.155.73.82:8081"
     type: http
@@ -65,11 +100,6 @@ proxies:
     server: 102.216.69.176
     port: 8080
     # full params preserved via source subscription
-  - name: "102.0.27.66:8080"
-    type: http
-    server: 102.0.27.66
-    port: 8080
-    # full params preserved via source subscription
   - name: "102.68.79.50:8080"
     type: http
     server: 102.68.79.50
@@ -80,27 +110,39 @@ proxies:
     server: 196.207.24.222
     port: 8080
     # full params preserved via source subscription
+  - name: "102.213.179.66:8080"
+    type: http
+    server: 102.213.179.66
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KE"
     type: url-test
     proxies:
-      - "102.0.22.52:8080"
-      - "102.216.85.18:8080"
-      - "102.220.13.208:8080"
-      - "102.213.179.113:8080"
+      - "102.0.35.122:8080"
+      - "102.203.101.155:8080"
+      - "102.210.40.125:8080"
+      - "102.0.42.178:1080"
+      - "102.208.166.30:8082"
+      - "197.248.193.143:8080"
+      - "102.201.110.207:8080"
+      - "102.0.25.36:8080"
+      - "102.210.125.2:8080"
+      - "102.207.191.161:8081"
       - "102.0.28.78:8083"
+      - "102.209.18.96:8080"
       - "80.240.201.62:83"
-      - "102.68.78.175:8080"
       - "196.202.215.143:41890"
       - "102.0.42.244:1080"
       - "196.202.210.35:32650"
+      - "41.139.147.86:5678"
       - "197.155.73.82:8081"
       - "197.232.152.244:41890"
       - "102.216.69.176:8080"
-      - "102.0.27.66:8080"
       - "102.68.79.50:8080"
       - "196.207.24.222:8080"
+      - "102.213.179.66:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

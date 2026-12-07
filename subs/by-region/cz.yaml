@@ -1,4 +1,4 @@
-# 地区-CZ | 8 nodes
+# 地区-CZ | 16 nodes
 proxies:
   - name: "@Tarkshodeh"
     type: ss
@@ -13,9 +13,55 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "188.127.247.152:3128"
+  - name: "🇨🇾_塞浦路斯 (12)"
+    type: vless
+    server: 132.243.237.53
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇨🇿_捷克 (2)"
+    type: vless
+    server: 85.137.166.6
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇨🇿_捷克 (3)"
+    type: vless
+    server: 91.199.147.41
+    port: 443
+    uuid: "4d945644-69ab-47e0-98b3-d43a6313135d"
+    network: "ws"
+    tls: true
+    servername: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+    sni: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "147.231.163.133:80"
     type: http
-    server: 188.127.247.152
+    server: 147.231.163.133
+    port: 80
+    # full params preserved via source subscription
+  - name: "91.139.78.174:3128"
+    type: http
+    server: 91.139.78.174
+    port: 3128
+    # full params preserved via source subscription
+  - name: "185.73.103.23:3128"
+    type: http
+    server: 185.73.103.23
     port: 3128
     # full params preserved via source subscription
   - name: "213.151.79.84:8080"
@@ -28,20 +74,35 @@ proxies:
     server: 185.71.233.113
     port: 8080
     # full params preserved via source subscription
-  - name: "95.129.101.73:80"
-    type: http
-    server: 95.129.101.73
-    port: 80
-    # full params preserved via source subscription
-  - name: "77.240.102.149:800"
-    type: http
-    server: 77.240.102.149
-    port: 800
-    # full params preserved via source subscription
   - name: "217.75.208.181:8080"
     type: http
     server: 217.75.208.181
     port: 8080
+    # full params preserved via source subscription
+  - name: "109.123.219.11:80"
+    type: http
+    server: 109.123.219.11
+    port: 80
+    # full params preserved via source subscription
+  - name: "93.99.104.206:1080"
+    type: socks5
+    server: 93.99.104.206
+    port: 1080
+    # full params preserved via source subscription
+  - name: "93.99.104.209:1080"
+    type: socks5
+    server: 93.99.104.209
+    port: 1080
+    # full params preserved via source subscription
+  - name: "185.40.80.143:4153"
+    type: http
+    server: 185.40.80.143
+    port: 4153
+    # full params preserved via source subscription
+  - name: "31.47.103.207:1080"
+    type: socks5
+    server: 31.47.103.207
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -50,12 +111,20 @@ proxy-groups:
     proxies:
       - "@Tarkshodeh"
       - "BR_speednode_0002"
-      - "188.127.247.152:3128"
+      - "🇨🇾_塞浦路斯 (12)"
+      - "🇨🇿_捷克 (2)"
+      - "🇨🇿_捷克 (3)"
+      - "147.231.163.133:80"
+      - "91.139.78.174:3128"
+      - "185.73.103.23:3128"
       - "213.151.79.84:8080"
       - "185.71.233.113:8080"
-      - "95.129.101.73:80"
-      - "77.240.102.149:800"
       - "217.75.208.181:8080"
+      - "109.123.219.11:80"
+      - "93.99.104.206:1080"
+      - "93.99.104.209:1080"
+      - "185.40.80.143:4153"
+      - "31.47.103.207:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

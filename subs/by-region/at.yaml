@@ -1,4 +1,4 @@
-# 地区-AT | 10 nodes
+# 地区-AT | 16 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -55,21 +55,58 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇦🇹_奥地利"
-    type: trojan
-    server: 193.219.97.183
+    type: vless
+    server: 152.53.45.247
     port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
     network: "ws"
     tls: true
-    servername: "uuu-2-8uuu.ccc3cosmo.top"
-    sni: "uuu-2-8uuu.ccc3cosmo.top"
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
+  - name: "🇦🇹_奥地利 (2)"
+    type: vless
+    server: 159.195.248.130
+    port: 443
+    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
+    network: "ws"
+    tls: true
+    servername: "vip.freevpn.cloudns.biz"
+    sni: "vip.freevpn.cloudns.biz"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "62.99.138.162:80"
+    type: http
+    server: 62.99.138.162
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.33.126.130:80"
+    type: http
+    server: 213.33.126.130
+    port: 80
+    # full params preserved via source subscription
   - name: "178.189.56.158:4153"
     type: http
     server: 178.189.56.158
     port: 4153
+    # full params preserved via source subscription
+  - name: "185.196.178.238:60606"
+    type: socks5
+    server: 185.196.178.238
+    port: 60606
+    # full params preserved via source subscription
+  - name: "90.146.196.18:8080"
+    type: http
+    server: 90.146.196.18
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -85,7 +122,13 @@ proxy-groups:
       - "欧洲 003"
       - "荷兰 053"
       - "🇦🇹_奥地利"
+      - "🇦🇹_奥地利 (2)"
+      - "62.99.138.162:80"
+      - "213.143.113.82:80"
+      - "213.33.126.130:80"
       - "178.189.56.158:4153"
+      - "185.196.178.238:60606"
+      - "90.146.196.18:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

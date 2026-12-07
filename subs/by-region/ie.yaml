@@ -1,22 +1,8 @@
 # 地区-IE | 28 nodes
 proxies:
-  - name: "shadowsocks-2116242036"
+  - name: "shadowsocks-2117795566"
     type: ss
-    server: 54.171.135.129
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
-  - name: "shadowsocks-2119350670"
-    type: ss
-    server: 54.247.232.41
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
-  - name: "shadowsocks-2115624374"
-    type: ss
-    server: 54.75.77.67
+    server: 34.245.79.222
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
@@ -28,12 +14,17 @@ proxies:
     # full params preserved via source subscription
   - name: "ᴛᴇʟᴇɢʀᴀᴍ"
     type: ss
-    server: 34.245.79.222
+    server: 34.242.236.69
     port: 443
     # full params preserved via source subscription
   - name: "ᴛᴇʟᴇɢʀᴀᴍ"
     type: ss
-    server: 34.242.236.69
+    server: 54.247.232.41
+    port: 443
+    # full params preserved via source subscription
+  - name: "تلگرام"
+    type: ss
+    server: 54.75.77.67
     port: 443
     # full params preserved via source subscription
   - name: "kurdconfig"
@@ -135,12 +126,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇮🇪IE_1|2.4MB/s"
-    type: http
-    server: 149.88.96.12
-    port: 443
-    tls: true
-    skip-cert-verify: true
   - name: "IE_speednode_0009"
     type: http
     server: 34.249.214.108
@@ -155,22 +140,31 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "52.214.92.206:6443"
+  - name: "108.131.152.118:38423"
     type: http
-    server: 52.214.92.206
-    port: 6443
+    server: 108.131.152.118
+    port: 38423
+    # full params preserved via source subscription
+  - name: "185.138.114.111:8080"
+    type: http
+    server: 185.138.114.111
+    port: 8080
+    # full params preserved via source subscription
+  - name: "45.94.73.133:8080"
+    type: http
+    server: 45.94.73.133
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "shadowsocks-2116242036"
-      - "shadowsocks-2119350670"
-      - "shadowsocks-2115624374"
+      - "shadowsocks-2117795566"
       - "🇩🇪01"
       - "ᴛᴇʟᴇɢʀᴀᴍ"
       - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "تلگرام"
       - "kurdconfig"
       - "@V2rayLs"
       - "@ghand_sheken"
@@ -189,10 +183,11 @@ proxy-groups:
       - "[154357]"
       - "爱尔兰 001"
       - "爱尔兰 002"
-      - "🇮🇪IE_1|2.4MB/s"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
-      - "52.214.92.206:6443"
+      - "108.131.152.118:38423"
+      - "185.138.114.111:8080"
+      - "45.94.73.133:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
