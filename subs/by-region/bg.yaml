@@ -1,4 +1,4 @@
-# 地区-BG | 19 nodes
+# 地区-BG | 10 nodes
 proxies:
   - name: "@sora1co"
     type: ss
@@ -15,105 +15,26 @@ proxies:
     network: "ws"
     skip-cert-verify: true
   - name: "乌克兰 008"
-    type: vless
-    server: 95.164.45.122
-    port: 50268
-    uuid: "005a5104-82c5-4a6b-b023-6e621ec9071d"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 030"
-    type: vless
-    server: 141.227.178.223
-    port: 34935
-    uuid: "4d7fdb66-eff3-4949-882b-d1115e1bc1e4"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 011"
-    type: vless
-    server: 95.164.47.60
+    type: vmess
+    server: 95.164.37.67
     port: 443
-    uuid: "588f094b-431b-422c-b80b-007945037072"
-    network: "ws"
-    tls: true
-    servername: "de02.abvpn.ru"
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 071"
-    type: vless
-    server: 141.227.178.165
-    port: 25366
-    uuid: "c3cf87f7-df1a-4e53-a7b6-495c16db3053"
+    cipher: "auto"
+    uuid: "81594e2a-a2a1-4190-9a62-dc389f829807"
+    alterId: "0"
     network: "grpc"
     tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 025"
+    skip-cert-verify: true
+  - name: "保加利亚 003"
     type: vless
-    server: 95.164.18.181
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    server: 91.92.137.165
+    port: 443
+    uuid: "1d46250c-f015-439d-a7fd-c4d9e2a4c63d"
     network: "grpc"
     tls: true
+    servername: "bg.oncloudvpn.com"
     skip-cert-verify: false
     udp: true
-  - name: "乌克兰 026"
-    type: vless
-    server: 95.164.37.43
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 027"
-    type: vless
-    server: 95.164.45.70
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 028"
-    type: vless
-    server: 95.164.45.78
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 029"
-    type: vless
-    server: 95.164.45.94
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 030"
-    type: vless
-    server: 95.164.45.95
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 031"
-    type: vless
-    server: 95.164.6.149
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
+    client-fingerprint: "chrome"
   - name: "🇧🇬_保加利亚"
     type: trojan
     server: 193.239.160.134
@@ -125,30 +46,30 @@ proxies:
     sni: "www.calmlunch.com"
     skip-cert-verify: false
     udp: true
-  - name: "213.149.156.87:5678"
+  - name: "85.187.224.21:8080"
+    type: http
+    server: 85.187.224.21
+    port: 8080
+    # full params preserved via source subscription
+  - name: "212.5.132.74:5678"
     type: socks5
-    server: 213.149.156.87
+    server: 212.5.132.74
     port: 5678
+    # full params preserved via source subscription
+  - name: "194.182.178.90:3128"
+    type: http
+    server: 194.182.178.90
+    port: 3128
     # full params preserved via source subscription
   - name: "5.104.174.199:23500"
     type: http
     server: 5.104.174.199
     port: 23500
     # full params preserved via source subscription
-  - name: "87.126.65.11:1388"
-    type: http
-    server: 87.126.65.11
-    port: 1388
-    # full params preserved via source subscription
-  - name: "46.10.208.106:8192"
-    type: http
-    server: 46.10.208.106
-    port: 8192
-    # full params preserved via source subscription
-  - name: "212.5.132.74:5678"
-    type: http
-    server: 212.5.132.74
-    port: 5678
+  - name: "109.160.97.49:4145"
+    type: socks5
+    server: 109.160.97.49
+    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
@@ -158,22 +79,13 @@ proxy-groups:
       - "@sora1co"
       - "乌克兰 006"
       - "乌克兰 008"
-      - "法国 030"
-      - "乌克兰 011"
-      - "法国 071"
-      - "乌克兰 025"
-      - "乌克兰 026"
-      - "乌克兰 027"
-      - "乌克兰 028"
-      - "乌克兰 029"
-      - "乌克兰 030"
-      - "乌克兰 031"
+      - "保加利亚 003"
       - "🇧🇬_保加利亚"
-      - "213.149.156.87:5678"
-      - "5.104.174.199:23500"
-      - "87.126.65.11:1388"
-      - "46.10.208.106:8192"
+      - "85.187.224.21:8080"
       - "212.5.132.74:5678"
+      - "194.182.178.90:3128"
+      - "5.104.174.199:23500"
+      - "109.160.97.49:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

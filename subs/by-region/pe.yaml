@@ -1,5 +1,25 @@
-# 地区-PE | 13 nodes
+# 地区-PE | 10 nodes
 proxies:
+  - name: "148.222.227.186:999"
+    type: http
+    server: 148.222.227.186
+    port: 999
+    # full params preserved via source subscription
+  - name: "200.48.35.123:999"
+    type: http
+    server: 200.48.35.123
+    port: 999
+    # full params preserved via source subscription
+  - name: "179.63.6.163:999"
+    type: http
+    server: 179.63.6.163
+    port: 999
+    # full params preserved via source subscription
+  - name: "190.216.163.195:999"
+    type: http
+    server: 190.216.163.195
+    port: 999
+    # full params preserved via source subscription
   - name: "204.199.174.5:999"
     type: http
     server: 204.199.174.5
@@ -10,79 +30,41 @@ proxies:
     server: 190.238.231.65
     port: 1994
     # full params preserved via source subscription
-  - name: "38.172.129.35:999"
-    type: http
-    server: 38.172.129.35
-    port: 999
-    # full params preserved via source subscription
   - name: "8.242.96.170:999"
     type: http
     server: 8.242.96.170
     port: 999
     # full params preserved via source subscription
-  - name: "166.1.24.249:999"
+  - name: "179.43.96.178:8080"
     type: http
-    server: 166.1.24.249
+    server: 179.43.96.178
+    port: 8080
+    # full params preserved via source subscription
+  - name: "38.225.39.211:999"
+    type: http
+    server: 38.225.39.211
     port: 999
     # full params preserved via source subscription
-  - name: "38.172.131.203:999"
+  - name: "190.187.201.26:8080"
     type: http
-    server: 38.172.131.203
-    port: 999
-    # full params preserved via source subscription
-  - name: "148.222.227.186:999"
-    type: http
-    server: 148.222.227.186
-    port: 999
-    # full params preserved via source subscription
-  - name: "177.53.153.168:999"
-    type: http
-    server: 177.53.153.168
-    port: 999
-    # full params preserved via source subscription
-  - name: "177.53.153.171:999"
-    type: http
-    server: 177.53.153.171
-    port: 999
-    # full params preserved via source subscription
-  - name: "38.172.128.141:999"
-    type: http
-    server: 38.172.128.141
-    port: 999
-    # full params preserved via source subscription
-  - name: "179.63.6.163:999"
-    type: http
-    server: 179.63.6.163
-    port: 999
-    # full params preserved via source subscription
-  - name: "181.176.2.246:8443"
-    type: http
-    server: 181.176.2.246
-    port: 8443
-    # full params preserved via source subscription
-  - name: "190.216.163.195:999"
-    type: http
-    server: 190.216.163.195
-    port: 999
+    server: 190.187.201.26
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PE"
     type: url-test
     proxies:
+      - "148.222.227.186:999"
+      - "200.48.35.123:999"
+      - "179.63.6.163:999"
+      - "190.216.163.195:999"
       - "204.199.174.5:999"
       - "190.238.231.65:1994"
-      - "38.172.129.35:999"
       - "8.242.96.170:999"
-      - "166.1.24.249:999"
-      - "38.172.131.203:999"
-      - "148.222.227.186:999"
-      - "177.53.153.168:999"
-      - "177.53.153.171:999"
-      - "38.172.128.141:999"
-      - "179.63.6.163:999"
-      - "181.176.2.246:8443"
-      - "190.216.163.195:999"
+      - "179.43.96.178:8080"
+      - "38.225.39.211:999"
+      - "190.187.201.26:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

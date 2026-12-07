@@ -1,6 +1,27 @@
-# 地区-IE | 31 nodes
+# 地区-IE | 28 nodes
 proxies:
-  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
+  - name: "shadowsocks-2116242036"
+    type: ss
+    server: 54.171.135.129
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    udp: true
+  - name: "shadowsocks-2119350670"
+    type: ss
+    server: 54.247.232.41
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    udp: true
+  - name: "shadowsocks-2115624374"
+    type: ss
+    server: 54.75.77.67
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    udp: true
+  - name: "🇩🇪01"
     type: ss
     server: 3.252.166.204
     port: 443
@@ -10,9 +31,9 @@ proxies:
     server: 34.245.79.222
     port: 443
     # full params preserved via source subscription
-  - name: "تلگرام"
+  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
     type: ss
-    server: 54.75.77.67
+    server: 34.242.236.69
     port: 443
     # full params preserved via source subscription
   - name: "kurdconfig"
@@ -30,19 +51,9 @@ proxies:
     server: 20.223.236.165
     port: 443
     # full params preserved via source subscription
-  - name: "YFZ"
-    type: ss
-    server: 20.238.32.201
-    port: 443
-    # full params preserved via source subscription
   - name: "@Shh_Proxy-New³"
     type: ss
     server: 20.166.20.135
-    port: 443
-    # full params preserved via source subscription
-  - name: "@prrofile_purple"
-    type: ss
-    server: 20.238.125.195
     port: 443
     # full params preserved via source subscription
   - name: "@@bored_vpn"
@@ -114,24 +125,6 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "法国 042"
-    type: vless
-    server: 141.227.162.18
-    port: 59995
-    uuid: "7467739e-fe86-43a4-93ae-1669886e80d5"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 061"
-    type: vless
-    server: 141.227.162.200
-    port: 51222
-    uuid: "b07eb1ae-cffb-495f-9469-0963ada74d0f"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
   - name: "爱尔兰 002"
     type: vmess
     server: 185.108.128.57
@@ -162,35 +155,26 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "52.214.92.206:50437"
+  - name: "52.214.92.206:6443"
     type: http
     server: 52.214.92.206
-    port: 50437
-    # full params preserved via source subscription
-  - name: "52.214.92.206:1194"
-    type: http
-    server: 52.214.92.206
-    port: 1194
-    # full params preserved via source subscription
-  - name: "108.131.152.118:5050"
-    type: http
-    server: 108.131.152.118
-    port: 5050
+    port: 6443
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
+      - "shadowsocks-2116242036"
+      - "shadowsocks-2119350670"
+      - "shadowsocks-2115624374"
+      - "🇩🇪01"
       - "ᴛᴇʟᴇɢʀᴀᴍ"
       - "ᴛᴇʟᴇɢʀᴀᴍ"
-      - "تلگرام"
       - "kurdconfig"
       - "@V2rayLs"
       - "@ghand_sheken"
-      - "YFZ"
       - "@Shh_Proxy-New³"
-      - "@prrofile_purple"
       - "@@bored_vpn"
       - "@appsooner"
       - "@cnetvpn"
@@ -204,15 +188,11 @@ proxy-groups:
       - "⚡01"
       - "[154357]"
       - "爱尔兰 001"
-      - "法国 042"
-      - "法国 061"
       - "爱尔兰 002"
       - "🇮🇪IE_1|2.4MB/s"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
-      - "52.214.92.206:50437"
-      - "52.214.92.206:1194"
-      - "108.131.152.118:5050"
+      - "52.214.92.206:6443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

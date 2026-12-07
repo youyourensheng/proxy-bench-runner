@@ -1,4 +1,4 @@
-# 地区-LT | 13 nodes
+# 地区-LT | 9 nodes
 proxies:
   - name: "vless-2109575628"
     type: vless
@@ -31,34 +31,6 @@ proxies:
     port: 9012
     # full params preserved via source subscription
   - name: "立陶宛 004"
-    type: vless
-    server: 88.216.69.54
-    port: 2096
-    uuid: "12345678-1234-1234-1234-123456789123"
-    network: "ws"
-    tls: true
-    servername: "sni.aizrf.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 005"
-    type: vless
-    server: 185.8.105.254
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 008"
-    type: vless
-    server: 84.32.9.86
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 009"
     type: vmess
     server: 85.206.168.71
     port: 30000
@@ -68,6 +40,17 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "立陶宛 006"
+    type: vless
+    server: 84.32.209.103
+    port: 443
+    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
+    network: "grpc"
+    tls: true
+    servername: "edge-lt.lindenpixel.com"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "🇱🇹_立陶宛"
     type: vless
     server: 89.40.0.183
@@ -79,20 +62,10 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
-    # full params preserved via source subscription
-  - name: "88.119.139.237:53281"
-    type: http
-    server: 88.119.139.237
-    port: 53281
-    # full params preserved via source subscription
-  - name: "84.55.46.85:8000"
-    type: http
-    server: 84.55.46.85
-    port: 8000
+  - name: "78.63.115.20:8899"
+    type: socks5
+    server: 78.63.115.20
+    port: 8899
     # full params preserved via source subscription
 
 proxy-groups:
@@ -105,13 +78,9 @@ proxy-groups:
       - "⚡02"
       - "⚡03"
       - "立陶宛 004"
-      - "立陶宛 005"
-      - "立陶宛 008"
-      - "立陶宛 009"
+      - "立陶宛 006"
       - "🇱🇹_立陶宛"
-      - "84.55.46.85:8080"
-      - "88.119.139.237:53281"
-      - "84.55.46.85:8000"
+      - "78.63.115.20:8899"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

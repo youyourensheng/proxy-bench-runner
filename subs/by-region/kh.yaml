@@ -1,44 +1,25 @@
-# 地区-KH | 13 nodes
+# 地区-KH | 10 nodes
 proxies:
-  - name: "103.17.213.102:8080"
-    type: http
-    server: 103.17.213.102
-    port: 8080
-    # full params preserved via source subscription
-  - name: "111.90.188.245:41890"
-    type: http
-    server: 111.90.188.245
-    port: 41890
-    # full params preserved via source subscription
-  - name: "103.216.49.147:1080"
-    type: socks5
-    server: 103.216.49.147
-    port: 1080
-    # full params preserved via source subscription
-  - name: "36.37.244.41:5678"
-    type: http
-    server: 36.37.244.41
-    port: 5678
-    # full params preserved via source subscription
-  - name: "175.100.103.170:55443"
-    type: http
-    server: 175.100.103.170
-    port: 55443
-    # full params preserved via source subscription
-  - name: "175.100.103.170:1256"
-    type: http
-    server: 175.100.103.170
-    port: 1256
-    # full params preserved via source subscription
+  - name: "保加利亚 002"
+    type: vless
+    server: 93.152.215.176
+    port: 8443
+    uuid: "05d7a479-a099-40cf-aecf-41aa934767b0"
+    network: "ws"
+    tls: true
+    servername: "nl5.hap-plus.ru"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "203.189.150.126:1080"
     type: socks5
     server: 203.189.150.126
     port: 1080
     # full params preserved via source subscription
-  - name: "111.67.103.162:1080"
-    type: socks5
-    server: 111.67.103.162
-    port: 1080
+  - name: "111.90.188.245:41890"
+    type: http
+    server: 111.90.188.245
+    port: 41890
     # full params preserved via source subscription
   - name: "122.252.183.22:4153"
     type: http
@@ -60,29 +41,36 @@ proxies:
     server: 110.235.240.223
     port: 1080
     # full params preserved via source subscription
-  - name: "124.248.177.43:1080"
-    type: socks5
-    server: 124.248.177.43
-    port: 1080
+  - name: "103.118.44.55:8080"
+    type: http
+    server: 103.118.44.55
+    port: 8080
+    # full params preserved via source subscription
+  - name: "103.17.213.102:8080"
+    type: http
+    server: 103.17.213.102
+    port: 8080
+    # full params preserved via source subscription
+  - name: "175.100.103.170:55443"
+    type: http
+    server: 175.100.103.170
+    port: 55443
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KH"
     type: url-test
     proxies:
-      - "103.17.213.102:8080"
-      - "111.90.188.245:41890"
-      - "103.216.49.147:1080"
-      - "36.37.244.41:5678"
-      - "175.100.103.170:55443"
-      - "175.100.103.170:1256"
+      - "保加利亚 002"
       - "203.189.150.126:1080"
-      - "111.67.103.162:1080"
+      - "111.90.188.245:41890"
       - "122.252.183.22:4153"
       - "175.100.37.171:1080"
       - "116.212.156.72:1080"
       - "110.235.240.223:1080"
-      - "124.248.177.43:1080"
+      - "103.118.44.55:8080"
+      - "103.17.213.102:8080"
+      - "175.100.103.170:55443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,5 +1,47 @@
-# 地区-IT | 18 nodes
+# 地区-IT | 23 nodes
 proxies:
+  - name: "未知 SS-01 | free-nodes"
+    type: ss
+    server: 202.50.253.81
+    port: 19999
+    # full params preserved via source subscription
+  - name: "未知 SS-04 | free-nodes"
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    # full params preserved via source subscription
+  - name: "未知 SS-05 | free-nodes"
+    type: ss
+    server: 202.50.253.27
+    port: 19999
+    # full params preserved via source subscription
+  - name: "未知 SS-06 | free-nodes"
+    type: ss
+    server: 202.50.253.45
+    port: 19999
+    # full params preserved via source subscription
+  - name: "未知 SS-07 | free-nodes"
+    type: ss
+    server: 202.50.253.90
+    port: 19999
+    # full params preserved via source subscription
+  - name: "shadowsocks-1827147481"
+    type: ss
+    server: 185.164.175.81
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "vless-2108243936"
+    type: vless
+    server: 57.131.38.163
+    port: 2053
+    uuid: "06184d34-c8c0-403b-9df7-f5cbd865650f"
+    network: "raw"
+    tls: true
+    servername: "www.cloudflare.com"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "@ConfigV2RayNG"
     type: ss
     server: 57.131.21.102
@@ -10,96 +52,70 @@ proxies:
     server: 57.131.4.13
     port: 8080
     # full params preserved via source subscription
-  - name: "@VPsave"
-    type: ss
-    server: 185.164.175.81
-    port: 19999
-    # full params preserved via source subscription
   - name: "@v2ray_phoenix"
     type: ss
     server: 57.131.27.21
     port: 8388
     # full params preserved via source subscription
-  - name: "法国 007"
+  - name: "伊朗 060"
+    type: vmess
+    server: 109.122.208.205
+    port: 48377
+    cipher: "auto"
+    uuid: "21745bfe-ef4d-4e61-c142-97b4848fdc14"
+    alterId: "0"
+    network: "http"
+    skip-cert-verify: true
+  - name: "法国 032"
     type: vless
-    server: 141.227.140.189
-    port: 30240
-    uuid: "eb70f9d2-48dc-4984-9df0-48f0ac4fbfc3"
+    server: 151.115.164.134
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
     network: "grpc"
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "以色列 003"
+  - name: "法国 033"
     type: vless
-    server: 185.47.172.105
-    port: 2083
-    uuid: "354712c4-dab3-452c-89fd-0a2edd6999f9"
+    server: 151.115.164.43
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
     network: "grpc"
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "意大利 001"
+  - name: "法国 034"
     type: vless
-    server: 151.101.242.172
-    port: 80
-    uuid: "62915088-0f71-4592-bf82-3f02d4db1239"
-    network: "ws"
-    tls: true
-    servername: "Germany.ss.ss"
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 041"
-    type: vless
-    server: 141.227.140.168
-    port: 45946
-    uuid: "6f93e5b7-2188-45ac-91e3-71e8909c225e"
+    server: 151.115.165.172
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
     network: "grpc"
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 043"
+  - name: "法国 035"
     type: vless
-    server: 141.227.140.74
-    port: 33468
-    uuid: "75c3f12e-bdcd-43e0-a9bb-3f1d95911966"
+    server: 151.115.166.68
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
     network: "grpc"
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "意大利 002"
+  - name: "法国 036"
     type: vless
-    server: 31.14.135.127
-    port: 7035
-    uuid: "7d27c544-135d-41a2-bd84-713b8af4f3c2"
-    network: "ws"
-    tls: true
-    servername: "filimo.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 048"
-    type: vless
-    server: 141.227.140.55
-    port: 51079
-    uuid: "7fe2935c-0b1a-4bff-a392-79081b23d820"
+    server: 151.115.167.188
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
     network: "grpc"
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "瑞典 006"
+  - name: "法国 037"
     type: vless
-    server: 146.75.55.82
-    port: 80
-    uuid: "83b3d135-0ab9-4898-8fbf-b0334681b8fb"
-    network: "ws"
-    tls: true
-    servername: "rtakp.ir"
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 062"
-    type: vless
-    server: 141.227.140.189
-    port: 30239
-    uuid: "b0d42446-ab52-4d5c-85cd-54232723670c"
+    server: 151.115.167.190
+    port: 8880
+    uuid: "8dc7722c-2767-4eea-a28b-2f8daacc07e3"
     network: "grpc"
     tls: true
     skip-cert-verify: false
@@ -128,10 +144,10 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "84.8.248.36:8686"
+  - name: "77.89.35.50:8080"
     type: http
-    server: 84.8.248.36
-    port: 8686
+    server: 77.89.35.50
+    port: 8080
     # full params preserved via source subscription
   - name: "79.19.165.134:1080"
     type: socks5
@@ -143,29 +159,39 @@ proxies:
     server: 109.73.177.160
     port: 7080
     # full params preserved via source subscription
+  - name: "213.82.87.21:443"
+    type: http
+    server: 213.82.87.21
+    port: 443
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IT"
     type: url-test
     proxies:
+      - "未知 SS-01 | free-nodes"
+      - "未知 SS-04 | free-nodes"
+      - "未知 SS-05 | free-nodes"
+      - "未知 SS-06 | free-nodes"
+      - "未知 SS-07 | free-nodes"
+      - "shadowsocks-1827147481"
+      - "vless-2108243936"
       - "@ConfigV2RayNG"
       - "@Shh_Proxy-New¹⁰"
-      - "@VPsave"
       - "@v2ray_phoenix"
-      - "法国 007"
-      - "以色列 003"
-      - "意大利 001"
-      - "法国 041"
-      - "法国 043"
-      - "意大利 002"
-      - "法国 048"
-      - "瑞典 006"
-      - "法国 062"
+      - "伊朗 060"
+      - "法国 032"
+      - "法国 033"
+      - "法国 034"
+      - "法国 035"
+      - "法国 036"
+      - "法国 037"
       - "🇮🇹_意大利"
       - "🇦🇪_阿拉伯联合酋长国 (2)"
-      - "84.8.248.36:8686"
+      - "77.89.35.50:8080"
       - "79.19.165.134:1080"
       - "109.73.177.160:7080"
+      - "213.82.87.21:443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

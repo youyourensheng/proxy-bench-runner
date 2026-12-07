@@ -1,11 +1,16 @@
-# 地区-TW | 39 nodes
+# 地区-TW | 42 nodes
 proxies:
-  - name: "hysteria2-1828371253"
+  - name: "TW TROJAN-29 | free-nodes"
+    type: trojan
+    server: 2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top
+    port: 443
+    # full params preserved via source subscription
+  - name: "hysteria2-1828371338"
     type: hysteria2
     server: 103.115.109.49
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "103.115.109.49"
+    sni: "https://t.me/wangcai2"
     skip-cert-verify: true
   - name: "hysteria2-1828371613"
     type: hysteria2
@@ -14,15 +19,7 @@ proxies:
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
     sni: "160.187.100.109"
     skip-cert-verify: true
-  - name: "trojan-2111541707"
-    type: trojan
-    server: 85.237.207.141
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    sni: "44-ml-2.ccc4vortex.top"
-    skip-cert-verify: true
-    udp: true
-  - name: "中国 007"
+  - name: "中国 010"
     type: vless
     server: 211.76.176.127
     port: 10000
@@ -37,7 +34,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: false
-  - name: "中国 008"
+  - name: "中国 011"
     type: vless
     server: 61.221.84.89
     port: 10000
@@ -46,49 +43,13 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "中国 009"
+  - name: "中国 012"
     type: vless
     server: 61.221.84.90
     port: 10000
     uuid: "d26598cf-2cdf-4219-80d0-94646dff160d"
     network: "tcp"
-  - name: "中国 015"
-    type: vmess
-    server: 45.121.48.196
-    port: 10001
-    cipher: "auto"
-    uuid: "0ed35629-919a-4891-ba0f-13cd198f863b"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "中国 016"
-    type: vmess
-    server: 45.121.48.172
-    port: 10001
-    cipher: "auto"
-    uuid: "dba51a2e-a788-43b7-9ac4-9f7cc1255f15"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "亚太地区 001"
-    type: vmess
-    server: 103.115.109.250
-    port: 40762
-    cipher: "auto"
-    uuid: "35ce6e3a-4ddc-472c-9e9f-a34362c194e7"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "亚太地区 002"
-    type: vmess
-    server: 103.159.207.84
-    port: 50832
-    cipher: "auto"
-    uuid: "c31c40eb-95fc-4937-ba45-7a21e8f5da32"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "中国 052"
+  - name: "中国 020"
     type: vmess
     server: 211.22.180.68
     port: 443
@@ -97,6 +58,90 @@ proxies:
     alterId: "64"
     network: "ws"
     tls: true
+    skip-cert-verify: true
+  - name: "中国 022"
+    type: vmess
+    server: 45.121.51.103
+    port: 20715
+    cipher: "auto"
+    uuid: "f6406b6d-5487-46da-f793-46611269a306"
+    alterId: "0"
+    network: "http"
+    skip-cert-verify: true
+  - name: "加拿大 020"
+    type: vmess
+    server: 165.154.246.71
+    port: 80
+    cipher: "auto"
+    uuid: "13581ae8-65c9-4fbe-9c78-77fac9ca503a"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "中国 048"
+    type: vmess
+    server: 211.72.35.110
+    port: 443
+    cipher: "auto"
+    uuid: "2eb30779-2e8c-4b89-e6bd-a0ec760ca506"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "中国 049"
+    type: vmess
+    server: 220.130.80.179
+    port: 443
+    cipher: "auto"
+    uuid: "ceb8a7f4-a45b-48a7-8f8e-ca7124a5ebee"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "中国 050"
+    type: vmess
+    server: 61.216.85.68
+    port: 443
+    cipher: "auto"
+    uuid: "5ba738e7-0abf-4935-b67e-d404a083d6a6"
+    alterId: "64"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "加拿大 022"
+    type: vmess
+    server: 165.154.246.107
+    port: 80
+    cipher: "auto"
+    uuid: "fa0702f4-8ec9-48e5-9b53-a0afb7c3717e"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "中国 076"
+    type: vless
+    server: 59.125.69.22
+    port: 443
+    uuid: "c1c04450-bf71-4049-ad0c-9cf6d94d9f1f"
+    network: "ws"
+    tls: true
+    servername: "tse1.mm.bing.net"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "中国 081"
+    type: vmess
+    server: 45.121.48.196
+    port: 10001
+    cipher: "auto"
+    uuid: "0ed35629-919a-4891-ba0f-13cd198f863b"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "中国 082"
+    type: vmess
+    server: 45.121.48.172
+    port: 10001
+    cipher: "auto"
+    uuid: "dba51a2e-a788-43b7-9ac4-9f7cc1255f15"
+    alterId: "0"
+    network: "tcp"
     skip-cert-verify: true
   - name: "🇹🇼_TW_台湾_IPV4"
     type: anytls
@@ -124,14 +169,6 @@ proxies:
     password: "YlijfGmWucFyK7CWFSvhzNw9"
     tls: false
     sni: "sky1.tw.fastline0927.com"
-  - name: "🇹🇼[www.v2nodes.com] trojan-TW-..."
-    type: trojan
-    server: zhilegelian444.bpca2026.top
-    port: 443
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    network: "ws"
-    sni: "zhilegelian444.bpca2026.top"
-    skip-cert-verify: true
   - name: "🇹🇼[www.v2nodes.com] trojan-TW-... #1"
     type: trojan
     server: t2w2t2w2.bpca2026.top
@@ -235,14 +272,44 @@ proxies:
     server: 122.116.125.115
     port: 8888
     # full params preserved via source subscription
-  - name: "106.104.177.158:60808"
+  - name: "34.81.160.132:80"
     type: http
-    server: 106.104.177.158
-    port: 60808
+    server: 34.81.160.132
+    port: 80
+    # full params preserved via source subscription
+  - name: "59.124.62.9:3128"
+    type: http
+    server: 59.124.62.9
+    port: 3128
+    # full params preserved via source subscription
+  - name: "103.136.250.154:8080"
+    type: http
+    server: 103.136.250.154
+    port: 8080
+    # full params preserved via source subscription
+  - name: "104.199.219.13:3128"
+    type: http
+    server: 104.199.219.13
+    port: 3128
+    # full params preserved via source subscription
+  - name: "60.249.149.98:8080"
+    type: http
+    server: 60.249.149.98
+    port: 8080
+    # full params preserved via source subscription
+  - name: "210.201.86.72:8080"
+    type: http
+    server: 210.201.86.72
+    port: 8080
     # full params preserved via source subscription
   - name: "34.80.202.6:3128"
     type: http
     server: 34.80.202.6
+    port: 3128
+    # full params preserved via source subscription
+  - name: "35.194.228.247:3128"
+    type: http
+    server: 35.194.228.247
     port: 3128
     # full params preserved via source subscription
   - name: "35.189.183.169:3128"
@@ -251,66 +318,35 @@ proxies:
     port: 3128
     # full params preserved via source subscription
   - name: "103.136.250.154:1080"
-    type: http
+    type: socks5
     server: 103.136.250.154
     port: 1080
-    # full params preserved via source subscription
-  - name: "125.228.94.199:4145"
-    type: socks5
-    server: 125.228.94.199
-    port: 4145
-    # full params preserved via source subscription
-  - name: "210.201.86.72:8080"
-    type: http
-    server: 210.201.86.72
-    port: 8080
-    # full params preserved via source subscription
-  - name: "35.194.228.247:3128"
-    type: http
-    server: 35.194.228.247
-    port: 3128
-    # full params preserved via source subscription
-  - name: "210.61.216.63:60808"
-    type: http
-    server: 210.61.216.63
-    port: 60808
-    # full params preserved via source subscription
-  - name: "103.136.250.154:8080"
-    type: http
-    server: 103.136.250.154
-    port: 8080
-    # full params preserved via source subscription
-  - name: "60.249.149.98:8080"
-    type: http
-    server: 60.249.149.98
-    port: 8080
-    # full params preserved via source subscription
-  - name: "125.227.225.157:3389"
-    type: http
-    server: 125.227.225.157
-    port: 3389
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-TW"
     type: url-test
     proxies:
-      - "hysteria2-1828371253"
+      - "TW TROJAN-29 | free-nodes"
+      - "hysteria2-1828371338"
       - "hysteria2-1828371613"
-      - "trojan-2111541707"
-      - "中国 007"
+      - "中国 010"
       - "加拿大 006"
-      - "中国 008"
-      - "中国 009"
-      - "中国 015"
-      - "中国 016"
-      - "亚太地区 001"
-      - "亚太地区 002"
-      - "中国 052"
+      - "中国 011"
+      - "中国 012"
+      - "中国 020"
+      - "中国 022"
+      - "加拿大 020"
+      - "中国 048"
+      - "中国 049"
+      - "中国 050"
+      - "加拿大 022"
+      - "中国 076"
+      - "中国 081"
+      - "中国 082"
       - "🇹🇼_TW_台湾_IPV4"
       - "🇹🇼_TW_台湾_IPV4 (2)"
       - "🇹🇼238272 | ⚡️Telegram = t.me/S..."
-      - "🇹🇼[www.v2nodes.com] trojan-TW-..."
       - "🇹🇼[www.v2nodes.com] trojan-TW-... #1"
       - "🇹🇼 🇨🇳 台湾 | TWN 2"
       - "🇹🇼 台湾3|@ripaojiedian"
@@ -323,17 +359,16 @@ proxy-groups:
       - "🇹🇼_台湾 (3)"
       - "164.52.11.194:18080"
       - "122.116.125.115:8888"
-      - "106.104.177.158:60808"
+      - "34.81.160.132:80"
+      - "59.124.62.9:3128"
+      - "103.136.250.154:8080"
+      - "104.199.219.13:3128"
+      - "60.249.149.98:8080"
+      - "210.201.86.72:8080"
       - "34.80.202.6:3128"
+      - "35.194.228.247:3128"
       - "35.189.183.169:3128"
       - "103.136.250.154:1080"
-      - "125.228.94.199:4145"
-      - "210.201.86.72:8080"
-      - "35.194.228.247:3128"
-      - "210.61.216.63:60808"
-      - "103.136.250.154:8080"
-      - "60.249.149.98:8080"
-      - "125.227.225.157:3389"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

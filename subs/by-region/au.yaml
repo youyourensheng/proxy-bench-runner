@@ -1,4 +1,4 @@
-# 地区-AU | 14 nodes
+# 地区-AU | 12 nodes
 proxies:
   - name: "vless-2079106498"
     type: vless
@@ -10,12 +10,26 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: true
     udp: true
+  - name: "hysteria2-2115442924"
+    type: hysteria2
+    server: 192.9.179.140
+    port: 51000
+    password: "8b1faf91-b14b-49fb-8b48-5e836d1969ce"
+    sni: "cn.cremedelamer.com"
+    skip-cert-verify: true
+  - name: "hysteria2-2114093516"
+    type: hysteria2
+    server: 140.238.201.8
+    port: 51000
+    password: "89a3f2e7-5746-437f-8bb7-0739928a4c05"
+    sni: "cn.cremedelamer.com"
+    skip-cert-verify: true
   - name: "🇦🇺139754"
     type: ss
     server: 104.156.233.234
     port: 27116
     # full params preserved via source subscription
-  - name: "澳大利亚 001"
+  - name: "澳大利亚 002"
     type: vmess
     server: 1.1.1.1
     port: 443
@@ -27,7 +41,7 @@ proxies:
     servername: "usbk.cfip.top"
     skip-cert-verify: true
     udp: true
-  - name: "澳大利亚 014"
+  - name: "澳大利亚 015"
     type: vless
     server: 172.105.169.70
     port: 443
@@ -37,7 +51,7 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: true
     udp: true
-  - name: "澳大利亚 027"
+  - name: "澳大利亚 023"
     type: vmess
     server: 119.252.190.115
     port: 443
@@ -68,20 +82,10 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "3.26.98.202:40098"
+  - name: "3.24.8.138:7890"
     type: http
-    server: 3.26.98.202
-    port: 40098
-    # full params preserved via source subscription
-  - name: "3.26.98.202:6821"
-    type: http
-    server: 3.26.98.202
-    port: 6821
-    # full params preserved via source subscription
-  - name: "3.26.98.202:7777"
-    type: http
-    server: 3.26.98.202
-    port: 7777
+    server: 3.24.8.138
+    port: 7890
     # full params preserved via source subscription
   - name: "152.67.99.80:80"
     type: http
@@ -93,35 +97,23 @@ proxies:
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
-  - name: "180.181.215.232:3129"
-    type: http
-    server: 180.181.215.232
-    port: 3129
-    # full params preserved via source subscription
-  - name: "3.24.8.138:7890"
-    type: http
-    server: 3.24.8.138
-    port: 7890
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
       - "vless-2079106498"
+      - "hysteria2-2115442924"
+      - "hysteria2-2114093516"
       - "🇦🇺139754"
-      - "澳大利亚 001"
-      - "澳大利亚 014"
-      - "澳大利亚 027"
+      - "澳大利亚 002"
+      - "澳大利亚 015"
+      - "澳大利亚 023"
       - "🇫🇮[www.v2nodes.com] vless-FI-1... #1"
       - "🇸🇨_塞舌尔 (27)"
-      - "3.26.98.202:40098"
-      - "3.26.98.202:6821"
-      - "3.26.98.202:7777"
+      - "3.24.8.138:7890"
       - "152.67.99.80:80"
       - "172.105.166.114:31282"
-      - "180.181.215.232:3129"
-      - "3.24.8.138:7890"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

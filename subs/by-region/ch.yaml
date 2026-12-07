@@ -1,17 +1,20 @@
-# 地区-CH | 23 nodes
+# 地区-CH | 17 nodes
 proxies:
-  - name: "vless-2078009951"
-    type: vless
-    server: 186.190.215.12
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
+  - name: "shadowsocks-1957196916"
+    type: ss
+    server: 79.127.184.75
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    client-fingerprint: "firefox"
-  - name: "vless-2008694993"
+  - name: "shadowsocks-1959069398"
+    type: ss
+    server: 186.190.215.251
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "vless-2078009944"
     type: vless
     server: 23.166.88.229
     port: 52014
@@ -21,7 +24,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
+    client-fingerprint: "firefox"
   - name: "vless-2079818386"
     type: vless
     server: 208.69.78.217
@@ -32,14 +35,7 @@ proxies:
     servername: "www.apple.com"
     udp: true
     client-fingerprint: "chrome"
-  - name: "shadowsocks-2072423676"
-    type: ss
-    server: 208.69.78.133
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "ncIkubmoDGslAA"
-    udp: true
-  - name: "vless-2008695949"
+  - name: "vless-2078009957"
     type: vless
     server: 134.195.199.16
     port: 52014
@@ -49,8 +45,8 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
-  - name: "vless-2008694960"
+    client-fingerprint: "ios"
+  - name: "vless-2109056184"
     type: vless
     server: 186.190.215.47
     port: 52014
@@ -60,23 +56,34 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
-  - name: "shadowsocks-1957196916"
-    type: ss
-    server: 79.127.184.75
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    client-fingerprint: "firefox"
+  - name: "hysteria2-1832650664"
+    type: hysteria2
+    server: 140.238.213.114
+    port: 50160
+    password: "84a506ca5aca505696a454d828420b3f"
+    sni: "140.238.213.114"
+    skip-cert-verify: true
+  - name: "vless-2101938351"
+    type: vless
+    server: 186.190.215.12
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
+    client-fingerprint: "chrome"
+  - name: "@v2rayyng7Irancell💛"
+    type: ss
+    server: 208.69.78.133
+    port: 443
+    # full params preserved via source subscription
   - name: "🩵+@Azarakhsh_Proxy+🩷"
     type: ss
     server: 156.146.62.162
     port: 443
-    # full params preserved via source subscription
-  - name: "@VPsave"
-    type: ss
-    server: 186.190.215.251
-    port: 19999
     # full params preserved via source subscription
   - name: "@v2rayyng7Irancell💛"
     type: ss
@@ -93,7 +100,7 @@ proxies:
     server: 23.166.88.189
     port: 19999
     # full params preserved via source subscription
-  - name: "瑞士 002"
+  - name: "瑞士 004"
     type: vless
     server: 83.228.228.44
     port: 22
@@ -102,33 +109,17 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "法国 029"
+  - name: "瑞士 011"
     type: vless
-    server: 141.227.138.82
-    port: 18541
-    uuid: "49ffd741-9736-40fb-9217-76a8fcfb3ffd"
-    network: "grpc"
+    server: 179.43.187.67
+    port: 443
+    uuid: "9dd38d60-e683-47c6-bd53-d71bdfee78f3"
+    network: "tcp"
     tls: true
+    servername: "portal.mavexa.ir"
     skip-cert-verify: false
     udp: true
-  - name: "法国 058"
-    type: vless
-    server: 141.227.138.176
-    port: 30624
-    uuid: "a266d993-d44d-4893-b4a0-b51c3ebfb45f"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 085"
-    type: vless
-    server: 141.227.138.120
-    port: 24586
-    uuid: "e857ff76-71a7-4999-af17-9bc06eff850e"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
+    client-fingerprint: "chrome"
   - name: "🇨🇭_瑞士"
     type: vless
     server: 194.147.173.117
@@ -141,64 +132,33 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "165.225.66.40:11588"
+  - name: "51.103.137.65:80"
     type: http
-    server: 165.225.66.40
-    port: 11588
-    # full params preserved via source subscription
-  - name: "165.225.66.41:11589"
-    type: http
-    server: 165.225.66.41
-    port: 11589
-    # full params preserved via source subscription
-  - name: "165.225.66.41:11588"
-    type: http
-    server: 165.225.66.41
-    port: 11588
-    # full params preserved via source subscription
-  - name: "165.225.66.42:11588"
-    type: http
-    server: 165.225.66.42
-    port: 11588
-    # full params preserved via source subscription
-  - name: "165.225.66.42:11589"
-    type: http
-    server: 165.225.66.42
-    port: 11589
-    # full params preserved via source subscription
-  - name: "194.182.163.117:1080"
-    type: socks5
-    server: 194.182.163.117
-    port: 1080
+    server: 51.103.137.65
+    port: 80
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CH"
     type: url-test
     proxies:
-      - "vless-2078009951"
-      - "vless-2008694993"
-      - "vless-2079818386"
-      - "shadowsocks-2072423676"
-      - "vless-2008695949"
-      - "vless-2008694960"
       - "shadowsocks-1957196916"
+      - "shadowsocks-1959069398"
+      - "vless-2078009944"
+      - "vless-2079818386"
+      - "vless-2078009957"
+      - "vless-2109056184"
+      - "hysteria2-1832650664"
+      - "vless-2101938351"
+      - "@v2rayyng7Irancell💛"
       - "🩵+@Azarakhsh_Proxy+🩷"
-      - "@VPsave"
       - "@v2rayyng7Irancell💛"
       - "🇨🇭"
       - "@ConfigV2RayNG"
-      - "瑞士 002"
-      - "法国 029"
-      - "法国 058"
-      - "法国 085"
+      - "瑞士 004"
+      - "瑞士 011"
       - "🇨🇭_瑞士"
-      - "165.225.66.40:11588"
-      - "165.225.66.41:11589"
-      - "165.225.66.41:11588"
-      - "165.225.66.42:11588"
-      - "165.225.66.42:11589"
-      - "194.182.163.117:1080"
+      - "51.103.137.65:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

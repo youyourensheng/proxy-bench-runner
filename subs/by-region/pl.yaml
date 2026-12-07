@@ -1,24 +1,13 @@
-# 地区-PL | 27 nodes
+# 地区-PL | 19 nodes
 proxies:
-  - name: "vless-2112052616"
-    type: vless
-    server: 185.193.30.94
-    port: 8080
-    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
-    network: "ws"
+  - name: "shadowsocks-1827968870"
+    type: ss
+    server: 217.30.10.44
+    port: 9041
+    cipher: "aes-256-cfb"
+    password: "U6qnYRhfyDmn8sgn"
     udp: true
-  - name: "vless-2097460646"
-    type: vless
-    server: 45.194.66.177
-    port: 443
-    uuid: "352a250d-080b-47b5-b7db-f9f8fa31c551"
-    network: "tcp"
-    tls: true
-    servername: "31tawwo0.virtual-network.lol"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-  - name: "vless-2074464680"
+  - name: "vless-2078101880"
     type: vless
     server: 201.58.190.223
     port: 443
@@ -28,7 +17,14 @@ proxies:
     servername: "lesson7.schoolpizorbz.xyz"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
+    client-fingerprint: "ios"
+  - name: "vless-2117640550"
+    type: vless
+    server: 185.193.30.94
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    network: "ws"
+    udp: true
   - name: "🇵🇱139902"
     type: ss
     server: 54.36.174.134
@@ -49,12 +45,7 @@ proxies:
     server: 217.30.10.44
     port: 9095
     # full params preserved via source subscription
-  - name: "🇵🇱01"
-    type: ss
-    server: 217.30.10.44
-    port: 9076
-    # full params preserved via source subscription
-  - name: "🇵🇱01"
+  - name: "🇵🇱02"
     type: ss
     server: 217.30.10.44
     port: 9062
@@ -69,34 +60,12 @@ proxies:
     server: 51.83.192.80
     port: 8388
     # full params preserved via source subscription
-  - name: "法国 053"
-    type: vless
-    server: 146.59.116.158
-    port: 42630
-    uuid: "99dc9865-f909-4ee2-b9ec-eb4b4aca9bd7"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 059"
-    type: vless
-    server: 146.59.116.149
-    port: 24881
-    uuid: "a8e10cc2-3de0-4558-b303-bfba2a5919b3"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "罗马尼亚 005"
-    type: vmess
-    server: 89.46.235.246
-    port: 443
-    cipher: "auto"
-    uuid: "cfa8c2a5-5196-43cb-b54b-e391b2838835"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "法国 094"
+  - name: "🌍238662"
+    type: ss
+    server: 51.83.225.123
+    port: 1080
+    # full params preserved via source subscription
+  - name: "法国 014"
     type: vmess
     server: 146.59.118.250
     port: 443
@@ -106,7 +75,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "法国 095"
+  - name: "法国 015"
     type: vmess
     server: 146.59.55.50
     port: 443
@@ -116,7 +85,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "法国 096"
+  - name: "法国 016"
     type: vmess
     server: 146.59.70.146
     port: 443
@@ -126,7 +95,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "法国 097"
+  - name: "法国 017"
     type: vmess
     server: 146.59.85.226
     port: 443
@@ -143,36 +112,6 @@ proxies:
     password: "04920673-035c-410d-94e4-5b1469d3fb6f"
     tls: false
     skip-cert-verify: false
-  - name: "79.110.202.131:8081"
-    type: http
-    server: 79.110.202.131
-    port: 8081
-    # full params preserved via source subscription
-  - name: "185.79.243.153:38431"
-    type: socks5
-    server: 185.79.243.153
-    port: 38431
-    # full params preserved via source subscription
-  - name: "78.9.232.205:8080"
-    type: http
-    server: 78.9.232.205
-    port: 8080
-    # full params preserved via source subscription
-  - name: "31.77.228.84:8080"
-    type: http
-    server: 31.77.228.84
-    port: 8080
-    # full params preserved via source subscription
-  - name: "194.177.28.66:10808"
-    type: socks5
-    server: 194.177.28.66
-    port: 10808
-    # full params preserved via source subscription
-  - name: "51.38.155.24:46069"
-    type: http
-    server: 51.38.155.24
-    port: 46069
-    # full params preserved via source subscription
   - name: "83.14.246.42:1080"
     type: http
     server: 83.14.246.42
@@ -183,38 +122,35 @@ proxies:
     server: 92.62.251.177
     port: 1080
     # full params preserved via source subscription
+  - name: "109.95.175.64:1080"
+    type: socks5
+    server: 109.95.175.64
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PL"
     type: url-test
     proxies:
-      - "vless-2112052616"
-      - "vless-2097460646"
-      - "vless-2074464680"
+      - "shadowsocks-1827968870"
+      - "vless-2078101880"
+      - "vless-2117640550"
       - "🇵🇱139902"
       - "@v2rayng3"
       - "T.me/Vpn_Mafia"
       - "🇵🇱01"
-      - "🇵🇱01"
-      - "🇵🇱01"
+      - "🇵🇱02"
       - "🔺@DemonVpn🔻"
       - "@Shh_Proxy-New⁸"
-      - "法国 053"
-      - "法国 059"
-      - "罗马尼亚 005"
-      - "法国 094"
-      - "法国 095"
-      - "法国 096"
-      - "法国 097"
+      - "🌍238662"
+      - "法国 014"
+      - "法国 015"
+      - "法国 016"
+      - "法国 017"
       - "@OutlineReleasedKey"
-      - "79.110.202.131:8081"
-      - "185.79.243.153:38431"
-      - "78.9.232.205:8080"
-      - "31.77.228.84:8080"
-      - "194.177.28.66:10808"
-      - "51.38.155.24:46069"
       - "83.14.246.42:1080"
       - "92.62.251.177:1080"
+      - "109.95.175.64:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

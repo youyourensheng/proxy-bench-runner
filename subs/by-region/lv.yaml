@@ -1,4 +1,4 @@
-# 地区-LV | 10 nodes
+# 地区-LV | 9 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -36,16 +36,6 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "safari"
-  - name: "188.112.131.195:80"
-    type: http
-    server: 188.112.131.195
-    port: 80
-    # full params preserved via source subscription
-  - name: "195.123.212.87:3056"
-    type: http
-    server: 195.123.212.87
-    port: 3056
-    # full params preserved via source subscription
   - name: "195.13.182.211:8080"
     type: socks5
     server: 195.13.182.211
@@ -61,6 +51,11 @@ proxies:
     server: 31.58.78.147
     port: 1080
     # full params preserved via source subscription
+  - name: "159.148.146.65:5678"
+    type: socks5
+    server: 159.148.146.65
+    port: 5678
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LV"
@@ -71,11 +66,10 @@ proxy-groups:
       - "⚡02"
       - "拉脱维亚 001"
       - "日期：12-06"
-      - "188.112.131.195:80"
-      - "195.123.212.87:3056"
       - "195.13.182.211:8080"
       - "46.8.64.58:1080"
       - "31.58.78.147:1080"
+      - "159.148.146.65:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

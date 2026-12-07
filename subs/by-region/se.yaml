@@ -1,23 +1,6 @@
-# 地区-SE | 26 nodes
+# 地区-SE | 25 nodes
 proxies:
-  - name: "shadowsocks-1959070397"
-    type: ss
-    server: 138.199.55.243
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "vless-2092013899"
-    type: vless
-    server: 138.124.86.230
-    port: 48115
-    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
-    network: "grpc"
-    tls: true
-    servername: "138-124-86-230.sslip.io"
-    skip-cert-verify: false
-    udp: true
-  - name: "vless-2093600111"
+  - name: "vless-2008695918"
     type: vless
     server: 62.93.166.155
     port: 52014
@@ -27,8 +10,8 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
-  - name: "vless-2080614550"
+    client-fingerprint: "random"
+  - name: "vless-2098366284"
     type: vless
     server: 62.93.166.168
     port: 52014
@@ -38,8 +21,18 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2008694964"
+    client-fingerprint: "random"
+  - name: "vless-1960820239"
+    type: vless
+    server: 138.124.86.230
+    port: 48115
+    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
+    network: "grpc"
+    tls: true
+    servername: "138-124-86-230.sslip.io"
+    skip-cert-verify: false
+    udp: true
+  - name: "vless-2078010041"
     type: vless
     server: 138.199.55.246
     port: 52014
@@ -49,54 +42,23 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
+    client-fingerprint: "edge"
   - name: "@appsooner"
     type: ss
     server: 51.21.253.12
     port: 58317
+    # full params preserved via source subscription
+  - name: "🇸🇪"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
     # full params preserved via source subscription
   - name: "@daredevill_404"
     type: ss
     server: 172.238.244.13
     port: 17000
     # full params preserved via source subscription
-  - name: "中国 018"
-    type: vless
-    server: 62.60.153.55
-    port: 14703
-    uuid: "19b55d51-0506-4ae1-9583-97e279306905"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 034"
-    type: vless
-    server: 141.227.160.91
-    port: 58361
-    uuid: "57534a80-f86f-484c-9ee3-61d0d3436050"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 072"
-    type: vless
-    server: 141.227.160.19
-    port: 443
-    uuid: "c4ac8a93-2c54-462d-962c-46aa4332f5e8"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 076"
-    type: vless
-    server: 141.227.160.163
-    port: 44606
-    uuid: "dd75ec90-541f-4150-8784-6095381c9894"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "瑞典 009"
+  - name: "瑞典 006"
     type: vmess
     server: 185.146.173.25
     port: 80
@@ -105,7 +67,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "瑞典 010"
+  - name: "瑞典 007"
     type: vmess
     server: 37.120.209.126
     port: 31002
@@ -115,13 +77,55 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #1"
+  - name: "西班牙 003"
+    type: vmess
+    server: 62.93.166.184
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "瑞典 009"
     type: vless
-    server: 5.178.109.174
-    port: 14430
-    uuid: "80de563a-cac8-40ea-8cb0-4cb082dd92f9"
+    server: 185.146.173.59
+    port: 80
+    uuid: "--DIGiV2RAY---"
     network: "ws"
-    tls: false
+    tls: true
+    servername: "digi--v2raycncfs.RadioTeHran.oRG."
+    skip-cert-verify: false
+    udp: true
+  - name: "伊朗 093"
+    type: vless
+    server: 46.249.103.67
+    port: 443
+    uuid: "2c11796c-d642-4d80-819b-226ddba44561"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "瑞典 014"
+    type: vless
+    server: 185.146.173.37
+    port: 8080
+    uuid: "4cac189c-5611-4cfa-9946-bf1b2b3d152c"
+    network: "ws"
+    tls: true
+    servername: "xn--047h.iman-v2ray.sbs."
+    skip-cert-verify: false
+    udp: true
+  - name: "瑞典 016"
+    type: vless
+    server: 185.146.173.20
+    port: 80
+    uuid: "a1acd85e-857f-4b89-9a5f-4ad83a35ef86"
+    network: "ws"
+    tls: true
+    servername: "AERo.SHoKR.DE"
+    skip-cert-verify: false
+    udp: true
   - name: "🇸🇪_瑞典"
     type: vless
     server: 167.104.104.138
@@ -193,15 +197,10 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "2.248.72.25:1080"
+  - name: "193.181.35.74:8118"
     type: http
-    server: 2.248.72.25
-    port: 1080
-    # full params preserved via source subscription
-  - name: "176.74.192.44:24822"
-    type: http
-    server: 176.74.192.44
-    port: 24822
+    server: 193.181.35.74
+    port: 8118
     # full params preserved via source subscription
   - name: "194.154.25.145:8081"
     type: http
@@ -213,47 +212,46 @@ proxies:
     server: 46.246.92.224
     port: 1080
     # full params preserved via source subscription
-  - name: "185.6.9.176:8072"
-    type: http
-    server: 185.6.9.176
-    port: 8072
-    # full params preserved via source subscription
   - name: "77.221.136.153:1080"
     type: http
     server: 77.221.136.153
     port: 1080
+    # full params preserved via source subscription
+  - name: "89.169.35.179:10800"
+    type: http
+    server: 89.169.35.179
+    port: 10800
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "shadowsocks-1959070397"
-      - "vless-2092013899"
-      - "vless-2093600111"
-      - "vless-2080614550"
-      - "vless-2008694964"
+      - "vless-2008695918"
+      - "vless-2098366284"
+      - "vless-1960820239"
+      - "vless-2078010041"
       - "@appsooner"
+      - "🇸🇪"
       - "@daredevill_404"
-      - "中国 018"
-      - "法国 034"
-      - "法国 072"
-      - "法国 076"
+      - "瑞典 006"
+      - "瑞典 007"
+      - "西班牙 003"
       - "瑞典 009"
-      - "瑞典 010"
-      - "🇸🇪[www.v2nodes.com] vless-SE-1... #1"
+      - "伊朗 093"
+      - "瑞典 014"
+      - "瑞典 016"
       - "🇸🇪_瑞典"
       - "🇸🇪_瑞典 (4)"
       - "🇸🇨_塞舌尔 (18)"
       - "🇸🇪_瑞典 (6)"
       - "🇸🇨_塞舌尔 (6)"
       - "🇸🇪_瑞典 (2)"
-      - "2.248.72.25:1080"
-      - "176.74.192.44:24822"
+      - "193.181.35.74:8118"
       - "194.154.25.145:8081"
       - "46.246.92.224:1080"
-      - "185.6.9.176:8072"
       - "77.221.136.153:1080"
+      - "89.169.35.179:10800"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

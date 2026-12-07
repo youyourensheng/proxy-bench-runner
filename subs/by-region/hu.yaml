@@ -1,15 +1,5 @@
-# 地区-HU | 9 nodes
+# 地区-HU | 8 nodes
 proxies:
-  - name: "法国 026"
-    type: vless
-    server: 141.11.203.139
-    port: 443
-    uuid: "401374e6-df77-41fb-f638-dad8184f175b"
-    network: "grpc"
-    tls: true
-    servername: "pqh23v5.hiddendom.shop"
-    skip-cert-verify: false
-    udp: true
   - name: "匈牙利 001"
     type: vmess
     server: 185.128.26.70
@@ -32,24 +22,9 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "46.107.230.122:1080"
-    type: socks5
-    server: 46.107.230.122
-    port: 1080
-    # full params preserved via source subscription
-  - name: "87.97.94.229:18080"
-    type: http
-    server: 87.97.94.229
-    port: 18080
-    # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
     server: 85.238.74.91
-    port: 8080
-    # full params preserved via source subscription
-  - name: "92.249.135.240:8080"
-    type: http
-    server: 92.249.135.240
     port: 8080
     # full params preserved via source subscription
   - name: "92.249.168.82:8080"
@@ -62,20 +37,34 @@ proxies:
     server: 77.234.86.72
     port: 8080
     # full params preserved via source subscription
+  - name: "94.21.216.125:9999"
+    type: http
+    server: 94.21.216.125
+    port: 9999
+    # full params preserved via source subscription
+  - name: "94.21.136.152:1080"
+    type: socks5
+    server: 94.21.136.152
+    port: 1080
+    # full params preserved via source subscription
+  - name: "84.236.30.237:8080"
+    type: http
+    server: 84.236.30.237
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-HU"
     type: url-test
     proxies:
-      - "法国 026"
       - "匈牙利 001"
       - "🇭🇺_匈牙利"
-      - "46.107.230.122:1080"
-      - "87.97.94.229:18080"
       - "85.238.74.91:8080"
-      - "92.249.135.240:8080"
       - "92.249.168.82:8080"
       - "77.234.86.72:8080"
+      - "94.21.216.125:9999"
+      - "94.21.136.152:1080"
+      - "84.236.30.237:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

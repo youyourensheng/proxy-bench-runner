@@ -1,6 +1,6 @@
 # 地区-ES | 17 nodes
 proxies:
-  - name: "vless-2078008386"
+  - name: "vless-2078008236"
     type: vless
     server: 212.227.235.66
     port: 2053
@@ -9,7 +9,7 @@ proxies:
     tls: true
     servername: "www.apple.com"
     udp: true
-    client-fingerprint: "ios"
+    client-fingerprint: "edge"
   - name: "🇪🇸"
     type: ss
     server: 108.181.121.170
@@ -20,17 +20,12 @@ proxies:
     server: 140.174.184.5
     port: 8388
     # full params preserved via source subscription
-  - name: "🇪🇸238514"
-    type: ss
-    server: 5.188.181.201
-    port: 9041
-    # full params preserved via source subscription
   - name: "🇮🇷02"
     type: ss
     server: 5.188.181.201
     port: 9001
     # full params preserved via source subscription
-  - name: "@V2rayNPVTConfig"
+  - name: "[12165]"
     type: ss
     server: 5.188.181.201
     port: 9054
@@ -62,25 +57,7 @@ proxies:
     servername: "85.90.217.42"
     skip-cert-verify: true
     udp: true
-  - name: "法国 024"
-    type: vless
-    server: 141.227.128.139
-    port: 80
-    uuid: "3e8b4c43-1f06-42bb-a1e5-dbd83261e636"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 075"
-    type: vless
-    server: 141.227.128.48
-    port: 54214
-    uuid: "d90a5ec5-e25f-4080-9a77-be1a621dfd7e"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "西班牙 003"
+  - name: "西班牙 002"
     type: vmess
     server: 37.120.142.250
     port: 443
@@ -90,6 +67,27 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "西班牙 007"
+    type: vless
+    server: 185.18.250.252
+    port: 443
+    uuid: "17540a16-a0dd-5694-7e1e-14e281ccc032"
+    network: "ws"
+    tls: true
+    servername: "crm.lotussec.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "西班牙 008"
+    type: vless
+    server: 185.18.250.127
+    port: 2096
+    uuid: "2ee26119-94e5-40b4-ba3a-16354021b600"
+    network: "ws"
+    tls: true
+    servername: "69565ce3109804e7813f98ee.mmdbay.blog"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "✅45@oneclickvpnkeys"
     type: hysteria2
     server: 212.227.235.66
@@ -98,48 +96,53 @@ proxies:
     tls: false
     sni: "vpn.local"
     skip-cert-verify: true
+  - name: "45.13.185.217:3128"
+    type: http
+    server: 45.13.185.217
+    port: 3128
+    # full params preserved via source subscription
   - name: "37.10.74.41:8080"
     type: http
     server: 37.10.74.41
     port: 8080
+    # full params preserved via source subscription
+  - name: "81.34.115.5:3128"
+    type: http
+    server: 81.34.115.5
+    port: 3128
     # full params preserved via source subscription
   - name: "79.116.43.39:80"
     type: http
     server: 79.116.43.39
     port: 80
     # full params preserved via source subscription
-  - name: "88.148.18.101:1081"
-    type: socks5
-    server: 88.148.18.101
-    port: 1081
-    # full params preserved via source subscription
-  - name: "85.117.248.36:1080"
-    type: socks5
-    server: 85.117.248.36
-    port: 1080
+  - name: "185.130.219.12:4153"
+    type: http
+    server: 185.130.219.12
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "vless-2078008386"
+      - "vless-2078008236"
       - "🇪🇸"
       - "configprxy"
-      - "🇪🇸238514"
       - "🇮🇷02"
-      - "@V2rayNPVTConfig"
+      - "[12165]"
       - "西班牙 001"
       - "乌克兰 002"
       - "乌克兰 003"
-      - "法国 024"
-      - "法国 075"
-      - "西班牙 003"
+      - "西班牙 002"
+      - "西班牙 007"
+      - "西班牙 008"
       - "✅45@oneclickvpnkeys"
+      - "45.13.185.217:3128"
       - "37.10.74.41:8080"
+      - "81.34.115.5:3128"
       - "79.116.43.39:80"
-      - "88.148.18.101:1081"
-      - "85.117.248.36:1080"
+      - "185.130.219.12:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
