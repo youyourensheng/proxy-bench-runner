@@ -10,14 +10,14 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "89.186.119.50:8080"
-    type: http
-    server: 89.186.119.50
-    port: 8080
+  - name: "178.48.13.177:80"
+    type: socks5
+    server: 178.48.13.177
+    port: 80
     # full params preserved via source subscription
-  - name: "85.238.74.91:8080"
+  - name: "84.236.15.74:8080"
     type: http
-    server: 85.238.74.91
+    server: 84.236.15.74
     port: 8080
     # full params preserved via source subscription
   - name: "94.21.216.125:9999"
@@ -25,20 +25,20 @@ proxies:
     server: 94.21.216.125
     port: 9999
     # full params preserved via source subscription
-  - name: "91.82.46.156:56665"
+  - name: "91.147.235.162:4153"
     type: socks5
-    server: 91.82.46.156
-    port: 56665
+    server: 91.147.235.162
+    port: 4153
     # full params preserved via source subscription
-  - name: "84.236.15.74:8080"
+  - name: "77.234.86.72:8080"
     type: http
-    server: 84.236.15.74
+    server: 77.234.86.72
     port: 8080
     # full params preserved via source subscription
-  - name: "89.135.59.77:8090"
+  - name: "80.95.89.141:8080"
     type: http
-    server: 89.135.59.77
-    port: 8090
+    server: 80.95.89.141
+    port: 8080
     # full params preserved via source subscription
   - name: "31.46.33.59:53281"
     type: http
@@ -51,12 +51,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "匈牙利 002"
-      - "89.186.119.50:8080"
-      - "85.238.74.91:8080"
-      - "94.21.216.125:9999"
-      - "91.82.46.156:56665"
+      - "178.48.13.177:80"
       - "84.236.15.74:8080"
-      - "89.135.59.77:8090"
+      - "94.21.216.125:9999"
+      - "91.147.235.162:4153"
+      - "77.234.86.72:8080"
+      - "80.95.89.141:8080"
       - "31.46.33.59:53281"
     url: http://www.gstatic.com/generate_204
     interval: 300

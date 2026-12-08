@@ -1,6 +1,13 @@
-# 地区-ES | 25 nodes
+# 地区-ES | 26 nodes
 proxies:
-  - name: "vless-2079458815"
+  - name: "shadowsocks-2072360304"
+    type: ss
+    server: 108.181.121.170
+    port: 443
+    cipher: "chacha20-ietf-poly1305"
+    password: "qItG8SueYQcP"
+    udp: true
+  - name: "vless-2078008356"
     type: vless
     server: 212.227.235.66
     port: 2053
@@ -9,21 +16,35 @@ proxies:
     tls: true
     servername: "www.apple.com"
     udp: true
-    client-fingerprint: "chrome"
-  - name: "🇪🇸"
+    client-fingerprint: "safari"
+  - name: "shadowsocks-2064848398"
     type: ss
-    server: 108.181.121.170
+    server: 108.181.121.178
     port: 443
-    # full params preserved via source subscription
+    cipher: "chacha20-ietf-poly1305"
+    password: "WSyL4XTwNsdv"
+    udp: true
+  - name: "shadowsocks-1827983402"
+    type: ss
+    server: 5.188.181.201
+    port: 9020
+    cipher: "aes-256-cfb"
+    password: "BNmAXXxAHYpTRdzu"
+    udp: true
+  - name: "vless-2129676827"
+    type: vless
+    server: 185.18.250.2
+    port: 443
+    uuid: "e7678bcb-be0c-4275-aa1d-6298324a003e"
+    network: "ws"
+    tls: true
+    servername: "worker3.cidayo573832.workers.dev"
+    skip-cert-verify: false
+    udp: true
   - name: "configprxy"
     type: ss
     server: 140.174.184.5
     port: 8388
-    # full params preserved via source subscription
-  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
-    type: ss
-    server: 5.188.181.201
-    port: 9041
     # full params preserved via source subscription
   - name: "🇮🇷02"
     type: ss
@@ -103,14 +124,29 @@ proxies:
     server: 195.114.209.50
     port: 80
     # full params preserved via source subscription
-  - name: "193.38.224.169:8081"
+  - name: "51.94.221.175:32937"
     type: http
-    server: 193.38.224.169
-    port: 8081
+    server: 51.94.221.175
+    port: 32937
     # full params preserved via source subscription
-  - name: "37.59.138.176:8080"
+  - name: "45.13.185.217:3128"
     type: http
-    server: 37.59.138.176
+    server: 45.13.185.217
+    port: 3128
+    # full params preserved via source subscription
+  - name: "80.78.128.94:8080"
+    type: http
+    server: 80.78.128.94
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.174.80.7:3128"
+    type: http
+    server: 185.174.80.7
+    port: 3128
+    # full params preserved via source subscription
+  - name: "91.126.244.112:8080"
+    type: http
+    server: 91.126.244.112
     port: 8080
     # full params preserved via source subscription
   - name: "185.44.232.30:53281"
@@ -118,60 +154,42 @@ proxies:
     server: 185.44.232.30
     port: 53281
     # full params preserved via source subscription
-  - name: "90.161.186.147:3128"
+  - name: "178.33.162.89:58574"
     type: http
-    server: 90.161.186.147
-    port: 3128
-    # full params preserved via source subscription
-  - name: "51.195.17.233:10003"
-    type: http
-    server: 51.195.17.233
-    port: 10003
-    # full params preserved via source subscription
-  - name: "85.117.248.36:1080"
-    type: socks5
-    server: 85.117.248.36
-    port: 1080
-    # full params preserved via source subscription
-  - name: "37.10.74.41:8080"
-    type: http
-    server: 37.10.74.41
-    port: 8080
-    # full params preserved via source subscription
-  - name: "79.116.43.39:80"
-    type: http
-    server: 79.116.43.39
-    port: 80
+    server: 178.33.162.89
+    port: 58574
     # full params preserved via source subscription
   - name: "188.164.199.199:36938"
     type: http
     server: 188.164.199.199
     port: 36938
     # full params preserved via source subscription
-  - name: "194.164.160.216:1080"
-    type: http
-    server: 194.164.160.216
-    port: 1080
-    # full params preserved via source subscription
-  - name: "178.33.162.89:58574"
-    type: http
-    server: 178.33.162.89
-    port: 58574
-    # full params preserved via source subscription
   - name: "81.0.63.214:8080"
     type: http
     server: 81.0.63.214
     port: 8080
+    # full params preserved via source subscription
+  - name: "185.103.181.2:8080"
+    type: http
+    server: 185.103.181.2
+    port: 8080
+    # full params preserved via source subscription
+  - name: "188.240.192.92:8090"
+    type: http
+    server: 188.240.192.92
+    port: 8090
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "vless-2079458815"
-      - "🇪🇸"
+      - "shadowsocks-2072360304"
+      - "vless-2078008356"
+      - "shadowsocks-2064848398"
+      - "shadowsocks-1827983402"
+      - "vless-2129676827"
       - "configprxy"
-      - "ᴛᴇʟᴇɢʀᴀᴍ"
       - "🇮🇷02"
       - "西班牙 001"
       - "乌克兰 002"
@@ -181,18 +199,17 @@ proxy-groups:
       - "西班牙 009"
       - "🇪🇸_西班牙"
       - "195.114.209.50:80"
-      - "193.38.224.169:8081"
-      - "37.59.138.176:8080"
+      - "51.94.221.175:32937"
+      - "45.13.185.217:3128"
+      - "80.78.128.94:8080"
+      - "185.174.80.7:3128"
+      - "91.126.244.112:8080"
       - "185.44.232.30:53281"
-      - "90.161.186.147:3128"
-      - "51.195.17.233:10003"
-      - "85.117.248.36:1080"
-      - "37.10.74.41:8080"
-      - "79.116.43.39:80"
-      - "188.164.199.199:36938"
-      - "194.164.160.216:1080"
       - "178.33.162.89:58574"
+      - "188.164.199.199:36938"
       - "81.0.63.214:8080"
+      - "185.103.181.2:8080"
+      - "188.240.192.92:8090"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

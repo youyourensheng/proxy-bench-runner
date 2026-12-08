@@ -1,4 +1,4 @@
-# 地区-AL | 15 nodes
+# 地区-AL | 14 nodes
 proxies:
   - name: "@cnetvpn"
     type: ss
@@ -13,35 +13,29 @@ proxies:
     network: "tcp"
     sni: "🔒"
     skip-cert-verify: true
-  - name: "🇦🇱AL_1|2.2MB/s"
-    type: http
-    server: 87.120.103.242
-    port: 443
-    tls: true
-    skip-cert-verify: true
-  - name: "79.106.108.156:8079"
-    type: http
-    server: 79.106.108.156
-    port: 8079
-    # full params preserved via source subscription
-  - name: "185.196.182.22:8080"
-    type: http
-    server: 185.196.182.22
-    port: 8080
-    # full params preserved via source subscription
   - name: "77.242.21.133:8080"
     type: http
     server: 77.242.21.133
     port: 8080
+    # full params preserved via source subscription
+  - name: "79.106.229.208:8989"
+    type: http
+    server: 79.106.229.208
+    port: 8989
     # full params preserved via source subscription
   - name: "79.106.108.147:8079"
     type: http
     server: 79.106.108.147
     port: 8079
     # full params preserved via source subscription
-  - name: "66.186.199.33:8080"
+  - name: "79.106.165.246:8989"
     type: http
-    server: 66.186.199.33
+    server: 79.106.165.246
+    port: 8989
+    # full params preserved via source subscription
+  - name: "37.35.65.190:8080"
+    type: http
+    server: 37.35.65.190
     port: 8080
     # full params preserved via source subscription
   - name: "37.26.86.206:47464"
@@ -49,25 +43,15 @@ proxies:
     server: 37.26.86.206
     port: 47464
     # full params preserved via source subscription
-  - name: "185.196.182.29:8080"
+  - name: "217.24.245.58:8079"
     type: http
-    server: 185.196.182.29
-    port: 8080
+    server: 217.24.245.58
+    port: 8079
     # full params preserved via source subscription
   - name: "79.106.44.66:2095"
     type: http
     server: 79.106.44.66
     port: 2095
-    # full params preserved via source subscription
-  - name: "79.106.165.246:8989"
-    type: http
-    server: 79.106.165.246
-    port: 8989
-    # full params preserved via source subscription
-  - name: "185.89.156.2:44224"
-    type: http
-    server: 185.89.156.2
-    port: 44224
     # full params preserved via source subscription
   - name: "80.91.116.129:8081"
     type: http
@@ -79,6 +63,16 @@ proxies:
     server: 80.91.125.115
     port: 8088
     # full params preserved via source subscription
+  - name: "185.23.110.106:8080"
+    type: http
+    server: 185.23.110.106
+    port: 8080
+    # full params preserved via source subscription
+  - name: "37.26.86.206:4145"
+    type: http
+    server: 37.26.86.206
+    port: 4145
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AL"
@@ -86,19 +80,18 @@ proxy-groups:
     proxies:
       - "@cnetvpn"
       - "保加利亚 002"
-      - "🇦🇱AL_1|2.2MB/s"
-      - "79.106.108.156:8079"
-      - "185.196.182.22:8080"
       - "77.242.21.133:8080"
+      - "79.106.229.208:8989"
       - "79.106.108.147:8079"
-      - "66.186.199.33:8080"
-      - "37.26.86.206:47464"
-      - "185.196.182.29:8080"
-      - "79.106.44.66:2095"
       - "79.106.165.246:8989"
-      - "185.89.156.2:44224"
+      - "37.35.65.190:8080"
+      - "37.26.86.206:47464"
+      - "217.24.245.58:8079"
+      - "79.106.44.66:2095"
       - "80.91.116.129:8081"
       - "80.91.125.115:8088"
+      - "185.23.110.106:8080"
+      - "37.26.86.206:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

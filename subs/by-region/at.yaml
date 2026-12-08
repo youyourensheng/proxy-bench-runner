@@ -1,4 +1,4 @@
-# 地区-AT | 17 nodes
+# 地区-AT | 14 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -20,7 +20,7 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
-  - name: "🇦🇹"
+  - name: "@proxy_online_net"
     type: ss
     server: 152.53.1.57
     port: 8388
@@ -54,38 +54,9 @@ proxies:
     servername: "fs.qicai99.com"
     skip-cert-verify: false
     udp: true
-  - name: "🇦🇹_奥地利"
-    type: vless
-    server: 152.53.45.247
-    port: 443
-    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
-    network: "ws"
-    tls: true
-    servername: "vip.freevpn.cloudns.biz"
-    sni: "vip.freevpn.cloudns.biz"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇦🇹_奥地利 (2)"
-    type: vless
-    server: 159.195.248.130
-    port: 443
-    uuid: "0bb8b560-b056-4245-8b9d-231a0a78c54b"
-    network: "ws"
-    tls: true
-    servername: "vip.freevpn.cloudns.biz"
-    sni: "vip.freevpn.cloudns.biz"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
   - name: "62.99.138.162:80"
     type: http
     server: 62.99.138.162
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
   - name: "213.143.113.82:80"
@@ -93,25 +64,25 @@ proxies:
     server: 213.143.113.82
     port: 80
     # full params preserved via source subscription
-  - name: "95.163.153.221:1080"
+  - name: "213.33.126.130:80"
     type: http
-    server: 95.163.153.221
-    port: 1080
-    # full params preserved via source subscription
-  - name: "83.218.186.22:5678"
-    type: socks5
-    server: 83.218.186.22
-    port: 5678
-    # full params preserved via source subscription
-  - name: "80.64.140.192:31337"
-    type: http
-    server: 80.64.140.192
-    port: 31337
+    server: 213.33.126.130
+    port: 80
     # full params preserved via source subscription
   - name: "185.196.178.238:60606"
-    type: http
+    type: socks5
     server: 185.196.178.238
     port: 60606
+    # full params preserved via source subscription
+  - name: "194.182.187.78:1080"
+    type: socks5
+    server: 194.182.187.78
+    port: 1080
+    # full params preserved via source subscription
+  - name: "178.189.56.158:4153"
+    type: http
+    server: 178.189.56.158
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
@@ -122,19 +93,16 @@ proxy-groups:
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "🇦🇹"
+      - "@proxy_online_net"
       - "罗马尼亚 002"
       - "欧洲 002"
       - "荷兰 044"
-      - "🇦🇹_奥地利"
-      - "🇦🇹_奥地利 (2)"
       - "62.99.138.162:80"
-      - "213.33.126.130:80"
       - "213.143.113.82:80"
-      - "95.163.153.221:1080"
-      - "83.218.186.22:5678"
-      - "80.64.140.192:31337"
+      - "213.33.126.130:80"
       - "185.196.178.238:60606"
+      - "194.182.187.78:1080"
+      - "178.189.56.158:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

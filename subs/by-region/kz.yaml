@@ -1,8 +1,8 @@
-# 地区-KZ | 21 nodes
+# 地区-KZ | 19 nodes
 proxies:
-  - name: "vless-2121796924"
+  - name: "vless-2104557472"
     type: vless
-    server: 196.198.111.198
+    server: 196.198.111.229
     port: 8443
     uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
     network: "tcp"
@@ -11,9 +11,9 @@ proxies:
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-  - name: "vless-2104557476"
+  - name: "vless-2117887840"
     type: vless
-    server: 196.198.111.229
+    server: 196.198.111.197
     port: 8443
     uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
     network: "tcp"
@@ -50,63 +50,51 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "🇰🇿_哈萨克斯坦"
-    type: vmess
-    server: 38.107.234.57
-    port: 80
-    cipher: "auto"
-    uuid: "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c"
-    alterId: "64"
-    network: "ws"
-    tls: false
-    servername: "3h-kazakhstan1.09vpn.com"
-    sni: "3h-kazakhstan1.09vpn.com"
-    skip-cert-verify: false
+  - name: "🇰🇿 哈萨克斯坦 | KAZ"
+    type: vless
+    server: 194.87.138.206
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    network: "tcp"
+    tls: true
+    servername: "kz4.nfnpx.online"
+    flow: "xtls-rprx-vision"
     udp: true
-  - name: "91.185.20.162:8080"
+    client-fingerprint: "firefox"
+  - name: "92.240.243.117:81"
     type: http
-    server: 91.185.20.162
-    port: 8080
-    # full params preserved via source subscription
-  - name: "37.151.124.215:3128"
-    type: http
-    server: 37.151.124.215
-    port: 3128
-    # full params preserved via source subscription
-  - name: "188.241.217.138:3128"
-    type: http
-    server: 188.241.217.138
-    port: 3128
-    # full params preserved via source subscription
-  - name: "87.255.200.108:60080"
-    type: http
-    server: 87.255.200.108
-    port: 60080
-    # full params preserved via source subscription
-  - name: "92.46.70.174:1080"
-    type: http
-    server: 92.46.70.174
-    port: 1080
-    # full params preserved via source subscription
-  - name: "88.204.134.234:1080"
-    type: http
-    server: 88.204.134.234
-    port: 1080
-    # full params preserved via source subscription
-  - name: "213.148.6.12:7777"
-    type: socks5
-    server: 213.148.6.12
-    port: 7777
+    server: 92.240.243.117
+    port: 81
     # full params preserved via source subscription
   - name: "91.229.151.118:8080"
     type: http
     server: 91.229.151.118
     port: 8080
     # full params preserved via source subscription
-  - name: "46.235.83.76:1080"
+  - name: "93.185.68.82:8080"
+    type: http
+    server: 93.185.68.82
+    port: 8080
+    # full params preserved via source subscription
+  - name: "37.151.124.215:3129"
+    type: http
+    server: 37.151.124.215
+    port: 3129
+    # full params preserved via source subscription
+  - name: "31.169.30.214:1080"
     type: socks5
-    server: 46.235.83.76
+    server: 31.169.30.214
     port: 1080
+    # full params preserved via source subscription
+  - name: "85.198.91.145:1081"
+    type: http
+    server: 85.198.91.145
+    port: 1081
+    # full params preserved via source subscription
+  - name: "89.218.175.84:8080"
+    type: http
+    server: 89.218.175.84
+    port: 8080
     # full params preserved via source subscription
   - name: "93.185.74.214:8088"
     type: http
@@ -143,21 +131,19 @@ proxy-groups:
   - name: "地区-KZ"
     type: url-test
     proxies:
-      - "vless-2121796924"
-      - "vless-2104557476"
+      - "vless-2104557472"
+      - "vless-2117887840"
       - "罗马尼亚 001"
       - "哈萨克斯坦 002"
       - "哈萨克斯坦 003"
-      - "🇰🇿_哈萨克斯坦"
-      - "91.185.20.162:8080"
-      - "37.151.124.215:3128"
-      - "188.241.217.138:3128"
-      - "87.255.200.108:60080"
-      - "92.46.70.174:1080"
-      - "88.204.134.234:1080"
-      - "213.148.6.12:7777"
+      - "🇰🇿 哈萨克斯坦 | KAZ"
+      - "92.240.243.117:81"
       - "91.229.151.118:8080"
-      - "46.235.83.76:1080"
+      - "93.185.68.82:8080"
+      - "37.151.124.215:3129"
+      - "31.169.30.214:1080"
+      - "85.198.91.145:1081"
+      - "89.218.175.84:8080"
       - "93.185.74.214:8088"
       - "79.142.95.90:55443"
       - "82.200.150.194:443"

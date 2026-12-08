@@ -1,4 +1,4 @@
-# 地区-DK | 5 nodes
+# 地区-DK | 7 nodes
 proxies:
   - name: "丹麦 001"
     type: vless
@@ -29,6 +29,16 @@ proxies:
     server: 92.113.147.54
     port: 1080
     # full params preserved via source subscription
+  - name: "185.147.72.168:1081"
+    type: socks5
+    server: 185.147.72.168
+    port: 1081
+    # full params preserved via source subscription
+  - name: "193.180.215.116:1080"
+    type: http
+    server: 193.180.215.116
+    port: 1080
+    # full params preserved via source subscription
   - name: "146.70.80.76:80"
     type: http
     server: 146.70.80.76
@@ -43,6 +53,8 @@ proxy-groups:
       - "罗马尼亚 006"
       - "194.150.110.134:80"
       - "92.113.147.54:1080"
+      - "185.147.72.168:1081"
+      - "193.180.215.116:1080"
       - "146.70.80.76:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

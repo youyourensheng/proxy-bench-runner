@@ -1,4 +1,4 @@
-# 地区-AU | 23 nodes
+# 地区-AU | 18 nodes
 proxies:
   - name: "vless-2079106498"
     type: vless
@@ -10,13 +10,6 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: true
     udp: true
-  - name: "hysteria2-2115442924"
-    type: hysteria2
-    server: 192.9.179.140
-    port: 51000
-    password: "8b1faf91-b14b-49fb-8b48-5e836d1969ce"
-    sni: "cn.cremedelamer.com"
-    skip-cert-verify: true
   - name: "🇦🇺139754"
     type: ss
     server: 104.156.233.234
@@ -54,7 +47,15 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇸🇨_塞舌尔 (36)"
+  - name: "@VPsave"
+    type: hysteria2
+    server: 192.9.179.140
+    port: 51000
+    password: "8b1faf91-b14b-49fb-8b48-5e836d1969ce"
+    tls: false
+    sni: "cn.cremedelamer.com"
+    skip-cert-verify: true
+  - name: "🇸🇨_塞舌尔 (9)"
     type: vless
     server: 196.242.10.64
     port: 443
@@ -65,63 +66,31 @@ proxies:
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "firefox"
-  - name: "🇸🇨_塞舌尔 (9)"
-    type: vless
-    server: 196.242.10.38
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
-    tls: true
-    servername: "15b171g.nl7.h1clayd.click"
-    sni: "15b171g.nl7.h1clayd.click"
-    skip-cert-verify: false
-    udp: true
     client-fingerprint: "chrome"
-  - name: "16.51.53.116:16082"
+  - name: "210.8.69.101:808"
     type: http
-    server: 16.51.53.116
-    port: 16082
+    server: 210.8.69.101
+    port: 808
     # full params preserved via source subscription
-  - name: "16.51.53.116:37101"
+  - name: "202.174.103.98:3128"
     type: http
-    server: 16.51.53.116
-    port: 37101
-    # full params preserved via source subscription
-  - name: "180.181.215.232:3128"
-    type: http
-    server: 180.181.215.232
+    server: 202.174.103.98
     port: 3128
     # full params preserved via source subscription
-  - name: "139.218.119.101:1080"
-    type: socks5
-    server: 139.218.119.101
-    port: 1080
-    # full params preserved via source subscription
-  - name: "209.38.90.115:8118"
+  - name: "114.111.151.41:80"
     type: http
-    server: 209.38.90.115
-    port: 8118
-    # full params preserved via source subscription
-  - name: "152.67.99.80:80"
-    type: http
-    server: 152.67.99.80
+    server: 114.111.151.41
     port: 80
-    # full params preserved via source subscription
-  - name: "172.105.166.114:31282"
-    type: http
-    server: 172.105.166.114
-    port: 31282
     # full params preserved via source subscription
   - name: "170.64.170.204:1080"
     type: http
     server: 170.64.170.204
     port: 1080
     # full params preserved via source subscription
-  - name: "103.248.47.230:1080"
-    type: socks5
-    server: 103.248.47.230
-    port: 1080
+  - name: "172.105.166.114:31282"
+    type: http
+    server: 172.105.166.114
+    port: 31282
     # full params preserved via source subscription
   - name: "51.161.137.166:8080"
     type: http
@@ -159,22 +128,17 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2079106498"
-      - "hysteria2-2115442924"
       - "🇦🇺139754"
       - "澳大利亚 002"
       - "澳大利亚 015"
       - "澳大利亚 026"
-      - "🇸🇨_塞舌尔 (36)"
+      - "@VPsave"
       - "🇸🇨_塞舌尔 (9)"
-      - "16.51.53.116:16082"
-      - "16.51.53.116:37101"
-      - "180.181.215.232:3128"
-      - "139.218.119.101:1080"
-      - "209.38.90.115:8118"
-      - "152.67.99.80:80"
-      - "172.105.166.114:31282"
+      - "210.8.69.101:808"
+      - "202.174.103.98:3128"
+      - "114.111.151.41:80"
       - "170.64.170.204:1080"
-      - "103.248.47.230:1080"
+      - "172.105.166.114:31282"
       - "51.161.137.166:8080"
       - "103.83.19.126:80"
       - "103.162.154.3:8888"
