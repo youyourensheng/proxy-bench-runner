@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 11 nodes
+# 协议-AnyTLS | 16 nodes
 proxies:
   - name: "🇹🇼_TW_台湾_IPV4"
     type: anytls
@@ -8,16 +8,6 @@ proxies:
     tls: true
     servername: "px.ads.linkedin.com"
     sni: "px.ads.linkedin.com"
-    skip-cert-verify: true
-    client-fingerprint: "chrome"
-  - name: "🇹🇼_TW_台湾_IPV4 (2)"
-    type: anytls
-    server: a54ge.df6h451rh.xin
-    port: 443
-    password: "0324fbc29561"
-    tls: true
-    servername: "docs.microsoft.com"
-    sni: "docs.microsoft.com"
     skip-cert-verify: true
     client-fingerprint: "chrome"
   - name: "🇭🇰_HK_香港_IPV4"
@@ -30,7 +20,7 @@ proxies:
     sni: "images.ctfassets.net"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "🇹🇼_TW_台湾_IPV4 (3)"
+  - name: "🇹🇼_TW_台湾_IPV4 (2)"
     type: anytls
     server: rtifgjdr.df6h451rh.xin
     port: 443
@@ -57,7 +47,16 @@ proxies:
     servername: "images.ctfassets.net"
     sni: "images.ctfassets.net"
     skip-cert-verify: true
-  - name: "🇹🇼 台湾3|@ripaojiedian"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
+    type: anytls
+    server: a54ge.df6h451rh.xin
+    port: 443
+    password: "0324fbc29561"
+    sni: "docs.microsoft.com"
+    skip-cert-verify: true
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 2"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
@@ -65,7 +64,63 @@ proxies:
     sni: "px.ads.linkedin.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇫🇷 法国 | FRA 6"
+  - name: "🇩🇪 德国 | DEU 10"
+    type: anytls
+    server: de004.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    sni: "de004.fjolskylduoryggisverndar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇬🇧 英国 | GBR 2"
+    type: anytls
+    server: gb002.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    sni: "gb002.fjolskylduoryggisverndar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇬🇧 英国2|@ripaojiedian"
+    type: anytls
+    server: gb011.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    sni: "gb011.fjolskylduoryggisverndar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇸🇬 新加坡|@ripaojiedian"
+    type: anytls
+    server: sg001.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    sni: "sg001.fjolskylduoryggisverndar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸US_5|1.8MB/s"
+    type: anytls
+    server: us014.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    sni: "us014.fjolskylduoryggisverndar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国|@ripaojiedian"
+    type: anytls
+    server: us010.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    sni: "us010.fjolskylduoryggisverndar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇭🇰 香港|@ripaojiedian"
+    type: anytls
+    server: hk002.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    sni: "hk002.fjolskylduoryggisverndar.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇫🇷 法国 | FRA 3"
     type: anytls
     server: ip5.934618.xyz
     port: 23550
@@ -73,28 +128,12 @@ proxies:
     sni: "ip5.934618.xyz"
     skip-cert-verify: true
     udp: true
-  - name: "🇨🇦 加拿大 | CAN"
+  - name: "🇦🇹 奥地利 | AUT"
     type: anytls
-    server: im.lovehk.xyz
-    port: 443
-    password: "760fee73-e5fa-49ee-8609-a931498e8c25"
-    sni: "im.lovehk.xyz"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇭🇰 香港 | HKG 3"
-    type: anytls
-    server: signal.lovehk.xyz
-    port: 443
-    password: "b7258092-f3c8-4e60-84a0-4277f8f50141"
-    sni: "signal.lovehk.xyz"
-    skip-cert-verify: true
-    udp: true
-  - name: "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN"
-    type: anytls
-    server: theme.lovehk.xyz
-    port: 443
-    password: "760fee73-e5fa-49ee-8609-a931498e8c25"
-    sni: "theme.lovehk.xyz"
+    server: cc52sqo0e.zf-node.552213.xyz
+    port: 5104
+    password: "604e63be-a4bc-45da-a6c0-d7910f304f2f"
+    sni: "at-ssl.552213.xyz"
     skip-cert-verify: true
     udp: true
 
@@ -103,16 +142,21 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇹🇼_TW_台湾_IPV4"
-      - "🇹🇼_TW_台湾_IPV4 (2)"
       - "🇭🇰_HK_香港_IPV4"
-      - "🇹🇼_TW_台湾_IPV4 (3)"
+      - "🇹🇼_TW_台湾_IPV4 (2)"
       - "🇭🇰_HK_香港_IPV4 (2)"
       - "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
-      - "🇹🇼 台湾3|@ripaojiedian"
-      - "🇫🇷 法国 | FRA 6"
-      - "🇨🇦 加拿大 | CAN"
-      - "🇭🇰 香港 | HKG 3"
-      - "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "🇹🇼 🇨🇳 台湾 | TWN 2"
+      - "🇩🇪 德国 | DEU 10"
+      - "🇬🇧 英国 | GBR 2"
+      - "🇬🇧 英国2|@ripaojiedian"
+      - "🇸🇬 新加坡|@ripaojiedian"
+      - "🇺🇸US_5|1.8MB/s"
+      - "🇺🇸 美国|@ripaojiedian"
+      - "🇭🇰 香港|@ripaojiedian"
+      - "🇫🇷 法国 | FRA 3"
+      - "🇦🇹 奥地利 | AUT"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

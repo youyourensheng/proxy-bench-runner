@@ -1,4 +1,4 @@
-# 地区-LT | 10 nodes
+# 地区-LT | 11 nodes
 proxies:
   - name: "⚡03"
     type: ss
@@ -21,16 +21,17 @@ proxies:
     port: 9012
     # full params preserved via source subscription
   - name: "立陶宛 004"
-    type: vmess
-    server: 85.206.168.71
-    port: 30000
-    cipher: "auto"
-    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
-    alterId: "64"
-    network: "ws"
+    type: vless
+    server: 89.40.1.66
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    network: "grpc"
     tls: true
-    skip-cert-verify: true
-  - name: "立陶宛 006"
+    servername: "4f008dg.pl9.nodegate.club"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "立陶宛 005"
     type: vless
     server: 84.32.209.103
     port: 443
@@ -41,25 +42,35 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "立陶宛 010"
+    type: vmess
+    server: 85.206.168.71
+    port: 30000
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "84.55.46.85:8000"
+    type: http
+    server: 84.55.46.85
+    port: 8000
+    # full params preserved via source subscription
   - name: "88.119.139.237:53281"
     type: http
     server: 88.119.139.237
     port: 53281
     # full params preserved via source subscription
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
-    # full params preserved via source subscription
-  - name: "78.63.115.20:8899"
-    type: socks5
-    server: 78.63.115.20
-    port: 8899
-    # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
+    # full params preserved via source subscription
+  - name: "89.116.173.233:2224"
+    type: http
+    server: 89.116.173.233
+    port: 2224
     # full params preserved via source subscription
 
 proxy-groups:
@@ -71,11 +82,12 @@ proxy-groups:
       - "⚡02"
       - "⚡03"
       - "立陶宛 004"
-      - "立陶宛 006"
+      - "立陶宛 005"
+      - "立陶宛 010"
+      - "84.55.46.85:8000"
       - "88.119.139.237:53281"
-      - "84.55.46.85:8080"
-      - "78.63.115.20:8899"
       - "193.216.224.108:8192"
+      - "89.116.173.233:2224"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

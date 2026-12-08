@@ -1,4 +1,4 @@
-# 地区-AT | 16 nodes
+# 地区-AT | 17 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -34,7 +34,7 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "欧洲 003"
+  - name: "欧洲 002"
     type: vmess
     server: 154.47.19.225
     port: 1270
@@ -44,7 +44,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "荷兰 053"
+  - name: "荷兰 044"
     type: vless
     server: 193.219.97.198
     port: 443
@@ -83,30 +83,35 @@ proxies:
     server: 62.99.138.162
     port: 80
     # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
   - name: "213.33.126.130:80"
     type: http
     server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
-  - name: "178.189.56.158:4153"
+  - name: "213.143.113.82:80"
     type: http
-    server: 178.189.56.158
-    port: 4153
+    server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
+  - name: "95.163.153.221:1080"
+    type: http
+    server: 95.163.153.221
+    port: 1080
+    # full params preserved via source subscription
+  - name: "83.218.186.22:5678"
+    type: socks5
+    server: 83.218.186.22
+    port: 5678
+    # full params preserved via source subscription
+  - name: "80.64.140.192:31337"
+    type: http
+    server: 80.64.140.192
+    port: 31337
     # full params preserved via source subscription
   - name: "185.196.178.238:60606"
-    type: socks5
+    type: http
     server: 185.196.178.238
     port: 60606
-    # full params preserved via source subscription
-  - name: "90.146.196.18:8080"
-    type: http
-    server: 90.146.196.18
-    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -119,16 +124,17 @@ proxy-groups:
       - "🇦🇹"
       - "🇦🇹"
       - "罗马尼亚 002"
-      - "欧洲 003"
-      - "荷兰 053"
+      - "欧洲 002"
+      - "荷兰 044"
       - "🇦🇹_奥地利"
       - "🇦🇹_奥地利 (2)"
       - "62.99.138.162:80"
-      - "213.143.113.82:80"
       - "213.33.126.130:80"
-      - "178.189.56.158:4153"
+      - "213.143.113.82:80"
+      - "95.163.153.221:1080"
+      - "83.218.186.22:5678"
+      - "80.64.140.192:31337"
       - "185.196.178.238:60606"
-      - "90.146.196.18:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

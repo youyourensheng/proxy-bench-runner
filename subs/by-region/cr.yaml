@@ -9,7 +9,7 @@ proxies:
     alterId: "0"
     network: "ws"
     tls: true
-    skip-cert-verify: true
+    skip-cert-verify: false
   - name: "哥斯达黎加 002"
     type: vmess
     server: 190.93.246.4
@@ -40,6 +40,11 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "186.15.187.158:999"
+    type: http
+    server: 186.15.187.158
+    port: 999
+    # full params preserved via source subscription
   - name: "38.210.160.159:8080"
     type: http
     server: 38.210.160.159
@@ -50,11 +55,6 @@ proxies:
     server: 190.61.84.166
     port: 9812
     # full params preserved via source subscription
-  - name: "181.78.182.149:999"
-    type: http
-    server: 181.78.182.149
-    port: 999
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CR"
@@ -64,9 +64,9 @@ proxy-groups:
       - "哥斯达黎加 002"
       - "哥斯达黎加 003"
       - "哥斯达黎加 004"
+      - "186.15.187.158:999"
       - "38.210.160.159:8080"
       - "190.61.84.166:9812"
-      - "181.78.182.149:999"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

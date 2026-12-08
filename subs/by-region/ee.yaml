@@ -1,4 +1,4 @@
-# 地区-EE | 7 nodes
+# 地区-EE | 6 nodes
 proxies:
   - name: "爱沙尼亚 001"
     type: vless
@@ -11,18 +11,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "爱沙尼亚 002"
-    type: vless
-    server: 107.150.93.52
-    port: 443
-    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
-    network: "xhttp"
-    tls: true
-    servername: "30b206c7.ferrin.uk"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "捷克 011"
+  - name: "捷克 002"
     type: vless
     server: 95.85.224.3
     port: 8443
@@ -67,10 +56,10 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "45.67.128.75:1080"
+  - name: "185.36.142.237:40000"
     type: http
-    server: 45.67.128.75
-    port: 1080
+    server: 185.36.142.237
+    port: 40000
     # full params preserved via source subscription
 
 proxy-groups:
@@ -78,12 +67,11 @@ proxy-groups:
     type: url-test
     proxies:
       - "爱沙尼亚 001"
-      - "爱沙尼亚 002"
-      - "捷克 011"
+      - "捷克 002"
       - "🇪🇪_爱沙尼亚"
       - "🇪🇪_爱沙尼亚 (2)"
       - "🇳🇱_荷兰 (17)"
-      - "45.67.128.75:1080"
+      - "185.36.142.237:40000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

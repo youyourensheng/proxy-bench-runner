@@ -1,6 +1,20 @@
-# 地区-SE | 25 nodes
+# 地区-SE | 38 nodes
 proxies:
-  - name: "vless-1960820239"
+  - name: "shadowsocks-1959070397"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "hysteria2-1908518020"
+    type: hysteria2
+    server: 50.7.38.243
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    skip-cert-verify: true
+  - name: "vless-2092013899"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -10,14 +24,41 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: false
     udp: true
-  - name: "hysteria2-2119467294"
-    type: hysteria2
-    server: 31.77.158.10
-    port: 5442
-    password: "e2deb670-12ed-400b-b962-a8d7bedc4c25"
-    sni: "fi.stopurban.ru"
+  - name: "vless-2102602336"
+    type: vless
+    server: 62.93.166.155
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vmess-2069756930"
+    type: vmess
+    server: 138.199.55.230
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
     skip-cert-verify: false
-  - name: "vless-2080614540"
+    udp: true
+  - name: "vless-2078009927"
+    type: vless
+    server: 62.93.166.168
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "vless-2008694964"
     type: vless
     server: 138.199.55.246
     port: 52014
@@ -27,42 +68,34 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
+    client-fingerprint: "random"
+  - name: "vless-2109431583"
+    type: vless
+    server: 150.241.75.79
+    port: 443
+    uuid: "24073efa-b561-4a0f-bc4c-7ef4e73f641c"
+    network: "tcp"
+    tls: true
+    servername: "latvia-1.shared-download.vip"
+    flow: "xtls-rprx-vision"
+    udp: true
     client-fingerprint: "chrome"
   - name: "@appsooner"
     type: ss
     server: 51.21.253.12
     port: 58317
     # full params preserved via source subscription
-  - name: "🇸🇪"
+  - name: "@filembad"
     type: ss
-    server: 138.199.55.243
-    port: 19999
+    server: 13.53.207.180
+    port: 5151
     # full params preserved via source subscription
   - name: "@daredevill_404"
     type: ss
     server: 172.238.244.13
     port: 17000
     # full params preserved via source subscription
-  - name: "瑞典 006"
-    type: vmess
-    server: 185.146.173.25
-    port: 80
-    cipher: "auto"
-    uuid: "e3cb5c38-1168-46ad-aec4-62ffd3614690"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "瑞典 007"
-    type: vmess
-    server: 37.120.209.126
-    port: 31002
-    cipher: "auto"
-    uuid: "dc0cf22d-e35c-4b77-8924-977f6844909b"
-    alterId: "64"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "西班牙 003"
+  - name: "西班牙 002"
     type: vmess
     server: 62.93.166.184
     port: 1270
@@ -72,7 +105,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "瑞典 009"
+  - name: "瑞典 002"
     type: vless
     server: 185.146.173.59
     port: 80
@@ -82,7 +115,7 @@ proxies:
     servername: "digi--v2raycncfs.RadioTeHran.oRG."
     skip-cert-verify: false
     udp: true
-  - name: "伊朗 093"
+  - name: "伊朗 087"
     type: vless
     server: 46.249.103.67
     port: 443
@@ -91,7 +124,18 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "瑞典 014"
+  - name: "巴西 016"
+    type: vless
+    server: 177.3.209.36
+    port: 443
+    uuid: "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
+    network: "ws"
+    tls: true
+    servername: "se3.mmgse.dynv6.net"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "瑞典 008"
     type: vless
     server: 185.146.173.37
     port: 8080
@@ -101,7 +145,7 @@ proxies:
     servername: "xn--047h.iman-v2ray.sbs."
     skip-cert-verify: false
     udp: true
-  - name: "瑞典 016"
+  - name: "瑞典 011"
     type: vless
     server: 185.146.173.20
     port: 80
@@ -111,14 +155,48 @@ proxies:
     servername: "AERo.SHoKR.DE"
     skip-cert-verify: false
     udp: true
-  - name: "@vpnbaz"
-    type: hysteria2
-    server: 50.7.38.243
+  - name: "瑞典 018"
+    type: vmess
+    server: 185.146.173.25
+    port: 80
+    cipher: "auto"
+    uuid: "e3cb5c38-1168-46ad-aec4-62ffd3614690"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "瑞典 019"
+    type: vmess
+    server: 37.120.209.126
+    port: 31002
+    cipher: "auto"
+    uuid: "dc0cf22d-e35c-4b77-8924-977f6844909b"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "🇸🇪SE_1|2.9MB/s"
+    type: http
+    server: 149.50.216.65
     port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    tls: false
-    sni: "promo.betust.net"
-    skip-cert-verify: false
+    tls: true
+    skip-cert-verify: true
+  - name: "🇩🇪DE_9|2.7MB/s"
+    type: http
+    server: 77.221.136.60
+    port: 8443
+    tls: true
+    skip-cert-verify: true
+  - name: "🇸🇪 瑞典 | SWE"
+    type: vless
+    server: 94.185.83.38
+    port: 443
+    uuid: "c1e03378-a52a-0002-898a-1edd57c26ed5"
+    network: "tcp"
+    tls: true
+    servername: "brointelengence.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "🇸🇪_瑞典 (8)"
     type: vless
     server: 77.221.138.243
@@ -143,88 +221,119 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "🇸🇪_瑞典"
-    type: vless
-    server: 94.185.83.38
-    port: 443
-    uuid: "e7fcb8cf-318b-0002-bf77-890dda2ca769"
-    tls: true
-    servername: "key-master-saver.com"
-    sni: "key-master-saver.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "194.154.25.145:8081"
+  - name: "194.14.207.87:8001"
     type: http
-    server: 194.154.25.145
-    port: 8081
+    server: 194.14.207.87
+    port: 8001
     # full params preserved via source subscription
-  - name: "46.246.92.224:1080"
+  - name: "217.64.149.146:8118"
     type: http
-    server: 46.246.92.224
+    server: 217.64.149.146
+    port: 8118
+    # full params preserved via source subscription
+  - name: "213.165.34.255:1080"
+    type: http
+    server: 213.165.34.255
     port: 1080
     # full params preserved via source subscription
-  - name: "77.221.136.153:1080"
+  - name: "132.243.246.97:8443"
     type: http
-    server: 77.221.136.153
-    port: 1080
+    server: 132.243.246.97
+    port: 8443
     # full params preserved via source subscription
-  - name: "89.169.35.179:10800"
+  - name: "109.120.156.237:3128"
     type: http
-    server: 89.169.35.179
-    port: 10800
-    # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
-    type: http
-    server: 176.74.197.163
-    port: 36918
+    server: 109.120.156.237
+    port: 3128
     # full params preserved via source subscription
   - name: "185.6.9.176:8072"
     type: http
     server: 185.6.9.176
     port: 8072
     # full params preserved via source subscription
+  - name: "188.150.28.166:3128"
+    type: http
+    server: 188.150.28.166
+    port: 3128
+    # full params preserved via source subscription
+  - name: "46.39.105.157:8080"
+    type: http
+    server: 46.39.105.157
+    port: 8080
+    # full params preserved via source subscription
+  - name: "62.60.186.155:8080"
+    type: http
+    server: 62.60.186.155
+    port: 8080
+    # full params preserved via source subscription
   - name: "176.74.192.44:24822"
     type: http
     server: 176.74.192.44
     port: 24822
     # full params preserved via source subscription
-  - name: "213.21.254.26:1081"
+  - name: "176.74.197.163:36918"
     type: http
-    server: 213.21.254.26
-    port: 1081
+    server: 176.74.197.163
+    port: 36918
+    # full params preserved via source subscription
+  - name: "193.23.200.117:1091"
+    type: socks5
+    server: 193.23.200.117
+    port: 1091
+    # full params preserved via source subscription
+  - name: "193.23.200.117:1085"
+    type: socks5
+    server: 193.23.200.117
+    port: 1085
+    # full params preserved via source subscription
+  - name: "193.23.200.117:1084"
+    type: socks5
+    server: 193.23.200.117
+    port: 1084
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-1960820239"
-      - "hysteria2-2119467294"
-      - "vless-2080614540"
+      - "shadowsocks-1959070397"
+      - "hysteria2-1908518020"
+      - "vless-2092013899"
+      - "vless-2102602336"
+      - "vmess-2069756930"
+      - "vless-2078009927"
+      - "vless-2008694964"
+      - "vless-2109431583"
       - "@appsooner"
-      - "🇸🇪"
+      - "@filembad"
       - "@daredevill_404"
-      - "瑞典 006"
-      - "瑞典 007"
-      - "西班牙 003"
-      - "瑞典 009"
-      - "伊朗 093"
-      - "瑞典 014"
-      - "瑞典 016"
-      - "@vpnbaz"
+      - "西班牙 002"
+      - "瑞典 002"
+      - "伊朗 087"
+      - "巴西 016"
+      - "瑞典 008"
+      - "瑞典 011"
+      - "瑞典 018"
+      - "瑞典 019"
+      - "🇸🇪SE_1|2.9MB/s"
+      - "🇩🇪DE_9|2.7MB/s"
+      - "🇸🇪 瑞典 | SWE"
       - "🇸🇪_瑞典 (8)"
       - "🇸🇪_瑞典 (10)"
-      - "🇸🇪_瑞典"
-      - "194.154.25.145:8081"
-      - "46.246.92.224:1080"
-      - "77.221.136.153:1080"
-      - "89.169.35.179:10800"
-      - "176.74.197.163:36918"
+      - "194.14.207.87:8001"
+      - "217.64.149.146:8118"
+      - "213.165.34.255:1080"
+      - "132.243.246.97:8443"
+      - "109.120.156.237:3128"
       - "185.6.9.176:8072"
+      - "188.150.28.166:3128"
+      - "46.39.105.157:8080"
+      - "62.60.186.155:8080"
       - "176.74.192.44:24822"
-      - "213.21.254.26:1081"
+      - "176.74.197.163:36918"
+      - "193.23.200.117:1091"
+      - "193.23.200.117:1085"
+      - "193.23.200.117:1084"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

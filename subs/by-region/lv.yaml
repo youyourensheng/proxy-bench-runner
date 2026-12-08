@@ -1,4 +1,4 @@
-# 地区-LV | 15 nodes
+# 地区-LV | 18 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -24,6 +24,17 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
+  - name: "瑞士 006"
+    type: vless
+    server: 91.108.189.10
+    port: 443
+    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
+    network: "grpc"
+    tls: true
+    servername: "91-108-189-10.sslip.io"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "🇱🇻_拉脱维亚 (2)"
     type: vless
     server: 31.56.117.64
@@ -60,40 +71,50 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "87.226.22.225:80"
-    type: http
-    server: 87.226.22.225
-    port: 80
-    # full params preserved via source subscription
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
     port: 80
-    # full params preserved via source subscription
-  - name: "46.8.64.58:1080"
-    type: http
-    server: 46.8.64.58
-    port: 1080
-    # full params preserved via source subscription
-  - name: "31.58.78.147:1080"
-    type: socks5
-    server: 31.58.78.147
-    port: 1080
     # full params preserved via source subscription
   - name: "159.148.146.65:5678"
     type: socks5
     server: 159.148.146.65
     port: 5678
     # full params preserved via source subscription
+  - name: "195.13.182.212:20612"
+    type: http
+    server: 195.13.182.212
+    port: 20612
+    # full params preserved via source subscription
   - name: "195.13.182.210:443"
     type: socks5
     server: 195.13.182.210
     port: 443
     # full params preserved via source subscription
-  - name: "85.31.96.14:9150"
+  - name: "46.8.64.58:1080"
     type: http
-    server: 85.31.96.14
-    port: 9150
+    server: 46.8.64.58
+    port: 1080
+    # full params preserved via source subscription
+  - name: "31.170.17.141:4153"
+    type: http
+    server: 31.170.17.141
+    port: 4153
+    # full params preserved via source subscription
+  - name: "195.123.212.87:3056"
+    type: http
+    server: 195.123.212.87
+    port: 3056
+    # full params preserved via source subscription
+  - name: "195.13.169.219:4153"
+    type: http
+    server: 195.13.169.219
+    port: 4153
+    # full params preserved via source subscription
+  - name: "195.13.182.212:443"
+    type: socks5
+    server: 195.13.182.212
+    port: 443
     # full params preserved via source subscription
   - name: "195.13.182.210:8080"
     type: socks5
@@ -109,16 +130,19 @@ proxy-groups:
       - "⚡03"
       - "⚡02"
       - "拉脱维亚 001"
+      - "瑞士 006"
       - "🇱🇻_拉脱维亚 (2)"
       - "🇱🇻_拉脱维亚 (3)"
       - "🇱🇻_拉脱维亚 (4)"
-      - "87.226.22.225:80"
       - "77.38.244.214:80"
-      - "46.8.64.58:1080"
-      - "31.58.78.147:1080"
       - "159.148.146.65:5678"
+      - "195.13.182.212:20612"
       - "195.13.182.210:443"
-      - "85.31.96.14:9150"
+      - "46.8.64.58:1080"
+      - "31.170.17.141:4153"
+      - "195.123.212.87:3056"
+      - "195.13.169.219:4153"
+      - "195.13.182.212:443"
       - "195.13.182.210:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

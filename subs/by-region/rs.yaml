@@ -1,20 +1,20 @@
-# 地区-RS | 17 nodes
+# 地区-RS | 24 nodes
 proxies:
-  - name: "荷兰 005"
+  - name: "荷兰 006"
     type: trojan
     server: 45.130.125.75
     port: 443
     password: "humanity"
     network: "ws"
     sni: "www.calmlunch.com"
-  - name: "荷兰 006"
+  - name: "荷兰 007"
     type: trojan
     server: 45.130.125.32
     port: 443
     password: "humanity"
     network: "ws"
     sni: "www.calmloud.com"
-  - name: "荷兰 010"
+  - name: "荷兰 011"
     type: vless
     server: 45.130.125.229
     port: 443
@@ -24,17 +24,7 @@ proxies:
     servername: "octopusss5.info"
     skip-cert-verify: false
     udp: true
-  - name: "塞尔维亚 001"
-    type: vmess
-    server: 152.89.160.10
-    port: 30000
-    cipher: "auto"
-    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
-    alterId: "64"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "荷兰 040"
+  - name: "荷兰 033"
     type: vless
     server: 45.130.125.160
     port: 443
@@ -45,7 +35,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "荷兰 052"
+  - name: "荷兰 043"
     type: vless
     server: 45.130.125.158
     port: 443
@@ -56,7 +46,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "荷兰 054"
+  - name: "荷兰 045"
     type: vless
     server: 45.130.125.66
     port: 443
@@ -67,7 +57,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "荷兰 055"
+  - name: "荷兰 046"
     type: vless
     server: 45.130.125.6
     port: 443
@@ -78,7 +68,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "荷兰 056"
+  - name: "荷兰 047"
     type: vless
     server: 45.130.125.76
     port: 8443
@@ -88,7 +78,7 @@ proxies:
     servername: "drrfddgbv.turbooserver.net.tr"
     skip-cert-verify: false
     udp: true
-  - name: "荷兰 058"
+  - name: "荷兰 050"
     type: vless
     server: 45.130.125.0
     port: 443
@@ -98,7 +88,7 @@ proxies:
     servername: "ads.ruangguru.com.cyylr.eu.cc"
     skip-cert-verify: false
     udp: true
-  - name: "荷兰 060"
+  - name: "荷兰 052"
     type: vless
     server: 45.130.125.76
     port: 2096
@@ -109,9 +99,29 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "塞尔维亚 001"
+    type: vmess
+    server: 152.89.160.10
+    port: 30000
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
   - name: "212.200.223.89:8080"
     type: http
     server: 212.200.223.89
+    port: 8080
+    # full params preserved via source subscription
+  - name: "82.117.211.42:8085"
+    type: http
+    server: 82.117.211.42
+    port: 8085
+    # full params preserved via source subscription
+  - name: "87.250.63.90:8080"
+    type: http
+    server: 87.250.63.90
     port: 8080
     # full params preserved via source subscription
   - name: "95.140.113.74:6666"
@@ -124,43 +134,75 @@ proxies:
     server: 77.46.138.233
     port: 8080
     # full params preserved via source subscription
-  - name: "87.250.63.90:8080"
-    type: http
-    server: 87.250.63.90
-    port: 8080
-    # full params preserved via source subscription
   - name: "109.245.231.73:8192"
     type: http
     server: 109.245.231.73
     port: 8192
+    # full params preserved via source subscription
+  - name: "93.87.38.20:1090"
+    type: http
+    server: 93.87.38.20
+    port: 1090
+    # full params preserved via source subscription
+  - name: "79.101.45.94:54037"
+    type: http
+    server: 79.101.45.94
+    port: 54037
     # full params preserved via source subscription
   - name: "87.250.63.90:80"
     type: http
     server: 87.250.63.90
     port: 80
     # full params preserved via source subscription
+  - name: "92.42.248.130:8888"
+    type: http
+    server: 92.42.248.130
+    port: 8888
+    # full params preserved via source subscription
+  - name: "109.111.251.158:6666"
+    type: http
+    server: 109.111.251.158
+    port: 6666
+    # full params preserved via source subscription
+  - name: "178.253.203.53:8888"
+    type: http
+    server: 178.253.203.53
+    port: 8888
+    # full params preserved via source subscription
+  - name: "79.101.45.94:56921"
+    type: http
+    server: 79.101.45.94
+    port: 56921
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-RS"
     type: url-test
     proxies:
-      - "荷兰 005"
       - "荷兰 006"
-      - "荷兰 010"
-      - "塞尔维亚 001"
-      - "荷兰 040"
+      - "荷兰 007"
+      - "荷兰 011"
+      - "荷兰 033"
+      - "荷兰 043"
+      - "荷兰 045"
+      - "荷兰 046"
+      - "荷兰 047"
+      - "荷兰 050"
       - "荷兰 052"
-      - "荷兰 054"
-      - "荷兰 055"
-      - "荷兰 056"
-      - "荷兰 058"
-      - "荷兰 060"
+      - "塞尔维亚 001"
       - "212.200.223.89:8080"
+      - "82.117.211.42:8085"
+      - "87.250.63.90:8080"
       - "95.140.113.74:6666"
       - "77.46.138.233:8080"
-      - "87.250.63.90:8080"
       - "109.245.231.73:8192"
+      - "93.87.38.20:1090"
+      - "79.101.45.94:54037"
       - "87.250.63.90:80"
+      - "92.42.248.130:8888"
+      - "109.111.251.158:6666"
+      - "178.253.203.53:8888"
+      - "79.101.45.94:56921"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

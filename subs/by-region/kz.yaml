@@ -1,5 +1,27 @@
-# 地区-KZ | 14 nodes
+# 地区-KZ | 21 nodes
 proxies:
+  - name: "vless-2121796924"
+    type: vless
+    server: 196.198.111.198
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    network: "tcp"
+    tls: true
+    servername: "6b128932-v4.cervantes.org.uk"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+  - name: "vless-2104557476"
+    type: vless
+    server: 196.198.111.229
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    network: "tcp"
+    tls: true
+    servername: "6b128932-v4.cervantes.org.uk"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
   - name: "罗马尼亚 001"
     type: vmess
     server: 45.82.31.164
@@ -9,7 +31,7 @@ proxies:
     alterId: "0"
     network: "http"
     tls: false
-  - name: "哈萨克斯坦 001"
+  - name: "哈萨克斯坦 002"
     type: vmess
     server: 217.76.64.195
     port: 443
@@ -19,7 +41,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "哈萨克斯坦 002"
+  - name: "哈萨克斯坦 003"
     type: vmess
     server: 92.46.108.106
     port: 80
@@ -41,44 +63,29 @@ proxies:
     sni: "3h-kazakhstan1.09vpn.com"
     skip-cert-verify: false
     udp: true
-  - name: "82.115.62.140:81"
+  - name: "91.185.20.162:8080"
     type: http
-    server: 82.115.62.140
-    port: 81
+    server: 91.185.20.162
+    port: 8080
     # full params preserved via source subscription
-  - name: "92.240.243.117:81"
+  - name: "37.151.124.215:3128"
     type: http
-    server: 92.240.243.117
-    port: 81
+    server: 37.151.124.215
+    port: 3128
+    # full params preserved via source subscription
+  - name: "188.241.217.138:3128"
+    type: http
+    server: 188.241.217.138
+    port: 3128
     # full params preserved via source subscription
   - name: "87.255.200.108:60080"
     type: http
     server: 87.255.200.108
     port: 60080
     # full params preserved via source subscription
-  - name: "31.169.30.214:1080"
-    type: socks5
-    server: 31.169.30.214
-    port: 1080
-    # full params preserved via source subscription
-  - name: "91.231.67.219:1080"
-    type: socks5
-    server: 91.231.67.219
-    port: 1080
-    # full params preserved via source subscription
-  - name: "91.229.151.118:8080"
+  - name: "92.46.70.174:1080"
     type: http
-    server: 91.229.151.118
-    port: 8080
-    # full params preserved via source subscription
-  - name: "91.207.75.98:3128"
-    type: http
-    server: 91.207.75.98
-    port: 3128
-    # full params preserved via source subscription
-  - name: "212.154.248.46:1080"
-    type: socks5
-    server: 212.154.248.46
+    server: 92.46.70.174
     port: 1080
     # full params preserved via source subscription
   - name: "88.204.134.234:1080"
@@ -86,30 +93,77 @@ proxies:
     server: 88.204.134.234
     port: 1080
     # full params preserved via source subscription
-  - name: "5.180.40.55:1080"
+  - name: "213.148.6.12:7777"
     type: socks5
-    server: 5.180.40.55
+    server: 213.148.6.12
+    port: 7777
+    # full params preserved via source subscription
+  - name: "91.229.151.118:8080"
+    type: http
+    server: 91.229.151.118
+    port: 8080
+    # full params preserved via source subscription
+  - name: "46.235.83.76:1080"
+    type: socks5
+    server: 46.235.83.76
     port: 1080
+    # full params preserved via source subscription
+  - name: "93.185.74.214:8088"
+    type: http
+    server: 93.185.74.214
+    port: 8088
+    # full params preserved via source subscription
+  - name: "79.142.95.90:55443"
+    type: http
+    server: 79.142.95.90
+    port: 55443
+    # full params preserved via source subscription
+  - name: "82.200.150.194:443"
+    type: http
+    server: 82.200.150.194
+    port: 443
+    # full params preserved via source subscription
+  - name: "90.156.230.224:3128"
+    type: http
+    server: 90.156.230.224
+    port: 3128
+    # full params preserved via source subscription
+  - name: "95.56.254.139:3128"
+    type: http
+    server: 95.56.254.139
+    port: 3128
+    # full params preserved via source subscription
+  - name: "95.57.216.118:8080"
+    type: http
+    server: 95.57.216.118
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KZ"
     type: url-test
     proxies:
+      - "vless-2121796924"
+      - "vless-2104557476"
       - "罗马尼亚 001"
-      - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
+      - "哈萨克斯坦 003"
       - "🇰🇿_哈萨克斯坦"
-      - "82.115.62.140:81"
-      - "92.240.243.117:81"
+      - "91.185.20.162:8080"
+      - "37.151.124.215:3128"
+      - "188.241.217.138:3128"
       - "87.255.200.108:60080"
-      - "31.169.30.214:1080"
-      - "91.231.67.219:1080"
-      - "91.229.151.118:8080"
-      - "91.207.75.98:3128"
-      - "212.154.248.46:1080"
+      - "92.46.70.174:1080"
       - "88.204.134.234:1080"
-      - "5.180.40.55:1080"
+      - "213.148.6.12:7777"
+      - "91.229.151.118:8080"
+      - "46.235.83.76:1080"
+      - "93.185.74.214:8088"
+      - "79.142.95.90:55443"
+      - "82.200.150.194:443"
+      - "90.156.230.224:3128"
+      - "95.56.254.139:3128"
+      - "95.57.216.118:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
