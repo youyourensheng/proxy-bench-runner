@@ -1,4 +1,4 @@
-# 地区-RS | 19 nodes
+# 地区-RS | 18 nodes
 proxies:
   - name: "vless-2128555768"
     type: vless
@@ -54,11 +54,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "82.117.211.42:8085"
-    type: http
-    server: 82.117.211.42
-    port: 8085
-    # full params preserved via source subscription
   - name: "195.178.56.37:8080"
     type: http
     server: 195.178.56.37
@@ -73,11 +68,6 @@ proxies:
     type: http
     server: 87.250.63.90
     port: 8080
-    # full params preserved via source subscription
-  - name: "95.140.118.34:1080"
-    type: socks5
-    server: 95.140.118.34
-    port: 1080
     # full params preserved via source subscription
   - name: "109.245.231.73:8192"
     type: http
@@ -114,6 +104,11 @@ proxies:
     server: 178.254.138.209
     port: 8080
     # full params preserved via source subscription
+  - name: "188.255.237.254:6666"
+    type: http
+    server: 188.255.237.254
+    port: 6666
+    # full params preserved via source subscription
   - name: "79.101.45.94:56921"
     type: http
     server: 79.101.45.94
@@ -130,11 +125,9 @@ proxy-groups:
       - "荷兰 003"
       - "荷兰 007"
       - "塞尔维亚 001"
-      - "82.117.211.42:8085"
       - "195.178.56.37:8080"
       - "212.200.223.89:8080"
       - "87.250.63.90:8080"
-      - "95.140.118.34:1080"
       - "109.245.231.73:8192"
       - "79.101.45.94:54037"
       - "87.250.63.90:80"
@@ -142,6 +135,7 @@ proxy-groups:
       - "109.111.251.158:6666"
       - "178.253.203.53:8888"
       - "178.254.138.209:8080"
+      - "188.255.237.254:6666"
       - "79.101.45.94:56921"
     url: http://www.gstatic.com/generate_204
     interval: 300

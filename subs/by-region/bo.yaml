@@ -1,24 +1,24 @@
 # 地区-BO | 13 nodes
 proxies:
-  - name: "181.115.207.114:1080"
-    type: http
-    server: 181.115.207.114
-    port: 1080
-    # full params preserved via source subscription
-  - name: "190.186.237.103:80"
-    type: http
-    server: 190.186.237.103
-    port: 80
-    # full params preserved via source subscription
-  - name: "190.186.18.161:999"
-    type: http
-    server: 190.186.18.161
-    port: 999
+  - name: "200.105.192.6:5678"
+    type: socks5
+    server: 200.105.192.6
+    port: 5678
     # full params preserved via source subscription
   - name: "190.104.26.227:33638"
     type: socks5
     server: 190.104.26.227
     port: 33638
+    # full params preserved via source subscription
+  - name: "186.121.214.210:32650"
+    type: http
+    server: 186.121.214.210
+    port: 32650
+    # full params preserved via source subscription
+  - name: "190.104.20.82:8080"
+    type: http
+    server: 190.104.20.82
+    port: 8080
     # full params preserved via source subscription
   - name: "190.104.1.19:999"
     type: http
@@ -70,10 +70,10 @@ proxy-groups:
   - name: "地区-BO"
     type: url-test
     proxies:
-      - "181.115.207.114:1080"
-      - "190.186.237.103:80"
-      - "190.186.18.161:999"
+      - "200.105.192.6:5678"
       - "190.104.26.227:33638"
+      - "186.121.214.210:32650"
+      - "190.104.20.82:8080"
       - "190.104.1.19:999"
       - "190.104.20.84:8080"
       - "190.186.1.65:999"

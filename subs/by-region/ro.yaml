@@ -1,12 +1,5 @@
-# 地区-RO | 33 nodes
+# 地区-RO | 30 nodes
 proxies:
-  - name: "hysteria2-1854309346"
-    type: hysteria2
-    server: 185.156.44.99
-    port: 443
-    password: "gf1:gfhysteria2024"
-    sni: "google.com"
-    skip-cert-verify: true
   - name: "@Selinc"
     type: ss
     server: 82.152.132.211
@@ -125,14 +118,13 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇷🇴 罗马尼亚 | ROU #1"
+  - name: "@VPsave"
     type: hysteria2
     server: 72.5.43.195
     port: 443
     password: "9f1c560b-441f-40a4-a5fd-14b81b53838e"
     tls: false
     sni: "buch-3.turbo-tunnel.com"
-    skip-cert-verify: true
   - name: "RO_speednode_0024"
     type: http
     server: 193.176.84.24
@@ -141,80 +133,49 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "🇷🇴RO_3|1.2MB/s"
-    type: http
-    server: 193.176.84.26
-    port: 9002
-    password: "null"
-    tls: true
-    skip-cert-verify: true
-  - name: "🇷🇴RO_4|3.2MB/s"
-    type: http
-    server: 193.176.84.27
-    port: 9002
-    password: "null"
-    tls: true
-    skip-cert-verify: true
-  - name: "🇷🇴RO_5|1008KB/s"
-    type: http
-    server: 193.176.84.19
-    port: 9002
-    password: "null"
-    tls: true
-    skip-cert-verify: true
-  - name: "🇷🇴RO_7|1.1MB/s"
-    type: http
-    server: 193.176.84.20
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-  - name: "🇷🇴RO_8|3.4MB/s"
-    type: http
-    server: 193.176.84.17
-    port: 9002
-    tls: true
-    sni: "www.bing.com"
-    skip-cert-verify: true
-  - name: "🇷🇴RO_9|1.3MB/s"
-    type: http
-    server: 193.176.84.30
-    port: 9002
-    tls: true
-    sni: "www.bing.com"
-    skip-cert-verify: true
   - name: "185.128.240.2:3128"
     type: http
     server: 185.128.240.2
     port: 3128
-    # full params preserved via source subscription
-  - name: "92.86.207.198:8080"
-    type: http
-    server: 92.86.207.198
-    port: 8080
-    # full params preserved via source subscription
-  - name: "81.196.198.208:1080"
-    type: socks5
-    server: 81.196.198.208
-    port: 1080
     # full params preserved via source subscription
   - name: "86.122.222.35:8118"
     type: http
     server: 86.122.222.35
     port: 8118
     # full params preserved via source subscription
-  - name: "81.196.115.184:1080"
+  - name: "92.86.207.198:8080"
+    type: http
+    server: 92.86.207.198
+    port: 8080
+    # full params preserved via source subscription
+  - name: "89.33.93.134:20000"
+    type: http
+    server: 89.33.93.134
+    port: 20000
+    # full params preserved via source subscription
+  - name: "85.122.120.46:20000"
+    type: http
+    server: 85.122.120.46
+    port: 20000
+    # full params preserved via source subscription
+  - name: "85.122.120.119:30016"
     type: socks5
-    server: 81.196.115.184
+    server: 85.122.120.119
+    port: 30016
+    # full params preserved via source subscription
+  - name: "5.180.33.153:1080"
+    type: socks5
+    server: 5.180.33.153
     port: 1080
     # full params preserved via source subscription
-  - name: "185.247.224.57:9050"
-    type: http
-    server: 185.247.224.57
-    port: 9050
-    # full params preserved via source subscription
-  - name: "81.196.21.238:1080"
+  - name: "5.180.33.157:1080"
     type: socks5
-    server: 81.196.21.238
+    server: 5.180.33.157
+    port: 1080
+    # full params preserved via source subscription
+  - name: "81.196.198.208:1080"
+    type: socks5
+    server: 81.196.198.208
     port: 1080
     # full params preserved via source subscription
   - name: "92.80.1.202:8082"
@@ -232,12 +193,21 @@ proxies:
     server: 82.79.213.118
     port: 9812
     # full params preserved via source subscription
+  - name: "85.122.120.46:30000"
+    type: socks5
+    server: 85.122.120.46
+    port: 30000
+    # full params preserved via source subscription
+  - name: "89.33.93.134:30000"
+    type: socks5
+    server: 89.33.93.134
+    port: 30000
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-RO"
     type: url-test
     proxies:
-      - "hysteria2-1854309346"
       - "@Selinc"
       - "🇷🇴139787"
       - "法国 008"
@@ -252,24 +222,22 @@ proxy-groups:
       - "法国 054"
       - "法国 063"
       - "法国 067"
-      - "🇷🇴 罗马尼亚 | ROU #1"
+      - "@VPsave"
       - "RO_speednode_0024"
-      - "🇷🇴RO_3|1.2MB/s"
-      - "🇷🇴RO_4|3.2MB/s"
-      - "🇷🇴RO_5|1008KB/s"
-      - "🇷🇴RO_7|1.1MB/s"
-      - "🇷🇴RO_8|3.4MB/s"
-      - "🇷🇴RO_9|1.3MB/s"
       - "185.128.240.2:3128"
-      - "92.86.207.198:8080"
-      - "81.196.198.208:1080"
       - "86.122.222.35:8118"
-      - "81.196.115.184:1080"
-      - "185.247.224.57:9050"
-      - "81.196.21.238:1080"
+      - "92.86.207.198:8080"
+      - "89.33.93.134:20000"
+      - "85.122.120.46:20000"
+      - "85.122.120.119:30016"
+      - "5.180.33.153:1080"
+      - "5.180.33.157:1080"
+      - "81.196.198.208:1080"
       - "92.80.1.202:8082"
       - "82.79.29.12:8182"
       - "82.79.213.118:9812"
+      - "85.122.120.46:30000"
+      - "89.33.93.134:30000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

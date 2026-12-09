@@ -1,4 +1,4 @@
-# 地区-AU | 24 nodes
+# 地区-AU | 20 nodes
 proxies:
   - name: "vless-2079106498"
     type: vless
@@ -10,10 +10,26 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: true
     udp: true
+  - name: "vless-2135420789"
+    type: vless
+    server: 82.23.146.98
+    port: 443
+    uuid: "88d86890-9120-4c1b-bf0b-dc4f8cdd8e3c"
+    network: "tcp"
+    tls: true
+    servername: "www.oracle.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "edge"
   - name: "🇦🇺139754"
     type: ss
     server: 104.156.233.234
     port: 27116
+    # full params preserved via source subscription
+  - name: "🇦🇺240430"
+    type: ss
+    server: 1.1.1.1
+    port: 1080
     # full params preserved via source subscription
   - name: "澳大利亚 001"
     type: vmess
@@ -47,20 +63,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "@VPsave"
-    type: hysteria2
-    server: 192.9.179.140
-    port: 51000
-    password: "8b1faf91-b14b-49fb-8b48-5e836d1969ce"
-    tls: false
-    sni: "cn.cremedelamer.com"
-    skip-cert-verify: true
-  - name: "🇦🇺AU_1|1.2MB/s"
-    type: http
-    server: 103.62.50.130
-    port: 443
-    tls: true
-    skip-cert-verify: true
   - name: "🇸🇨_塞舌尔 (3)"
     type: vless
     server: 196.242.10.64
@@ -73,39 +75,14 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "16.176.232.186:29264"
-    type: http
-    server: 16.176.232.186
-    port: 29264
-    # full params preserved via source subscription
-  - name: "16.51.53.116:37101"
-    type: http
-    server: 16.51.53.116
-    port: 37101
-    # full params preserved via source subscription
   - name: "114.111.151.41:80"
     type: http
     server: 114.111.151.41
     port: 80
     # full params preserved via source subscription
-  - name: "210.8.69.101:808"
+  - name: "61.29.96.146:80"
     type: http
-    server: 210.8.69.101
-    port: 808
-    # full params preserved via source subscription
-  - name: "180.181.215.232:3128"
-    type: http
-    server: 180.181.215.232
-    port: 3128
-    # full params preserved via source subscription
-  - name: "170.64.170.204:1080"
-    type: http
-    server: 170.64.170.204
-    port: 1080
-    # full params preserved via source subscription
-  - name: "152.67.99.80:80"
-    type: http
-    server: 152.67.99.80
+    server: 61.29.96.146
     port: 80
     # full params preserved via source subscription
   - name: "61.29.96.146:8000"
@@ -113,9 +90,14 @@ proxies:
     server: 61.29.96.146
     port: 8000
     # full params preserved via source subscription
-  - name: "154.26.154.47:1080"
+  - name: "172.105.166.114:31282"
     type: http
-    server: 154.26.154.47
+    server: 172.105.166.114
+    port: 31282
+    # full params preserved via source subscription
+  - name: "170.64.170.204:1080"
+    type: http
+    server: 170.64.170.204
     port: 1080
     # full params preserved via source subscription
   - name: "103.83.19.126:80"
@@ -133,24 +115,24 @@ proxies:
     server: 103.168.86.2
     port: 8080
     # full params preserved via source subscription
-  - name: "139.99.238.83:8080"
-    type: http
-    server: 139.99.238.83
-    port: 8080
-    # full params preserved via source subscription
   - name: "115.42.2.71:53281"
     type: http
     server: 115.42.2.71
     port: 53281
     # full params preserved via source subscription
-  - name: "203.24.49.4:8989"
+  - name: "27.54.71.231:8080"
     type: http
-    server: 203.24.49.4
-    port: 8989
+    server: 27.54.71.231
+    port: 8080
     # full params preserved via source subscription
-  - name: "203.18.23.118:8080"
+  - name: "27.54.71.234:8080"
     type: http
-    server: 203.18.23.118
+    server: 27.54.71.234
+    port: 8080
+    # full params preserved via source subscription
+  - name: "103.118.33.170:8080"
+    type: http
+    server: 103.118.33.170
     port: 8080
     # full params preserved via source subscription
 
@@ -159,29 +141,25 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2079106498"
+      - "vless-2135420789"
       - "🇦🇺139754"
+      - "🇦🇺240430"
       - "澳大利亚 001"
       - "澳大利亚 014"
       - "澳大利亚 027"
-      - "@VPsave"
-      - "🇦🇺AU_1|1.2MB/s"
       - "🇸🇨_塞舌尔 (3)"
-      - "16.176.232.186:29264"
-      - "16.51.53.116:37101"
       - "114.111.151.41:80"
-      - "210.8.69.101:808"
-      - "180.181.215.232:3128"
-      - "170.64.170.204:1080"
-      - "152.67.99.80:80"
+      - "61.29.96.146:80"
       - "61.29.96.146:8000"
-      - "154.26.154.47:1080"
+      - "172.105.166.114:31282"
+      - "170.64.170.204:1080"
       - "103.83.19.126:80"
       - "103.162.154.3:8888"
       - "103.168.86.2:8080"
-      - "139.99.238.83:8080"
       - "115.42.2.71:53281"
-      - "203.24.49.4:8989"
-      - "203.18.23.118:8080"
+      - "27.54.71.231:8080"
+      - "27.54.71.234:8080"
+      - "103.118.33.170:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -19,6 +19,17 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "🇩🇰 丹麦 | DNK"
+    type: vless
+    server: 9.205.153.93
+    port: 443
+    uuid: "4001213f-540e-42b3-8b70-b812a6ae981f"
+    network: "tcp"
+    tls: true
+    servername: "www.msftconnecttest.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "🇩🇰_丹麦"
     type: vless
     server: 193.180.209.28
@@ -30,20 +41,15 @@ proxies:
     sni: "v1n3.11676767.xyz"
     skip-cert-verify: false
     udp: true
+  - name: "194.150.110.134:80"
+    type: http
+    server: 194.150.110.134
+    port: 80
+    # full params preserved via source subscription
   - name: "91.132.92.231:80"
     type: http
     server: 91.132.92.231
     port: 80
-    # full params preserved via source subscription
-  - name: "193.180.215.116:1080"
-    type: http
-    server: 193.180.215.116
-    port: 1080
-    # full params preserved via source subscription
-  - name: "92.113.147.54:1080"
-    type: socks5
-    server: 92.113.147.54
-    port: 1080
     # full params preserved via source subscription
   - name: "146.70.80.76:80"
     type: http
@@ -57,10 +63,10 @@ proxy-groups:
     proxies:
       - "法国 077"
       - "罗马尼亚 006"
+      - "🇩🇰 丹麦 | DNK"
       - "🇩🇰_丹麦"
+      - "194.150.110.134:80"
       - "91.132.92.231:80"
-      - "193.180.215.116:1080"
-      - "92.113.147.54:1080"
       - "146.70.80.76:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

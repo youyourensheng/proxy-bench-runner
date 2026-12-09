@@ -1,23 +1,18 @@
 # 地区-ME | 6 nodes
 proxies:
-  - name: "109.72.100.113:48293"
+  - name: "109.72.109.214:48293"
     type: socks5
-    server: 109.72.100.113
+    server: 109.72.109.214
     port: 48293
     # full params preserved via source subscription
-  - name: "94.102.235.131:32650"
+  - name: "94.102.228.97:32650"
     type: http
-    server: 94.102.235.131
+    server: 94.102.228.97
     port: 32650
     # full params preserved via source subscription
   - name: "94.102.234.186:32650"
     type: http
     server: 94.102.234.186
-    port: 32650
-    # full params preserved via source subscription
-  - name: "94.102.228.97:32650"
-    type: http
-    server: 94.102.228.97
     port: 32650
     # full params preserved via source subscription
   - name: "94.102.224.150:32650"
@@ -30,17 +25,22 @@ proxies:
     server: 94.102.235.118
     port: 32650
     # full params preserved via source subscription
+  - name: "94.102.237.190:32650"
+    type: http
+    server: 94.102.237.190
+    port: 32650
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ME"
     type: url-test
     proxies:
-      - "109.72.100.113:48293"
-      - "94.102.235.131:32650"
-      - "94.102.234.186:32650"
+      - "109.72.109.214:48293"
       - "94.102.228.97:32650"
+      - "94.102.234.186:32650"
       - "94.102.224.150:32650"
       - "94.102.235.118:32650"
+      - "94.102.237.190:32650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
