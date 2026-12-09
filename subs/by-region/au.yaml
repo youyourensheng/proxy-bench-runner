@@ -1,4 +1,4 @@
-# 地区-AU | 18 nodes
+# 地区-AU | 24 nodes
 proxies:
   - name: "vless-2079106498"
     type: vless
@@ -15,7 +15,7 @@ proxies:
     server: 104.156.233.234
     port: 27116
     # full params preserved via source subscription
-  - name: "澳大利亚 002"
+  - name: "澳大利亚 001"
     type: vmess
     server: 1.1.1.1
     port: 443
@@ -27,7 +27,7 @@ proxies:
     servername: "usbk.cfip.top"
     skip-cert-verify: true
     udp: true
-  - name: "澳大利亚 015"
+  - name: "澳大利亚 014"
     type: vless
     server: 172.105.169.70
     port: 443
@@ -37,7 +37,7 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: true
     udp: true
-  - name: "澳大利亚 026"
+  - name: "澳大利亚 027"
     type: vmess
     server: 119.252.190.115
     port: 443
@@ -55,7 +55,13 @@ proxies:
     tls: false
     sni: "cn.cremedelamer.com"
     skip-cert-verify: true
-  - name: "🇸🇨_塞舌尔 (9)"
+  - name: "🇦🇺AU_1|1.2MB/s"
+    type: http
+    server: 103.62.50.130
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: "🇸🇨_塞舌尔 (3)"
     type: vless
     server: 196.242.10.64
     port: 443
@@ -67,35 +73,50 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "210.8.69.101:808"
+  - name: "16.176.232.186:29264"
     type: http
-    server: 210.8.69.101
-    port: 808
+    server: 16.176.232.186
+    port: 29264
     # full params preserved via source subscription
-  - name: "202.174.103.98:3128"
+  - name: "16.51.53.116:37101"
     type: http
-    server: 202.174.103.98
-    port: 3128
+    server: 16.51.53.116
+    port: 37101
     # full params preserved via source subscription
   - name: "114.111.151.41:80"
     type: http
     server: 114.111.151.41
     port: 80
     # full params preserved via source subscription
+  - name: "210.8.69.101:808"
+    type: http
+    server: 210.8.69.101
+    port: 808
+    # full params preserved via source subscription
+  - name: "180.181.215.232:3128"
+    type: http
+    server: 180.181.215.232
+    port: 3128
+    # full params preserved via source subscription
   - name: "170.64.170.204:1080"
     type: http
     server: 170.64.170.204
     port: 1080
     # full params preserved via source subscription
-  - name: "172.105.166.114:31282"
+  - name: "152.67.99.80:80"
     type: http
-    server: 172.105.166.114
-    port: 31282
+    server: 152.67.99.80
+    port: 80
     # full params preserved via source subscription
-  - name: "51.161.137.166:8080"
+  - name: "61.29.96.146:8000"
     type: http
-    server: 51.161.137.166
-    port: 8080
+    server: 61.29.96.146
+    port: 8000
+    # full params preserved via source subscription
+  - name: "154.26.154.47:1080"
+    type: http
+    server: 154.26.154.47
+    port: 1080
     # full params preserved via source subscription
   - name: "103.83.19.126:80"
     type: http
@@ -122,6 +143,16 @@ proxies:
     server: 115.42.2.71
     port: 53281
     # full params preserved via source subscription
+  - name: "203.24.49.4:8989"
+    type: http
+    server: 203.24.49.4
+    port: 8989
+    # full params preserved via source subscription
+  - name: "203.18.23.118:8080"
+    type: http
+    server: 203.18.23.118
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
@@ -129,22 +160,28 @@ proxy-groups:
     proxies:
       - "vless-2079106498"
       - "🇦🇺139754"
-      - "澳大利亚 002"
-      - "澳大利亚 015"
-      - "澳大利亚 026"
+      - "澳大利亚 001"
+      - "澳大利亚 014"
+      - "澳大利亚 027"
       - "@VPsave"
-      - "🇸🇨_塞舌尔 (9)"
-      - "210.8.69.101:808"
-      - "202.174.103.98:3128"
+      - "🇦🇺AU_1|1.2MB/s"
+      - "🇸🇨_塞舌尔 (3)"
+      - "16.176.232.186:29264"
+      - "16.51.53.116:37101"
       - "114.111.151.41:80"
+      - "210.8.69.101:808"
+      - "180.181.215.232:3128"
       - "170.64.170.204:1080"
-      - "172.105.166.114:31282"
-      - "51.161.137.166:8080"
+      - "152.67.99.80:80"
+      - "61.29.96.146:8000"
+      - "154.26.154.47:1080"
       - "103.83.19.126:80"
       - "103.162.154.3:8888"
       - "103.168.86.2:8080"
       - "139.99.238.83:8080"
       - "115.42.2.71:53281"
+      - "203.24.49.4:8989"
+      - "203.18.23.118:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

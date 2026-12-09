@@ -1,25 +1,13 @@
-# 地区-IE | 31 nodes
+# 地区-IE | 34 nodes
 proxies:
-  - name: "shadowsocks-2128676686"
-    type: ss
-    server: 34.251.50.14
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
   - name: "@V2rayNGVPN"
     type: ss
     server: 108.130.2.37
     port: 443
     # full params preserved via source subscription
-  - name: "@V2rayNGVPN"
+  - name: "@VPsave"
     type: ss
-    server: 54.216.96.233
-    port: 443
-    # full params preserved via source subscription
-  - name: "@V2rayNGVPN"
-    type: ss
-    server: 54.75.72.31
+    server: 34.251.50.14
     port: 443
     # full params preserved via source subscription
   - name: "@V2ray_Alpha💥"
@@ -49,12 +37,27 @@ proxies:
     # full params preserved via source subscription
   - name: "تلگرام"
     type: ss
+    server: 54.216.96.233
+    port: 443
+    # full params preserved via source subscription
+  - name: "13788@proxy_online_net"
+    type: ss
+    server: 54.75.72.31
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇩🇪"
+    type: ss
     server: 54.75.77.67
     port: 443
     # full params preserved via source subscription
   - name: "ss-52.236.66.41"
     type: ss
     server: 52.236.66.41
+    port: 443
+    # full params preserved via source subscription
+  - name: "@ConfigV2RayNG"
+    type: ss
+    server: 40.112.65.152
     port: 443
     # full params preserved via source subscription
   - name: "@V2rayLs"
@@ -72,7 +75,7 @@ proxies:
     server: 20.238.125.195
     port: 443
     # full params preserved via source subscription
-  - name: "@mehrosaboran"
+  - name: "YFZ"
     type: ss
     server: 20.166.121.63
     port: 443
@@ -100,11 +103,6 @@ proxies:
   - name: "🏳️"
     type: ss
     server: 20.238.51.38
-    port: 443
-    # full params preserved via source subscription
-  - name: "T.me/Vpn_Mafia"
-    type: ss
-    server: 20.166.49.191
     port: 443
     # full params preserved via source subscription
   - name: "@V2rayLs"
@@ -136,7 +134,25 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "爱尔兰 003"
+  - name: "法国 042"
+    type: vless
+    server: 141.227.162.18
+    port: 59995
+    uuid: "7467739e-fe86-43a4-93ae-1669886e80d5"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 061"
+    type: vless
+    server: 141.227.162.200
+    port: 51222
+    uuid: "b07eb1ae-cffb-495f-9469-0963ada74d0f"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "爱尔兰 002"
     type: vmess
     server: 185.108.128.57
     port: 30000
@@ -170,42 +186,50 @@ proxies:
     server: 137.135.187.185
     port: 80
     # full params preserved via source subscription
+  - name: "185.178.71.185:8080"
+    type: http
+    server: 185.178.71.185
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "shadowsocks-2128676686"
       - "@V2rayNGVPN"
-      - "@V2rayNGVPN"
-      - "@V2rayNGVPN"
+      - "@VPsave"
       - "@V2ray_Alpha💥"
       - "@Nexus_Panell"
       - "13796@proxy_online_net"
       - "@V2ray_Alpha💥"
       - "@V2ray_confiig"
       - "تلگرام"
+      - "13788@proxy_online_net"
+      - "🇩🇪"
       - "ss-52.236.66.41"
+      - "@ConfigV2RayNG"
       - "@V2rayLs"
       - "@Shh_Proxy-New³"
       - "@prrofile_purple"
-      - "@mehrosaboran"
+      - "YFZ"
       - "@appsooner"
       - "@cnetvpn"
       - "🔺@DemonVpn🔻"
       - "@ghand_sheken"
       - "🏳️"
-      - "T.me/Vpn_Mafia"
       - "@V2rayLs"
       - "@confiig_hub"
       - "⚡01"
       - "[154357]"
       - "爱尔兰 001"
-      - "爱尔兰 003"
+      - "法国 042"
+      - "法国 061"
+      - "爱尔兰 002"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
       - "45.94.73.133:8080"
       - "137.135.187.185:80"
+      - "185.178.71.185:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

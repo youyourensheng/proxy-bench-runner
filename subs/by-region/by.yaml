@@ -1,32 +1,28 @@
 # 地区-BY | 5 nodes
 proxies:
-  - name: "巴西 047"
+  - name: "🇧🇾[www.v2nodes.com] vless-BY-1..."
     type: vless
-    server: 179.254.191.251
-    port: 4443
-    uuid: "a35c508f-4d5d-4531-842e-6e9d43c762c0"
-    network: "xhttp"
-    tls: "true"
-    servername: "bl1.nexfile.net"
-    skip-cert-verify: "false"
-    udp: "true"
-    client-fingerprint: "chrome"
-  - name: "@OutlineReleasedKey #8"
-    type: hysteria2
-    server: 179.254.191.251
-    port: 4444
-    password: "a35c508f-4d5d-4531-842e-6e9d43c762c0"
-    tls: "false"
-    sni: "bl1.nexfile.net"
+    server: 178.172.227.228
+    port: 14430
+    uuid: "b6e5dc56-836f-48c1-9163-b0b0b43b647d"
+    network: "ws"
+    tls: false
   - name: "🇧🇾[www.v2nodes.com] vless-BY-1... #1"
     type: vless
     server: 178.172.227.124
     port: 10443
     uuid: "1af36694-b548-4b18-89a0-bc076eab4ed7"
-    tls: "false"
-  - name: "93.125.3.22:8080"
+    tls: false
+  - name: "🇧🇾[www.v2nodes.com] vless-BY-1... #2"
+    type: vless
+    server: 95.128.71.79
+    port: 14430
+    uuid: "8cef7621-c6f0-486e-b51d-59c30c5b0b25"
+    network: "ws"
+    tls: false
+  - name: "178.124.195.80:8080"
     type: http
-    server: 93.125.3.22
+    server: 178.124.195.80
     port: 8080
     # full params preserved via source subscription
   - name: "80.249.81.179:9050"
@@ -39,10 +35,10 @@ proxy-groups:
   - name: "地区-BY"
     type: url-test
     proxies:
-      - "巴西 047"
-      - "@OutlineReleasedKey #8"
+      - "🇧🇾[www.v2nodes.com] vless-BY-1..."
       - "🇧🇾[www.v2nodes.com] vless-BY-1... #1"
-      - "93.125.3.22:8080"
+      - "🇧🇾[www.v2nodes.com] vless-BY-1... #2"
+      - "178.124.195.80:8080"
       - "80.249.81.179:9050"
     url: http://www.gstatic.com/generate_204
     interval: 300

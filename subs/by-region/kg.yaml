@@ -1,4 +1,4 @@
-# 地区-KG | 8 nodes
+# 地区-KG | 6 nodes
 proxies:
   - name: "吉尔吉斯斯坦 001"
     type: vmess
@@ -10,19 +10,14 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "178.217.168.164:55443"
-    type: http
-    server: 178.217.168.164
-    port: 55443
-    # full params preserved via source subscription
   - name: "212.112.127.20:8080"
     type: http
     server: 212.112.127.20
     port: 8080
     # full params preserved via source subscription
-  - name: "80.72.180.122:1080"
-    type: socks5
-    server: 80.72.180.122
+  - name: "212.112.105.250:1080"
+    type: http
+    server: 212.112.105.250
     port: 1080
     # full params preserved via source subscription
   - name: "212.112.113.67:1080"
@@ -30,15 +25,10 @@ proxies:
     server: 212.112.113.67
     port: 1080
     # full params preserved via source subscription
-  - name: "212.112.105.250:1080"
+  - name: "178.217.168.164:55443"
     type: http
-    server: 212.112.105.250
-    port: 1080
-    # full params preserved via source subscription
-  - name: "212.112.98.72:1080"
-    type: socks5
-    server: 212.112.98.72
-    port: 1080
+    server: 178.217.168.164
+    port: 55443
     # full params preserved via source subscription
   - name: "77.235.19.2:8080"
     type: http
@@ -51,12 +41,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "吉尔吉斯斯坦 001"
-      - "178.217.168.164:55443"
       - "212.112.127.20:8080"
-      - "80.72.180.122:1080"
-      - "212.112.113.67:1080"
       - "212.112.105.250:1080"
-      - "212.112.98.72:1080"
+      - "212.112.113.67:1080"
+      - "178.217.168.164:55443"
       - "77.235.19.2:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

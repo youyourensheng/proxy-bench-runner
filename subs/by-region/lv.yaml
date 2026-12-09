@@ -1,4 +1,4 @@
-# 地区-LV | 11 nodes
+# 地区-LV | 8 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -24,17 +24,6 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "瑞士 006"
-    type: vless
-    server: 91.108.189.10
-    port: 443
-    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
-    network: "grpc"
-    tls: true
-    servername: "91-108-189-10.sslip.io"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
@@ -45,25 +34,15 @@ proxies:
     server: 195.13.182.212
     port: 20612
     # full params preserved via source subscription
+  - name: "178.16.16.17:3128"
+    type: http
+    server: 178.16.16.17
+    port: 3128
+    # full params preserved via source subscription
   - name: "195.13.169.219:4153"
     type: http
     server: 195.13.169.219
     port: 4153
-    # full params preserved via source subscription
-  - name: "31.58.79.229:8081"
-    type: http
-    server: 31.58.79.229
-    port: 8081
-    # full params preserved via source subscription
-  - name: "195.13.182.211:8080"
-    type: socks5
-    server: 195.13.182.211
-    port: 8080
-    # full params preserved via source subscription
-  - name: "195.13.182.212:443"
-    type: socks5
-    server: 195.13.182.212
-    port: 443
     # full params preserved via source subscription
 
 proxy-groups:
@@ -74,13 +53,10 @@ proxy-groups:
       - "⚡03"
       - "⚡02"
       - "拉脱维亚 001"
-      - "瑞士 006"
       - "77.38.244.214:80"
       - "195.13.182.212:20612"
+      - "178.16.16.17:3128"
       - "195.13.169.219:4153"
-      - "31.58.79.229:8081"
-      - "195.13.182.211:8080"
-      - "195.13.182.212:443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

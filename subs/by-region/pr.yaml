@@ -1,8 +1,8 @@
 # 地区-PR | 6 nodes
 proxies:
-  - name: "192.203.0.78:999"
+  - name: "192.92.193.18:999"
     type: http
-    server: 192.203.0.78
+    server: 192.92.193.18
     port: 999
     # full params preserved via source subscription
   - name: "67.206.213.202:55555"
@@ -15,6 +15,11 @@ proxies:
     server: 192.203.0.210
     port: 999
     # full params preserved via source subscription
+  - name: "192.203.0.198:999"
+    type: http
+    server: 192.203.0.198
+    port: 999
+    # full params preserved via source subscription
   - name: "23.138.88.96:999"
     type: http
     server: 23.138.88.96
@@ -25,22 +30,17 @@ proxies:
     server: 72.50.33.170
     port: 999
     # full params preserved via source subscription
-  - name: "198.52.241.15:999"
-    type: http
-    server: 198.52.241.15
-    port: 999
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PR"
     type: url-test
     proxies:
-      - "192.203.0.78:999"
+      - "192.92.193.18:999"
       - "67.206.213.202:55555"
       - "192.203.0.210:999"
+      - "192.203.0.198:999"
       - "23.138.88.96:999"
       - "72.50.33.170:999"
-      - "198.52.241.15:999"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

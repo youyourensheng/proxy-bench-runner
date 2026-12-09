@@ -1,5 +1,22 @@
-# 地区-SE | 29 nodes
+# 地区-SE | 26 nodes
 proxies:
+  - name: "vless-2071159760"
+    type: vless
+    server: 138.124.86.230
+    port: 48115
+    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
+    network: "grpc"
+    tls: true
+    servername: "138-124-86-230.sslip.io"
+    skip-cert-verify: false
+    udp: true
+  - name: "hysteria2-1908518020"
+    type: hysteria2
+    server: 50.7.38.243
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    sni: "promo.betust.net"
+    skip-cert-verify: true
   - name: "vless-2127632540"
     type: vless
     server: 88.216.130.52
@@ -10,28 +27,7 @@ proxies:
     servername: "cloud.on3ok.com"
     udp: true
     client-fingerprint: "firefox"
-  - name: "vless-2092013899"
-    type: vless
-    server: 138.124.86.230
-    port: 48115
-    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
-    network: "grpc"
-    tls: true
-    servername: "138-124-86-230.sslip.io"
-    skip-cert-verify: false
-    udp: true
-  - name: "vless-2078010041"
-    type: vless
-    server: 138.199.55.246
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "edge"
-  - name: "vless-2008695909"
+  - name: "vless-2078009927"
     type: vless
     server: 62.93.166.168
     port: 52014
@@ -41,18 +37,19 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
-  - name: "vless-2093600119"
-    type: vless
-    server: 62.93.166.155
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    client-fingerprint: "firefox"
+  - name: "vmess-2119760415"
+    type: vmess
+    server: 62.93.166.184
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
     network: "tcp"
     tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
     udp: true
-    client-fingerprint: "ios"
   - name: "@appsooner"
     type: ss
     server: 51.21.253.12
@@ -68,67 +65,43 @@ proxies:
     server: 172.238.244.13
     port: 17000
     # full params preserved via source subscription
-  - name: "西班牙 002"
-    type: vmess
-    server: 62.93.166.184
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "中国 018"
+    type: vless
+    server: 62.60.153.55
+    port: 14703
+    uuid: "19b55d51-0506-4ae1-9583-97e279306905"
     network: "tcp"
     tls: true
-    skip-cert-verify: true
-  - name: "瑞典 002"
-    type: vless
-    server: 185.146.173.59
-    port: 80
-    uuid: "--DIGiV2RAY---"
-    network: "ws"
-    tls: true
-    servername: "digi--v2raycncfs.RadioTeHran.oRG."
     skip-cert-verify: false
     udp: true
-  - name: "伊朗 087"
+  - name: "法国 034"
     type: vless
-    server: 46.249.103.67
-    port: 443
-    uuid: "2c11796c-d642-4d80-819b-226ddba44561"
+    server: 141.227.160.91
+    port: 58361
+    uuid: "57534a80-f86f-484c-9ee3-61d0d3436050"
     network: "grpc"
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "巴西 016"
+  - name: "法国 072"
     type: vless
-    server: 177.3.209.36
+    server: 141.227.160.19
     port: 443
-    uuid: "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
-    network: "ws"
+    uuid: "c4ac8a93-2c54-462d-962c-46aa4332f5e8"
+    network: "grpc"
     tls: true
-    servername: "se3.mmgse.dynv6.net"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "瑞典 008"
+  - name: "法国 076"
     type: vless
-    server: 185.146.173.37
-    port: 8080
-    uuid: "4cac189c-5611-4cfa-9946-bf1b2b3d152c"
-    network: "ws"
+    server: 141.227.160.163
+    port: 44606
+    uuid: "dd75ec90-541f-4150-8784-6095381c9894"
+    network: "grpc"
     tls: true
-    servername: "xn--047h.iman-v2ray.sbs."
     skip-cert-verify: false
     udp: true
-  - name: "瑞典 011"
-    type: vless
-    server: 185.146.173.20
-    port: 80
-    uuid: "a1acd85e-857f-4b89-9a5f-4ad83a35ef86"
-    network: "ws"
-    tls: true
-    servername: "AERo.SHoKR.DE"
-    skip-cert-verify: false
-    udp: true
-  - name: "瑞典 018"
+  - name: "瑞典 009"
     type: vmess
     server: 185.146.173.25
     port: 80
@@ -137,7 +110,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "瑞典 019"
+  - name: "瑞典 010"
     type: vmess
     server: 37.120.209.126
     port: 31002
@@ -147,29 +120,34 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "@vpnbaz"
-    type: hysteria2
-    server: 50.7.38.243
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    tls: false
-    sni: "promo.betust.net"
-    skip-cert-verify: false
-  - name: "🇸🇪SE_1|1.6MB/s"
+  - name: "🇸🇪SE_2|2.2MB/s"
     type: http
     server: 149.50.216.65
     port: 443
     tls: true
     skip-cert-verify: true
-  - name: "🇸🇪 瑞典 | SWE 2"
+  - name: "🇸🇪_瑞典 (5)"
+    type: vless
+    server: 51.20.160.11
+    port: 443
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    network: "ws"
+    tls: true
+    servername: "uk1.connectsuite.org"
+    sni: "uk1.connectsuite.org"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇸🇪_瑞典"
     type: vless
     server: 94.185.83.38
     port: 443
     uuid: "c1e03378-a52a-0002-898a-1edd57c26ed5"
-    network: "tcp"
     tls: true
     servername: "brointelengence.com"
+    sni: "brointelengence.com"
     flow: "xtls-rprx-vision"
+    skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
   - name: "188.150.229.60:5678"
@@ -177,85 +155,77 @@ proxies:
     server: 188.150.229.60
     port: 5678
     # full params preserved via source subscription
-  - name: "46.59.120.87:81"
+  - name: "194.14.207.87:8001"
     type: http
-    server: 46.59.120.87
-    port: 81
-    # full params preserved via source subscription
-  - name: "62.60.186.155:8080"
-    type: http
-    server: 62.60.186.155
-    port: 8080
-    # full params preserved via source subscription
-  - name: "193.181.35.213:8118"
-    type: http
-    server: 193.181.35.213
-    port: 8118
-    # full params preserved via source subscription
-  - name: "46.39.105.157:8080"
-    type: http
-    server: 46.39.105.157
-    port: 8080
-    # full params preserved via source subscription
-  - name: "195.72.61.78:3128"
-    type: http
-    server: 195.72.61.78
-    port: 3128
+    server: 194.14.207.87
+    port: 8001
     # full params preserved via source subscription
   - name: "109.120.133.180:1443"
     type: http
     server: 109.120.133.180
     port: 1443
     # full params preserved via source subscription
-  - name: "176.74.192.44:24822"
+  - name: "46.59.120.87:81"
     type: http
-    server: 176.74.192.44
-    port: 24822
+    server: 46.59.120.87
+    port: 81
+    # full params preserved via source subscription
+  - name: "213.165.34.255:1080"
+    type: http
+    server: 213.165.34.255
+    port: 1080
     # full params preserved via source subscription
   - name: "176.74.197.163:36918"
     type: http
     server: 176.74.197.163
     port: 36918
     # full params preserved via source subscription
+  - name: "91.198.92.153:8080"
+    type: http
+    server: 91.198.92.153
+    port: 8080
+    # full params preserved via source subscription
   - name: "185.6.9.176:8072"
     type: http
     server: 185.6.9.176
     port: 8072
+    # full params preserved via source subscription
+  - name: "176.74.192.44:24822"
+    type: http
+    server: 176.74.192.44
+    port: 24822
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
+      - "vless-2071159760"
+      - "hysteria2-1908518020"
       - "vless-2127632540"
-      - "vless-2092013899"
-      - "vless-2078010041"
-      - "vless-2008695909"
-      - "vless-2093600119"
+      - "vless-2078009927"
+      - "vmess-2119760415"
       - "@appsooner"
       - "🇸🇪"
       - "@daredevill_404"
-      - "西班牙 002"
-      - "瑞典 002"
-      - "伊朗 087"
-      - "巴西 016"
-      - "瑞典 008"
-      - "瑞典 011"
-      - "瑞典 018"
-      - "瑞典 019"
-      - "@vpnbaz"
-      - "🇸🇪SE_1|1.6MB/s"
-      - "🇸🇪 瑞典 | SWE 2"
+      - "中国 018"
+      - "法国 034"
+      - "法国 072"
+      - "法国 076"
+      - "瑞典 009"
+      - "瑞典 010"
+      - "🇸🇪SE_2|2.2MB/s"
+      - "🇸🇪_瑞典 (5)"
+      - "🇸🇪_瑞典"
       - "188.150.229.60:5678"
-      - "46.59.120.87:81"
-      - "62.60.186.155:8080"
-      - "193.181.35.213:8118"
-      - "46.39.105.157:8080"
-      - "195.72.61.78:3128"
+      - "194.14.207.87:8001"
       - "109.120.133.180:1443"
-      - "176.74.192.44:24822"
+      - "46.59.120.87:81"
+      - "213.165.34.255:1080"
       - "176.74.197.163:36918"
+      - "91.198.92.153:8080"
       - "185.6.9.176:8072"
+      - "176.74.192.44:24822"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

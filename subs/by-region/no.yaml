@@ -1,43 +1,59 @@
-# 地区-NO | 5 nodes
+# 地区-NO | 7 nodes
 proxies:
-  - name: "vless-2102863535"
+  - name: "法国 010"
     type: vless
-    server: 185.181.61.35
-    port: 8443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    network: "tcp"
+    server: 141.227.166.102
+    port: 31156
+    uuid: "05ff0220-851a-43e4-9525-0b5cad8e6c57"
+    network: "grpc"
     tls: true
-    servername: "no1.nfnpx.online"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "edge"
-  - name: "法国 001"
-    type: vless
-    server: 194.5.98.83
-    port: 8443
-    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
-    network: "ws"
-    tls: true
-    servername: "proxytunnel-3uq.pages.dev"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇳🇴_挪威 (2)"
-    type: vless
-    server: 91.217.206.61
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-    tls: true
-    servername: "no2.starmy.store"
-    sni: "no2.starmy.store"
-    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "84.214.150.146:8080"
-    type: http
-    server: 84.214.150.146
-    port: 8080
-    # full params preserved via source subscription
+  - name: "法国 044"
+    type: vless
+    server: 141.227.166.177
+    port: 37421
+    uuid: "75de6b1d-5180-41de-b2e8-471c99c3c780"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 046"
+    type: vless
+    server: 141.227.166.78
+    port: 35728
+    uuid: "7bd98eb6-5408-492c-a9f2-54776a68aeb6"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 055"
+    type: vless
+    server: 141.227.166.102
+    port: 31155
+    uuid: "9d8928b6-947a-45a2-9c57-90a7556d36c9"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 057"
+    type: vless
+    server: 141.227.166.22
+    port: 11230
+    uuid: "a1015799-6c9a-4bab-8ad0-8c9444d46fa0"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 060"
+    type: vless
+    server: 141.227.166.55
+    port: 20421
+    uuid: "a9a5a7ed-d852-4b3b-af5d-6e8d721300b5"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "84.215.39.64:8118"
     type: http
     server: 84.215.39.64
@@ -48,10 +64,12 @@ proxy-groups:
   - name: "地区-NO"
     type: url-test
     proxies:
-      - "vless-2102863535"
-      - "法国 001"
-      - "🇳🇴_挪威 (2)"
-      - "84.214.150.146:8080"
+      - "法国 010"
+      - "法国 044"
+      - "法国 046"
+      - "法国 055"
+      - "法国 057"
+      - "法国 060"
       - "84.215.39.64:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300
