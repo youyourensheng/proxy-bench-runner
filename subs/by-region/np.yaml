@@ -1,43 +1,48 @@
-# 地区-NP | 20 nodes
+# 地区-NP | 21 nodes
 proxies:
   - name: "103.180.241.252:1080"
     type: socks5
     server: 103.180.241.252
     port: 1080
     # full params preserved via source subscription
-  - name: "110.34.2.186:1080"
+  - name: "103.180.241.196:1080"
     type: socks5
-    server: 110.34.2.186
+    server: 103.180.241.196
     port: 1080
     # full params preserved via source subscription
-  - name: "182.93.75.162:1080"
+  - name: "116.90.224.50:8080"
+    type: http
+    server: 116.90.224.50
+    port: 8080
+    # full params preserved via source subscription
+  - name: "139.5.75.83:8080"
+    type: http
+    server: 139.5.75.83
+    port: 8080
+    # full params preserved via source subscription
+  - name: "36.253.25.10:8181"
+    type: http
+    server: 36.253.25.10
+    port: 8181
+    # full params preserved via source subscription
+  - name: "202.70.80.153:5678"
     type: socks5
-    server: 182.93.75.162
-    port: 1080
+    server: 202.70.80.153
+    port: 5678
     # full params preserved via source subscription
   - name: "202.79.47.159:10800"
     type: socks5
     server: 202.79.47.159
     port: 10800
     # full params preserved via source subscription
-  - name: "202.79.35.12:1080"
-    type: socks5
-    server: 202.79.35.12
+  - name: "124.41.226.10:1080"
+    type: http
+    server: 124.41.226.10
     port: 1080
     # full params preserved via source subscription
-  - name: "110.44.115.83:8080"
+  - name: "202.79.35.12:1080"
     type: http
-    server: 110.44.115.83
-    port: 8080
-    # full params preserved via source subscription
-  - name: "202.166.220.40:8080"
-    type: http
-    server: 202.166.220.40
-    port: 8080
-    # full params preserved via source subscription
-  - name: "110.34.3.194:1080"
-    type: socks5
-    server: 110.34.3.194
+    server: 202.79.35.12
     port: 1080
     # full params preserved via source subscription
   - name: "103.1.93.184:55443"
@@ -106,13 +111,14 @@ proxy-groups:
     type: url-test
     proxies:
       - "103.180.241.252:1080"
-      - "110.34.2.186:1080"
-      - "182.93.75.162:1080"
+      - "103.180.241.196:1080"
+      - "116.90.224.50:8080"
+      - "139.5.75.83:8080"
+      - "36.253.25.10:8181"
+      - "202.70.80.153:5678"
       - "202.79.47.159:10800"
+      - "124.41.226.10:1080"
       - "202.79.35.12:1080"
-      - "110.44.115.83:8080"
-      - "202.166.220.40:8080"
-      - "110.34.3.194:1080"
       - "103.1.93.184:55443"
       - "103.1.93.46:80"
       - "103.153.232.241:8080"

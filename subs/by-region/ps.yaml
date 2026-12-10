@@ -1,9 +1,9 @@
 # 地区-PS | 7 nodes
 proxies:
-  - name: "213.6.68.210:4145"
-    type: http
-    server: 213.6.68.210
-    port: 4145
+  - name: "213.6.193.90:1080"
+    type: socks5
+    server: 213.6.193.90
+    port: 1080
     # full params preserved via source subscription
   - name: "185.33.170.165:9999"
     type: http
@@ -40,7 +40,7 @@ proxy-groups:
   - name: "地区-PS"
     type: url-test
     proxies:
-      - "213.6.68.210:4145"
+      - "213.6.193.90:1080"
       - "185.33.170.165:9999"
       - "185.33.170.167:9999"
       - "185.33.170.233:9999"

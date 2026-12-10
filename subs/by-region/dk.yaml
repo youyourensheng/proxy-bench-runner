@@ -1,15 +1,6 @@
-# 地区-DK | 7 nodes
+# 地区-DK | 6 nodes
 proxies:
-  - name: "法国 077"
-    type: vless
-    server: 141.227.172.235
-    port: 57249
-    uuid: "de332b56-8cae-4cf7-92a1-19e9f5647ce0"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "罗马尼亚 006"
+  - name: "罗马尼亚 005"
     type: vmess
     server: 193.29.107.237
     port: 30000
@@ -19,37 +10,36 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇩🇰 丹麦 | DNK"
+  - name: "丹麦 001"
+    type: vless
+    server: 87.58.159.20
+    port: 443
+    uuid: "awlix_ir"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "🇩🇰_丹麦"
     type: vless
     server: 9.205.153.93
     port: 443
     uuid: "4001213f-540e-42b3-8b70-b812a6ae981f"
-    network: "tcp"
     tls: true
     servername: "www.msftconnecttest.com"
+    sni: "www.msftconnecttest.com"
     flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇩🇰_丹麦"
-    type: vless
-    server: 193.180.209.28
-    port: 443
-    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
-    network: "ws"
-    tls: true
-    servername: "v1n3.11676767.xyz"
-    sni: "v1n3.11676767.xyz"
     skip-cert-verify: false
     udp: true
-  - name: "194.150.110.134:80"
-    type: http
-    server: 194.150.110.134
-    port: 80
-    # full params preserved via source subscription
+    client-fingerprint: "chrome"
   - name: "91.132.92.231:80"
     type: http
     server: 91.132.92.231
     port: 80
+    # full params preserved via source subscription
+  - name: "193.180.215.116:1080"
+    type: http
+    server: 193.180.215.116
+    port: 1080
     # full params preserved via source subscription
   - name: "146.70.80.76:80"
     type: http
@@ -61,12 +51,11 @@ proxy-groups:
   - name: "地区-DK"
     type: url-test
     proxies:
-      - "法国 077"
-      - "罗马尼亚 006"
-      - "🇩🇰 丹麦 | DNK"
+      - "罗马尼亚 005"
+      - "丹麦 001"
       - "🇩🇰_丹麦"
-      - "194.150.110.134:80"
       - "91.132.92.231:80"
+      - "193.180.215.116:1080"
       - "146.70.80.76:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

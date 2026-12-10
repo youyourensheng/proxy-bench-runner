@@ -1,5 +1,35 @@
-# 地区-SK | 5 nodes
+# 地区-SK | 8 nodes
 proxies:
+  - name: "🇸🇰_斯洛伐克"
+    type: vless
+    server: 196.245.153.111
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    tls: true
+    servername: "76574ct.nl8.h1clayd.click"
+    sni: "76574ct.nl8.h1clayd.click"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇸🇰_斯洛伐克 (2)"
+    type: vless
+    server: 196.245.153.92
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: "grpc"
+    tls: true
+    servername: "717252g.nl8.h1clayd.click"
+    sni: "717252g.nl8.h1clayd.click"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "185.98.208.98:28000"
+    type: socks5
+    server: 185.98.208.98
+    port: 28000
+    # full params preserved via source subscription
   - name: "80.87.213.45:8080"
     type: http
     server: 80.87.213.45
@@ -30,6 +60,9 @@ proxy-groups:
   - name: "地区-SK"
     type: url-test
     proxies:
+      - "🇸🇰_斯洛伐克"
+      - "🇸🇰_斯洛伐克 (2)"
+      - "185.98.208.98:28000"
       - "80.87.213.45:8080"
       - "80.87.217.6:8080"
       - "158.255.250.22:8000"

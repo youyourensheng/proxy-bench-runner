@@ -1,5 +1,16 @@
-# 地区-KZ | 17 nodes
+# 地区-KZ | 18 nodes
 proxies:
+  - name: "vless-2131260924"
+    type: vless
+    server: 196.198.111.237
+    port: 8443
+    uuid: "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+    network: "tcp"
+    tls: true
+    servername: "6b128932-v4.cervantes.org.uk"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
   - name: "罗马尼亚 001"
     type: vmess
     server: 45.82.31.164
@@ -28,51 +39,50 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "🇰🇿_哈萨克斯坦"
+  - name: "🇰🇿_哈萨克斯坦 (3)"
     type: vless
-    server: 194.87.138.206
-    port: 443
-    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    server: 38.107.234.57
+    port: 8443
+    uuid: "2424febb-43cb-488d-bdd1-401e923c8e48"
+    network: "ws"
     tls: true
-    servername: "kz4.nfnpx.online"
-    sni: "kz4.nfnpx.online"
-    flow: "xtls-rprx-vision"
+    servername: "3h-kazakhstan1.09vpn.com"
+    sni: "3h-kazakhstan1.09vpn.com"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "91.185.20.162:8080"
+  - name: "37.151.124.215:3128"
     type: http
-    server: 91.185.20.162
-    port: 8080
+    server: 37.151.124.215
+    port: 3128
     # full params preserved via source subscription
-  - name: "46.235.83.76:1080"
+  - name: "37.208.45.30:1080"
     type: socks5
-    server: 46.235.83.76
+    server: 37.208.45.30
     port: 1080
     # full params preserved via source subscription
-  - name: "87.255.200.108:60080"
-    type: http
-    server: 87.255.200.108
-    port: 60080
+  - name: "212.154.248.46:1080"
+    type: socks5
+    server: 212.154.248.46
+    port: 1080
     # full params preserved via source subscription
   - name: "31.169.30.214:1080"
     type: socks5
     server: 31.169.30.214
     port: 1080
     # full params preserved via source subscription
-  - name: "95.56.242.36:1080"
+  - name: "91.185.20.162:8080"
+    type: http
+    server: 91.185.20.162
+    port: 8080
+    # full params preserved via source subscription
+  - name: "5.180.40.55:1080"
     type: socks5
-    server: 95.56.242.36
+    server: 5.180.40.55
     port: 1080
     # full params preserved via source subscription
-  - name: "178.88.19.16:18080"
-    type: http
-    server: 178.88.19.16
-    port: 18080
-    # full params preserved via source subscription
-  - name: "37.208.45.30:1080"
+  - name: "46.235.83.76:1080"
     type: socks5
-    server: 37.208.45.30
+    server: 46.235.83.76
     port: 1080
     # full params preserved via source subscription
   - name: "93.185.74.214:8088"
@@ -110,17 +120,18 @@ proxy-groups:
   - name: "地区-KZ"
     type: url-test
     proxies:
+      - "vless-2131260924"
       - "罗马尼亚 001"
       - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
-      - "🇰🇿_哈萨克斯坦"
-      - "91.185.20.162:8080"
-      - "46.235.83.76:1080"
-      - "87.255.200.108:60080"
-      - "31.169.30.214:1080"
-      - "95.56.242.36:1080"
-      - "178.88.19.16:18080"
+      - "🇰🇿_哈萨克斯坦 (3)"
+      - "37.151.124.215:3128"
       - "37.208.45.30:1080"
+      - "212.154.248.46:1080"
+      - "31.169.30.214:1080"
+      - "91.185.20.162:8080"
+      - "5.180.40.55:1080"
+      - "46.235.83.76:1080"
       - "93.185.74.214:8088"
       - "79.142.95.90:55443"
       - "82.200.150.194:443"

@@ -5,50 +5,12 @@ proxies:
     server: 141.227.134.63
     port: 17000
     # full params preserved via source subscription
-  - name: "法国 012"
-    type: vless
-    server: 141.227.134.153
-    port: 25365
-    uuid: "0a708abd-79b3-420d-a564-e8a1ff580f83"
-    network: "grpc"
+  - name: "🇨🇿CZ_1|1.2MB/s"
+    type: http
+    server: 185.216.35.66
+    port: 443
     tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 039"
-    type: vless
-    server: 141.227.134.240
-    port: 54983
-    uuid: "6016845b-61d0-49c5-b20c-d61e860778d4"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 056"
-    type: vless
-    server: 141.227.134.241
-    port: 13905
-    uuid: "9eecee32-1abb-42db-b296-af0168c17412"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 065"
-    type: vless
-    server: 141.227.134.24
-    port: 12393
-    uuid: "b6977b89-c21a-46b3-ac1c-6e6dac52939a"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 073"
-    type: vless
-    server: 141.227.134.93
-    port: 37847
-    uuid: "ca94dd31-f3f4-4287-87eb-012ef38c0186"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
   - name: "BR_speednode_0002"
     type: http
@@ -58,49 +20,76 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
+  - name: "电报群：t.me/vvkj11"
+    type: vless
+    server: 91.199.147.41
+    port: 443
+    uuid: "4d945644-69ab-47e0-98b3-d43a6313135d"
+    network: "ws"
+    tls: true
+    servername: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+    sni: "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "90.182.147.170:4145"
     type: socks5
     server: 90.182.147.170
     port: 4145
+    # full params preserved via source subscription
+  - name: "90.178.216.215:4153"
+    type: socks5
+    server: 90.178.216.215
+    port: 4153
     # full params preserved via source subscription
   - name: "147.231.163.133:80"
     type: http
     server: 147.231.163.133
     port: 80
     # full params preserved via source subscription
-  - name: "93.99.104.206:1080"
-    type: socks5
-    server: 93.99.104.206
-    port: 1080
+  - name: "77.240.102.149:800"
+    type: http
+    server: 77.240.102.149
+    port: 800
     # full params preserved via source subscription
   - name: "95.129.101.73:80"
     type: http
     server: 95.129.101.73
     port: 80
     # full params preserved via source subscription
+  - name: "217.75.208.178:8080"
+    type: http
+    server: 217.75.208.178
+    port: 8080
+    # full params preserved via source subscription
   - name: "93.99.104.210:1080"
     type: socks5
     server: 93.99.104.210
     port: 1080
     # full params preserved via source subscription
-  - name: "217.75.208.181:8080"
+  - name: "213.151.79.84:8080"
     type: http
-    server: 217.75.208.181
+    server: 213.151.79.84
     port: 8080
     # full params preserved via source subscription
-  - name: "171.25.220.141:8080"
-    type: http
-    server: 171.25.220.141
-    port: 8080
-    # full params preserved via source subscription
-  - name: "31.47.103.207:1080"
+  - name: "93.99.104.201:1080"
     type: socks5
-    server: 31.47.103.207
+    server: 93.99.104.201
     port: 1080
     # full params preserved via source subscription
-  - name: "92.62.227.200:1080"
+  - name: "176.62.229.96:1080"
     type: http
-    server: 92.62.227.200
+    server: 176.62.229.96
+    port: 1080
+    # full params preserved via source subscription
+  - name: "188.127.247.152:3128"
+    type: http
+    server: 188.127.247.152
+    port: 3128
+    # full params preserved via source subscription
+  - name: "151.249.105.106:1080"
+    type: socks5
+    server: 151.249.105.106
     port: 1080
     # full params preserved via source subscription
   - name: "46.174.37.21:8118"
@@ -129,21 +118,21 @@ proxy-groups:
     type: url-test
     proxies:
       - "@Tarkshodeh"
-      - "法国 012"
-      - "法国 039"
-      - "法国 056"
-      - "法国 065"
-      - "法国 073"
+      - "🇨🇿CZ_1|1.2MB/s"
       - "BR_speednode_0002"
+      - "电报群：t.me/vvkj11"
       - "90.182.147.170:4145"
+      - "90.178.216.215:4153"
       - "147.231.163.133:80"
-      - "93.99.104.206:1080"
+      - "77.240.102.149:800"
       - "95.129.101.73:80"
+      - "217.75.208.178:8080"
       - "93.99.104.210:1080"
-      - "217.75.208.181:8080"
-      - "171.25.220.141:8080"
-      - "31.47.103.207:1080"
-      - "92.62.227.200:1080"
+      - "213.151.79.84:8080"
+      - "93.99.104.201:1080"
+      - "176.62.229.96:1080"
+      - "188.127.247.152:3128"
+      - "151.249.105.106:1080"
       - "46.174.37.21:8118"
       - "89.203.235.110:9999"
       - "94.112.220.52:8118"

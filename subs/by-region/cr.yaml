@@ -2,15 +2,25 @@
 proxies:
   - name: "哥斯达黎加 001"
     type: vmess
-    server: 190.93.246.195
+    server: 190.93.246.2
     port: 443
     cipher: "auto"
-    uuid: "4612618c-24cd-4379-9924-cfdf3d61fa5a"
+    uuid: "40d496a6-ceeb-4096-baeb-4cc52b205621"
     alterId: "0"
     network: "ws"
     tls: true
     skip-cert-verify: false
   - name: "哥斯达黎加 002"
+    type: vmess
+    server: 190.93.246.3
+    port: 443
+    cipher: "auto"
+    uuid: "56a2188b-2ab7-402c-b9b8-34847fdf0958"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: false
+  - name: "哥斯达黎加 003"
     type: vmess
     server: 190.93.246.4
     port: 443
@@ -20,30 +30,20 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "哥斯达黎加 003"
-    type: vmess
-    server: 190.93.246.3
-    port: 443
-    cipher: "auto"
-    uuid: "56a2188b-2ab7-402c-b9b8-34847fdf0958"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
   - name: "哥斯达黎加 004"
     type: vmess
-    server: 190.93.246.2
+    server: 190.93.246.195
     port: 443
     cipher: "auto"
-    uuid: "40d496a6-ceeb-4096-baeb-4cc52b205621"
+    uuid: "4612618c-24cd-4379-9924-cfdf3d61fa5a"
     alterId: "0"
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "190.61.84.166:9812"
+  - name: "38.210.160.159:8080"
     type: http
-    server: 190.61.84.166
-    port: 9812
+    server: 38.210.160.159
+    port: 8080
     # full params preserved via source subscription
   - name: "181.194.226.73:8080"
     type: http
@@ -59,7 +59,7 @@ proxy-groups:
       - "哥斯达黎加 002"
       - "哥斯达黎加 003"
       - "哥斯达黎加 004"
-      - "190.61.84.166:9812"
+      - "38.210.160.159:8080"
       - "181.194.226.73:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

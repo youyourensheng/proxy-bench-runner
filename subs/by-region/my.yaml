@@ -1,4 +1,4 @@
-# 地区-MY | 23 nodes
+# 地区-MY | 32 nodes
 proxies:
   - name: "⚡09"
     type: ss
@@ -10,7 +10,16 @@ proxies:
     server: 47.250.209.214
     port: 443
     # full params preserved via source subscription
-  - name: "中国 013"
+  - name: "马来西亚 002"
+    type: vmess
+    server: 47.250.135.244
+    port: 10000
+    cipher: "auto"
+    uuid: "aedc66b8-99d7-4a21-8310-61870e7f870d"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "中国 081"
     type: vmess
     server: 154.90.39.63
     port: 45343
@@ -19,15 +28,96 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
-  - name: "🇲🇾[www.v2nodes.com] trojan-MY-... #1"
+  - name: "🏳[www.v2nodes.com] trojan-"
     type: trojan
     server: 47.250.84.25
     port: 443
     password: "5931134d1cde66bf83a54acdfebe7ab2"
+  - name: "🇲🇾_马来西亚"
+    type: vless
+    server: 47.250.81.46
+    port: 2087
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    tls: true
+    servername: "tvvtvtv.pages.dev"
+    sni: "tvvtvtv.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇲🇾_马来西亚 (2)"
+    type: vless
+    server: 56.68.92.77
+    port: 443
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    tls: true
+    servername: "tvvtvtv.pages.dev"
+    sni: "tvvtvtv.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇲🇾_马来西亚 (3)"
+    type: vless
+    server: 76.13.218.192
+    port: 8443
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    tls: true
+    servername: "tvvtvtv.pages.dev"
+    sni: "tvvtvtv.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "47.250.159.65:8443"
+    type: http
+    server: 47.250.159.65
+    port: 8443
+    # full params preserved via source subscription
+  - name: "47.250.155.254:8004"
+    type: http
+    server: 47.250.155.254
+    port: 8004
+    # full params preserved via source subscription
+  - name: "47.250.159.65:6969"
+    type: http
+    server: 47.250.159.65
+    port: 6969
+    # full params preserved via source subscription
+  - name: "47.250.51.110:8443"
+    type: http
+    server: 47.250.51.110
+    port: 8443
+    # full params preserved via source subscription
   - name: "47.250.177.202:5060"
     type: http
     server: 47.250.177.202
     port: 5060
+    # full params preserved via source subscription
+  - name: "47.250.159.65:1080"
+    type: http
+    server: 47.250.159.65
+    port: 1080
+    # full params preserved via source subscription
+  - name: "47.250.11.111:80"
+    type: http
+    server: 47.250.11.111
+    port: 80
+    # full params preserved via source subscription
+  - name: "47.250.11.111:81"
+    type: http
+    server: 47.250.11.111
+    port: 81
+    # full params preserved via source subscription
+  - name: "47.250.177.202:8999"
+    type: http
+    server: 47.250.177.202
+    port: 8999
+    # full params preserved via source subscription
+  - name: "47.250.11.111:10000"
+    type: http
+    server: 47.250.11.111
+    port: 10000
     # full params preserved via source subscription
   - name: "47.250.51.110:8081"
     type: http
@@ -38,16 +128,6 @@ proxies:
     type: socks5
     server: 60.54.19.44
     port: 1080
-    # full params preserved via source subscription
-  - name: "60.54.19.46:1080"
-    type: socks5
-    server: 60.54.19.46
-    port: 1080
-    # full params preserved via source subscription
-  - name: "175.139.233.78:80"
-    type: http
-    server: 175.139.233.78
-    port: 80
     # full params preserved via source subscription
   - name: "175.139.233.76:80"
     type: http
@@ -69,25 +149,15 @@ proxies:
     server: 219.93.101.62
     port: 80
     # full params preserved via source subscription
-  - name: "175.138.75.83:8080"
-    type: http
-    server: 175.138.75.83
-    port: 8080
+  - name: "103.1.105.10:4153"
+    type: socks5
+    server: 103.1.105.10
+    port: 4153
     # full params preserved via source subscription
-  - name: "180.74.105.95:8080"
+  - name: "175.144.25.52:8081"
     type: http
-    server: 180.74.105.95
-    port: 8080
-    # full params preserved via source subscription
-  - name: "219.94.75.2:8080"
-    type: http
-    server: 219.94.75.2
-    port: 8080
-    # full params preserved via source subscription
-  - name: "111.90.143.197:60808"
-    type: http
-    server: 111.90.143.197
-    port: 60808
+    server: 175.144.25.52
+    port: 8081
     # full params preserved via source subscription
   - name: "47.250.56.98:19190"
     type: http
@@ -126,21 +196,30 @@ proxy-groups:
     proxies:
       - "⚡09"
       - "🇲🇾"
-      - "中国 013"
-      - "🇲🇾[www.v2nodes.com] trojan-MY-... #1"
+      - "马来西亚 002"
+      - "中国 081"
+      - "🏳[www.v2nodes.com] trojan-"
+      - "🇲🇾_马来西亚"
+      - "🇲🇾_马来西亚 (2)"
+      - "🇲🇾_马来西亚 (3)"
+      - "47.250.159.65:8443"
+      - "47.250.155.254:8004"
+      - "47.250.159.65:6969"
+      - "47.250.51.110:8443"
       - "47.250.177.202:5060"
+      - "47.250.159.65:1080"
+      - "47.250.11.111:80"
+      - "47.250.11.111:81"
+      - "47.250.177.202:8999"
+      - "47.250.11.111:10000"
       - "47.250.51.110:8081"
       - "60.54.19.44:1080"
-      - "60.54.19.46:1080"
-      - "175.139.233.78:80"
       - "175.139.233.76:80"
       - "219.93.101.63:80"
       - "219.93.101.60:80"
       - "219.93.101.62:80"
-      - "175.138.75.83:8080"
-      - "180.74.105.95:8080"
-      - "219.94.75.2:8080"
-      - "111.90.143.197:60808"
+      - "103.1.105.10:4153"
+      - "175.144.25.52:8081"
       - "47.250.56.98:19190"
       - "1.9.83.210:1337"
       - "118.100.180.50:8080"

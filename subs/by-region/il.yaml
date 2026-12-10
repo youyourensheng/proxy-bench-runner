@@ -1,35 +1,39 @@
-# 地区-IL | 8 nodes
+# 地区-IL | 9 nodes
 proxies:
-  - name: "🇮🇱IL_1|1.0MB/s"
+  - name: "51.17.99.135:22694"
     type: http
-    server: 62.90.77.30
-    port: 443
-    tls: true
-    skip-cert-verify: true
-  - name: "51.17.99.116:51247"
-    type: http
-    server: 51.17.99.116
-    port: 51247
+    server: 51.17.99.135
+    port: 22694
     # full params preserved via source subscription
-  - name: "51.85.44.162:44687"
+  - name: "51.17.99.135:18774"
+    type: http
+    server: 51.17.99.135
+    port: 18774
+    # full params preserved via source subscription
+  - name: "51.17.99.135:10808"
+    type: http
+    server: 51.17.99.135
+    port: 10808
+    # full params preserved via source subscription
+  - name: "51.17.99.135:41312"
+    type: http
+    server: 51.17.99.135
+    port: 41312
+    # full params preserved via source subscription
+  - name: "51.85.44.162:5431"
     type: http
     server: 51.85.44.162
-    port: 44687
+    port: 5431
     # full params preserved via source subscription
-  - name: "51.85.44.162:53758"
+  - name: "51.17.99.135:46411"
     type: http
-    server: 51.85.44.162
-    port: 53758
+    server: 51.17.99.135
+    port: 46411
     # full params preserved via source subscription
   - name: "147.236.181.86:50009"
     type: http
     server: 147.236.181.86
     port: 50009
-    # full params preserved via source subscription
-  - name: "83.229.73.113:13554"
-    type: http
-    server: 83.229.73.113
-    port: 13554
     # full params preserved via source subscription
   - name: "45.130.99.42:8080"
     type: http
@@ -46,12 +50,13 @@ proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
-      - "🇮🇱IL_1|1.0MB/s"
-      - "51.17.99.116:51247"
-      - "51.85.44.162:44687"
-      - "51.85.44.162:53758"
+      - "51.17.99.135:22694"
+      - "51.17.99.135:18774"
+      - "51.17.99.135:10808"
+      - "51.17.99.135:41312"
+      - "51.85.44.162:5431"
+      - "51.17.99.135:46411"
       - "147.236.181.86:50009"
-      - "83.229.73.113:13554"
       - "45.130.99.42:8080"
       - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204

@@ -1,4 +1,4 @@
-# 地区-GR | 9 nodes
+# 地区-GR | 6 nodes
 proxies:
   - name: "罗马尼亚 003"
     type: trojan
@@ -7,28 +7,6 @@ proxies:
     password: "UexGnX2+RhN8PB6GMyUL-8fNYvR1=JBzxm"
     network: "tcp"
     sni: "185.126.238.84"
-  - name: "乌克兰 010"
-    type: vless
-    server: 95.164.38.6
-    port: 2052
-    uuid: "35aa4cf8-c13c-58db-bd62-9de92225030f"
-    network: "ws"
-    tls: true
-    servername: "www-domain.no1.v2vless.sitespeedtest.net"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇬🇷GR_1|1.4MB/s"
-    type: http
-    server: 149.22.85.65
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-  - name: "94.68.245.147:8080"
-    type: http
-    server: 94.68.245.147
-    port: 8080
-    # full params preserved via source subscription
   - name: "150.140.148.235:80"
     type: http
     server: 150.140.148.235
@@ -60,9 +38,6 @@ proxy-groups:
     type: url-test
     proxies:
       - "罗马尼亚 003"
-      - "乌克兰 010"
-      - "🇬🇷GR_1|1.4MB/s"
-      - "94.68.245.147:8080"
       - "150.140.148.235:80"
       - "80.106.247.145:53410"
       - "5.54.186.76:8080"

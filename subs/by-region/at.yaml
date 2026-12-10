@@ -1,4 +1,4 @@
-# 地区-AT | 15 nodes
+# 地区-AT | 16 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -20,7 +20,7 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
-  - name: "@proxy_online_net"
+  - name: "🇦🇹"
     type: ss
     server: 152.53.1.57
     port: 8388
@@ -34,33 +34,55 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "荷兰 012"
-    type: vless
-    server: 45.88.183.156
-    port: 12794
-    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
+  - name: "欧洲 003"
+    type: vmess
+    server: 154.47.19.225
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
     network: "tcp"
     tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 019"
+    skip-cert-verify: true
+  - name: "荷兰 047"
     type: vless
-    server: 141.227.164.187
-    port: 57923
-    uuid: "1ede815e-b941-4232-9a43-57821d473ec4"
-    network: "grpc"
+    server: 193.219.97.198
+    port: 443
+    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
+    network: "ws"
     tls: true
+    servername: "fs.qicai99.com"
     skip-cert-verify: false
     udp: true
-  - name: "荷兰 036"
+  - name: "🇦🇹_奥地利"
     type: vless
-    server: 45.88.183.164
-    port: 49355
-    uuid: "ef246c6f-6e7d-4286-af33-5485544b0ba8"
-    network: "tcp"
+    server: 159.195.248.130
+    port: 443
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
     tls: true
+    servername: "tvvtvtv.pages.dev"
+    sni: "tvvtvtv.pages.dev"
     skip-cert-verify: false
     udp: true
+    client-fingerprint: "chrome"
+  - name: "🇦🇹_奥地利 (2)"
+    type: vless
+    server: 152.53.47.184
+    port: 8443
+    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
+    network: "ws"
+    tls: true
+    servername: "senflarelink-node-4ov84o.pages.dev"
+    sni: "senflarelink-node-4ov84o.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
   - name: "62.99.138.162:80"
     type: http
     server: 62.99.138.162
@@ -71,15 +93,10 @@ proxies:
     server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
-  - name: "90.146.196.18:8080"
-    type: http
-    server: 90.146.196.18
-    port: 8080
+  - name: "185.196.178.238:60606"
+    type: socks5
+    server: 185.196.178.238
+    port: 60606
     # full params preserved via source subscription
   - name: "212.89.188.115:21231"
     type: http
@@ -100,15 +117,16 @@ proxy-groups:
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "@proxy_online_net"
+      - "🇦🇹"
       - "罗马尼亚 002"
-      - "荷兰 012"
-      - "法国 019"
-      - "荷兰 036"
+      - "欧洲 003"
+      - "荷兰 047"
+      - "🇦🇹_奥地利"
+      - "🇦🇹_奥地利 (2)"
+      - "213.143.113.82:80"
       - "62.99.138.162:80"
       - "213.33.126.130:80"
-      - "213.143.113.82:80"
-      - "90.146.196.18:8080"
+      - "185.196.178.238:60606"
       - "212.89.188.115:21231"
       - "62.40.157.231:32650"
     url: http://www.gstatic.com/generate_204

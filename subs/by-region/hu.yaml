@@ -1,15 +1,5 @@
-# 地区-HU | 9 nodes
+# 地区-HU | 6 nodes
 proxies:
-  - name: "法国 026"
-    type: vless
-    server: 141.11.203.139
-    port: 443
-    uuid: "401374e6-df77-41fb-f638-dad8184f175b"
-    network: "grpc"
-    tls: true
-    servername: "pqh23v5.hiddendom.shop"
-    skip-cert-verify: false
-    udp: true
   - name: "匈牙利 001"
     type: vmess
     server: 185.128.26.70
@@ -20,29 +10,21 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "109.61.117.11:1080"
+  - name: "🇭🇺HU_1|1.8MB/s|R002-260618"
     type: http
-    server: 109.61.117.11
-    port: 1080
-    # full params preserved via source subscription
-  - name: "91.82.46.156:56665"
-    type: http
-    server: 91.82.46.156
-    port: 56665
-    # full params preserved via source subscription
-  - name: "94.21.216.125:9999"
-    type: http
-    server: 94.21.216.125
-    port: 9999
-    # full params preserved via source subscription
-  - name: "37.221.215.135:1080"
+    server: 146.70.203.18
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "178.48.13.177:80"
     type: socks5
-    server: 37.221.215.135
-    port: 1080
+    server: 178.48.13.177
+    port: 80
     # full params preserved via source subscription
-  - name: "91.82.68.145:18080"
+  - name: "84.236.21.150:18080"
     type: http
-    server: 91.82.68.145
+    server: 84.236.21.150
     port: 18080
     # full params preserved via source subscription
   - name: "31.46.33.59:53281"
@@ -60,13 +42,10 @@ proxy-groups:
   - name: "地区-HU"
     type: url-test
     proxies:
-      - "法国 026"
       - "匈牙利 001"
-      - "109.61.117.11:1080"
-      - "91.82.46.156:56665"
-      - "94.21.216.125:9999"
-      - "37.221.215.135:1080"
-      - "91.82.68.145:18080"
+      - "🇭🇺HU_1|1.8MB/s|R002-260618"
+      - "178.48.13.177:80"
+      - "84.236.21.150:18080"
       - "31.46.33.59:53281"
       - "84.2.209.55:8080"
     url: http://www.gstatic.com/generate_204

@@ -1,4 +1,4 @@
-# 地区-AU | 20 nodes
+# 地区-AU | 17 nodes
 proxies:
   - name: "vless-2079106498"
     type: vless
@@ -10,28 +10,12 @@ proxies:
     servername: "kuruish.org"
     skip-cert-verify: true
     udp: true
-  - name: "vless-2135420789"
-    type: vless
-    server: 82.23.146.98
-    port: 443
-    uuid: "88d86890-9120-4c1b-bf0b-dc4f8cdd8e3c"
-    network: "tcp"
-    tls: true
-    servername: "www.oracle.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "edge"
   - name: "🇦🇺139754"
     type: ss
     server: 104.156.233.234
     port: 27116
     # full params preserved via source subscription
-  - name: "🇦🇺240430"
-    type: ss
-    server: 1.1.1.1
-    port: 1080
-    # full params preserved via source subscription
-  - name: "澳大利亚 001"
+  - name: "澳大利亚 002"
     type: vmess
     server: 1.1.1.1
     port: 443
@@ -43,7 +27,7 @@ proxies:
     servername: "usbk.cfip.top"
     skip-cert-verify: true
     udp: true
-  - name: "澳大利亚 014"
+  - name: "澳大利亚 015"
     type: vless
     server: 172.105.169.70
     port: 443
@@ -53,7 +37,7 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: true
     udp: true
-  - name: "澳大利亚 027"
+  - name: "澳大利亚 023"
     type: vmess
     server: 119.252.190.115
     port: 443
@@ -63,41 +47,29 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇸🇨_塞舌尔 (3)"
-    type: vless
-    server: 196.242.10.64
-    port: 443
-    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
-    tls: true
-    servername: "805c0et.il1.safetunn.shop"
-    sni: "805c0et.il1.safetunn.shop"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
   - name: "114.111.151.41:80"
     type: http
     server: 114.111.151.41
     port: 80
+    # full params preserved via source subscription
+  - name: "202.174.103.98:3128"
+    type: http
+    server: 202.174.103.98
+    port: 3128
+    # full params preserved via source subscription
+  - name: "103.248.47.230:1080"
+    type: socks5
+    server: 103.248.47.230
+    port: 1080
     # full params preserved via source subscription
   - name: "61.29.96.146:80"
     type: http
     server: 61.29.96.146
     port: 80
     # full params preserved via source subscription
-  - name: "61.29.96.146:8000"
+  - name: "3.107.78.51:1080"
     type: http
-    server: 61.29.96.146
-    port: 8000
-    # full params preserved via source subscription
-  - name: "172.105.166.114:31282"
-    type: http
-    server: 172.105.166.114
-    port: 31282
-    # full params preserved via source subscription
-  - name: "170.64.170.204:1080"
-    type: http
-    server: 170.64.170.204
+    server: 3.107.78.51
     port: 1080
     # full params preserved via source subscription
   - name: "103.83.19.126:80"
@@ -141,18 +113,15 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2079106498"
-      - "vless-2135420789"
       - "🇦🇺139754"
-      - "🇦🇺240430"
-      - "澳大利亚 001"
-      - "澳大利亚 014"
-      - "澳大利亚 027"
-      - "🇸🇨_塞舌尔 (3)"
+      - "澳大利亚 002"
+      - "澳大利亚 015"
+      - "澳大利亚 023"
       - "114.111.151.41:80"
+      - "202.174.103.98:3128"
+      - "103.248.47.230:1080"
       - "61.29.96.146:80"
-      - "61.29.96.146:8000"
-      - "172.105.166.114:31282"
-      - "170.64.170.204:1080"
+      - "3.107.78.51:1080"
       - "103.83.19.126:80"
       - "103.162.154.3:8888"
       - "103.168.86.2:8080"
