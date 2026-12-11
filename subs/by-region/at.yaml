@@ -1,5 +1,24 @@
 # 地区-AT | 16 nodes
 proxies:
+  - name: "vmess-2028501334"
+    type: vmess
+    server: 154.47.19.225
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "shadowsocks-1955228289"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    cipher: "chacha20-ietf-poly1305"
+    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    udp: true
   - name: "🇦🇹139728"
     type: ss
     server: 138.124.90.40
@@ -20,11 +39,6 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
-  - name: "🇦🇹"
-    type: ss
-    server: 152.53.1.57
-    port: 8388
-    # full params preserved via source subscription
   - name: "罗马尼亚 002"
     type: trojan
     server: 185.126.236.44
@@ -34,17 +48,7 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "欧洲 003"
-    type: vmess
-    server: 154.47.19.225
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "荷兰 047"
+  - name: "荷兰 041"
     type: vless
     server: 193.219.97.198
     port: 443
@@ -54,6 +58,18 @@ proxies:
     servername: "fs.qicai99.com"
     skip-cert-verify: false
     udp: true
+  - name: "荷兰 047"
+    type: vless
+    server: 50.7.184.28
+    port: 443
+    uuid: "a7810e85-0ce5-41b8-9868-c9435618b85e"
+    network: "tcp"
+    tls: true
+    servername: "hb.sdvgamma.top"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "🇦🇹_奥地利"
     type: vless
     server: 159.195.248.130
@@ -66,18 +82,11 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇦🇹_奥地利 (2)"
-    type: vless
-    server: 152.53.47.184
-    port: 8443
-    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
-    network: "ws"
-    tls: true
-    servername: "senflarelink-node-4ov84o.pages.dev"
-    sni: "senflarelink-node-4ov84o.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
+  - name: "213.33.126.130:80"
+    type: http
+    server: 213.33.126.130
+    port: 80
+    # full params preserved via source subscription
   - name: "213.143.113.82:80"
     type: http
     server: 213.143.113.82
@@ -88,47 +97,42 @@ proxies:
     server: 62.99.138.162
     port: 80
     # full params preserved via source subscription
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
-    port: 80
-    # full params preserved via source subscription
   - name: "185.196.178.238:60606"
     type: socks5
     server: 185.196.178.238
     port: 60606
     # full params preserved via source subscription
-  - name: "212.89.188.115:21231"
-    type: http
-    server: 212.89.188.115
-    port: 21231
+  - name: "83.218.186.22:5678"
+    type: socks5
+    server: 83.218.186.22
+    port: 5678
     # full params preserved via source subscription
-  - name: "62.40.157.231:32650"
+  - name: "185.124.145.213:8080"
     type: http
-    server: 62.40.157.231
-    port: 32650
+    server: 185.124.145.213
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
+      - "vmess-2028501334"
+      - "shadowsocks-1955228289"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "🇦🇹"
       - "罗马尼亚 002"
-      - "欧洲 003"
+      - "荷兰 041"
       - "荷兰 047"
       - "🇦🇹_奥地利"
-      - "🇦🇹_奥地利 (2)"
+      - "213.33.126.130:80"
       - "213.143.113.82:80"
       - "62.99.138.162:80"
-      - "213.33.126.130:80"
       - "185.196.178.238:60606"
-      - "212.89.188.115:21231"
-      - "62.40.157.231:32650"
+      - "83.218.186.22:5678"
+      - "185.124.145.213:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

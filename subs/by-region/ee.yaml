@@ -1,16 +1,5 @@
-# 地区-EE | 10 nodes
+# 地区-EE | 6 nodes
 proxies:
-  - name: "vless-2132393612"
-    type: vless
-    server: 87.76.164.4
-    port: 443
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    network: "tcp"
-    tls: true
-    servername: "lv-outgress.cdn.msemse.ru"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
   - name: "爱沙尼亚 001"
     type: vless
     server: 165.231.177.60
@@ -22,7 +11,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "捷克 011"
+  - name: "捷克 002"
     type: vless
     server: 95.85.224.3
     port: 8443
@@ -31,53 +20,18 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇪🇪EE_1|1.4MB/s"
+  - name: "🇵🇱 波兰 | POL"
     type: vless
-    server: 201.10.76.172
+    server: 77.83.198.35
     port: 443
-    uuid: "645710cd-317d-420b-bb07-db6620cc65d0"
-    network: "grpc"
+    uuid: "69c4d58e-b232-4668-97d7-b43d96b739fb"
+    network: "tcp"
     tls: true
-    servername: "7sc8q8kwlv0z9d5h.cdn.cachefleet.com"
+    servername: "6a64d6t.pl5.hopnode.icu"
+    flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
   - name: "🇪🇪_爱沙尼亚 (2)"
-    type: vless
-    server: 5.189.254.168
-    port: 8443
-    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
-    network: "ws"
-    tls: true
-    servername: "senflarelink-node-4ov84o.pages.dev"
-    sni: "senflarelink-node-4ov84o.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚 (3)"
-    type: vless
-    server: 185.36.142.21
-    port: 8443
-    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
-    network: "ws"
-    tls: true
-    servername: "senflarelink-node-4ov84o.pages.dev"
-    sni: "senflarelink-node-4ov84o.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚 (4)"
-    type: vless
-    server: 5.101.116.62
-    port: 8443
-    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
-    network: "ws"
-    tls: true
-    servername: "senflarelink-node-4ov84o.pages.dev"
-    sni: "senflarelink-node-4ov84o.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚 (5)"
     type: vless
     server: 212.2.36.103
     port: 443
@@ -88,8 +42,8 @@ proxies:
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "🇪🇪_爱沙尼亚 (8)"
+    client-fingerprint: "firefox"
+  - name: "🇪🇪_爱沙尼亚 (5)"
     type: vless
     server: 89.150.40.253
     port: 443
@@ -111,15 +65,11 @@ proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "vless-2132393612"
       - "爱沙尼亚 001"
-      - "捷克 011"
-      - "🇪🇪EE_1|1.4MB/s"
+      - "捷克 002"
+      - "🇵🇱 波兰 | POL"
       - "🇪🇪_爱沙尼亚 (2)"
-      - "🇪🇪_爱沙尼亚 (3)"
-      - "🇪🇪_爱沙尼亚 (4)"
       - "🇪🇪_爱沙尼亚 (5)"
-      - "🇪🇪_爱沙尼亚 (8)"
       - "45.67.128.75:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

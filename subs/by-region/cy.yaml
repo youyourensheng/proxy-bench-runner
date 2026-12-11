@@ -1,5 +1,16 @@
-# 地区-CY | 5 nodes
+# 地区-CY | 6 nodes
 proxies:
+  - name: "vless-2142007003"
+    type: vless
+    server: 185.177.73.146
+    port: 443
+    uuid: "d5e99617-9ced-4ce6-b245-b29fbde535da"
+    network: "tcp"
+    tls: true
+    servername: "www.apple.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "澳大利亚 001"
     type: vmess
     server: 203.24.108.8
@@ -10,7 +21,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: false
-  - name: "澳大利亚 019"
+  - name: "澳大利亚 022"
     type: vmess
     server: 203.24.108.9
     port: 443
@@ -20,7 +31,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "澳大利亚 020"
+  - name: "澳大利亚 023"
     type: vmess
     server: 203.24.108.10
     port: 443
@@ -30,26 +41,33 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "185.37.186.159:4145"
-    type: http
-    server: 185.37.186.159
-    port: 4145
-    # full params preserved via source subscription
-  - name: "109.110.246.26:8080"
-    type: http
-    server: 109.110.246.26
-    port: 8080
+  - name: "🇨🇾_塞浦路斯 (3)"
+    type: vless
+    server: 213.7.187.34
+    port: 443
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    network: "ws"
+    tls: true
+    servername: "v1n3.11676767.xyz"
+    sni: "v1n3.11676767.xyz"
+    skip-cert-verify: false
+    udp: true
+  - name: "213.7.196.26:4153"
+    type: socks5
+    server: 213.7.196.26
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CY"
     type: url-test
     proxies:
+      - "vless-2142007003"
       - "澳大利亚 001"
-      - "澳大利亚 019"
-      - "澳大利亚 020"
-      - "185.37.186.159:4145"
-      - "109.110.246.26:8080"
+      - "澳大利亚 022"
+      - "澳大利亚 023"
+      - "🇨🇾_塞浦路斯 (3)"
+      - "213.7.196.26:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

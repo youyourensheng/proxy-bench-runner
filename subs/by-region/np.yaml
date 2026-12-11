@@ -1,48 +1,53 @@
 # 地区-NP | 21 nodes
 proxies:
-  - name: "103.180.241.252:1080"
+  - name: "202.166.219.80:4153"
     type: socks5
-    server: 103.180.241.252
-    port: 1080
+    server: 202.166.219.80
+    port: 4153
     # full params preserved via source subscription
-  - name: "103.180.241.196:1080"
+  - name: "202.166.196.105:48293"
     type: socks5
-    server: 103.180.241.196
-    port: 1080
+    server: 202.166.196.105
+    port: 48293
     # full params preserved via source subscription
-  - name: "116.90.224.50:8080"
+  - name: "43.245.93.193:53805"
     type: http
-    server: 116.90.224.50
-    port: 8080
-    # full params preserved via source subscription
-  - name: "139.5.75.83:8080"
-    type: http
-    server: 139.5.75.83
-    port: 8080
-    # full params preserved via source subscription
-  - name: "36.253.25.10:8181"
-    type: http
-    server: 36.253.25.10
-    port: 8181
-    # full params preserved via source subscription
-  - name: "202.70.80.153:5678"
-    type: socks5
-    server: 202.70.80.153
-    port: 5678
+    server: 43.245.93.193
+    port: 53805
     # full params preserved via source subscription
   - name: "202.79.47.159:10800"
     type: socks5
     server: 202.79.47.159
     port: 10800
     # full params preserved via source subscription
-  - name: "124.41.226.10:1080"
+  - name: "139.5.75.83:8080"
     type: http
+    server: 139.5.75.83
+    port: 8080
+    # full params preserved via source subscription
+  - name: "110.34.3.194:1080"
+    type: socks5
+    server: 110.34.3.194
+    port: 1080
+    # full params preserved via source subscription
+  - name: "124.41.226.10:1080"
+    type: socks5
     server: 124.41.226.10
     port: 1080
     # full params preserved via source subscription
-  - name: "202.79.35.12:1080"
+  - name: "118.91.175.146:5678"
     type: http
-    server: 202.79.35.12
+    server: 118.91.175.146
+    port: 5678
+    # full params preserved via source subscription
+  - name: "116.90.234.106:1080"
+    type: http
+    server: 116.90.234.106
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.180.240.43:1080"
+    type: socks5
+    server: 103.180.240.43
     port: 1080
     # full params preserved via source subscription
   - name: "103.1.93.184:55443"
@@ -54,6 +59,11 @@ proxies:
     type: http
     server: 103.1.93.46
     port: 80
+    # full params preserved via source subscription
+  - name: "103.124.97.12:8080"
+    type: http
+    server: 103.124.97.12
+    port: 8080
     # full params preserved via source subscription
   - name: "103.153.232.241:8080"
     type: http
@@ -95,32 +105,24 @@ proxies:
     server: 182.93.65.239
     port: 8080
     # full params preserved via source subscription
-  - name: "182.93.82.191:8080"
-    type: http
-    server: 182.93.82.191
-    port: 8080
-    # full params preserved via source subscription
-  - name: "110.44.118.77:8080"
-    type: http
-    server: 110.44.118.77
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
-      - "103.180.241.252:1080"
-      - "103.180.241.196:1080"
-      - "116.90.224.50:8080"
-      - "139.5.75.83:8080"
-      - "36.253.25.10:8181"
-      - "202.70.80.153:5678"
+      - "202.166.219.80:4153"
+      - "202.166.196.105:48293"
+      - "43.245.93.193:53805"
       - "202.79.47.159:10800"
+      - "139.5.75.83:8080"
+      - "110.34.3.194:1080"
       - "124.41.226.10:1080"
-      - "202.79.35.12:1080"
+      - "118.91.175.146:5678"
+      - "116.90.234.106:1080"
+      - "103.180.240.43:1080"
       - "103.1.93.184:55443"
       - "103.1.93.46:80"
+      - "103.124.97.12:8080"
       - "103.153.232.241:8080"
       - "103.153.233.12:8080"
       - "103.254.185.195:53281"
@@ -129,8 +131,6 @@ proxy-groups:
       - "110.34.13.4:8080"
       - "139.5.73.71:8080"
       - "182.93.65.239:8080"
-      - "182.93.82.191:8080"
-      - "110.44.118.77:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

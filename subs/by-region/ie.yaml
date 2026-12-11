@@ -1,26 +1,5 @@
-# 地区-IE | 42 nodes
+# 地区-IE | 33 nodes
 proxies:
-  - name: "shadowsocks-2131266114"
-    type: ss
-    server: 34.244.172.79
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
-  - name: "shadowsocks-2135492140"
-    type: ss
-    server: 54.75.87.213
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
-  - name: "shadowsocks-2135492157"
-    type: ss
-    server: 108.129.75.177
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
   - name: "@OutlineReleasedKey"
     type: ss
     server: 34.251.50.14
@@ -69,6 +48,11 @@ proxies:
   - name: "13808@proxy_online_net"
     type: ss
     server: 54.247.235.173
+    port: 443
+    # full params preserved via source subscription
+  - name: "13802@proxy_online_net"
+    type: ss
+    server: 54.75.87.213
     port: 443
     # full params preserved via source subscription
   - name: "@V2rayNPVTConfig"
@@ -146,7 +130,7 @@ proxies:
     server: 146.70.48.53
     port: 50168
     # full params preserved via source subscription
-  - name: "爱尔兰 002"
+  - name: "爱尔兰 001"
     type: vless
     server: 176.34.140.103
     port: 31660
@@ -155,7 +139,7 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "爱尔兰 003"
+  - name: "爱尔兰 002"
     type: vmess
     server: 185.108.128.57
     port: 30000
@@ -179,46 +163,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "108.131.152.118:41358"
-    type: http
-    server: 108.131.152.118
-    port: 41358
-    # full params preserved via source subscription
-  - name: "108.131.152.118:33656"
-    type: http
-    server: 108.131.152.118
-    port: 33656
-    # full params preserved via source subscription
-  - name: "108.131.152.118:14003"
-    type: http
-    server: 108.131.152.118
-    port: 14003
-    # full params preserved via source subscription
-  - name: "108.131.152.118:4719"
-    type: http
-    server: 108.131.152.118
-    port: 4719
-    # full params preserved via source subscription
-  - name: "108.131.152.118:1075"
-    type: http
-    server: 108.131.152.118
-    port: 1075
-    # full params preserved via source subscription
-  - name: "52.214.92.206:13524"
-    type: http
-    server: 52.214.92.206
-    port: 13524
-    # full params preserved via source subscription
-  - name: "52.214.92.206:26699"
-    type: http
-    server: 52.214.92.206
-    port: 26699
-    # full params preserved via source subscription
-  - name: "108.131.152.118:10766"
-    type: http
-    server: 108.131.152.118
-    port: 10766
-    # full params preserved via source subscription
   - name: "45.94.73.133:8080"
     type: http
     server: 45.94.73.133
@@ -229,14 +173,16 @@ proxies:
     server: 137.135.187.185
     port: 80
     # full params preserved via source subscription
+  - name: "185.178.71.185:8080"
+    type: http
+    server: 185.178.71.185
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "shadowsocks-2131266114"
-      - "shadowsocks-2135492140"
-      - "shadowsocks-2135492157"
       - "@OutlineReleasedKey"
       - "@filembad"
       - "13801@proxy_online_net"
@@ -247,6 +193,7 @@ proxy-groups:
       - "@V2ray_Alpha💥"
       - "@V2ray_confiig"
       - "13808@proxy_online_net"
+      - "13802@proxy_online_net"
       - "@V2rayNPVTConfig"
       - "ss-52.236.66.41"
       - "@bored_vpn"
@@ -262,20 +209,13 @@ proxy-groups:
       - "@confiig_hub"
       - "⚡01"
       - "[154357]"
+      - "爱尔兰 001"
       - "爱尔兰 002"
-      - "爱尔兰 003"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
-      - "108.131.152.118:41358"
-      - "108.131.152.118:33656"
-      - "108.131.152.118:14003"
-      - "108.131.152.118:4719"
-      - "108.131.152.118:1075"
-      - "52.214.92.206:13524"
-      - "52.214.92.206:26699"
-      - "108.131.152.118:10766"
       - "45.94.73.133:8080"
       - "137.135.187.185:80"
+      - "185.178.71.185:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,34 +1,43 @@
-# 地区-KR | 74 nodes
+# 地区-KR | 106 nodes
 proxies:
-  - name: "hysteria2-2131918940"
-    type: hysteria2
-    server: 132.226.226.189
-    port: 50160
-    password: "1671a252e2a97dc2bda4e515475931da"
-    sni: "www.bing.com,kr"
-    skip-cert-verify: true
-  - name: "hysteria2-2063831133"
+  - name: "hysteria2-2128485261"
     type: hysteria2
     server: 152.70.237.123
     port: 2053
     password: "maintell"
-    sni: "off"
+    sni: "bing.comsocks5://152.70.237.238:3128,kr"
     skip-cert-verify: true
-  - name: "hysteria2-1832880243"
+  - name: "hysteria2-1853488242"
     type: hysteria2
-    server: 152.67.200.82
+    server: 132.226.226.189
     port: 50160
-    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
-    sni: "t.me"
+    password: "1671a252e2a97dc2bda4e515475931da"
+    sni: "132.226.226.189"
     skip-cert-verify: true
-  - name: "vless-1936326087"
+  - name: "vless-1961320903"
     type: vless
     server: 152.69.226.63
     port: 25555
     uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
     network: "ws"
     udp: true
-  - name: "vless-2133647198"
+  - name: "vmess-2074037224"
+    type: vmess
+    server: 129.154.61.196
+    port: 800
+    cipher: "auto"
+    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
+    alterId: "0"
+    network: "raw"
+    udp: true
+  - name: "hysteria2-1832880226"
+    type: hysteria2
+    server: 152.67.200.82
+    port: 50160
+    password: "3d7634af8cb2c6cb4bac1c0efad8b43d"
+    sni: "whatsapp.com"
+    skip-cert-verify: true
+  - name: "vless-2139198883"
     type: vless
     server: 203.227.191.97
     port: 443
@@ -38,17 +47,8 @@ proxies:
     servername: "www.apple.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "safari"
-  - name: "vmess-2123031752"
-    type: vmess
-    server: 129.154.61.196
-    port: 800
-    cipher: "auto"
-    uuid: "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0"
-    alterId: "0"
-    network: "tcp"
-    udp: true
-  - name: "vless-2078010776"
+    client-fingerprint: "random"
+  - name: "vless-2078010983"
     type: vless
     server: 151.245.106.49
     port: 2053
@@ -57,7 +57,14 @@ proxies:
     tls: true
     servername: "www.cloudflare.com"
     udp: true
-    client-fingerprint: "ios"
+    client-fingerprint: "safari"
+  - name: "shadowsocks-1827983920"
+    type: ss
+    server: 49.254.204.133
+    port: 1774
+    cipher: "aes-256-cfb"
+    password: "1234!@#$"
+    udp: true
   - name: "🇰🇷KR-🚀@VPNine1"
     type: hysteria2
     server: 7e68e32f-8015-4f37-9082-70e8b0b58043@54.180.202.251
@@ -90,16 +97,6 @@ proxies:
     # full params preserved via source subscription
   - name: "韩国 001"
     type: vmess
-    server: 132.145.80.230
-    port: 80
-    cipher: "auto"
-    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
-    alterId: "0"
-    network: "ws"
-    tls: false
-    skip-cert-verify: false
-  - name: "韩国 002"
-    type: vmess
     server: 193.122.110.139
     port: 80
     cipher: "auto"
@@ -130,7 +127,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "韩国 003"
+  - name: "韩国 002"
     type: vless
     server: 141.164.42.2
     port: 443
@@ -141,7 +138,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "韩国 004"
+  - name: "韩国 003"
     type: vless
     server: ako.pagate.top
     port: 443
@@ -153,7 +150,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "韩国 005"
+  - name: "韩国 004"
     type: trojan
     server: 158.247.211.170
     port: 443
@@ -162,7 +159,7 @@ proxies:
     sni: "hhcm.hhxaf.cc.cd"
     skip-cert-verify: true
     udp: true
-  - name: "韩国 006"
+  - name: "韩国 005"
     type: trojan
     server: 141.164.51.88
     port: 443
@@ -171,7 +168,7 @@ proxies:
     sni: "hhcm.hhxaf.cc.cd"
     skip-cert-verify: true
     udp: true
-  - name: "韩国 007"
+  - name: "韩国 006"
     type: trojan
     server: 118.218.10.159
     port: 443
@@ -179,7 +176,7 @@ proxies:
     network: "ws"
     sni: "tjsp.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 008"
+  - name: "韩国 007"
     type: trojan
     server: 193.123.233.175
     port: 443
@@ -187,7 +184,7 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 009"
+  - name: "韩国 008"
     type: trojan
     server: 193.123.232.91
     port: 443
@@ -196,7 +193,7 @@ proxies:
     sni: "hhcm.hhxaf.cc.cd"
     skip-cert-verify: false
     client-fingerprint: "chrome"
-  - name: "韩国 010"
+  - name: "韩国 009"
     type: trojan
     server: 3.35.238.2
     port: 443
@@ -212,7 +209,7 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 011"
+  - name: "韩国 010"
     type: trojan
     server: 103.133.240.115
     port: 443
@@ -220,7 +217,7 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 012"
+  - name: "韩国 011"
     type: trojan
     server: 158.247.199.106
     port: 443
@@ -228,7 +225,7 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 013"
+  - name: "韩国 012"
     type: trojan
     server: 132.145.91.181
     port: 8443
@@ -236,7 +233,7 @@ proxies:
     network: "ws"
     sni: "tjsp.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "瑞士 003"
+  - name: "瑞士 002"
     type: trojan
     server: 64.110.70.64
     port: 443
@@ -244,7 +241,7 @@ proxies:
     network: "ws"
     sni: "tjsp.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 014"
+  - name: "韩国 013"
     type: trojan
     server: 140.238.17.157
     port: 443
@@ -252,7 +249,7 @@ proxies:
     network: "ws"
     sni: "tjsp.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 015"
+  - name: "韩国 014"
     type: trojan
     server: 54.180.151.15
     port: 443
@@ -260,7 +257,7 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "荷兰 007"
+  - name: "荷兰 006"
     type: trojan
     server: 132.226.23.185
     port: 443
@@ -268,7 +265,7 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 016"
+  - name: "韩国 015"
     type: trojan
     server: 211.49.57.178
     port: 443
@@ -276,7 +273,7 @@ proxies:
     network: "ws"
     sni: "tjsp.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 017"
+  - name: "韩国 016"
     type: trojan
     server: 211.49.57.175
     port: 443
@@ -284,16 +281,25 @@ proxies:
     network: "ws"
     sni: "hhcm.hhxaf.cc.cd"
     client-fingerprint: "chrome"
-  - name: "韩国 018"
+  - name: "韩国 017"
     type: vmess
-    server: 52.79.182.230
-    port: 42517
+    server: 132.145.80.230
+    port: 80
     cipher: "auto"
-    uuid: "b5b5209f-bcbd-4bac-b044-0d179698c62d"
+    uuid: "5155860e-d07d-46c3-9128-3afbd84626c7"
     alterId: "0"
     network: "ws"
+    udp: true
+  - name: "瑞典 001"
+    type: vmess
+    server: 217.142.138.61
+    port: 80
+    cipher: "auto"
+    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
+    alterId: "0"
+    network: "tcp"
     skip-cert-verify: true
-  - name: "韩国 019"
+  - name: "韩国 018"
     type: vmess
     server: 92.223.61.25
     port: 80
@@ -302,7 +308,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "澳大利亚 021"
+  - name: "澳大利亚 024"
     type: vmess
     server: 43.201.103.12
     port: 29930
@@ -311,7 +317,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "澳大利亚 022"
+  - name: "澳大利亚 025"
     type: vmess
     server: 43.201.253.222
     port: 26540
@@ -320,7 +326,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "韩国 020"
+  - name: "韩国 019"
     type: vmess
     server: 54.180.96.67
     port: 8888
@@ -329,7 +335,7 @@ proxies:
     alterId: "1"
     network: "ws"
     skip-cert-verify: true
-  - name: "韩国 021"
+  - name: "韩国 020"
     type: vmess
     server: fullaccesstokoreannetsubnode1.azurewebsites.net
     port: 443
@@ -339,16 +345,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "瑞典 008"
-    type: vmess
-    server: 217.142.138.61
-    port: 80
-    cipher: "auto"
-    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "🇰🇷 韩国 | KOR #1"
+  - name: "🇰🇷KR-🚀@VPNine1"
     type: hysteria2
     server: 54.180.202.251
     port: 443
@@ -356,31 +353,18 @@ proxies:
     tls: false
     sni: "www.bing.com"
     skip-cert-verify: true
-  - name: "🇰🇷_韩国 (2)"
+  - name: "🇰🇷 韩国 | KOR"
     type: vless
-    server: 123.111.169.70
+    server: 3.38.135.74
     port: 443
-    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
-    network: "ws"
+    uuid: "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    network: "tcp"
     tls: true
-    servername: "tvvtvtv.pages.dev"
-    sni: "tvvtvtv.pages.dev"
-    skip-cert-verify: false
+    servername: "count.naworld.kr"
+    flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
   - name: "🇰🇷_韩国 (3)"
-    type: vless
-    server: 123.111.169.70
-    port: 8443
-    uuid: "b789f9f2-4c24-49f5-8c8d-d023b8777f3f"
-    network: "ws"
-    tls: true
-    servername: "senflarelink-node-4ov84o.pages.dev"
-    sni: "senflarelink-node-4ov84o.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇰🇷_韩国 (5)"
     type: vless
     server: 43.164.132.109
     port: 443
@@ -392,7 +376,19 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇰🇷_韩国 (7)"
+  - name: "🇰🇷_韩国 (4)"
+    type: vless
+    server: 123.111.169.70
+    port: 443
+    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
+    network: "ws"
+    tls: true
+    servername: "tvvtvtv.pages.dev"
+    sni: "tvvtvtv.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇰🇷_韩国 (5)"
     type: vless
     server: 140.245.65.122
     port: 443
@@ -404,7 +400,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇰🇷_韩国 (4)"
+  - name: "🇰🇷_韩国"
     type: vless
     server: 43.155.208.90
     port: 443
@@ -416,74 +412,166 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "8.220.205.172:4145"
-    type: http
-    server: 8.220.205.172
-    port: 4145
-    # full params preserved via source subscription
-  - name: "8.220.205.172:8090"
-    type: http
-    server: 8.220.205.172
-    port: 8090
-    # full params preserved via source subscription
-  - name: "8.213.156.191:50"
-    type: http
-    server: 8.213.156.191
-    port: 50
-    # full params preserved via source subscription
-  - name: "8.220.205.172:3129"
-    type: http
-    server: 8.220.205.172
-    port: 3129
-    # full params preserved via source subscription
-  - name: "8.220.204.215:808"
-    type: http
-    server: 8.220.204.215
-    port: 808
-    # full params preserved via source subscription
+  - name: "🇰🇷_韩国 (6)"
+    type: vless
+    server: 107.149.126.52
+    port: 443
+    uuid: "2ff1811e-b948-43c4-8f43-2f0f004ced75"
+    tls: true
+    servername: "www.17173.com"
+    sni: "www.17173.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "8.213.128.6:8118"
     type: http
     server: 8.213.128.6
     port: 8118
     # full params preserved via source subscription
-  - name: "8.213.128.6:8080"
-    type: http
-    server: 8.213.128.6
-    port: 8080
-    # full params preserved via source subscription
-  - name: "8.220.204.92:81"
-    type: http
-    server: 8.220.204.92
-    port: 81
-    # full params preserved via source subscription
-  - name: "8.213.156.191:1081"
+  - name: "8.213.156.191:8081"
     type: http
     server: 8.213.156.191
-    port: 1081
+    port: 8081
     # full params preserved via source subscription
-  - name: "8.220.204.92:18081"
+  - name: "8.220.205.172:1080"
     type: http
-    server: 8.220.204.92
-    port: 18081
+    server: 8.220.205.172
+    port: 1080
     # full params preserved via source subscription
-  - name: "8.220.204.215:12000"
+  - name: "8.213.134.213:8008"
     type: http
+    server: 8.213.134.213
+    port: 8008
+    # full params preserved via source subscription
+  - name: "8.220.204.215:3128"
+    type: socks5
     server: 8.220.204.215
-    port: 12000
-    # full params preserved via source subscription
-  - name: "8.220.204.92:443"
-    type: http
-    server: 8.220.204.92
-    port: 443
+    port: 3128
     # full params preserved via source subscription
   - name: "175.210.254.155:80"
     type: http
     server: 175.210.254.155
     port: 80
     # full params preserved via source subscription
-  - name: "112.184.234.229:80"
+  - name: "8.213.156.191:9091"
+    type: socks5
+    server: 8.213.156.191
+    port: 9091
+    # full params preserved via source subscription
+  - name: "8.220.205.172:4145"
     type: http
-    server: 112.184.234.229
+    server: 8.220.205.172
+    port: 4145
+    # full params preserved via source subscription
+  - name: "8.220.204.92:18081"
+    type: http
+    server: 8.220.204.92
+    port: 18081
+    # full params preserved via source subscription
+  - name: "8.220.204.215:8080"
+    type: http
+    server: 8.220.204.215
+    port: 8080
+    # full params preserved via source subscription
+  - name: "8.220.204.215:18081"
+    type: http
+    server: 8.220.204.215
+    port: 18081
+    # full params preserved via source subscription
+  - name: "8.220.204.92:100"
+    type: http
+    server: 8.220.204.92
+    port: 100
+    # full params preserved via source subscription
+  - name: "8.213.128.6:6000"
+    type: http
+    server: 8.213.128.6
+    port: 6000
+    # full params preserved via source subscription
+  - name: "8.220.204.92:4145"
+    type: http
+    server: 8.220.204.92
+    port: 4145
+    # full params preserved via source subscription
+  - name: "8.220.205.172:9098"
+    type: http
+    server: 8.220.205.172
+    port: 9098
+    # full params preserved via source subscription
+  - name: "13.209.65.136:8081"
+    type: http
+    server: 13.209.65.136
+    port: 8081
+    # full params preserved via source subscription
+  - name: "8.213.156.191:202"
+    type: http
+    server: 8.213.156.191
+    port: 202
+    # full params preserved via source subscription
+  - name: "8.213.128.6:5555"
+    type: http
+    server: 8.213.128.6
+    port: 5555
+    # full params preserved via source subscription
+  - name: "8.220.204.215:9080"
+    type: http
+    server: 8.220.204.215
+    port: 9080
+    # full params preserved via source subscription
+  - name: "8.220.205.172:3749"
+    type: http
+    server: 8.220.205.172
+    port: 3749
+    # full params preserved via source subscription
+  - name: "13.209.65.136:8001"
+    type: http
+    server: 13.209.65.136
+    port: 8001
+    # full params preserved via source subscription
+  - name: "8.220.204.92:80"
+    type: http
+    server: 8.220.204.92
+    port: 80
+    # full params preserved via source subscription
+  - name: "8.220.204.92:18080"
+    type: http
+    server: 8.220.204.92
+    port: 18080
+    # full params preserved via source subscription
+  - name: "8.213.156.191:85"
+    type: http
+    server: 8.213.156.191
+    port: 85
+    # full params preserved via source subscription
+  - name: "8.220.204.92:1088"
+    type: http
+    server: 8.220.204.92
+    port: 1088
+    # full params preserved via source subscription
+  - name: "8.213.156.191:3128"
+    type: http
+    server: 8.213.156.191
+    port: 3128
+    # full params preserved via source subscription
+  - name: "211.230.49.122:3128"
+    type: http
+    server: 211.230.49.122
+    port: 3128
+    # full params preserved via source subscription
+  - name: "183.110.216.128:8090"
+    type: http
+    server: 183.110.216.128
+    port: 8090
+    # full params preserved via source subscription
+  - name: "221.153.152.43:80"
+    type: http
+    server: 221.153.152.43
+    port: 80
+    # full params preserved via source subscription
+  - name: "183.109.79.187:80"
+    type: http
+    server: 183.109.79.187
     port: 80
     # full params preserved via source subscription
   - name: "61.111.251.68:80"
@@ -491,73 +579,149 @@ proxies:
     server: 61.111.251.68
     port: 80
     # full params preserved via source subscription
-  - name: "211.230.49.122:3128"
+  - name: "168.110.127.81:3128"
     type: http
-    server: 211.230.49.122
+    server: 168.110.127.81
     port: 3128
     # full params preserved via source subscription
-  - name: "221.153.152.43:80"
+  - name: "211.43.214.205:80"
     type: http
-    server: 221.153.152.43
+    server: 211.43.214.205
     port: 80
     # full params preserved via source subscription
-  - name: "183.110.216.128:8090"
+  - name: "49.254.32.54:8001"
     type: http
-    server: 183.110.216.128
-    port: 8090
-    # full params preserved via source subscription
-  - name: "183.109.79.187:80"
-    type: http
-    server: 183.109.79.187
-    port: 80
-    # full params preserved via source subscription
-  - name: "125.141.139.110:5566"
-    type: http
-    server: 125.141.139.110
-    port: 5566
+    server: 49.254.32.54
+    port: 8001
     # full params preserved via source subscription
   - name: "43.155.222.216:3128"
     type: http
     server: 43.155.222.216
     port: 3128
     # full params preserved via source subscription
-  - name: "125.141.139.198:5566"
+  - name: "130.162.157.198:8118"
     type: http
-    server: 125.141.139.198
-    port: 5566
-    # full params preserved via source subscription
-  - name: "125.141.139.112:5566"
-    type: http
-    server: 125.141.139.112
-    port: 5566
+    server: 130.162.157.198
+    port: 8118
     # full params preserved via source subscription
   - name: "175.215.145.203:3072"
     type: http
     server: 175.215.145.203
     port: 3072
     # full params preserved via source subscription
-  - name: "125.141.133.98:5566"
+  - name: "152.67.222.114:8001"
     type: http
-    server: 125.141.133.98
-    port: 5566
+    server: 152.67.222.114
+    port: 8001
+    # full params preserved via source subscription
+  - name: "43.128.144.133:18080"
+    type: http
+    server: 43.128.144.133
+    port: 18080
     # full params preserved via source subscription
   - name: "158.180.67.111:1080"
     type: http
     server: 158.180.67.111
     port: 1080
     # full params preserved via source subscription
+  - name: "52.79.107.158:8080"
+    type: http
+    server: 52.79.107.158
+    port: 8080
+    # full params preserved via source subscription
+  - name: "8.213.151.128:3129"
+    type: http
+    server: 8.213.151.128
+    port: 3129
+    # full params preserved via source subscription
+  - name: "121.146.168.97:3080"
+    type: http
+    server: 121.146.168.97
+    port: 3080
+    # full params preserved via source subscription
+  - name: "144.24.72.155:20202"
+    type: socks5
+    server: 144.24.72.155
+    port: 20202
+    # full params preserved via source subscription
+  - name: "43.155.203.19:3128"
+    type: http
+    server: 43.155.203.19
+    port: 3128
+    # full params preserved via source subscription
+  - name: "125.141.139.112:5566"
+    type: http
+    server: 125.141.139.112
+    port: 5566
+    # full params preserved via source subscription
+  - name: "221.153.92.39:80"
+    type: http
+    server: 221.153.92.39
+    port: 80
+    # full params preserved via source subscription
+  - name: "211.197.173.196:3064"
+    type: http
+    server: 211.197.173.196
+    port: 3064
+    # full params preserved via source subscription
+  - name: "158.247.216.192:7777"
+    type: http
+    server: 158.247.216.192
+    port: 7777
+    # full params preserved via source subscription
+  - name: "58.235.170.51:5678"
+    type: http
+    server: 58.235.170.51
+    port: 5678
+    # full params preserved via source subscription
+  - name: "43.108.34.208:1080"
+    type: socks5
+    server: 43.108.34.208
+    port: 1080
+    # full params preserved via source subscription
+  - name: "125.141.133.98:5566"
+    type: http
+    server: 125.141.133.98
+    port: 5566
+    # full params preserved via source subscription
+  - name: "125.141.139.110:5566"
+    type: http
+    server: 125.141.139.110
+    port: 5566
+    # full params preserved via source subscription
+  - name: "168.110.106.228:20202"
+    type: socks5
+    server: 168.110.106.228
+    port: 20202
+    # full params preserved via source subscription
+  - name: "125.141.139.198:5566"
+    type: http
+    server: 125.141.139.198
+    port: 5566
+    # full params preserved via source subscription
+  - name: "121.139.218.165:31409"
+    type: http
+    server: 121.139.218.165
+    port: 31409
+    # full params preserved via source subscription
+  - name: "211.222.3.1:8080"
+    type: http
+    server: 211.222.3.1
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KR"
     type: url-test
     proxies:
-      - "hysteria2-2131918940"
-      - "hysteria2-2063831133"
-      - "hysteria2-1832880243"
-      - "vless-1936326087"
-      - "vless-2133647198"
-      - "vmess-2123031752"
-      - "vless-2078010776"
+      - "hysteria2-2128485261"
+      - "hysteria2-1853488242"
+      - "vless-1961320903"
+      - "vmess-2074037224"
+      - "hysteria2-1832880226"
+      - "vless-2139198883"
+      - "vless-2078010983"
+      - "shadowsocks-1827983920"
       - "🇰🇷KR-🚀@VPNine1"
       - "🇰🇷"
       - "🇰🇷9@shadowsockskeys"
@@ -565,9 +729,9 @@ proxy-groups:
       - "ss-141.164.45.187"
       - "ss-211.233.33.228"
       - "韩国 001"
-      - "韩国 002"
       - "中国 004"
       - "澳大利亚 011"
+      - "韩国 002"
       - "韩国 003"
       - "韩国 004"
       - "韩国 005"
@@ -575,56 +739,87 @@ proxy-groups:
       - "韩国 007"
       - "韩国 008"
       - "韩国 009"
-      - "韩国 010"
       - "澳大利亚 014"
+      - "韩国 010"
       - "韩国 011"
       - "韩国 012"
+      - "瑞士 002"
       - "韩国 013"
-      - "瑞士 003"
       - "韩国 014"
+      - "荷兰 006"
       - "韩国 015"
-      - "荷兰 007"
       - "韩国 016"
       - "韩国 017"
+      - "瑞典 001"
       - "韩国 018"
+      - "澳大利亚 024"
+      - "澳大利亚 025"
       - "韩国 019"
-      - "澳大利亚 021"
-      - "澳大利亚 022"
       - "韩国 020"
-      - "韩国 021"
-      - "瑞典 008"
-      - "🇰🇷 韩国 | KOR #1"
-      - "🇰🇷_韩国 (2)"
+      - "🇰🇷KR-🚀@VPNine1"
+      - "🇰🇷 韩国 | KOR"
       - "🇰🇷_韩国 (3)"
-      - "🇰🇷_韩国 (5)"
-      - "🇰🇷_韩国 (7)"
       - "🇰🇷_韩国 (4)"
-      - "8.220.205.172:4145"
-      - "8.220.205.172:8090"
-      - "8.213.156.191:50"
-      - "8.220.205.172:3129"
-      - "8.220.204.215:808"
+      - "🇰🇷_韩国 (5)"
+      - "🇰🇷_韩国"
+      - "🇰🇷_韩国 (6)"
       - "8.213.128.6:8118"
-      - "8.213.128.6:8080"
-      - "8.220.204.92:81"
-      - "8.213.156.191:1081"
-      - "8.220.204.92:18081"
-      - "8.220.204.215:12000"
-      - "8.220.204.92:443"
+      - "8.213.156.191:8081"
+      - "8.220.205.172:1080"
+      - "8.213.134.213:8008"
+      - "8.220.204.215:3128"
       - "175.210.254.155:80"
-      - "112.184.234.229:80"
-      - "61.111.251.68:80"
+      - "8.213.156.191:9091"
+      - "8.220.205.172:4145"
+      - "8.220.204.92:18081"
+      - "8.220.204.215:8080"
+      - "8.220.204.215:18081"
+      - "8.220.204.92:100"
+      - "8.213.128.6:6000"
+      - "8.220.204.92:4145"
+      - "8.220.205.172:9098"
+      - "13.209.65.136:8081"
+      - "8.213.156.191:202"
+      - "8.213.128.6:5555"
+      - "8.220.204.215:9080"
+      - "8.220.205.172:3749"
+      - "13.209.65.136:8001"
+      - "8.220.204.92:80"
+      - "8.220.204.92:18080"
+      - "8.213.156.191:85"
+      - "8.220.204.92:1088"
+      - "8.213.156.191:3128"
       - "211.230.49.122:3128"
-      - "221.153.152.43:80"
       - "183.110.216.128:8090"
+      - "221.153.152.43:80"
       - "183.109.79.187:80"
-      - "125.141.139.110:5566"
+      - "61.111.251.68:80"
+      - "168.110.127.81:3128"
+      - "211.43.214.205:80"
+      - "49.254.32.54:8001"
       - "43.155.222.216:3128"
-      - "125.141.139.198:5566"
-      - "125.141.139.112:5566"
+      - "130.162.157.198:8118"
       - "175.215.145.203:3072"
-      - "125.141.133.98:5566"
+      - "152.67.222.114:8001"
+      - "43.128.144.133:18080"
       - "158.180.67.111:1080"
+      - "52.79.107.158:8080"
+      - "8.213.151.128:3129"
+      - "121.146.168.97:3080"
+      - "144.24.72.155:20202"
+      - "43.155.203.19:3128"
+      - "125.141.139.112:5566"
+      - "221.153.92.39:80"
+      - "211.197.173.196:3064"
+      - "158.247.216.192:7777"
+      - "58.235.170.51:5678"
+      - "43.108.34.208:1080"
+      - "125.141.133.98:5566"
+      - "125.141.139.110:5566"
+      - "168.110.106.228:20202"
+      - "125.141.139.198:5566"
+      - "121.139.218.165:31409"
+      - "211.222.3.1:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,5 +1,12 @@
-# 地区-AM | 5 nodes
+# 地区-AM | 6 nodes
 proxies:
+  - name: "hysteria2-2143759952"
+    type: hysteria2
+    server: 91.198.109.130
+    port: 443
+    password: "75bbb4e6-5dae-4c97-afd2-a2d8681b380a"
+    sni: "evn1.xnodestream.com"
+    skip-cert-verify: false
   - name: "乌克兰 004"
     type: vless
     server: 85.90.207.152
@@ -9,36 +16,37 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "212.34.230.101:4153"
-    type: http
-    server: 212.34.230.101
-    port: 4153
-    # full params preserved via source subscription
   - name: "195.250.92.58:8080"
     type: http
     server: 195.250.92.58
     port: 8080
-    # full params preserved via source subscription
-  - name: "91.204.190.140:81"
-    type: http
-    server: 91.204.190.140
-    port: 81
     # full params preserved via source subscription
   - name: "81.89.220.11:3128"
     type: http
     server: 81.89.220.11
     port: 3128
     # full params preserved via source subscription
+  - name: "81.16.1.71:5678"
+    type: http
+    server: 81.16.1.71
+    port: 5678
+    # full params preserved via source subscription
+  - name: "37.252.66.125:46324"
+    type: http
+    server: 37.252.66.125
+    port: 46324
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AM"
     type: url-test
     proxies:
+      - "hysteria2-2143759952"
       - "乌克兰 004"
-      - "212.34.230.101:4153"
       - "195.250.92.58:8080"
-      - "91.204.190.140:81"
       - "81.89.220.11:3128"
+      - "81.16.1.71:5678"
+      - "37.252.66.125:46324"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

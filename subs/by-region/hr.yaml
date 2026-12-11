@@ -1,6 +1,6 @@
-# 地区-HR | 7 nodes
+# 地区-HR | 8 nodes
 proxies:
-  - name: "vless-2131013395"
+  - name: "vless-2127040230"
     type: vless
     server: 45.95.169.31
     port: 443
@@ -10,7 +10,7 @@ proxies:
     servername: "cloud-3ijg.sagereef.org"
     skip-cert-verify: false
     udp: true
-  - name: "vless-2127040270"
+  - name: "vless-2133038121"
     type: vless
     server: 45.95.169.35
     port: 443
@@ -18,9 +18,9 @@ proxies:
     network: "grpc"
     tls: true
     servername: "pages-q2dd.sagereef.org"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
-  - name: "vless-2130639520"
+  - name: "vless-2129737740"
     type: vless
     server: 45.95.169.44
     port: 443
@@ -28,11 +28,26 @@ proxies:
     network: "grpc"
     tls: true
     servername: "shop-2pbd.sagereef.org"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
   - name: "91.208.100.71:1080"
     type: http
     server: 91.208.100.71
+    port: 1080
+    # full params preserved via source subscription
+  - name: "82.132.19.108:4153"
+    type: socks5
+    server: 82.132.19.108
+    port: 4153
+    # full params preserved via source subscription
+  - name: "91.208.100.68:1080"
+    type: socks5
+    server: 91.208.100.68
+    port: 1080
+    # full params preserved via source subscription
+  - name: "91.208.100.76:1080"
+    type: socks5
+    server: 91.208.100.76
     port: 1080
     # full params preserved via source subscription
   - name: "85.222.163.82:8080"
@@ -40,28 +55,19 @@ proxies:
     server: 85.222.163.82
     port: 8080
     # full params preserved via source subscription
-  - name: "212.92.204.54:8080"
-    type: http
-    server: 212.92.204.54
-    port: 8080
-    # full params preserved via source subscription
-  - name: "212.92.204.54:80"
-    type: http
-    server: 212.92.204.54
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-HR"
     type: url-test
     proxies:
-      - "vless-2131013395"
-      - "vless-2127040270"
-      - "vless-2130639520"
+      - "vless-2127040230"
+      - "vless-2133038121"
+      - "vless-2129737740"
       - "91.208.100.71:1080"
+      - "82.132.19.108:4153"
+      - "91.208.100.68:1080"
+      - "91.208.100.76:1080"
       - "85.222.163.82:8080"
-      - "212.92.204.54:8080"
-      - "212.92.204.54:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

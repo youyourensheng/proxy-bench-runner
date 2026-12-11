@@ -1,60 +1,19 @@
-# 协议-Hysteria | 5 nodes
+# 协议-Hysteria | 1 nodes
 proxies:
-  - name: "🇺🇸_US_美国_IPV4 (2)"
-    type: hysteria
-    server: 137.175.82.42
-    port: 20022
-    password: "dongtaiwang.com"
-    tls: true
-    servername: "bing.com"
-    sni: "bing.com"
-    skip-cert-verify: true
-  - name: "🇺🇸_US_美国_IPV4 (3)"
-    type: hysteria
-    server: 137.175.82.41
-    port: 20022
-    password: "dongtaiwang.com"
-    tls: true
-    servername: "bing.com"
-    sni: "bing.com"
-    skip-cert-verify: true
-  - name: "🇺🇸_US_美国_IPV4 (4)"
-    type: hysteria
-    server: 38.6.222.132
-    port: 11008
-    password: "dongtaiwang.com"
-    tls: true
-    servername: "bing.com"
-    sni: "bing.com"
-    skip-cert-verify: true
-  - name: "🇺🇸_US_美国_IPV4 (5)"
+  - name: "🇺🇸 美国 | USA 29"
     type: hysteria
     server: 38.6.222.131
     port: 11008
-    password: "dongtaiwang.com"
-    tls: true
-    servername: "bing.com"
     sni: "bing.com"
     skip-cert-verify: true
-  - name: "🇫🇷_FR_法国_IPV4"
-    type: hysteria
-    server: 62.210.124.132
-    port: 24667
-    password: "dongtaiwang.com"
-    tls: true
-    servername: "bing.com"
-    sni: "bing.com"
-    skip-cert-verify: true
+    up: "11"
+    down: "55"
 
 proxy-groups:
   - name: "协议-Hysteria"
     type: url-test
     proxies:
-      - "🇺🇸_US_美国_IPV4 (2)"
-      - "🇺🇸_US_美国_IPV4 (3)"
-      - "🇺🇸_US_美国_IPV4 (4)"
-      - "🇺🇸_US_美国_IPV4 (5)"
-      - "🇫🇷_FR_法国_IPV4"
+      - "🇺🇸 美国 | USA 29"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

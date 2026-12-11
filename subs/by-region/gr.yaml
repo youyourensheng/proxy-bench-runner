@@ -1,4 +1,4 @@
-# 地区-GR | 6 nodes
+# 地区-GR | 5 nodes
 proxies:
   - name: "罗马尼亚 003"
     type: trojan
@@ -12,25 +12,20 @@ proxies:
     server: 150.140.148.235
     port: 80
     # full params preserved via source subscription
+  - name: "87.202.30.57:8787"
+    type: http
+    server: 87.202.30.57
+    port: 8787
+    # full params preserved via source subscription
   - name: "80.106.247.145:53410"
     type: http
     server: 80.106.247.145
     port: 53410
     # full params preserved via source subscription
-  - name: "5.54.186.76:8080"
+  - name: "62.74.238.62:4153"
     type: http
-    server: 5.54.186.76
-    port: 8080
-    # full params preserved via source subscription
-  - name: "79.130.206.53:8080"
-    type: http
-    server: 79.130.206.53
-    port: 8080
-    # full params preserved via source subscription
-  - name: "84.254.0.86:32650"
-    type: http
-    server: 84.254.0.86
-    port: 32650
+    server: 62.74.238.62
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
@@ -39,10 +34,9 @@ proxy-groups:
     proxies:
       - "罗马尼亚 003"
       - "150.140.148.235:80"
+      - "87.202.30.57:8787"
       - "80.106.247.145:53410"
-      - "5.54.186.76:8080"
-      - "79.130.206.53:8080"
-      - "84.254.0.86:32650"
+      - "62.74.238.62:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
