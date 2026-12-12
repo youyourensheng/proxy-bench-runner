@@ -1,50 +1,68 @@
-# 地区-NE | 6 nodes
+# 地区-NE | 8 nodes
 proxies:
-  - name: "🇳🇱 荷兰 | NLD 6"
-    type: vless
-    server: 196.196.148.85
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "tcp"
-    tls: true
-    servername: "5d0319t.nl7.h1clayd.click"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇸🇪 瑞典 | SWE"
-    type: vless
-    server: 196.196.148.227
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    network: "tcp"
-    tls: true
-    servername: "6d0d3ct.se5.h1clayd.shop"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇸🇨_塞舌尔 (7)"
+  - name: "vless-2149442765"
     type: vless
     server: 196.196.148.187
     port: 443
     uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    network: "tcp"
     tls: true
     servername: "33999at.de22.hopnode.icu"
-    sni: "33999at.de22.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇸🇨_塞舌尔"
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    tls: true
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    sni: "6d0d3ct.se5.h1clayd.shop"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇸🇨_塞舌尔 (6)"
+    type: vless
+    server: 196.196.148.85
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    tls: true
+    servername: "5d0319t.nl7.h1clayd.click"
+    sni: "5d0319t.nl7.h1clayd.click"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇸🇨_塞舌尔 (17)"
+    type: vless
+    server: 196.196.148.234
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    tls: true
+    servername: "8cc3e3t.us12.safetunn.shop"
+    sni: "8cc3e3t.us12.safetunn.shop"
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "129.222.104.76:1080"
-    type: socks5
-    server: 129.222.104.76
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.149:1080"
-    type: socks5
-    server: 129.222.104.149
-    port: 1080
-    # full params preserved via source subscription
+    client-fingerprint: "firefox"
   - name: "129.222.104.24:1080"
     type: socks5
     server: 129.222.104.24
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.125:1080"
+    type: http
+    server: 129.222.104.125
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.140:1080"
+    type: socks5
+    server: 129.222.104.140
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.80:1080"
+    type: socks5
+    server: 129.222.104.80
     port: 1080
     # full params preserved via source subscription
 
@@ -52,12 +70,14 @@ proxy-groups:
   - name: "地区-NE"
     type: url-test
     proxies:
-      - "🇳🇱 荷兰 | NLD 6"
-      - "🇸🇪 瑞典 | SWE"
-      - "🇸🇨_塞舌尔 (7)"
-      - "129.222.104.76:1080"
-      - "129.222.104.149:1080"
+      - "vless-2149442765"
+      - "🇸🇨_塞舌尔"
+      - "🇸🇨_塞舌尔 (6)"
+      - "🇸🇨_塞舌尔 (17)"
       - "129.222.104.24:1080"
+      - "129.222.104.125:1080"
+      - "129.222.104.140:1080"
+      - "129.222.104.80:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

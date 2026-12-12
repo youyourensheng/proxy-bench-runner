@@ -1,29 +1,21 @@
-# 地区-IL | 8 nodes
+# 地区-IL | 6 nodes
 proxies:
-  - name: "51.85.44.162:4486"
+  - name: "hysteria2-1828512872"
+    type: hysteria2
+    server: 129.159.156.109
+    port: 50160
+    password: "f25f19f29ce3fb53a35bf1b35b452a43"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "51.16.4.39:19016"
     type: http
-    server: 51.85.44.162
-    port: 4486
+    server: 51.16.4.39
+    port: 19016
     # full params preserved via source subscription
-  - name: "51.85.44.162:48482"
+  - name: "51.16.4.39:57957"
     type: http
-    server: 51.85.44.162
-    port: 48482
-    # full params preserved via source subscription
-  - name: "51.85.44.162:37724"
-    type: http
-    server: 51.85.44.162
-    port: 37724
-    # full params preserved via source subscription
-  - name: "51.85.44.162:4631"
-    type: http
-    server: 51.85.44.162
-    port: 4631
-    # full params preserved via source subscription
-  - name: "51.85.44.162:7777"
-    type: http
-    server: 51.85.44.162
-    port: 7777
+    server: 51.16.4.39
+    port: 57957
     # full params preserved via source subscription
   - name: "83.229.73.113:13554"
     type: http
@@ -45,11 +37,9 @@ proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
-      - "51.85.44.162:4486"
-      - "51.85.44.162:48482"
-      - "51.85.44.162:37724"
-      - "51.85.44.162:4631"
-      - "51.85.44.162:7777"
+      - "hysteria2-1828512872"
+      - "51.16.4.39:19016"
+      - "51.16.4.39:57957"
       - "83.229.73.113:13554"
       - "45.130.99.42:8080"
       - "62.219.20.3:8111"

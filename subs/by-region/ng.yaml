@@ -1,29 +1,29 @@
-# 地区-NG | 14 nodes
+# 地区-NG | 10 nodes
 proxies:
-  - name: "vless-2126811836"
-    type: vless
-    server: 196.196.149.4
-    port: 443
-    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
-    network: "grpc"
-    tls: true
-    servername: "ec5a2bg.es2.hopnode.icu"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "154.113.167.70:5678"
+  - name: "41.203.83.242:8080"
     type: http
+    server: 41.203.83.242
+    port: 8080
+    # full params preserved via source subscription
+  - name: "196.1.182.130:1080"
+    type: socks5
+    server: 196.1.182.130
+    port: 1080
+    # full params preserved via source subscription
+  - name: "154.113.167.70:5678"
+    type: socks5
     server: 154.113.167.70
     port: 5678
     # full params preserved via source subscription
-  - name: "155.93.96.210:8080"
-    type: http
-    server: 155.93.96.210
-    port: 8080
+  - name: "105.235.201.234:32639"
+    type: socks5
+    server: 105.235.201.234
+    port: 32639
     # full params preserved via source subscription
-  - name: "41.216.169.82:5678"
+  - name: "154.113.18.189:1080"
     type: http
-    server: 41.216.169.82
-    port: 5678
+    server: 154.113.18.189
+    port: 1080
     # full params preserved via source subscription
   - name: "41.75.85.22:8080"
     type: http
@@ -40,11 +40,6 @@ proxies:
     server: 41.203.83.66
     port: 8080
     # full params preserved via source subscription
-  - name: "41.203.83.242:8080"
-    type: http
-    server: 41.203.83.242
-    port: 8080
-    # full params preserved via source subscription
   - name: "105.112.83.165:8080"
     type: http
     server: 105.112.83.165
@@ -55,45 +50,21 @@ proxies:
     server: 105.112.135.166
     port: 8080
     # full params preserved via source subscription
-  - name: "154.113.19.30:8080"
-    type: http
-    server: 154.113.19.30
-    port: 8080
-    # full params preserved via source subscription
-  - name: "41.242.79.244:5678"
-    type: http
-    server: 41.242.79.244
-    port: 5678
-    # full params preserved via source subscription
-  - name: "212.100.65.12:3129"
-    type: http
-    server: 212.100.65.12
-    port: 3129
-    # full params preserved via source subscription
-  - name: "41.73.253.234:4145"
-    type: http
-    server: 41.73.253.234
-    port: 4145
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NG"
     type: url-test
     proxies:
-      - "vless-2126811836"
+      - "41.203.83.242:8080"
+      - "196.1.182.130:1080"
       - "154.113.167.70:5678"
-      - "155.93.96.210:8080"
-      - "41.216.169.82:5678"
+      - "105.235.201.234:32639"
+      - "154.113.18.189:1080"
       - "41.75.85.22:8080"
       - "41.78.173.81:80"
       - "41.203.83.66:8080"
-      - "41.203.83.242:8080"
       - "105.112.83.165:8080"
       - "105.112.135.166:8080"
-      - "154.113.19.30:8080"
-      - "41.242.79.244:5678"
-      - "212.100.65.12:3129"
-      - "41.73.253.234:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

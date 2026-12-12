@@ -1,6 +1,13 @@
 # 地区-AT | 16 nodes
 proxies:
-  - name: "vmess-2028501334"
+  - name: "shadowsocks-2149358481"
+    type: ss
+    server: 193.106.222.179
+    port: 1080
+    cipher: "chacha20-ietf-poly1305"
+    password: "qrtTmEdrNMXl2Fwrug5Juz7LsBDSq3dF"
+    udp: true
+  - name: "vmess-2089454543"
     type: vmess
     server: 154.47.19.225
     port: 1270
@@ -11,13 +18,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-    udp: true
-  - name: "shadowsocks-1955228289"
-    type: ss
-    server: 152.53.1.57
-    port: 8388
-    cipher: "chacha20-ietf-poly1305"
-    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     udp: true
   - name: "🇦🇹139728"
     type: ss
@@ -39,6 +39,11 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
+  - name: "🇦🇹"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    # full params preserved via source subscription
   - name: "罗马尼亚 002"
     type: trojan
     server: 185.126.236.44
@@ -48,48 +53,58 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "荷兰 041"
+  - name: "荷兰 012"
     type: vless
-    server: 193.219.97.198
-    port: 443
-    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
-    network: "ws"
-    tls: true
-    servername: "fs.qicai99.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "荷兰 047"
-    type: vless
-    server: 50.7.184.28
-    port: 443
-    uuid: "a7810e85-0ce5-41b8-9868-c9435618b85e"
+    server: 45.88.183.156
+    port: 12794
+    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
     network: "tcp"
     tls: true
-    servername: "hb.sdvgamma.top"
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 019"
+    type: vless
+    server: 141.227.164.187
+    port: 57923
+    uuid: "1ede815e-b941-4232-9a43-57821d473ec4"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 036"
+    type: vless
+    server: 45.88.183.164
+    port: 49355
+    uuid: "ef246c6f-6e7d-4286-af33-5485544b0ba8"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "🇦🇹_奥地利"
+    type: vless
+    server: 67.159.17.146
+    port: 443
+    uuid: "3721a581-102b-474c-a54b-d3111c03210c"
+    tls: true
+    servername: "download.cdek-network.org"
+    sni: "download.cdek-network.org"
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "🇦🇹_奥地利"
-    type: vless
-    server: 159.195.248.130
-    port: 443
-    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
-    network: "ws"
-    tls: true
-    servername: "tvvtvtv.pages.dev"
-    sni: "tvvtvtv.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
-    port: 80
+    client-fingerprint: "firefox"
+  - name: "178.189.56.158:4153"
+    type: socks5
+    server: 178.189.56.158
+    port: 4153
     # full params preserved via source subscription
   - name: "213.143.113.82:80"
     type: http
     server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.33.126.130:80"
+    type: http
+    server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
   - name: "62.99.138.162:80"
@@ -97,42 +112,27 @@ proxies:
     server: 62.99.138.162
     port: 80
     # full params preserved via source subscription
-  - name: "185.196.178.238:60606"
-    type: socks5
-    server: 185.196.178.238
-    port: 60606
-    # full params preserved via source subscription
-  - name: "83.218.186.22:5678"
-    type: socks5
-    server: 83.218.186.22
-    port: 5678
-    # full params preserved via source subscription
-  - name: "185.124.145.213:8080"
-    type: http
-    server: 185.124.145.213
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "vmess-2028501334"
-      - "shadowsocks-1955228289"
+      - "shadowsocks-2149358481"
+      - "vmess-2089454543"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
+      - "🇦🇹"
       - "罗马尼亚 002"
-      - "荷兰 041"
-      - "荷兰 047"
+      - "荷兰 012"
+      - "法国 019"
+      - "荷兰 036"
       - "🇦🇹_奥地利"
-      - "213.33.126.130:80"
+      - "178.189.56.158:4153"
       - "213.143.113.82:80"
+      - "213.33.126.130:80"
       - "62.99.138.162:80"
-      - "185.196.178.238:60606"
-      - "83.218.186.22:5678"
-      - "185.124.145.213:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

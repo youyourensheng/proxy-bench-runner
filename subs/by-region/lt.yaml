@@ -1,5 +1,12 @@
-# 地区-LT | 13 nodes
+# 地区-LT | 11 nodes
 proxies:
+  - name: "shadowsocks-1827967866"
+    type: ss
+    server: 195.238.126.20
+    port: 9002
+    cipher: "aes-256-cfb"
+    password: "b8KkNDjEd5QqFyRm"
+    udp: true
   - name: "⚡03"
     type: ss
     server: 195.238.126.20
@@ -15,22 +22,39 @@ proxies:
     server: 195.238.126.20
     port: 9068
     # full params preserved via source subscription
-  - name: "⚡03"
+  - name: "[🇱🇹]t.me/ConfigsHub"
     type: ss
     server: 195.238.126.20
     port: 9012
     # full params preserved via source subscription
   - name: "立陶宛 004"
     type: vless
-    server: 84.32.209.103
-    port: 443
-    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
-    network: "grpc"
+    server: 88.216.69.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
     tls: true
-    servername: "edge-lt.lindenpixel.com"
+    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
+  - name: "立陶宛 005"
+    type: vless
+    server: 185.8.105.254
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "立陶宛 008"
+    type: vless
+    server: 84.32.9.86
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "立陶宛 009"
     type: vmess
     server: 85.206.168.71
@@ -43,64 +67,36 @@ proxies:
     skip-cert-verify: true
   - name: "🇱🇹_立陶宛"
     type: vless
-    server: 185.34.52.197
+    server: 185.81.164.139
     port: 443
-    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
-    network: "ws"
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
     tls: true
-    servername: "iok.yunn.me"
-    sni: "iok.yunn.me"
+    servername: "bdc5a0t.lt3.h1clayd.click"
+    sni: "bdc5a0t.lt3.h1clayd.click"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
-    # full params preserved via source subscription
-  - name: "88.119.139.237:53281"
-    type: http
-    server: 88.119.139.237
-    port: 53281
-    # full params preserved via source subscription
-  - name: "93.93.61.153:1080"
-    type: socks5
-    server: 93.93.61.153
-    port: 1080
-    # full params preserved via source subscription
-  - name: "46.166.167.60:8080"
-    type: http
-    server: 46.166.167.60
-    port: 8080
-    # full params preserved via source subscription
+    client-fingerprint: "firefox"
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
-    # full params preserved via source subscription
-  - name: "46.36.65.117:1080"
-    type: http
-    server: 46.36.65.117
-    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
+      - "shadowsocks-1827967866"
       - "⚡03"
       - "⚡01"
       - "⚡02"
-      - "⚡03"
+      - "[🇱🇹]t.me/ConfigsHub"
       - "立陶宛 004"
+      - "立陶宛 005"
+      - "立陶宛 008"
       - "立陶宛 009"
       - "🇱🇹_立陶宛"
-      - "84.55.46.85:8080"
-      - "88.119.139.237:53281"
-      - "93.93.61.153:1080"
-      - "46.166.167.60:8080"
       - "193.216.224.108:8192"
-      - "46.36.65.117:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

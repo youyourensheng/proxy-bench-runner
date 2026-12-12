@@ -1,13 +1,6 @@
-# 地区-CH | 18 nodes
+# 地区-CH | 32 nodes
 proxies:
-  - name: "hysteria2-1832650664"
-    type: hysteria2
-    server: 140.238.213.114
-    port: 50160
-    password: "84a506ca5aca505696a454d828420b3f"
-    sni: "140.238.213.114"
-    skip-cert-verify: true
-  - name: "vless-2079111781"
+  - name: "vless-2066778739"
     type: vless
     server: 208.69.78.217
     port: 2053
@@ -16,22 +9,14 @@ proxies:
     tls: true
     servername: "www.apple.com"
     udp: true
-    client-fingerprint: "firefox"
-  - name: "shadowsocks-1959070398"
-    type: ss
-    server: 23.166.88.127
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "shadowsocks-2072423676"
-    type: ss
-    server: 208.69.78.133
-    port: 443
-    cipher: "chacha20-ietf-poly1305"
-    password: "ncIkubmoDGslAA"
-    udp: true
-  - name: "vless-1883910822"
+    client-fingerprint: "chrome"
+  - name: "hysteria2-1853331477"
+    type: hysteria2
+    server: 140.238.213.114
+    port: 50160
+    password: "84a506ca5aca505696a454d828420b3f"
+    skip-cert-verify: true
+  - name: "vless-2074441962"
     type: vless
     server: 45.90.59.15
     port: 443
@@ -41,7 +26,22 @@ proxies:
     servername: "www.cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
+  - name: "vless-2079513983"
+    type: vless
+    server: 194.147.173.117
+    port: 443
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    network: "ws"
+    tls: true
+    servername: "uk1.connectsuite.org"
+    skip-cert-verify: false
+    udp: true
+  - name: "[🇨🇭]t.me/v2ray_configs_pools]"
+    type: ss
+    server: 208.69.78.133
+    port: 443
+    # full params preserved via source subscription
   - name: "🩵+@Azarakhsh_Proxy+🩷"
     type: ss
     server: 156.146.62.162
@@ -54,7 +54,22 @@ proxies:
     # full params preserved via source subscription
   - name: "@VPsave"
     type: ss
+    server: 23.166.88.127
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@OutlineReleasedKey"
+    type: ss
+    server: 23.166.88.127
+    port: 199991
+    # full params preserved via source subscription
+  - name: "@VPsave"
+    type: ss
     server: 79.127.184.104
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇨🇭242315"
+    type: ss
+    server: 79.127.184.75
     port: 19999
     # full params preserved via source subscription
   - name: "@VPsave"
@@ -62,12 +77,7 @@ proxies:
     server: 23.166.88.189
     port: 19999
     # full params preserved via source subscription
-  - name: "1"
-    type: ss
-    server: 79.127.184.75
-    port: 19999
-    # full params preserved via source subscription
-  - name: "瑞士 003"
+  - name: "瑞士 002"
     type: vless
     server: 83.228.228.44
     port: 22
@@ -76,17 +86,33 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "瑞士 008"
+  - name: "法国 029"
     type: vless
-    server: 179.43.187.67
-    port: 443
-    uuid: "9dd38d60-e683-47c6-bd53-d71bdfee78f3"
-    network: "tcp"
+    server: 141.227.138.82
+    port: 18541
+    uuid: "49ffd741-9736-40fb-9217-76a8fcfb3ffd"
+    network: "grpc"
     tls: true
-    servername: "portal.mavexa.ir"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
+  - name: "法国 058"
+    type: vless
+    server: 141.227.138.176
+    port: 30624
+    uuid: "a266d993-d44d-4893-b4a0-b51c3ebfb45f"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 085"
+    type: vless
+    server: 141.227.138.120
+    port: 24586
+    uuid: "e857ff76-71a7-4999-af17-9bc06eff850e"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "🇨🇭CH_2|2.3MB/s|K001-260618"
     type: http
     server: 149.88.27.33
@@ -94,68 +120,124 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "🇨🇭_瑞士 (3)"
+  - name: "🇨🇭_瑞士 (2)"
     type: vless
-    server: 199.68.196.28
-    port: 443
-    uuid: "13a35482-25e7-4939-831f-4fb3b70c493a"
-    network: "ws"
+    server: 185.103.164.69
+    port: 8443
+    uuid: "43875cea-4940-4e9c-8362-b3858171968f"
+    network: "grpc"
     tls: true
-    servername: "tvvtvtv.pages.dev"
-    sni: "tvvtvtv.pages.dev"
+    servername: "ch3.skskks.top"
+    sni: "ch3.skskks.top"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
-  - name: "🇨🇭_瑞士 (4)"
-    type: vless
-    server: 194.147.173.117
-    port: 443
-    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
-    network: "ws"
-    tls: true
-    servername: "uk1.connectsuite.org"
-    sni: "uk1.connectsuite.org"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
+  - name: "16.18.22.211:42187"
+    type: http
+    server: 16.18.22.211
+    port: 42187
+    # full params preserved via source subscription
+  - name: "16.18.22.211:3944"
+    type: http
+    server: 16.18.22.211
+    port: 3944
+    # full params preserved via source subscription
+  - name: "16.18.22.211:19100"
+    type: http
+    server: 16.18.22.211
+    port: 19100
+    # full params preserved via source subscription
   - name: "165.225.66.43:11588"
     type: http
     server: 165.225.66.43
     port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.42:11589"
+    type: http
+    server: 165.225.66.42
+    port: 11589
+    # full params preserved via source subscription
+  - name: "165.225.66.41:11588"
+    type: http
+    server: 165.225.66.41
+    port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.42:11588"
+    type: http
+    server: 165.225.66.42
+    port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.38:11588"
+    type: http
+    server: 165.225.66.38
+    port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.41:11589"
+    type: http
+    server: 165.225.66.41
+    port: 11589
     # full params preserved via source subscription
   - name: "185.85.111.18:80"
     type: http
     server: 185.85.111.18
     port: 80
     # full params preserved via source subscription
+  - name: "62.220.129.81:8080"
+    type: http
+    server: 62.220.129.81
+    port: 8080
+    # full params preserved via source subscription
+  - name: "74.242.169.16:3128"
+    type: http
+    server: 74.242.169.16
+    port: 3128
+    # full params preserved via source subscription
   - name: "91.92.155.207:3128"
     type: http
     server: 91.92.155.207
     port: 3128
+    # full params preserved via source subscription
+  - name: "91.92.155.207:1080"
+    type: socks5
+    server: 91.92.155.207
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CH"
     type: url-test
     proxies:
-      - "hysteria2-1832650664"
-      - "vless-2079111781"
-      - "shadowsocks-1959070398"
-      - "shadowsocks-2072423676"
-      - "vless-1883910822"
+      - "vless-2066778739"
+      - "hysteria2-1853331477"
+      - "vless-2074441962"
+      - "vless-2079513983"
+      - "[🇨🇭]t.me/v2ray_configs_pools]"
       - "🩵+@Azarakhsh_Proxy+🩷"
       - "🇨🇭"
       - "@VPsave"
+      - "@OutlineReleasedKey"
       - "@VPsave"
-      - "1"
-      - "瑞士 003"
-      - "瑞士 008"
+      - "🇨🇭242315"
+      - "@VPsave"
+      - "瑞士 002"
+      - "法国 029"
+      - "法国 058"
+      - "法国 085"
       - "🇨🇭CH_2|2.3MB/s|K001-260618"
-      - "🇨🇭_瑞士 (3)"
-      - "🇨🇭_瑞士 (4)"
+      - "🇨🇭_瑞士 (2)"
+      - "16.18.22.211:42187"
+      - "16.18.22.211:3944"
+      - "16.18.22.211:19100"
       - "165.225.66.43:11588"
+      - "165.225.66.42:11589"
+      - "165.225.66.41:11588"
+      - "165.225.66.42:11588"
+      - "165.225.66.38:11588"
+      - "165.225.66.41:11589"
       - "185.85.111.18:80"
+      - "62.220.129.81:8080"
+      - "74.242.169.16:3128"
       - "91.92.155.207:3128"
+      - "91.92.155.207:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

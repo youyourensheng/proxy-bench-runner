@@ -1,4 +1,4 @@
-# 地区-NO | 8 nodes
+# 地区-NO | 10 nodes
 proxies:
   - name: "法国 010"
     type: vless
@@ -54,15 +54,25 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "131.163.89.148:3128"
+    type: http
+    server: 131.163.89.148
+    port: 3128
+    # full params preserved via source subscription
+  - name: "84.214.150.146:8080"
+    type: http
+    server: 84.214.150.146
+    port: 8080
+    # full params preserved via source subscription
+  - name: "131.163.89.148:3129"
+    type: http
+    server: 131.163.89.148
+    port: 3129
+    # full params preserved via source subscription
   - name: "84.215.39.64:8118"
     type: http
     server: 84.215.39.64
     port: 8118
-    # full params preserved via source subscription
-  - name: "195.181.152.71:3128"
-    type: http
-    server: 195.181.152.71
-    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -75,8 +85,10 @@ proxy-groups:
       - "法国 055"
       - "法国 057"
       - "法国 060"
+      - "131.163.89.148:3128"
+      - "84.214.150.146:8080"
+      - "131.163.89.148:3129"
       - "84.215.39.64:8118"
-      - "195.181.152.71:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
