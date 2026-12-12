@@ -1,26 +1,40 @@
-# 地区-IL | 6 nodes
+# 地区-IL | 8 nodes
 proxies:
-  - name: "hysteria2-1828512872"
-    type: hysteria2
-    server: 129.159.156.109
-    port: 50160
-    password: "f25f19f29ce3fb53a35bf1b35b452a43"
-    sni: "www.bing.com"
-    skip-cert-verify: true
-  - name: "51.16.4.39:19016"
+  - name: "vless-2151056816"
+    type: vless
+    server: 109.66.98.222
+    port: 25360
+    uuid: "53a44f0c-a480-4042-802c-92e796ed77c9"
+    network: "tcp"
+    tls: true
+    servername: "bd09cbr.nl10.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "51.16.4.39:20964"
     type: http
     server: 51.16.4.39
-    port: 19016
+    port: 20964
     # full params preserved via source subscription
-  - name: "51.16.4.39:57957"
+  - name: "51.16.4.39:3510"
     type: http
     server: 51.16.4.39
-    port: 57957
+    port: 3510
     # full params preserved via source subscription
-  - name: "83.229.73.113:13554"
+  - name: "51.16.4.39:3128"
     type: http
-    server: 83.229.73.113
-    port: 13554
+    server: 51.16.4.39
+    port: 3128
+    # full params preserved via source subscription
+  - name: "51.16.4.39:19781"
+    type: http
+    server: 51.16.4.39
+    port: 19781
+    # full params preserved via source subscription
+  - name: "199.203.152.99:8111"
+    type: http
+    server: 199.203.152.99
+    port: 8111
     # full params preserved via source subscription
   - name: "45.130.99.42:8080"
     type: http
@@ -37,10 +51,12 @@ proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
-      - "hysteria2-1828512872"
-      - "51.16.4.39:19016"
-      - "51.16.4.39:57957"
-      - "83.229.73.113:13554"
+      - "vless-2151056816"
+      - "51.16.4.39:20964"
+      - "51.16.4.39:3510"
+      - "51.16.4.39:3128"
+      - "51.16.4.39:19781"
+      - "199.203.152.99:8111"
       - "45.130.99.42:8080"
       - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204

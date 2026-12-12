@@ -1,15 +1,39 @@
-# 地区-AU | 18 nodes
+# 地区-AU | 20 nodes
 proxies:
-  - name: "vless-2149442766"
+  - name: "vless-2079106498"
     type: vless
-    server: 196.242.10.27
+    server: 82.117.225.12
     port: 443
-    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
     network: "tcp"
     tls: true
-    servername: "8d3887t.nl25.h1clayd.shop"
+    servername: "kuruish.org"
+    skip-cert-verify: true
     udp: true
-    client-fingerprint: "chrome"
+  - name: "trojan-2152929224"
+    type: trojan
+    server: 87.121.33.34
+    port: 443
+    password: "UX82473651"
+    sni: "liked-doe.otter826.click"
+    skip-cert-verify: false
+    udp: true
+  - name: "trojan-2152929222"
+    type: trojan
+    server: 87.121.33.206
+    port: 443
+    password: "UX82473651"
+    sni: "inviting-serval.otter826.click"
+    skip-cert-verify: false
+    udp: true
+  - name: "trojan-2152929221"
+    type: trojan
+    server: 87.121.33.113
+    port: 443
+    password: "UX82473651"
+    sni: "glad-mallard.otter826.click"
+    skip-cert-verify: false
+    udp: true
   - name: "🇦🇺139754"
     type: ss
     server: 104.156.233.234
@@ -47,25 +71,35 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "16.176.232.186:40418"
+  - name: "🇪🇪 爱沙尼亚 | EST 2"
+    type: vless
+    server: 196.242.10.27
+    port: 443
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    network: "tcp"
+    tls: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "16.51.53.116:44126"
     type: http
-    server: 16.176.232.186
-    port: 40418
+    server: 16.51.53.116
+    port: 44126
     # full params preserved via source subscription
-  - name: "16.176.232.186:29264"
+  - name: "16.51.53.116:22119"
     type: http
-    server: 16.176.232.186
-    port: 29264
-    # full params preserved via source subscription
-  - name: "16.176.232.186:16351"
-    type: http
-    server: 16.176.232.186
-    port: 16351
+    server: 16.51.53.116
+    port: 22119
     # full params preserved via source subscription
   - name: "210.8.69.104:808"
     type: http
     server: 210.8.69.104
     port: 808
+    # full params preserved via source subscription
+  - name: "61.29.96.146:80"
+    type: http
+    server: 61.29.96.146
+    port: 80
     # full params preserved via source subscription
   - name: "114.111.151.41:80"
     type: http
@@ -77,15 +111,10 @@ proxies:
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
-  - name: "152.67.99.80:80"
+  - name: "51.161.142.97:8080"
     type: http
-    server: 152.67.99.80
-    port: 80
-    # full params preserved via source subscription
-  - name: "170.64.170.204:1080"
-    type: http
-    server: 170.64.170.204
-    port: 1080
+    server: 51.161.142.97
+    port: 8080
     # full params preserved via source subscription
   - name: "103.83.19.126:80"
     type: http
@@ -102,11 +131,6 @@ proxies:
     server: 103.168.86.2
     port: 8080
     # full params preserved via source subscription
-  - name: "139.99.238.83:8080"
-    type: http
-    server: 139.99.238.83
-    port: 8080
-    # full params preserved via source subscription
   - name: "115.42.2.71:53281"
     type: http
     server: 115.42.2.71
@@ -117,23 +141,25 @@ proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
-      - "vless-2149442766"
+      - "vless-2079106498"
+      - "trojan-2152929224"
+      - "trojan-2152929222"
+      - "trojan-2152929221"
       - "🇦🇺139754"
       - "澳大利亚 001"
       - "澳大利亚 014"
       - "澳大利亚 027"
-      - "16.176.232.186:40418"
-      - "16.176.232.186:29264"
-      - "16.176.232.186:16351"
+      - "🇪🇪 爱沙尼亚 | EST 2"
+      - "16.51.53.116:44126"
+      - "16.51.53.116:22119"
       - "210.8.69.104:808"
+      - "61.29.96.146:80"
       - "114.111.151.41:80"
       - "172.105.166.114:31282"
-      - "152.67.99.80:80"
-      - "170.64.170.204:1080"
+      - "51.161.142.97:8080"
       - "103.83.19.126:80"
       - "103.162.154.3:8888"
       - "103.168.86.2:8080"
-      - "139.99.238.83:8080"
       - "115.42.2.71:53281"
     url: http://www.gstatic.com/generate_204
     interval: 300

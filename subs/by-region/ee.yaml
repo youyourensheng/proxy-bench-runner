@@ -1,37 +1,41 @@
 # 地区-EE | 6 nodes
 proxies:
-  - name: "爱沙尼亚 001"
+  - name: "vless-2150170431"
     type: vless
-    server: 165.231.177.60
+    server: 79.182.72.1
     port: 443
-    uuid: "0173d52e-8e1b-4681-831e-11529677b72f"
-    network: "xhttp"
-    tls: true
-    servername: "cab-6b07048f.ferrin.uk"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "捷克 002"
-    type: vless
-    server: 95.85.224.3
-    port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "🇵🇱 波兰 | POL"
-    type: vless
-    server: 77.83.198.35
-    port: 443
-    uuid: "69c4d58e-b232-4668-97d7-b43d96b739fb"
+    uuid: "63752397-93b6-4508-960e-d02af372e220"
     network: "tcp"
     tls: true
-    servername: "6a64d6t.pl5.hopnode.icu"
-    flow: "xtls-rprx-vision"
+    servername: "4d4f0et.ee5.safetunn.shop"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "📡电报频道:@clashv8"
+    type: ss
+    server: 5.8.1.2
+    port: 6
+    # full params preserved via source subscription
+  - name: "法国 015"
+    type: vless
+    server: 45.80.108.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
+    tls: true
+    servername: "sni.aizrf.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇪🇪 爱沙尼亚 | EST 3"
+    type: vless
+    server: 89.150.40.253
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    network: "grpc"
+    tls: true
+    servername: "c2a3fcg.de27.hopnode.icu"
     udp: true
     client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚 (2)"
+  - name: "🇪🇪_爱沙尼亚"
     type: vless
     server: 212.2.36.103
     port: 443
@@ -43,34 +47,22 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚 (5)"
-    type: vless
-    server: 89.150.40.253
-    port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    network: "grpc"
-    tls: true
-    servername: "c2a3fcg.de27.hopnode.icu"
-    sni: "c2a3fcg.de27.hopnode.icu"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "45.67.128.75:1080"
+  - name: "176.112.157.20:8080"
     type: http
-    server: 45.67.128.75
-    port: 1080
+    server: 176.112.157.20
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "爱沙尼亚 001"
-      - "捷克 002"
-      - "🇵🇱 波兰 | POL"
-      - "🇪🇪_爱沙尼亚 (2)"
-      - "🇪🇪_爱沙尼亚 (5)"
-      - "45.67.128.75:1080"
+      - "vless-2150170431"
+      - "📡电报频道:@clashv8"
+      - "法国 015"
+      - "🇪🇪 爱沙尼亚 | EST 3"
+      - "🇪🇪_爱沙尼亚"
+      - "176.112.157.20:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

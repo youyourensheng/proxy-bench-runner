@@ -1,12 +1,5 @@
-# 地区-LT | 11 nodes
+# 地区-LT | 17 nodes
 proxies:
-  - name: "shadowsocks-1827967866"
-    type: ss
-    server: 195.238.126.20
-    port: 9002
-    cipher: "aes-256-cfb"
-    password: "b8KkNDjEd5QqFyRm"
-    udp: true
   - name: "⚡03"
     type: ss
     server: 195.238.126.20
@@ -22,7 +15,7 @@ proxies:
     server: 195.238.126.20
     port: 9068
     # full params preserved via source subscription
-  - name: "[🇱🇹]t.me/ConfigsHub"
+  - name: "⚡03"
     type: ss
     server: 195.238.126.20
     port: 9012
@@ -76,27 +69,68 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
+  - name: "84.55.46.85:8080"
+    type: http
+    server: 84.55.46.85
+    port: 8080
+    # full params preserved via source subscription
+  - name: "81.7.112.174:4145"
+    type: socks5
+    server: 81.7.112.174
+    port: 4145
+    # full params preserved via source subscription
+  - name: "88.119.139.237:53281"
+    type: http
+    server: 88.119.139.237
+    port: 53281
+    # full params preserved via source subscription
+  - name: "212.24.108.20:11920"
+    type: http
+    server: 212.24.108.20
+    port: 11920
+    # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
+    # full params preserved via source subscription
+  - name: "185.193.25.206:9050"
+    type: socks5
+    server: 185.193.25.206
+    port: 9050
+    # full params preserved via source subscription
+  - name: "78.153.131.244:8080"
+    type: socks5
+    server: 78.153.131.244
+    port: 8080
+    # full params preserved via source subscription
+  - name: "84.55.46.85:8000"
+    type: http
+    server: 84.55.46.85
+    port: 8000
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
-      - "shadowsocks-1827967866"
       - "⚡03"
       - "⚡01"
       - "⚡02"
-      - "[🇱🇹]t.me/ConfigsHub"
+      - "⚡03"
       - "立陶宛 004"
       - "立陶宛 005"
       - "立陶宛 008"
       - "立陶宛 009"
       - "🇱🇹_立陶宛"
+      - "84.55.46.85:8080"
+      - "81.7.112.174:4145"
+      - "88.119.139.237:53281"
+      - "212.24.108.20:11920"
       - "193.216.224.108:8192"
+      - "185.193.25.206:9050"
+      - "78.153.131.244:8080"
+      - "84.55.46.85:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

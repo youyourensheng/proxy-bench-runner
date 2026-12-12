@@ -1,6 +1,6 @@
-# 协议-AnyTLS | 8 nodes
+# 协议-AnyTLS | 9 nodes
 proxies:
-  - name: "🇭🇰 香港2|@ripaojiedian"
+  - name: "🇭🇰 香港 | HKG"
     type: anytls
     server: ibsdsf.df6h451rh.xin
     port: 443
@@ -9,7 +9,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇹🇼 台湾2|@ripaojiedian"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: 443
@@ -18,7 +18,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇹🇼 台湾3|@ripaojiedian"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 2"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
@@ -35,7 +35,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇭🇰 香港3|@ripaojiedian"
+  - name: "🇭🇰 香港 | HKG 2"
     type: anytls
     server: 5641sdds.df6h451rh.xin
     port: 443
@@ -67,19 +67,27 @@ proxies:
     password: "afacef5b14b6e315f63a996d"
     skip-cert-verify: true
     udp: true
+  - name: "🇭🇰 香港 | HKG 7"
+    type: anytls
+    server: 56481.df6h451rh.xin
+    port: 443
+    password: "2902c46c8493"
+    sni: "images.ctfassets.net"
+    skip-cert-verify: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
     type: url-test
     proxies:
-      - "🇭🇰 香港2|@ripaojiedian"
-      - "🇹🇼 台湾2|@ripaojiedian"
-      - "🇹🇼 台湾3|@ripaojiedian"
+      - "🇭🇰 香港 | HKG"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "🇹🇼 🇨🇳 台湾 | TWN 2"
       - "🇹🇼 台湾|@ripaojiedian"
-      - "🇭🇰 香港3|@ripaojiedian"
+      - "🇭🇰 香港 | HKG 2"
       - "🇹🇼 🇨🇳 台湾 | TWN 3"
       - "🇺🇸 美国 | USA 19"
       - "🇺🇸 美国 | USA 23"
+      - "🇭🇰 香港 | HKG 7"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

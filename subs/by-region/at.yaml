@@ -1,23 +1,16 @@
-# 地区-AT | 16 nodes
+# 地区-AT | 18 nodes
 proxies:
-  - name: "shadowsocks-2149358481"
-    type: ss
-    server: 193.106.222.179
-    port: 1080
-    cipher: "chacha20-ietf-poly1305"
-    password: "qrtTmEdrNMXl2Fwrug5Juz7LsBDSq3dF"
-    udp: true
-  - name: "vmess-2089454543"
+  - name: "vmess-2150012003"
     type: vmess
     server: 154.47.19.225
     port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
-    network: "tcp"
+    network: "raw"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    servername: "154.47.19.225"
+    skip-cert-verify: true
     udp: true
   - name: "🇦🇹139728"
     type: ss
@@ -92,10 +85,25 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
+  - name: "159.195.246.123:3128"
+    type: http
+    server: 159.195.246.123
+    port: 3128
+    # full params preserved via source subscription
   - name: "178.189.56.158:4153"
     type: socks5
     server: 178.189.56.158
     port: 4153
+    # full params preserved via source subscription
+  - name: "90.146.196.18:8080"
+    type: http
+    server: 90.146.196.18
+    port: 8080
+    # full params preserved via source subscription
+  - name: "62.99.138.162:80"
+    type: http
+    server: 62.99.138.162
+    port: 80
     # full params preserved via source subscription
   - name: "213.143.113.82:80"
     type: http
@@ -107,18 +115,17 @@ proxies:
     server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
-  - name: "62.99.138.162:80"
+  - name: "185.124.145.213:8080"
     type: http
-    server: 62.99.138.162
-    port: 80
+    server: 185.124.145.213
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "shadowsocks-2149358481"
-      - "vmess-2089454543"
+      - "vmess-2150012003"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
@@ -129,10 +136,13 @@ proxy-groups:
       - "法国 019"
       - "荷兰 036"
       - "🇦🇹_奥地利"
+      - "159.195.246.123:3128"
       - "178.189.56.158:4153"
+      - "90.146.196.18:8080"
+      - "62.99.138.162:80"
       - "213.143.113.82:80"
       - "213.33.126.130:80"
-      - "62.99.138.162:80"
+      - "185.124.145.213:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

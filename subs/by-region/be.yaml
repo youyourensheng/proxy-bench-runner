@@ -1,15 +1,5 @@
-# 地区-BE | 7 nodes
+# 地区-BE | 6 nodes
 proxies:
-  - name: "vless-2131268517"
-    type: vless
-    server: 196.240.181.22
-    port: 443
-    uuid: "63752397-93b6-4508-960e-d02af372e220"
-    network: "tcp"
-    tls: true
-    servername: "4d4f0et.ee5.safetunn.shop"
-    udp: true
-    client-fingerprint: "firefox"
   - name: "罗马尼亚 004"
     type: vmess
     server: 37.120.236.251
@@ -55,23 +45,22 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "34.140.137.151:80"
+  - name: "34.79.91.3:59040"
     type: http
-    server: 34.140.137.151
-    port: 80
+    server: 34.79.91.3
+    port: 59040
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "vless-2131268517"
       - "罗马尼亚 004"
       - "法国 052"
       - "法国 064"
       - "罗马尼亚 007"
       - "BE_speednode_0001"
-      - "34.140.137.151:80"
+      - "34.79.91.3:59040"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

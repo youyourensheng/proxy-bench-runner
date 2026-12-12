@@ -1,22 +1,10 @@
-# 地区-AL | 15 nodes
+# 地区-AL | 10 nodes
 proxies:
-  - name: "vless-2149396096"
-    type: vless
-    server: 130.49.189.27
-    port: 443
-    uuid: "c45deb3c-18a7-4fbd-849c-525503c0e2a0"
-    network: "grpc"
-    tls: true
-    servername: "dji.com"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "shadowsocks-1962002817"
+  - name: "@ConfigV2RayNG"
     type: ss
     server: 130.49.189.158
     port: 43558
-    cipher: "chacha20-ietf-poly1305"
-    password: "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
-    udp: true
+    # full params preserved via source subscription
   - name: "保加利亚 001"
     type: trojan
     server: 78.159.131.12
@@ -37,50 +25,30 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "80.78.78.106:65530"
-    type: socks5
-    server: 80.78.78.106
-    port: 65530
-    # full params preserved via source subscription
-  - name: "79.106.44.66:2095"
-    type: http
-    server: 79.106.44.66
-    port: 2095
-    # full params preserved via source subscription
-  - name: "84.22.48.28:8080"
-    type: http
-    server: 84.22.48.28
-    port: 8080
-    # full params preserved via source subscription
-  - name: "79.106.108.147:8079"
-    type: http
-    server: 79.106.108.147
-    port: 8079
-    # full params preserved via source subscription
-  - name: "66.186.199.33:8080"
-    type: http
-    server: 66.186.199.33
-    port: 8080
-    # full params preserved via source subscription
-  - name: "79.106.108.156:8079"
-    type: http
-    server: 79.106.108.156
-    port: 8079
-    # full params preserved via source subscription
-  - name: "188.164.218.209:8080"
-    type: http
-    server: 188.164.218.209
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.89.156.2:44224"
-    type: http
-    server: 185.89.156.2
-    port: 44224
-    # full params preserved via source subscription
   - name: "79.106.165.246:8989"
     type: http
     server: 79.106.165.246
     port: 8989
+    # full params preserved via source subscription
+  - name: "185.196.182.22:8080"
+    type: http
+    server: 185.196.182.22
+    port: 8080
+    # full params preserved via source subscription
+  - name: "79.106.33.26:8079"
+    type: http
+    server: 79.106.33.26
+    port: 8079
+    # full params preserved via source subscription
+  - name: "185.190.90.2:4145"
+    type: socks5
+    server: 185.190.90.2
+    port: 4145
+    # full params preserved via source subscription
+  - name: "79.106.170.158:4145"
+    type: socks5
+    server: 79.106.170.158
+    port: 4145
     # full params preserved via source subscription
   - name: "80.91.116.129:8081"
     type: http
@@ -97,19 +65,14 @@ proxy-groups:
   - name: "地区-AL"
     type: url-test
     proxies:
-      - "vless-2149396096"
-      - "shadowsocks-1962002817"
+      - "@ConfigV2RayNG"
       - "保加利亚 001"
       - "🇦🇱_阿尔巴尼亚"
-      - "80.78.78.106:65530"
-      - "79.106.44.66:2095"
-      - "84.22.48.28:8080"
-      - "79.106.108.147:8079"
-      - "66.186.199.33:8080"
-      - "79.106.108.156:8079"
-      - "188.164.218.209:8080"
-      - "185.89.156.2:44224"
       - "79.106.165.246:8989"
+      - "185.196.182.22:8080"
+      - "79.106.33.26:8079"
+      - "185.190.90.2:4145"
+      - "79.106.170.158:4145"
       - "80.91.116.129:8081"
       - "80.91.125.115:8088"
     url: http://www.gstatic.com/generate_204

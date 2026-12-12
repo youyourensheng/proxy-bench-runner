@@ -1,27 +1,24 @@
-# 地区-TW | 31 nodes
+# 地区-TW | 37 nodes
 proxies:
   - name: "TW TROJAN-29 | free-nodes"
     type: trojan
     server: 2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top
     port: 443
     # full params preserved via source subscription
-  - name: "hysteria2-1828372700"
+  - name: "hysteria2-1828371253"
     type: hysteria2
     server: 103.115.109.49
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https:"
+    sni: "103.115.109.49"
     skip-cert-verify: true
-  - name: "vless-2083719408"
-    type: vless
-    server: 83.147.14.62
-    port: 8443
-    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
-    network: "ws"
-    tls: true
-    servername: "v3-duz.pages.dev"
-    skip-cert-verify: false
-    udp: true
+  - name: "hysteria2-1854030061"
+    type: hysteria2
+    server: 160.187.100.109
+    port: 443
+    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "off"
+    skip-cert-verify: true
   - name: "中国 007"
     type: vless
     server: 211.76.176.127
@@ -98,7 +95,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇹🇼 台湾2|@ripaojiedian"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: 443
@@ -107,7 +104,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇹🇼 台湾3|@ripaojiedian"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 2"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
@@ -141,19 +138,44 @@ proxies:
     sni: "docs.microsoft.com"
     skip-cert-verify: true
     udp: true
-  - name: "34.81.160.132:80"
-    type: http
-    server: 34.81.160.132
-    port: 80
-    # full params preserved via source subscription
+  - name: "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN"
+    type: mieru
+    server: hcuvjkl.pmxu.net
+    port: 6613
+    password: "0b638098-601e-4cd5-96d9-b1eceeae4fcf"
+    udp: true
+  - name: "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 2"
+    type: mieru
+    server: mklds1.pmxu.net
+    port: 25105
+    password: "0b638098-601e-4cd5-96d9-b1eceeae4fcf"
+    udp: true
+  - name: "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3"
+    type: mieru
+    server: hcuvjkl.pmxu.net
+    port: 9619
+    password: "0b638098-601e-4cd5-96d9-b1eceeae4fcf"
+    udp: true
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 4"
+    type: mieru
+    server: hcuvjkl.pmxu.net
+    port: 9269
+    password: "0b638098-601e-4cd5-96d9-b1eceeae4fcf"
+    udp: true
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 5"
+    type: mieru
+    server: hcuvjkl.pmxu.net
+    port: 23209
+    password: "0b638098-601e-4cd5-96d9-b1eceeae4fcf"
+    udp: true
   - name: "122.116.125.115:8888"
     type: http
     server: 122.116.125.115
     port: 8888
     # full params preserved via source subscription
-  - name: "182.155.254.159:80"
+  - name: "34.81.160.132:80"
     type: http
-    server: 182.155.254.159
+    server: 34.81.160.132
     port: 80
     # full params preserved via source subscription
   - name: "210.176.45.235:8080"
@@ -161,19 +183,24 @@ proxies:
     server: 210.176.45.235
     port: 8080
     # full params preserved via source subscription
-  - name: "210.201.86.72:8080"
+  - name: "210.176.45.236:8080"
     type: http
-    server: 210.201.86.72
+    server: 210.176.45.236
     port: 8080
+    # full params preserved via source subscription
+  - name: "114.34.145.135:8080"
+    type: http
+    server: 114.34.145.135
+    port: 8080
+    # full params preserved via source subscription
+  - name: "125.228.94.199:4145"
+    type: socks5
+    server: 125.228.94.199
+    port: 4145
     # full params preserved via source subscription
   - name: "104.199.219.13:3128"
     type: http
     server: 104.199.219.13
-    port: 3128
-    # full params preserved via source subscription
-  - name: "35.189.183.169:3128"
-    type: http
-    server: 35.189.183.169
     port: 3128
     # full params preserved via source subscription
   - name: "35.194.228.247:3128"
@@ -181,25 +208,30 @@ proxies:
     server: 35.194.228.247
     port: 3128
     # full params preserved via source subscription
-  - name: "61.216.156.222:60808"
+  - name: "211.22.151.163:60808"
     type: http
-    server: 61.216.156.222
+    server: 211.22.151.163
     port: 60808
+    # full params preserved via source subscription
+  - name: "27.147.28.73:8080"
+    type: http
+    server: 27.147.28.73
+    port: 8080
+    # full params preserved via source subscription
+  - name: "106.104.177.158:60808"
+    type: http
+    server: 106.104.177.158
+    port: 60808
+    # full params preserved via source subscription
+  - name: "211.22.151.163:60909"
+    type: socks5
+    server: 211.22.151.163
+    port: 60909
     # full params preserved via source subscription
   - name: "125.227.225.157:3389"
     type: http
     server: 125.227.225.157
     port: 3389
-    # full params preserved via source subscription
-  - name: "125.228.94.199:4145"
-    type: socks5
-    server: 125.228.94.199
-    port: 4145
-    # full params preserved via source subscription
-  - name: "109.111.52.38:1080"
-    type: socks5
-    server: 109.111.52.38
-    port: 1080
     # full params preserved via source subscription
   - name: "118.163.13.200:8080"
     type: http
@@ -217,8 +249,8 @@ proxy-groups:
     type: url-test
     proxies:
       - "TW TROJAN-29 | free-nodes"
-      - "hysteria2-1828372700"
-      - "vless-2083719408"
+      - "hysteria2-1828371253"
+      - "hysteria2-1854030061"
       - "中国 007"
       - "加拿大 006"
       - "中国 008"
@@ -228,23 +260,29 @@ proxy-groups:
       - "亚太地区 001"
       - "亚太地区 002"
       - "中国 052"
-      - "🇹🇼 台湾2|@ripaojiedian"
-      - "🇹🇼 台湾3|@ripaojiedian"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "🇹🇼 🇨🇳 台湾 | TWN 2"
       - "🇹🇼 台湾|@ripaojiedian"
       - "台湾1|@ripaojiedian"
       - "🇹🇼 🇨🇳 台湾 | TWN 3"
-      - "34.81.160.132:80"
+      - "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN"
+      - "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 2"
+      - "ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN 3"
+      - "🇹🇼 🇨🇳 台湾 | TWN 4"
+      - "🇹🇼 🇨🇳 台湾 | TWN 5"
       - "122.116.125.115:8888"
-      - "182.155.254.159:80"
+      - "34.81.160.132:80"
       - "210.176.45.235:8080"
-      - "210.201.86.72:8080"
-      - "104.199.219.13:3128"
-      - "35.189.183.169:3128"
-      - "35.194.228.247:3128"
-      - "61.216.156.222:60808"
-      - "125.227.225.157:3389"
+      - "210.176.45.236:8080"
+      - "114.34.145.135:8080"
       - "125.228.94.199:4145"
-      - "109.111.52.38:1080"
+      - "104.199.219.13:3128"
+      - "35.194.228.247:3128"
+      - "211.22.151.163:60808"
+      - "27.147.28.73:8080"
+      - "106.104.177.158:60808"
+      - "211.22.151.163:60909"
+      - "125.227.225.157:3389"
       - "118.163.13.200:8080"
       - "118.163.120.181:58837"
     url: http://www.gstatic.com/generate_204

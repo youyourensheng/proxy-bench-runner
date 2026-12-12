@@ -1,14 +1,9 @@
-# 地区-PS | 5 nodes
+# 地区-PS | 6 nodes
 proxies:
-  - name: "103.231.105.158:4145"
-    type: socks5
-    server: 103.231.105.158
-    port: 4145
-    # full params preserved via source subscription
-  - name: "93.184.7.26:1080"
-    type: socks5
-    server: 93.184.7.26
-    port: 1080
+  - name: "82.213.29.53:18000"
+    type: http
+    server: 82.213.29.53
+    port: 18000
     # full params preserved via source subscription
   - name: "213.6.193.90:1080"
     type: socks5
@@ -25,16 +20,27 @@ proxies:
     server: 213.6.68.210
     port: 4145
     # full params preserved via source subscription
+  - name: "185.33.170.164:9999"
+    type: http
+    server: 185.33.170.164
+    port: 9999
+    # full params preserved via source subscription
+  - name: "82.213.29.53:19000"
+    type: http
+    server: 82.213.29.53
+    port: 19000
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PS"
     type: url-test
     proxies:
-      - "103.231.105.158:4145"
-      - "93.184.7.26:1080"
+      - "82.213.29.53:18000"
       - "213.6.193.90:1080"
       - "84.242.51.241:4145"
       - "213.6.68.210:4145"
+      - "185.33.170.164:9999"
+      - "82.213.29.53:19000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

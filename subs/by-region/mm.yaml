@@ -1,8 +1,13 @@
-# 地区-MM | 7 nodes
+# 地区-MM | 5 nodes
 proxies:
-  - name: "37.111.51.146:8080"
+  - name: "204.157.171.42:8080"
     type: http
-    server: 37.111.51.146
+    server: 204.157.171.42
+    port: 8080
+    # full params preserved via source subscription
+  - name: "203.81.75.202:8080"
+    type: http
+    server: 203.81.75.202
     port: 8080
     # full params preserved via source subscription
   - name: "103.233.207.34:8080"
@@ -10,43 +15,26 @@ proxies:
     server: 103.233.207.34
     port: 8080
     # full params preserved via source subscription
-  - name: "103.27.118.138:8080"
+  - name: "203.81.81.226:8055"
     type: http
-    server: 103.27.118.138
-    port: 8080
-    # full params preserved via source subscription
-  - name: "103.233.207.34:1080"
-    type: socks5
-    server: 103.233.207.34
-    port: 1080
-    # full params preserved via source subscription
-  - name: "202.165.92.206:8080"
-    type: http
-    server: 202.165.92.206
-    port: 8080
+    server: 203.81.81.226
+    port: 8055
     # full params preserved via source subscription
   - name: "65.18.114.254:55443"
     type: http
     server: 65.18.114.254
     port: 55443
     # full params preserved via source subscription
-  - name: "185.133.213.86:8074"
-    type: http
-    server: 185.133.213.86
-    port: 8074
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MM"
     type: url-test
     proxies:
-      - "37.111.51.146:8080"
+      - "204.157.171.42:8080"
+      - "203.81.75.202:8080"
       - "103.233.207.34:8080"
-      - "103.27.118.138:8080"
-      - "103.233.207.34:1080"
-      - "202.165.92.206:8080"
+      - "203.81.81.226:8055"
       - "65.18.114.254:55443"
-      - "185.133.213.86:8074"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,18 +1,21 @@
-# 地区-IE | 47 nodes
+# 地区-IE | 50 nodes
 proxies:
-  - name: "shadowsocks-2149413402"
-    type: ss
-    server: 54.154.184.35
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
   - name: "shadowsocks-2149385317"
     type: ss
     server: 3.252.125.160
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    udp: true
+  - name: "vless-2152792366"
+    type: vless
+    server: 18.65.40.49
+    port: 443
+    uuid: "d9aeb9e5-754b-45f4-a940-94fbfd255c29"
+    network: "ws"
+    tls: true
+    servername: "djb2br1cgydas.cloudfront.net"
+    skip-cert-verify: false
     udp: true
   - name: "shadowsocks-2149386318"
     type: ss
@@ -28,21 +31,16 @@ proxies:
     cipher: "2022-blake3-chacha20-poly1305"
     password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
     udp: true
-  - name: "shadowsocks-2149374317"
+  - name: "shadowsocks-2152744308"
     type: ss
-    server: 108.131.68.131
+    server: 54.194.37.36
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
     udp: true
-  - name: "mci"
+  - name: "@filembad"
     type: ss
     server: 34.241.13.130
-    port: 443
-    # full params preserved via source subscription
-  - name: "🇩🇪"
-    type: ss
-    server: 34.245.102.218
     port: 443
     # full params preserved via source subscription
   - name: "@OutlineReleasedKey"
@@ -55,7 +53,7 @@ proxies:
     server: 54.247.235.173
     port: 443
     # full params preserved via source subscription
-  - name: "@bored_vpn"
+  - name: "@v2ray_phoenix"
     type: ss
     server: 108.130.57.172
     port: 443
@@ -65,14 +63,19 @@ proxies:
     server: 108.131.247.152
     port: 443
     # full params preserved via source subscription
+  - name: "🇨🇮12@shadowsockskeys"
+    type: ss
+    server: 108.131.68.131
+    port: 443
+    # full params preserved via source subscription
   - name: "@VPsave"
     type: ss
     server: 3.250.226.227
     port: 443
     # full params preserved via source subscription
-  - name: "@vpnsal"
+  - name: "@bored_vpn"
     type: ss
-    server: 3.250.30.204
+    server: 3.254.154.162
     port: 443
     # full params preserved via source subscription
   - name: "@B2Hub"
@@ -97,6 +100,16 @@ proxies:
     # full params preserved via source subscription
   - name: "@FarazV2ray"
     type: ss
+    server: 34.245.102.218
+    port: 443
+    # full params preserved via source subscription
+  - name: "@bored_vpn"
+    type: ss
+    server: 34.245.179.150
+    port: 443
+    # full params preserved via source subscription
+  - name: "@FarazV2ray"
+    type: ss
     server: 34.249.66.115
     port: 443
     # full params preserved via source subscription
@@ -115,9 +128,9 @@ proxies:
     server: 52.208.127.116
     port: 443
     # full params preserved via source subscription
-  - name: "@V2rayNPVTConfig"
+  - name: "@bored_vpn"
     type: ss
-    server: 54.154.120.42
+    server: 54.217.32.165
     port: 443
     # full params preserved via source subscription
   - name: "🇮🇪"
@@ -139,6 +152,11 @@ proxies:
     type: ss
     server: 54.75.87.213
     port: 4432222222222
+    # full params preserved via source subscription
+  - name: "@bored_vpn"
+    type: ss
+    server: 63.35.163.200
+    port: 443
     # full params preserved via source subscription
   - name: "ss-52.236.66.41"
     type: ss
@@ -179,11 +197,6 @@ proxies:
     type: ss
     server: 13.79.22.98
     port: 33759
-    # full params preserved via source subscription
-  - name: "@ghand_sheken"
-    type: ss
-    server: 20.123.1.55
-    port: 443
     # full params preserved via source subscription
   - name: "🏳️"
     type: ss
@@ -256,47 +269,55 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
+  - name: "176.61.36.121:1080"
+    type: socks5
+    server: 176.61.36.121
+    port: 1080
+    # full params preserved via source subscription
   - name: "45.94.73.133:8080"
     type: http
     server: 45.94.73.133
     port: 8080
     # full params preserved via source subscription
-  - name: "137.135.187.185:80"
+  - name: "185.178.71.185:8080"
     type: http
-    server: 137.135.187.185
-    port: 80
+    server: 185.178.71.185
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "shadowsocks-2149413402"
       - "shadowsocks-2149385317"
+      - "vless-2152792366"
       - "shadowsocks-2149386318"
       - "shadowsocks-2149386319"
-      - "shadowsocks-2149374317"
-      - "mci"
-      - "🇩🇪"
+      - "shadowsocks-2152744308"
+      - "@filembad"
       - "@OutlineReleasedKey"
       - "🇩🇪"
+      - "@v2ray_phoenix"
       - "@bored_vpn"
-      - "@bored_vpn"
+      - "🇨🇮12@shadowsockskeys"
       - "@VPsave"
-      - "@vpnsal"
+      - "@bored_vpn"
       - "@B2Hub"
       - "@Nexus_Panell"
       - "@proxy_online_net"
       - "@V2ray_confiig"
       - "@FarazV2ray"
+      - "@bored_vpn"
+      - "@FarazV2ray"
       - "@B2Hub"
       - "@Shh_Proxy-New¹⁰"
       - "@V2ray_confiig"
-      - "@V2rayNPVTConfig"
+      - "@bored_vpn"
       - "🇮🇪"
       - "@meliproxyy"
       - "@V2ray_confiig"
       - "@B2Hub"
+      - "@bored_vpn"
       - "ss-52.236.66.41"
       - "@v2ray_phoenix"
       - "@V2rayLs"
@@ -305,7 +326,6 @@ proxy-groups:
       - "@appsooner"
       - "@cnetvpn"
       - "🔺@DemonVpn🔻"
-      - "@ghand_sheken"
       - "🏳️"
       - "@V2rayLs"
       - "@confiig_hub"
@@ -316,8 +336,9 @@ proxy-groups:
       - "爱尔兰 002"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
+      - "176.61.36.121:1080"
       - "45.94.73.133:8080"
-      - "137.135.187.185:80"
+      - "185.178.71.185:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
