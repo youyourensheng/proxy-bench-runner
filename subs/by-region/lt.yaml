@@ -1,4 +1,4 @@
-# 地区-LT | 17 nodes
+# 地区-LT | 12 nodes
 proxies:
   - name: "⚡03"
     type: ss
@@ -21,34 +21,6 @@ proxies:
     port: 9012
     # full params preserved via source subscription
   - name: "立陶宛 004"
-    type: vless
-    server: 88.216.69.54
-    port: 2096
-    uuid: "12345678-1234-1234-1234-123456789123"
-    network: "ws"
-    tls: true
-    servername: "sni.aizrf.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 005"
-    type: vless
-    server: 185.8.105.254
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 008"
-    type: vless
-    server: 84.32.9.86
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 009"
     type: vmess
     server: 85.206.168.71
     port: 30000
@@ -58,51 +30,41 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇱🇹_立陶宛"
+  - name: "立陶宛 006"
     type: vless
-    server: 185.81.164.139
+    server: 84.32.209.103
     port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
+    network: "grpc"
     tls: true
-    servername: "bdc5a0t.lt3.h1clayd.click"
-    sni: "bdc5a0t.lt3.h1clayd.click"
+    servername: "edge-lt.lindenpixel.com"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "firefox"
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
-    # full params preserved via source subscription
+    client-fingerprint: "chrome"
   - name: "81.7.112.174:4145"
     type: socks5
     server: 81.7.112.174
     port: 4145
     # full params preserved via source subscription
-  - name: "88.119.139.237:53281"
-    type: http
-    server: 88.119.139.237
-    port: 53281
+  - name: "78.153.131.244:8080"
+    type: socks5
+    server: 78.153.131.244
+    port: 8080
     # full params preserved via source subscription
-  - name: "212.24.108.20:11920"
+  - name: "89.116.173.233:2224"
     type: http
-    server: 212.24.108.20
-    port: 11920
+    server: 89.116.173.233
+    port: 2224
+    # full params preserved via source subscription
+  - name: "84.55.46.85:8080"
+    type: http
+    server: 84.55.46.85
+    port: 8080
     # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
-    # full params preserved via source subscription
-  - name: "185.193.25.206:9050"
-    type: socks5
-    server: 185.193.25.206
-    port: 9050
-    # full params preserved via source subscription
-  - name: "78.153.131.244:8080"
-    type: socks5
-    server: 78.153.131.244
-    port: 8080
     # full params preserved via source subscription
   - name: "84.55.46.85:8000"
     type: http
@@ -119,17 +81,12 @@ proxy-groups:
       - "⚡02"
       - "⚡03"
       - "立陶宛 004"
-      - "立陶宛 005"
-      - "立陶宛 008"
-      - "立陶宛 009"
-      - "🇱🇹_立陶宛"
-      - "84.55.46.85:8080"
+      - "立陶宛 006"
       - "81.7.112.174:4145"
-      - "88.119.139.237:53281"
-      - "212.24.108.20:11920"
-      - "193.216.224.108:8192"
-      - "185.193.25.206:9050"
       - "78.153.131.244:8080"
+      - "89.116.173.233:2224"
+      - "84.55.46.85:8080"
+      - "193.216.224.108:8192"
       - "84.55.46.85:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300

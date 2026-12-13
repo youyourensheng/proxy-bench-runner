@@ -1,33 +1,65 @@
-# 地区-AE | 18 nodes
+# 地区-AE | 28 nodes
 proxies:
-  - name: "vless-1827153402"
-    type: vless
-    server: 95.174.68.188
-    port: 14430
-    uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
-    network: "ws"
-    udp: true
-  - name: "hysteria2-2073976291"
+  - name: "hysteria2-2076142828"
     type: hysteria2
-    server: 128.254.186.38
+    server: 128.254.186.82
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    sni: "mother-earth.fyi"
-    skip-cert-verify: false
+    sni: "128.254.186.82"
+    skip-cert-verify: true
   - name: "hysteria2-2074413420"
     type: hysteria2
     server: 128.254.186.213
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     skip-cert-verify: true
-  - name: "hysteria2-2073976287"
+  - name: "vless-2155059445"
+    type: vless
+    server: 144.31.130.140
+    port: 443
+    uuid: "2c503dae-01ce-48f3-9cca-2bfd360d0e5a"
+    network: "tcp"
+    tls: true
+    servername: "ae1.nfnpx.online"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "hysteria2-2121794306"
     type: hysteria2
-    server: 128.254.186.82
+    server: 128.254.186.38
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "127.0.0.1"
     skip-cert-verify: true
-  - name: "法国 001"
+  - name: "vless-1873476710"
+    type: vless
+    server: 95.174.68.188
+    port: 14430
+    uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
+    network: "ws"
+    udp: true
+  - name: "hysteria2-2073952509"
+    type: hysteria2
+    server: 128.254.186.163
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+    skip-cert-verify: true
+  - name: "hysteria2-2073976283"
+    type: hysteria2
+    server: 128.254.186.222
+    port: 13337
+    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
+    sni: "mother-earth.fyi"
+    skip-cert-verify: false
+  - name: "vless-1882338664"
+    type: vless
+    server: 84.235.244.108
+    port: 22573
+    uuid: "39947382-3212-41c9-bc3a-589574ac8b23"
+    network: "ws"
+    udp: true
+  - name: "法国 002"
     type: vmess
     server: 94.140.0.110
     port: 8880
@@ -36,86 +68,108 @@ proxies:
     alterId: "0"
     network: "ws"
     tls: false
-  - name: "@OutlineReleasedKey #2"
-    type: hysteria2
-    server: 128.254.186.163
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    tls: false
-    sni: "mother-earth.fyi"
-  - name: "🇦🇪[www.v2nodes.com] vless-AE-1..."
-    type: vless
-    server: 84.235.244.108
-    port: 22573
-    uuid: "39947382-3212-41c9-bc3a-589574ac8b23"
-    network: "ws"
-    tls: false
-    servername: "uae.unixzone.us"
-  - name: "🇦🇪_阿拉伯联合酋长国"
-    type: hysteria2
-    server: 128.254.186.146
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    servername: "128.254.186.146"
-    sni: "128.254.186.146"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇦🇪_阿拉伯联合酋长国 (3)"
-    type: hysteria2
-    server: 128.254.186.57
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    servername: "mother-earth.fyi"
-    sni: "mother-earth.fyi"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇦🇪_阿拉伯联合酋长国 (4)"
-    type: hysteria2
-    server: 128.254.186.113
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    servername: "mother-earth.fyi"
-    sni: "mother-earth.fyi"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇦🇪_阿拉伯联合酋长国 (5)"
-    type: hysteria2
-    server: 128.254.186.222
-    port: 13337
-    password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
-    servername: "mother-earth.fyi"
-    sni: "mother-earth.fyi"
-    skip-cert-verify: false
-    udp: true
-  - name: "47.91.121.127:8443"
-    type: http
-    server: 47.91.121.127
-    port: 8443
-    # full params preserved via source subscription
-  - name: "47.91.115.179:80"
-    type: http
-    server: 47.91.115.179
+  - name: "荷兰 011"
+    type: vmess
+    server: 185.215.235.21
     port: 80
-    # full params preserved via source subscription
-  - name: "47.91.120.190:9091"
+    cipher: "auto"
+    uuid: "b831381d-6324-4d53-ad4f-8cda48b30811"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "匈牙利 005"
+    type: vmess
+    server: 109.61.18.188
+    port: 80
+    cipher: "auto"
+    uuid: "c1122444-af45-4b6b-bc27-ef8de60ba7e2"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "法国 043"
+    type: vless
+    server: 94.140.0.74
+    port: 2087
+    uuid: "dca945d2-6d9b-434f-8754-3626a6a75e21"
+    network: "ws"
+    tls: true
+    servername: "aza002.vaslbash.site"
+    skip-cert-verify: true
+    udp: true
+  - name: "47.91.120.190:80"
     type: http
     server: 47.91.120.190
-    port: 9091
+    port: 80
+    # full params preserved via source subscription
+  - name: "47.91.110.148:8888"
+    type: http
+    server: 47.91.110.148
+    port: 8888
+    # full params preserved via source subscription
+  - name: "47.91.109.17:1337"
+    type: http
+    server: 47.91.109.17
+    port: 1337
     # full params preserved via source subscription
   - name: "47.91.109.17:80"
     type: http
     server: 47.91.109.17
     port: 80
     # full params preserved via source subscription
-  - name: "47.91.115.179:45"
+  - name: "47.91.115.179:10250"
     type: http
     server: 47.91.115.179
-    port: 45
+    port: 10250
     # full params preserved via source subscription
-  - name: "47.91.110.148:9091"
+  - name: "47.91.110.148:8081"
     type: http
     server: 47.91.110.148
-    port: 9091
+    port: 8081
+    # full params preserved via source subscription
+  - name: "47.91.110.148:5060"
+    type: http
+    server: 47.91.110.148
+    port: 5060
+    # full params preserved via source subscription
+  - name: "47.91.120.190:3129"
+    type: http
+    server: 47.91.120.190
+    port: 3129
+    # full params preserved via source subscription
+  - name: "47.91.120.190:8080"
+    type: http
+    server: 47.91.120.190
+    port: 8080
+    # full params preserved via source subscription
+  - name: "47.91.121.127:8443"
+    type: http
+    server: 47.91.121.127
+    port: 8443
+    # full params preserved via source subscription
+  - name: "47.91.121.127:1234"
+    type: http
+    server: 47.91.121.127
+    port: 1234
+    # full params preserved via source subscription
+  - name: "47.91.115.179:8090"
+    type: http
+    server: 47.91.115.179
+    port: 8090
+    # full params preserved via source subscription
+  - name: "84.235.244.198:3128"
+    type: http
+    server: 84.235.244.198
+    port: 3128
+    # full params preserved via source subscription
+  - name: "151.253.146.146:8080"
+    type: http
+    server: 151.253.146.146
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.74.201.181:1080"
+    type: http
+    server: 77.74.201.181
+    port: 1080
     # full params preserved via source subscription
   - name: "20.74.169.104:8118"
     type: http
@@ -127,23 +181,33 @@ proxy-groups:
   - name: "地区-AE"
     type: url-test
     proxies:
-      - "vless-1827153402"
-      - "hysteria2-2073976291"
+      - "hysteria2-2076142828"
       - "hysteria2-2074413420"
-      - "hysteria2-2073976287"
-      - "法国 001"
-      - "@OutlineReleasedKey #2"
-      - "🇦🇪[www.v2nodes.com] vless-AE-1..."
-      - "🇦🇪_阿拉伯联合酋长国"
-      - "🇦🇪_阿拉伯联合酋长国 (3)"
-      - "🇦🇪_阿拉伯联合酋长国 (4)"
-      - "🇦🇪_阿拉伯联合酋长国 (5)"
-      - "47.91.121.127:8443"
-      - "47.91.115.179:80"
-      - "47.91.120.190:9091"
+      - "vless-2155059445"
+      - "hysteria2-2121794306"
+      - "vless-1873476710"
+      - "hysteria2-2073952509"
+      - "hysteria2-2073976283"
+      - "vless-1882338664"
+      - "法国 002"
+      - "荷兰 011"
+      - "匈牙利 005"
+      - "法国 043"
+      - "47.91.120.190:80"
+      - "47.91.110.148:8888"
+      - "47.91.109.17:1337"
       - "47.91.109.17:80"
-      - "47.91.115.179:45"
-      - "47.91.110.148:9091"
+      - "47.91.115.179:10250"
+      - "47.91.110.148:8081"
+      - "47.91.110.148:5060"
+      - "47.91.120.190:3129"
+      - "47.91.120.190:8080"
+      - "47.91.121.127:8443"
+      - "47.91.121.127:1234"
+      - "47.91.115.179:8090"
+      - "84.235.244.198:3128"
+      - "151.253.146.146:8080"
+      - "77.74.201.181:1080"
       - "20.74.169.104:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300

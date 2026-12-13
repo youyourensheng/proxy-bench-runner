@@ -1,6 +1,6 @@
-# 地区-AM | 7 nodes
+# 地区-AM | 5 nodes
 proxies:
-  - name: "乌克兰 004"
+  - name: "乌克兰 005"
     type: vless
     server: 85.90.207.152
     port: 23009
@@ -9,36 +9,19 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "🇦🇲_亚美尼亚"
-    type: vless
-    server: 88.218.92.157
-    port: 8443
-    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
-    network: "ws"
-    tls: true
-    servername: "v2n4.11676767.xyz"
-    sni: "v2n4.11676767.xyz"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "195.250.92.58:8080"
-    type: http
-    server: 195.250.92.58
-    port: 8080
-    # full params preserved via source subscription
-  - name: "91.204.190.140:81"
-    type: http
-    server: 91.204.190.140
-    port: 81
+  - name: "185.215.53.253:3629"
+    type: socks5
+    server: 185.215.53.253
+    port: 3629
     # full params preserved via source subscription
   - name: "185.215.53.241:3629"
     type: http
     server: 185.215.53.241
     port: 3629
     # full params preserved via source subscription
-  - name: "185.215.53.201:3629"
+  - name: "81.16.9.222:3629"
     type: socks5
-    server: 185.215.53.201
+    server: 81.16.9.222
     port: 3629
     # full params preserved via source subscription
   - name: "81.89.220.11:3128"
@@ -51,12 +34,10 @@ proxy-groups:
   - name: "地区-AM"
     type: url-test
     proxies:
-      - "乌克兰 004"
-      - "🇦🇲_亚美尼亚"
-      - "195.250.92.58:8080"
-      - "91.204.190.140:81"
+      - "乌克兰 005"
+      - "185.215.53.253:3629"
       - "185.215.53.241:3629"
-      - "185.215.53.201:3629"
+      - "81.16.9.222:3629"
       - "81.89.220.11:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300

@@ -1,12 +1,5 @@
-# 地区-IE | 50 nodes
+# 地区-IE | 47 nodes
 proxies:
-  - name: "shadowsocks-2149385317"
-    type: ss
-    server: 3.252.125.160
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
   - name: "vless-2152792366"
     type: vless
     server: 18.65.40.49
@@ -17,16 +10,9 @@ proxies:
     servername: "djb2br1cgydas.cloudfront.net"
     skip-cert-verify: false
     udp: true
-  - name: "shadowsocks-2149386318"
+  - name: "shadowsocks-2155421989"
     type: ss
-    server: 34.240.190.51
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
-  - name: "shadowsocks-2149386319"
-    type: ss
-    server: 34.244.187.159
+    server: 34.245.34.67
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
@@ -73,6 +59,11 @@ proxies:
     server: 3.250.226.227
     port: 443
     # full params preserved via source subscription
+  - name: "🇩🇪01"
+    type: ss
+    server: 3.252.125.160
+    port: 443
+    # full params preserved via source subscription
   - name: "@bored_vpn"
     type: ss
     server: 3.254.154.162
@@ -91,6 +82,11 @@ proxies:
   - name: "@proxy_online_net"
     type: ss
     server: 34.244.172.79
+    port: 443
+    # full params preserved via source subscription
+  - name: "@bored_vpn"
+    type: ss
+    server: 34.244.187.159
     port: 443
     # full params preserved via source subscription
   - name: "@V2ray_confiig"
@@ -227,24 +223,6 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "法国 042"
-    type: vless
-    server: 141.227.162.18
-    port: 59995
-    uuid: "7467739e-fe86-43a4-93ae-1669886e80d5"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 061"
-    type: vless
-    server: 141.227.162.200
-    port: 51222
-    uuid: "b07eb1ae-cffb-495f-9469-0963ada74d0f"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
   - name: "爱尔兰 002"
     type: vmess
     server: 185.108.128.57
@@ -269,30 +247,23 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "176.61.36.121:1080"
-    type: socks5
-    server: 176.61.36.121
-    port: 1080
-    # full params preserved via source subscription
   - name: "45.94.73.133:8080"
     type: http
     server: 45.94.73.133
     port: 8080
     # full params preserved via source subscription
-  - name: "185.178.71.185:8080"
+  - name: "137.135.187.185:80"
     type: http
-    server: 185.178.71.185
-    port: 8080
+    server: 137.135.187.185
+    port: 80
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "shadowsocks-2149385317"
       - "vless-2152792366"
-      - "shadowsocks-2149386318"
-      - "shadowsocks-2149386319"
+      - "shadowsocks-2155421989"
       - "shadowsocks-2152744308"
       - "@filembad"
       - "@OutlineReleasedKey"
@@ -301,10 +272,12 @@ proxy-groups:
       - "@bored_vpn"
       - "🇨🇮12@shadowsockskeys"
       - "@VPsave"
+      - "🇩🇪01"
       - "@bored_vpn"
       - "@B2Hub"
       - "@Nexus_Panell"
       - "@proxy_online_net"
+      - "@bored_vpn"
       - "@V2ray_confiig"
       - "@FarazV2ray"
       - "@bored_vpn"
@@ -331,14 +304,11 @@ proxy-groups:
       - "@confiig_hub"
       - "⚡01"
       - "爱尔兰 001"
-      - "法国 042"
-      - "法国 061"
       - "爱尔兰 002"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
-      - "176.61.36.121:1080"
       - "45.94.73.133:8080"
-      - "185.178.71.185:8080"
+      - "137.135.187.185:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,29 +1,6 @@
-# 地区-NE | 8 nodes
+# 地区-NE | 7 nodes
 proxies:
-  - name: "🇸🇨_塞舌尔"
-    type: vless
-    server: 196.196.148.227
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
-    tls: true
-    servername: "6d0d3ct.se5.h1clayd.shop"
-    sni: "6d0d3ct.se5.h1clayd.shop"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇸🇨_塞舌尔 (4)"
-    type: vless
-    server: 196.196.148.187
-    port: 443
-    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
-    tls: true
-    servername: "33999at.de22.hopnode.icu"
-    sni: "33999at.de22.hopnode.icu"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇸🇨_塞舌尔 (6)"
+  - name: "塞舌尔"
     type: vless
     server: 196.196.148.85
     port: 443
@@ -33,8 +10,18 @@ proxies:
     sni: "5d0319t.nl7.h1clayd.click"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "firefox"
-  - name: "🇸🇨_塞舌尔 (17)"
+    client-fingerprint: "chrome"
+  - name: "塞舌尔 (3)"
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    tls: true
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    sni: "6d0d3ct.se5.h1clayd.shop"
+    skip-cert-verify: false
+    udp: true
+  - name: "塞舌尔 (5)"
     type: vless
     server: 196.196.148.234
     port: 443
@@ -46,19 +33,9 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "129.222.104.80:1080"
+  - name: "129.222.104.221:1080"
     type: socks5
-    server: 129.222.104.80
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.140:1080"
-    type: socks5
-    server: 129.222.104.140
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.149:1080"
-    type: socks5
-    server: 129.222.104.149
+    server: 129.222.104.221
     port: 1080
     # full params preserved via source subscription
   - name: "129.222.104.151:1080"
@@ -66,19 +43,28 @@ proxies:
     server: 129.222.104.151
     port: 1080
     # full params preserved via source subscription
+  - name: "129.222.104.140:1080"
+    type: socks5
+    server: 129.222.104.140
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.147:1080"
+    type: http
+    server: 129.222.104.147
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NE"
     type: url-test
     proxies:
-      - "🇸🇨_塞舌尔"
-      - "🇸🇨_塞舌尔 (4)"
-      - "🇸🇨_塞舌尔 (6)"
-      - "🇸🇨_塞舌尔 (17)"
-      - "129.222.104.80:1080"
-      - "129.222.104.140:1080"
-      - "129.222.104.149:1080"
+      - "塞舌尔"
+      - "塞舌尔 (3)"
+      - "塞舌尔 (5)"
+      - "129.222.104.221:1080"
       - "129.222.104.151:1080"
+      - "129.222.104.140:1080"
+      - "129.222.104.147:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

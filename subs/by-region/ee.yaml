@@ -1,4 +1,4 @@
-# 地区-EE | 6 nodes
+# 地区-EE | 5 nodes
 proxies:
   - name: "vless-2150170431"
     type: vless
@@ -15,17 +15,7 @@ proxies:
     server: 5.8.1.2
     port: 6
     # full params preserved via source subscription
-  - name: "法国 015"
-    type: vless
-    server: 45.80.108.54
-    port: 2096
-    uuid: "12345678-1234-1234-1234-123456789123"
-    network: "ws"
-    tls: true
-    servername: "sni.aizrf.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇪🇪 爱沙尼亚 | EST 3"
+  - name: "意大利 001"
     type: vless
     server: 89.150.40.253
     port: 443
@@ -33,24 +23,22 @@ proxies:
     network: "grpc"
     tls: true
     servername: "c2a3fcg.de27.hopnode.icu"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚"
-    type: vless
-    server: 212.2.36.103
-    port: 443
-    uuid: "6b15d456-3843-411d-9812-da7a57df4e0a"
-    tls: true
-    servername: "e9cc2et.se-p1.hopnode.icu"
-    sni: "e9cc2et.se-p1.hopnode.icu"
-    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "176.112.157.20:8080"
-    type: http
-    server: 176.112.157.20
-    port: 8080
+  - name: "捷克 011"
+    type: vless
+    server: 95.85.224.3
+    port: 8443
+    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "185.157.111.3:5678"
+    type: socks5
+    server: 185.157.111.3
+    port: 5678
     # full params preserved via source subscription
 
 proxy-groups:
@@ -59,10 +47,9 @@ proxy-groups:
     proxies:
       - "vless-2150170431"
       - "📡电报频道:@clashv8"
-      - "法国 015"
-      - "🇪🇪 爱沙尼亚 | EST 3"
-      - "🇪🇪_爱沙尼亚"
-      - "176.112.157.20:8080"
+      - "意大利 001"
+      - "捷克 011"
+      - "185.157.111.3:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
