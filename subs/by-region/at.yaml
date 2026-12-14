@@ -1,16 +1,5 @@
 # 地区-AT | 18 nodes
 proxies:
-  - name: "vless-2154711776"
-    type: vless
-    server: 67.159.17.57
-    port: 443
-    uuid: "13e7cd2e-bffd-417e-a517-f843520ee675"
-    network: "tcp"
-    tls: true
-    servername: "at01.importmsk.org"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
   - name: "vmess-2150012003"
     type: vmess
     server: 154.47.19.225
@@ -22,13 +11,6 @@ proxies:
     tls: true
     servername: "154.47.19.225"
     skip-cert-verify: true
-    udp: true
-  - name: "shadowsocks-1955228289"
-    type: ss
-    server: 152.53.1.57
-    port: 8388
-    cipher: "chacha20-ietf-poly1305"
-    password: "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     udp: true
   - name: "🇦🇹139728"
     type: ss
@@ -50,6 +32,16 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
+  - name: "🇦🇹"
+    type: ss
+    server: 152.53.1.57
+    port: 8388
+    # full params preserved via source subscription
+  - name: "@OutlineReleasedKey"
+    type: ss
+    server: 152.53.1.57
+    port: 83881
+    # full params preserved via source subscription
   - name: "罗马尼亚 002"
     type: trojan
     server: 185.126.236.44
@@ -59,14 +51,31 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "荷兰 049"
+  - name: "荷兰 012"
     type: vless
-    server: 193.219.97.198
-    port: 443
-    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
-    network: "ws"
+    server: 45.88.183.156
+    port: 12794
+    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
+    network: "tcp"
     tls: true
-    servername: "fs.qicai99.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 019"
+    type: vless
+    server: 141.227.164.187
+    port: 57923
+    uuid: "1ede815e-b941-4232-9a43-57821d473ec4"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 036"
+    type: vless
+    server: 45.88.183.164
+    port: 49355
+    uuid: "ef246c6f-6e7d-4286-af33-5485544b0ba8"
+    network: "tcp"
+    tls: true
     skip-cert-verify: false
     udp: true
   - name: "奥地利"
@@ -86,19 +95,9 @@ proxies:
     server: 159.195.246.123
     port: 3128
     # full params preserved via source subscription
-  - name: "178.189.56.158:4153"
-    type: socks5
-    server: 178.189.56.158
-    port: 4153
-    # full params preserved via source subscription
   - name: "62.99.138.162:80"
     type: http
     server: 62.99.138.162
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
   - name: "213.143.113.82:80"
@@ -106,44 +105,44 @@ proxies:
     server: 213.143.113.82
     port: 80
     # full params preserved via source subscription
+  - name: "213.33.126.130:80"
+    type: http
+    server: 213.33.126.130
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.33.98.123:8080"
+    type: http
+    server: 213.33.98.123
+    port: 8080
+    # full params preserved via source subscription
   - name: "159.195.246.123:3129"
     type: http
     server: 159.195.246.123
     port: 3129
-    # full params preserved via source subscription
-  - name: "185.196.178.238:60606"
-    type: socks5
-    server: 185.196.178.238
-    port: 60606
-    # full params preserved via source subscription
-  - name: "194.182.187.78:1080"
-    type: socks5
-    server: 194.182.187.78
-    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "vless-2154711776"
       - "vmess-2150012003"
-      - "shadowsocks-1955228289"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
+      - "🇦🇹"
+      - "@OutlineReleasedKey"
       - "罗马尼亚 002"
-      - "荷兰 049"
+      - "荷兰 012"
+      - "法国 019"
+      - "荷兰 036"
       - "奥地利"
       - "159.195.246.123:3128"
-      - "178.189.56.158:4153"
       - "62.99.138.162:80"
-      - "213.33.126.130:80"
       - "213.143.113.82:80"
+      - "213.33.126.130:80"
+      - "213.33.98.123:8080"
       - "159.195.246.123:3129"
-      - "185.196.178.238:60606"
-      - "194.182.187.78:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

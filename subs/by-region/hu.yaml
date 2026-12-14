@@ -1,5 +1,15 @@
-# 地区-HU | 8 nodes
+# 地区-HU | 11 nodes
 proxies:
+  - name: "法国 026"
+    type: vless
+    server: 141.11.203.139
+    port: 443
+    uuid: "401374e6-df77-41fb-f638-dad8184f175b"
+    network: "grpc"
+    tls: true
+    servername: "pqh23v5.hiddendom.shop"
+    skip-cert-verify: false
+    udp: true
   - name: "匈牙利 001"
     type: vmess
     server: 185.128.26.70
@@ -10,29 +20,39 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "46.107.230.122:1080"
+    type: socks5
+    server: 46.107.230.122
+    port: 1080
+    # full params preserved via source subscription
+  - name: "91.147.235.162:4153"
+    type: socks5
+    server: 91.147.235.162
+    port: 4153
+    # full params preserved via source subscription
+  - name: "85.66.19.69:18080"
+    type: http
+    server: 85.66.19.69
+    port: 18080
+    # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
     server: 85.238.74.91
     port: 8080
     # full params preserved via source subscription
-  - name: "91.82.46.156:56665"
+  - name: "94.21.216.125:9999"
+    type: http
+    server: 94.21.216.125
+    port: 9999
+    # full params preserved via source subscription
+  - name: "80.98.239.126:1080"
     type: socks5
-    server: 91.82.46.156
-    port: 56665
+    server: 80.98.239.126
+    port: 1080
     # full params preserved via source subscription
-  - name: "84.236.116.119:18080"
+  - name: "89.186.119.140:8080"
     type: http
-    server: 84.236.116.119
-    port: 18080
-    # full params preserved via source subscription
-  - name: "80.95.89.141:8080"
-    type: http
-    server: 80.95.89.141
-    port: 8080
-    # full params preserved via source subscription
-  - name: "84.236.15.216:8080"
-    type: http
-    server: 84.236.15.216
+    server: 89.186.119.140
     port: 8080
     # full params preserved via source subscription
   - name: "31.46.33.59:53281"
@@ -50,12 +70,15 @@ proxy-groups:
   - name: "地区-HU"
     type: url-test
     proxies:
+      - "法国 026"
       - "匈牙利 001"
+      - "46.107.230.122:1080"
+      - "91.147.235.162:4153"
+      - "85.66.19.69:18080"
       - "85.238.74.91:8080"
-      - "91.82.46.156:56665"
-      - "84.236.116.119:18080"
-      - "80.95.89.141:8080"
-      - "84.236.15.216:8080"
+      - "94.21.216.125:9999"
+      - "80.98.239.126:1080"
+      - "89.186.119.140:8080"
       - "31.46.33.59:53281"
       - "95.214.123.200:8080"
     url: http://www.gstatic.com/generate_204

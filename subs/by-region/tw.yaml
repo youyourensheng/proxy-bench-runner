@@ -1,22 +1,23 @@
-# 地区-TW | 37 nodes
+# 地区-TW | 32 nodes
 proxies:
   - name: "TW TROJAN-29 | free-nodes"
     type: trojan
     server: 2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top
     port: 443
     # full params preserved via source subscription
-  - name: "hysteria2-1828371338"
+  - name: "hysteria2-2076273602"
     type: hysteria2
     server: 103.115.109.49
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https://t.me/wangcai2"
+    sni: "https%25253a"
     skip-cert-verify: true
-  - name: "hysteria2-1853331609"
+  - name: "hysteria2-1832765364"
     type: hysteria2
     server: 160.187.100.109
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    sni: "127.0.0.1"
     skip-cert-verify: true
   - name: "中国 008"
     type: vless
@@ -48,7 +49,43 @@ proxies:
     port: 10000
     uuid: "d26598cf-2cdf-4219-80d0-94646dff160d"
     network: "tcp"
-  - name: "中国 023"
+  - name: "中国 016"
+    type: vmess
+    server: 45.121.48.196
+    port: 10001
+    cipher: "auto"
+    uuid: "0ed35629-919a-4891-ba0f-13cd198f863b"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "中国 017"
+    type: vmess
+    server: 45.121.48.172
+    port: 10001
+    cipher: "auto"
+    uuid: "dba51a2e-a788-43b7-9ac4-9f7cc1255f15"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "亚太地区 001"
+    type: vmess
+    server: 103.115.109.250
+    port: 40762
+    cipher: "auto"
+    uuid: "35ce6e3a-4ddc-472c-9e9f-a34362c194e7"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "亚太地区 002"
+    type: vmess
+    server: 103.159.207.84
+    port: 50832
+    cipher: "auto"
+    uuid: "c31c40eb-95fc-4937-ba45-7a21e8f5da32"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "中国 053"
     type: vmess
     server: 211.22.180.68
     port: 443
@@ -58,91 +95,14 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "中国 025"
-    type: vmess
-    server: 45.121.51.103
-    port: 20715
-    cipher: "auto"
-    uuid: "f6406b6d-5487-46da-f793-46611269a306"
-    alterId: "0"
-    network: "http"
+  - name: "🇹🇼[www.v2nodes.com] trojan-TW-..."
+    type: trojan
+    server: f01.fzvip1.com
+    port: 27150
+    password: "13ad57a3-0db2-417d-9da3-85c6842c2534"
+    sni: "www.biliimg.com"
     skip-cert-verify: true
-  - name: "加拿大 020"
-    type: vmess
-    server: 165.154.246.71
-    port: 80
-    cipher: "auto"
-    uuid: "13581ae8-65c9-4fbe-9c78-77fac9ca503a"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "中国 051"
-    type: vmess
-    server: 211.72.35.110
-    port: 443
-    cipher: "auto"
-    uuid: "2eb30779-2e8c-4b89-e6bd-a0ec760ca506"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "中国 052"
-    type: vmess
-    server: 220.130.80.179
-    port: 443
-    cipher: "auto"
-    uuid: "ceb8a7f4-a45b-48a7-8f8e-ca7124a5ebee"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "中国 053"
-    type: vmess
-    server: 61.216.85.68
-    port: 443
-    cipher: "auto"
-    uuid: "5ba738e7-0abf-4935-b67e-d404a083d6a6"
-    alterId: "64"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "加拿大 022"
-    type: vmess
-    server: 165.154.246.107
-    port: 80
-    cipher: "auto"
-    uuid: "fa0702f4-8ec9-48e5-9b53-a0afb7c3717e"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "中国 081"
-    type: vless
-    server: 59.125.69.22
-    port: 443
-    uuid: "c1c04450-bf71-4049-ad0c-9cf6d94d9f1f"
-    network: "ws"
-    tls: true
-    servername: "tse1.mm.bing.net"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "中国 087"
-    type: vmess
-    server: 45.121.48.196
-    port: 10001
-    cipher: "auto"
-    uuid: "0ed35629-919a-4891-ba0f-13cd198f863b"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "中国 088"
-    type: vmess
-    server: 45.121.48.172
-    port: 10001
-    cipher: "auto"
-    uuid: "dba51a2e-a788-43b7-9ac4-9f7cc1255f15"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "🇹🇼 台湾2|@ripaojiedian"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 2"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: 443
@@ -151,7 +111,7 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇹🇼 🇨🇳 台湾 | TWN 2"
+  - name: "🇹🇼 台湾3|@ripaojiedian"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
@@ -159,7 +119,7 @@ proxies:
     sni: "px.ads.linkedin.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇹🇼 台湾|@ripaojiedian"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
     type: anytls
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
@@ -168,22 +128,38 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇹🇼 🇨🇳 台湾 | TWN #1"
+  - name: "台湾1|@ripaojiedian"
     type: trojan
-    server: f01.fzvip1.com
-    port: 27150
-    password: "13ad57a3-0db2-417d-9da3-85c6842c2534"
-    sni: "www.biliimg.com"
+    server: zhilegelian444.bpca2026.top
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    network: "tcp"
+    sni: "zhilegelian444.bpca2026.top"
     skip-cert-verify: true
     udp: true
-  - name: "182.155.254.159:80"
-    type: http
-    server: 182.155.254.159
-    port: 80
+  - name: "125.228.94.153:4145"
+    type: socks5
+    server: 125.228.94.153
+    port: 4145
     # full params preserved via source subscription
-  - name: "210.176.45.235:8080"
+  - name: "125.228.94.232:4145"
+    type: socks5
+    server: 125.228.94.232
+    port: 4145
+    # full params preserved via source subscription
+  - name: "125.228.143.207:4145"
+    type: socks5
+    server: 125.228.143.207
+    port: 4145
+    # full params preserved via source subscription
+  - name: "27.147.28.73:8080"
     type: http
-    server: 210.176.45.235
+    server: 27.147.28.73
+    port: 8080
+    # full params preserved via source subscription
+  - name: "210.201.86.72:8080"
+    type: http
+    server: 210.201.86.72
     port: 8080
     # full params preserved via source subscription
   - name: "210.176.45.236:8080"
@@ -191,50 +167,30 @@ proxies:
     server: 210.176.45.236
     port: 8080
     # full params preserved via source subscription
-  - name: "59.124.62.9:3128"
+  - name: "210.61.216.63:60808"
     type: http
-    server: 59.124.62.9
-    port: 3128
-    # full params preserved via source subscription
-  - name: "203.73.62.104:60808"
-    type: http
-    server: 203.73.62.104
+    server: 210.61.216.63
     port: 60808
     # full params preserved via source subscription
-  - name: "35.189.183.169:3128"
-    type: http
-    server: 35.189.183.169
-    port: 3128
-    # full params preserved via source subscription
-  - name: "220.128.223.136:8082"
-    type: http
-    server: 220.128.223.136
-    port: 8082
-    # full params preserved via source subscription
-  - name: "220.128.223.136:8085"
-    type: http
-    server: 220.128.223.136
-    port: 8085
-    # full params preserved via source subscription
-  - name: "125.228.94.199:4145"
+  - name: "220.135.195.152:10801"
     type: socks5
-    server: 125.228.94.199
-    port: 4145
+    server: 220.135.195.152
+    port: 10801
     # full params preserved via source subscription
-  - name: "220.132.41.160:1088"
+  - name: "210.61.97.16:7071"
     type: socks5
-    server: 220.132.41.160
-    port: 1088
+    server: 210.61.97.16
+    port: 7071
     # full params preserved via source subscription
   - name: "125.227.225.157:3389"
     type: http
     server: 125.227.225.157
     port: 3389
     # full params preserved via source subscription
-  - name: "210.61.216.63:60808"
+  - name: "114.34.145.135:8080"
     type: http
-    server: 210.61.216.63
-    port: 60808
+    server: 114.34.145.135
+    port: 8080
     # full params preserved via source subscription
   - name: "61.216.156.222:60808"
     type: http
@@ -262,38 +218,33 @@ proxy-groups:
     type: url-test
     proxies:
       - "TW TROJAN-29 | free-nodes"
-      - "hysteria2-1828371338"
-      - "hysteria2-1853331609"
+      - "hysteria2-2076273602"
+      - "hysteria2-1832765364"
       - "中国 008"
       - "加拿大 006"
       - "中国 009"
       - "中国 010"
-      - "中国 023"
-      - "中国 025"
-      - "加拿大 020"
-      - "中国 051"
-      - "中国 052"
+      - "中国 016"
+      - "中国 017"
+      - "亚太地区 001"
+      - "亚太地区 002"
       - "中国 053"
-      - "加拿大 022"
-      - "中国 081"
-      - "中国 087"
-      - "中国 088"
-      - "🇹🇼 台湾2|@ripaojiedian"
+      - "🇹🇼[www.v2nodes.com] trojan-TW-..."
       - "🇹🇼 🇨🇳 台湾 | TWN 2"
-      - "🇹🇼 台湾|@ripaojiedian"
-      - "🇹🇼 🇨🇳 台湾 | TWN #1"
-      - "182.155.254.159:80"
-      - "210.176.45.235:8080"
+      - "🇹🇼 台湾3|@ripaojiedian"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "台湾1|@ripaojiedian"
+      - "125.228.94.153:4145"
+      - "125.228.94.232:4145"
+      - "125.228.143.207:4145"
+      - "27.147.28.73:8080"
+      - "210.201.86.72:8080"
       - "210.176.45.236:8080"
-      - "59.124.62.9:3128"
-      - "203.73.62.104:60808"
-      - "35.189.183.169:3128"
-      - "220.128.223.136:8082"
-      - "220.128.223.136:8085"
-      - "125.228.94.199:4145"
-      - "220.132.41.160:1088"
-      - "125.227.225.157:3389"
       - "210.61.216.63:60808"
+      - "220.135.195.152:10801"
+      - "210.61.97.16:7071"
+      - "125.227.225.157:3389"
+      - "114.34.145.135:8080"
       - "61.216.156.222:60808"
       - "118.163.13.200:8080"
       - "118.163.120.181:58837"

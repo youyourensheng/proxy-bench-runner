@@ -1,5 +1,15 @@
 # 地区-EE | 5 nodes
 proxies:
+  - name: "vless-2159849325"
+    type: vless
+    server: 79.182.72.116
+    port: 443
+    uuid: "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2"
+    network: "tcp"
+    tls: true
+    servername: "4cbbbbt.nl28.hopnode.icu"
+    udp: true
+    client-fingerprint: "firefox"
   - name: "vless-2150170431"
     type: vless
     server: 79.182.72.1
@@ -15,24 +25,14 @@ proxies:
     server: 5.8.1.2
     port: 6
     # full params preserved via source subscription
-  - name: "意大利 001"
+  - name: "法国 015"
     type: vless
-    server: 89.150.40.253
-    port: 443
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    network: "grpc"
+    server: 45.80.108.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
     tls: true
-    servername: "c2a3fcg.de27.hopnode.icu"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "捷克 011"
-    type: vless
-    server: 95.85.224.3
-    port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    network: "grpc"
-    tls: true
+    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
   - name: "185.157.111.3:5678"
@@ -45,10 +45,10 @@ proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
+      - "vless-2159849325"
       - "vless-2150170431"
       - "📡电报频道:@clashv8"
-      - "意大利 001"
-      - "捷克 011"
+      - "法国 015"
       - "185.157.111.3:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300

@@ -1,4 +1,4 @@
-# 地区-IL | 8 nodes
+# 地区-IL | 11 nodes
 proxies:
   - name: "vless-2151056816"
     type: vless
@@ -11,30 +11,65 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "firefox"
-  - name: "51.16.4.39:20964"
+  - name: "vless-2156235130"
+    type: vless
+    server: 109.66.98.170
+    port: 443
+    uuid: "2572194e-39b2-4c45-a0a5-a29d3fb4c722"
+    network: "grpc"
+    tls: true
+    servername: "bcfac2g.pl4.hopnode.icu"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "vless-2158593533"
+    type: vless
+    server: 109.66.98.234
+    port: 443
+    uuid: "80d28ffe-b740-43cf-afb5-ed81bc67ef44"
+    network: "tcp"
+    tls: true
+    servername: "0bc585t.nl14.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🧊94@oneclickvpnkrys"
+    type: hysteria2
+    server: 129.159.156.109
+    port: 50160
+    password: "f25f19f29ce3fb53a35bf1b35b452a43"
+    tls: false
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇮🇱 以色列 | ISR"
+    type: vless
+    server: 109.66.98.63
+    port: 443
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    network: "tcp"
+    tls: true
+    servername: "33999at.de22.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "51.17.99.116:10806"
     type: http
-    server: 51.16.4.39
-    port: 20964
+    server: 51.17.99.116
+    port: 10806
     # full params preserved via source subscription
-  - name: "51.16.4.39:3510"
+  - name: "51.17.99.116:58176"
     type: http
-    server: 51.16.4.39
-    port: 3510
+    server: 51.17.99.116
+    port: 58176
     # full params preserved via source subscription
-  - name: "51.16.4.39:3128"
+  - name: "51.17.99.116:49135"
     type: http
-    server: 51.16.4.39
-    port: 3128
+    server: 51.17.99.116
+    port: 49135
     # full params preserved via source subscription
-  - name: "51.16.4.39:19781"
+  - name: "51.17.99.116:51247"
     type: http
-    server: 51.16.4.39
-    port: 19781
-    # full params preserved via source subscription
-  - name: "199.203.152.99:8111"
-    type: http
-    server: 199.203.152.99
-    port: 8111
+    server: 51.17.99.116
+    port: 51247
     # full params preserved via source subscription
   - name: "45.130.99.42:8080"
     type: http
@@ -52,11 +87,14 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2151056816"
-      - "51.16.4.39:20964"
-      - "51.16.4.39:3510"
-      - "51.16.4.39:3128"
-      - "51.16.4.39:19781"
-      - "199.203.152.99:8111"
+      - "vless-2156235130"
+      - "vless-2158593533"
+      - "🧊94@oneclickvpnkrys"
+      - "🇮🇱 以色列 | ISR"
+      - "51.17.99.116:10806"
+      - "51.17.99.116:58176"
+      - "51.17.99.116:49135"
+      - "51.17.99.116:51247"
       - "45.130.99.42:8080"
       - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204

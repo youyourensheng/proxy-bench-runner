@@ -1,12 +1,5 @@
-# 地区-LV | 10 nodes
+# 地区-LV | 12 nodes
 proxies:
-  - name: "shadowsocks-1827966980"
-    type: ss
-    server: 185.135.86.175
-    port: 9086
-    cipher: "aes-256-cfb"
-    password: "37Z4TFCYhfxcpc9Q"
-    udp: true
   - name: "ss-109.248.148.141"
     type: ss
     server: 109.248.148.141
@@ -31,46 +24,65 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "87.226.22.225:80"
+  - name: "👁68@oneclickvpnkeys"
+    type: hysteria2
+    server: 185.236.22.181
+    port: 443
+    password: "1e66c28d-0132-43a2-9cd7-713bce32aed7"
+    tls: false
+    sni: "media.embrofree.org"
+  - name: "77.38.244.214:80"
     type: http
-    server: 87.226.22.225
+    server: 77.38.244.214
     port: 80
-    # full params preserved via source subscription
-  - name: "188.253.22.75:1081"
-    type: socks5
-    server: 188.253.22.75
-    port: 1081
-    # full params preserved via source subscription
-  - name: "31.57.27.86:8081"
-    type: http
-    server: 31.57.27.86
-    port: 8081
-    # full params preserved via source subscription
-  - name: "31.58.79.229:8081"
-    type: http
-    server: 31.58.79.229
-    port: 8081
     # full params preserved via source subscription
   - name: "195.123.212.87:3056"
     type: http
     server: 195.123.212.87
     port: 3056
     # full params preserved via source subscription
+  - name: "31.57.158.84:1080"
+    type: http
+    server: 31.57.158.84
+    port: 1080
+    # full params preserved via source subscription
+  - name: "109.248.161.54:8081"
+    type: http
+    server: 109.248.161.54
+    port: 8081
+    # full params preserved via source subscription
+  - name: "31.58.137.19:8888"
+    type: http
+    server: 31.58.137.19
+    port: 8888
+    # full params preserved via source subscription
+  - name: "195.13.182.212:8080"
+    type: socks5
+    server: 195.13.182.212
+    port: 8080
+    # full params preserved via source subscription
+  - name: "195.13.182.212:443"
+    type: socks5
+    server: 195.13.182.212
+    port: 443
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LV"
     type: url-test
     proxies:
-      - "shadowsocks-1827966980"
       - "ss-109.248.148.141"
       - "⚡03"
       - "⚡02"
       - "拉脱维亚 001"
-      - "87.226.22.225:80"
-      - "188.253.22.75:1081"
-      - "31.57.27.86:8081"
-      - "31.58.79.229:8081"
+      - "👁68@oneclickvpnkeys"
+      - "77.38.244.214:80"
       - "195.123.212.87:3056"
+      - "31.57.158.84:1080"
+      - "109.248.161.54:8081"
+      - "31.58.137.19:8888"
+      - "195.13.182.212:8080"
+      - "195.13.182.212:443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

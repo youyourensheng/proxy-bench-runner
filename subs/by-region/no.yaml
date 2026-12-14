@@ -1,4 +1,4 @@
-# 地区-NO | 7 nodes
+# 地区-NO | 8 nodes
 proxies:
   - name: "法国 010"
     type: vless
@@ -59,6 +59,11 @@ proxies:
     server: 84.215.39.64
     port: 8118
     # full params preserved via source subscription
+  - name: "195.181.152.71:3128"
+    type: http
+    server: 195.181.152.71
+    port: 3128
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NO"
@@ -71,6 +76,7 @@ proxy-groups:
       - "法国 057"
       - "法国 060"
       - "84.215.39.64:8118"
+      - "195.181.152.71:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

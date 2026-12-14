@@ -1,54 +1,49 @@
-# 地区-LY | 34 nodes
+# 地区-LY | 32 nodes
 proxies:
-  - name: "165.16.17.189:8080"
-    type: http
-    server: 165.16.17.189
-    port: 8080
+  - name: "102.38.6.151:1080"
+    type: socks5
+    server: 102.38.6.151
+    port: 1080
     # full params preserved via source subscription
-  - name: "165.16.59.65:8080"
-    type: http
-    server: 165.16.59.65
-    port: 8080
-    # full params preserved via source subscription
-  - name: "102.38.30.245:8080"
-    type: http
-    server: 102.38.30.245
-    port: 8080
-    # full params preserved via source subscription
-  - name: "102.38.21.2:19000"
-    type: http
-    server: 102.38.21.2
-    port: 19000
-    # full params preserved via source subscription
-  - name: "102.68.131.31:8080"
-    type: http
-    server: 102.68.131.31
-    port: 8080
-    # full params preserved via source subscription
-  - name: "102.209.0.138:8080"
-    type: http
-    server: 102.209.0.138
-    port: 8080
+  - name: "102.38.6.149:1080"
+    type: socks5
+    server: 102.38.6.149
+    port: 1080
     # full params preserved via source subscription
   - name: "102.38.7.110:1972"
     type: http
     server: 102.38.7.110
     port: 1972
     # full params preserved via source subscription
-  - name: "154.73.28.205:8080"
+  - name: "165.16.58.124:8080"
     type: http
-    server: 154.73.28.205
+    server: 165.16.58.124
     port: 8080
     # full params preserved via source subscription
-  - name: "102.38.13.9:19000"
+  - name: "165.16.27.43:1981"
     type: http
-    server: 102.38.13.9
-    port: 19000
+    server: 165.16.27.43
+    port: 1981
     # full params preserved via source subscription
-  - name: "102.38.16.255:1080"
-    type: socks5
-    server: 102.38.16.255
-    port: 1080
+  - name: "102.68.128.211:8080"
+    type: http
+    server: 102.68.128.211
+    port: 8080
+    # full params preserved via source subscription
+  - name: "165.16.30.101:9999"
+    type: http
+    server: 165.16.30.101
+    port: 9999
+    # full params preserved via source subscription
+  - name: "102.38.15.44:8080"
+    type: http
+    server: 102.38.15.44
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.38.29.36:8080"
+    type: http
+    server: 102.38.29.36
+    port: 8080
     # full params preserved via source subscription
   - name: "102.38.29.36:1080"
     type: socks5
@@ -85,19 +80,19 @@ proxies:
     server: 102.38.31.8
     port: 80
     # full params preserved via source subscription
-  - name: "102.68.128.211:8080"
+  - name: "102.68.128.214:8080"
     type: http
-    server: 102.68.128.211
-    port: 8080
-    # full params preserved via source subscription
-  - name: "102.68.128.218:8080"
-    type: http
-    server: 102.68.128.218
+    server: 102.68.128.214
     port: 8080
     # full params preserved via source subscription
   - name: "102.68.131.113:8080"
     type: http
     server: 102.68.131.113
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.68.128.218:8080"
+    type: http
+    server: 102.68.128.218
     port: 8080
     # full params preserved via source subscription
   - name: "102.68.135.129:8080"
@@ -145,11 +140,6 @@ proxies:
     server: 165.16.27.30
     port: 1976
     # full params preserved via source subscription
-  - name: "165.16.27.36:1976"
-    type: http
-    server: 165.16.27.36
-    port: 1976
-    # full params preserved via source subscription
   - name: "165.16.60.192:8080"
     type: http
     server: 165.16.60.192
@@ -175,16 +165,15 @@ proxy-groups:
   - name: "地区-LY"
     type: url-test
     proxies:
-      - "165.16.17.189:8080"
-      - "165.16.59.65:8080"
-      - "102.38.30.245:8080"
-      - "102.38.21.2:19000"
-      - "102.68.131.31:8080"
-      - "102.209.0.138:8080"
+      - "102.38.6.151:1080"
+      - "102.38.6.149:1080"
       - "102.38.7.110:1972"
-      - "154.73.28.205:8080"
-      - "102.38.13.9:19000"
-      - "102.38.16.255:1080"
+      - "165.16.58.124:8080"
+      - "165.16.27.43:1981"
+      - "102.68.128.211:8080"
+      - "165.16.30.101:9999"
+      - "102.38.15.44:8080"
+      - "102.38.29.36:8080"
       - "102.38.29.36:1080"
       - "41.254.41.250:8080"
       - "102.38.17.193:8080"
@@ -192,9 +181,9 @@ proxy-groups:
       - "102.38.6.225:8080"
       - "102.38.22.32:8080"
       - "102.38.31.8:80"
-      - "102.68.128.211:8080"
-      - "102.68.128.218:8080"
+      - "102.68.128.214:8080"
       - "102.68.131.113:8080"
+      - "102.68.128.218:8080"
       - "102.68.135.129:8080"
       - "102.68.135.157:8080"
       - "102.68.135.205:8080"
@@ -204,7 +193,6 @@ proxy-groups:
       - "165.16.0.81:1981"
       - "165.16.27.30:1981"
       - "165.16.27.30:1976"
-      - "165.16.27.36:1976"
       - "165.16.60.192:8080"
       - "165.16.60.205:8080"
       - "165.16.80.98:1981"

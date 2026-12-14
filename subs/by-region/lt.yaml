@@ -1,6 +1,17 @@
-# 地区-LT | 12 nodes
+# 地区-LT | 10 nodes
 proxies:
-  - name: "⚡03"
+  - name: "vless-2159849255"
+    type: vless
+    server: 88.216.127.89
+    port: 443
+    uuid: "72bbc413-5e5a-4ccc-900e-6be220b0de03"
+    network: "tcp"
+    tls: true
+    servername: "app.streamru19.net"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+  - name: "⚡02"
     type: ss
     server: 195.238.126.20
     port: 9078
@@ -10,7 +21,7 @@ proxies:
     server: 195.238.126.20
     port: 9001
     # full params preserved via source subscription
-  - name: "⚡02"
+  - name: "⚡01"
     type: ss
     server: 195.238.126.20
     port: 9068
@@ -21,6 +32,34 @@ proxies:
     port: 9012
     # full params preserved via source subscription
   - name: "立陶宛 004"
+    type: vless
+    server: 88.216.69.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
+    tls: true
+    servername: "sni.aizrf.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "立陶宛 005"
+    type: vless
+    server: 185.8.105.254
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "立陶宛 008"
+    type: vless
+    server: 84.32.9.86
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "立陶宛 009"
     type: vmess
     server: 85.206.168.71
     port: 30000
@@ -30,64 +69,26 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "立陶宛 006"
-    type: vless
-    server: 84.32.209.103
-    port: 443
-    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
-    network: "grpc"
-    tls: true
-    servername: "edge-lt.lindenpixel.com"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "81.7.112.174:4145"
-    type: socks5
-    server: 81.7.112.174
-    port: 4145
-    # full params preserved via source subscription
-  - name: "78.153.131.244:8080"
-    type: socks5
-    server: 78.153.131.244
-    port: 8080
-    # full params preserved via source subscription
-  - name: "89.116.173.233:2224"
-    type: http
-    server: 89.116.173.233
-    port: 2224
-    # full params preserved via source subscription
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
-    # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
-    # full params preserved via source subscription
-  - name: "84.55.46.85:8000"
-    type: http
-    server: 84.55.46.85
-    port: 8000
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
-      - "⚡03"
-      - "⚡01"
+      - "vless-2159849255"
       - "⚡02"
+      - "⚡01"
+      - "⚡01"
       - "⚡03"
       - "立陶宛 004"
-      - "立陶宛 006"
-      - "81.7.112.174:4145"
-      - "78.153.131.244:8080"
-      - "89.116.173.233:2224"
-      - "84.55.46.85:8080"
+      - "立陶宛 005"
+      - "立陶宛 008"
+      - "立陶宛 009"
       - "193.216.224.108:8192"
-      - "84.55.46.85:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
