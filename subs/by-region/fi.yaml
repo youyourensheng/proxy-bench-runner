@@ -1,13 +1,31 @@
-# 地区-FI | 35 nodes
+# 地区-FI | 38 nodes
 proxies:
-  - name: "vless-2150168710"
+  - name: "vless-2168283422"
     type: vless
-    server: 77.83.247.149
+    server: 196.196.204.171
     port: 443
-    uuid: "22ddd10f-c3c9-5f31-a315-1b8928b4a38c"
+    uuid: "804a5943-d73a-4961-aebc-aa73c8d6515c"
     network: "tcp"
     tls: true
-    servername: "www.cloudflare.com"
+    servername: "f0d6a8t.fi11.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "vless-2142952016"
+    type: vless
+    server: 65.109.182.74
+    port: 8585
+    uuid: "c57dfe75-f85d-45db-a59a-56ec1563ea84"
+    network: "tcp"
+    udp: true
+  - name: "vless-2166213970"
+    type: vless
+    server: 45.144.53.235
+    port: 443
+    uuid: "3a308c69-233d-4f01-95cb-e9a3e394ee5f"
+    network: "tcp"
+    tls: true
+    servername: "gmb.khinikadze.com"
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "firefox"
@@ -174,14 +192,14 @@ proxies:
     tls: false
     sni: "fiproxy1.lockdwn.com"
     skip-cert-verify: false
-  - name: "@OutlineReleasedKey #4"
+  - name: "@OutlineReleasedKey #2"
     type: hysteria2
     server: 31.76.21.209
     port: 443
     password: "KeEPe6sQMHPMhcquOfu2x0nDArSinU2N"
     tls: false
     sni: "pine60.gazette.help"
-  - name: "🇳🇱 荷兰 | NLD 8"
+  - name: "🇳🇱 荷兰 | NLD 7"
     type: vless
     server: 164.5.225.125
     port: 443
@@ -191,60 +209,79 @@ proxies:
     servername: "55661dt.nl9.hopnode.icu"
     udp: true
     client-fingerprint: "firefox"
-  - name: "77.42.95.221:8889"
+  - name: "🇫🇮_芬兰"
+    type: vless
+    server: 109.172.54.170
+    port: 8443
+    uuid: "9f195b92-1122-51ce-84de-13f339786fed"
+    tls: true
+    servername: "fi.illusion-vpn.ru"
+    sni: "fi.illusion-vpn.ru"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇫🇮_芬兰 (2)"
+    type: vless
+    server: 5.222.1.72
+    port: 443
+    uuid: "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b"
+    tls: true
+    servername: "app66.killershop.shop"
+    sni: "app66.killershop.shop"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "77.42.95.221:8888"
     type: http
     server: 77.42.95.221
-    port: 8889
+    port: 8888
+    # full params preserved via source subscription
+  - name: "65.108.159.129:8081"
+    type: http
+    server: 65.108.159.129
+    port: 8081
     # full params preserved via source subscription
   - name: "95.216.49.153:80"
     type: http
     server: 95.216.49.153
     port: 80
     # full params preserved via source subscription
-  - name: "95.217.104.21:17942"
+  - name: "144.31.66.195:8888"
     type: http
-    server: 95.217.104.21
-    port: 17942
+    server: 144.31.66.195
+    port: 8888
     # full params preserved via source subscription
-  - name: "85.92.153.132:1080"
-    type: socks5
-    server: 85.92.153.132
-    port: 1080
+  - name: "95.216.230.239:80"
+    type: http
+    server: 95.216.230.239
+    port: 80
+    # full params preserved via source subscription
+  - name: "178.236.244.157:5000"
+    type: http
+    server: 178.236.244.157
+    port: 5000
     # full params preserved via source subscription
   - name: "31.77.134.91:3128"
     type: http
     server: 31.77.134.91
     port: 3128
     # full params preserved via source subscription
-  - name: "95.217.103.21:9080"
+  - name: "95.217.104.21:17942"
     type: http
-    server: 95.217.103.21
-    port: 9080
+    server: 95.217.104.21
+    port: 17942
     # full params preserved via source subscription
-  - name: "95.143.111.49:8888"
+  - name: "204.168.225.55:8888"
     type: http
-    server: 95.143.111.49
+    server: 204.168.225.55
     port: 8888
     # full params preserved via source subscription
-  - name: "194.113.38.227:1080"
+  - name: "85.92.153.122:1080"
     type: socks5
-    server: 194.113.38.227
+    server: 85.92.153.122
     port: 1080
-    # full params preserved via source subscription
-  - name: "132.243.23.194:8888"
-    type: http
-    server: 132.243.23.194
-    port: 8888
-    # full params preserved via source subscription
-  - name: "2.27.175.201:8080"
-    type: http
-    server: 2.27.175.201
-    port: 8080
-    # full params preserved via source subscription
-  - name: "178.236.244.157:5000"
-    type: http
-    server: 178.236.244.157
-    port: 5000
     # full params preserved via source subscription
   - name: "65.21.186.173:3129"
     type: http
@@ -261,7 +298,9 @@ proxy-groups:
   - name: "地区-FI"
     type: url-test
     proxies:
-      - "vless-2150168710"
+      - "vless-2168283422"
+      - "vless-2142952016"
+      - "vless-2166213970"
       - "@v2rayng3"
       - "ss-213.176.92.148"
       - "🇫🇮"
@@ -281,19 +320,20 @@ proxy-groups:
       - "芬兰 003"
       - "芬兰 004"
       - "Telegram:@v2rayng3"
-      - "@OutlineReleasedKey #4"
-      - "🇳🇱 荷兰 | NLD 8"
-      - "77.42.95.221:8889"
+      - "@OutlineReleasedKey #2"
+      - "🇳🇱 荷兰 | NLD 7"
+      - "🇫🇮_芬兰"
+      - "🇫🇮_芬兰 (2)"
+      - "77.42.95.221:8888"
+      - "65.108.159.129:8081"
       - "95.216.49.153:80"
-      - "95.217.104.21:17942"
-      - "85.92.153.132:1080"
-      - "31.77.134.91:3128"
-      - "95.217.103.21:9080"
-      - "95.143.111.49:8888"
-      - "194.113.38.227:1080"
-      - "132.243.23.194:8888"
-      - "2.27.175.201:8080"
+      - "144.31.66.195:8888"
+      - "95.216.230.239:80"
       - "178.236.244.157:5000"
+      - "31.77.134.91:3128"
+      - "95.217.104.21:17942"
+      - "204.168.225.55:8888"
+      - "85.92.153.122:1080"
       - "65.21.186.173:3129"
       - "135.181.79.30:8118"
     url: http://www.gstatic.com/generate_204

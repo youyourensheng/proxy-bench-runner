@@ -1,22 +1,28 @@
-# 地区-CH | 26 nodes
+# 地区-CH | 28 nodes
 proxies:
-  - name: "hysteria2-1832650664"
+  - name: "hysteria2-1853331477"
     type: hysteria2
     server: 140.238.213.114
     port: 50160
     password: "84a506ca5aca505696a454d828420b3f"
-    sni: "140.238.213.114"
     skip-cert-verify: true
-  - name: "vless-2078012553"
+  - name: "vless-2113977766"
     type: vless
     server: 208.69.78.217
     port: 2053
     uuid: "d29d7c7e-3dc0-4f21-9861-501ffbf936ae"
-    network: "tcp"
+    network: "raw"
     tls: true
     servername: "www.apple.com"
     udp: true
-    client-fingerprint: "edge"
+    client-fingerprint: "firefox"
+  - name: "shadowsocks-1959069401"
+    type: ss
+    server: 79.127.184.104
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "@v2rayyng7Irancell💛"
     type: ss
     server: 208.69.78.133
@@ -36,11 +42,6 @@ proxies:
     type: ss
     server: 23.166.88.127
     port: 199991
-    # full params preserved via source subscription
-  - name: "🇨🇭"
-    type: ss
-    server: 79.127.184.104
-    port: 19999
     # full params preserved via source subscription
   - name: "🇨🇭"
     type: ss
@@ -95,7 +96,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "瑞士"
+  - name: "🇨🇭_瑞士"
     type: vless
     server: 194.147.173.117
     port: 443
@@ -106,19 +107,34 @@ proxies:
     sni: "uk1.connectsuite.org"
     skip-cert-verify: false
     udp: true
-  - name: "165.225.66.40:11588"
+  - name: "165.225.66.41:11589"
     type: http
-    server: 165.225.66.40
-    port: 11588
+    server: 165.225.66.41
+    port: 11589
+    # full params preserved via source subscription
+  - name: "165.225.66.42:11589"
+    type: http
+    server: 165.225.66.42
+    port: 11589
     # full params preserved via source subscription
   - name: "165.225.66.38:11588"
     type: http
     server: 165.225.66.38
     port: 11588
     # full params preserved via source subscription
-  - name: "165.225.66.42:11588"
+  - name: "185.85.111.18:80"
     type: http
-    server: 165.225.66.42
+    server: 185.85.111.18
+    port: 80
+    # full params preserved via source subscription
+  - name: "165.225.66.43:11588"
+    type: http
+    server: 165.225.66.43
+    port: 11588
+    # full params preserved via source subscription
+  - name: "165.225.66.40:11588"
+    type: http
+    server: 165.225.66.40
     port: 11588
     # full params preserved via source subscription
   - name: "165.225.66.41:11588"
@@ -126,53 +142,48 @@ proxies:
     server: 165.225.66.41
     port: 11588
     # full params preserved via source subscription
+  - name: "165.225.66.42:11588"
+    type: http
+    server: 165.225.66.42
+    port: 11588
+    # full params preserved via source subscription
   - name: "185.191.239.248:3128"
     type: http
     server: 185.191.239.248
     port: 3128
     # full params preserved via source subscription
-  - name: "165.225.66.42:11589"
+  - name: "62.220.129.81:8080"
     type: http
-    server: 165.225.66.42
-    port: 11589
+    server: 62.220.129.81
+    port: 8080
     # full params preserved via source subscription
-  - name: "165.225.66.41:11589"
+  - name: "74.242.169.16:3128"
     type: http
-    server: 165.225.66.41
-    port: 11589
-    # full params preserved via source subscription
-  - name: "165.225.66.43:11588"
-    type: http
-    server: 165.225.66.43
-    port: 11588
-    # full params preserved via source subscription
-  - name: "91.92.155.207:1080"
-    type: socks5
-    server: 91.92.155.207
-    port: 1080
+    server: 74.242.169.16
+    port: 3128
     # full params preserved via source subscription
   - name: "194.87.96.195:8081"
     type: socks5
     server: 194.87.96.195
     port: 8081
     # full params preserved via source subscription
-  - name: "91.92.155.207:3128"
+  - name: "51.103.137.65:80"
     type: http
-    server: 91.92.155.207
-    port: 3128
+    server: 51.103.137.65
+    port: 80
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CH"
     type: url-test
     proxies:
-      - "hysteria2-1832650664"
-      - "vless-2078012553"
+      - "hysteria2-1853331477"
+      - "vless-2113977766"
+      - "shadowsocks-1959069401"
       - "@v2rayyng7Irancell💛"
       - "🩵+@Azarakhsh_Proxy+🩷"
       - "@VPsave"
       - "@OutlineReleasedKey"
-      - "🇨🇭"
       - "🇨🇭"
       - "@V2ray_Alpha🪄4"
       - "瑞士 002"
@@ -180,18 +191,20 @@ proxy-groups:
       - "法国 058"
       - "法国 085"
       - "🇨🇭CH_2|2.3MB/s|K001-260618"
-      - "瑞士"
-      - "165.225.66.40:11588"
-      - "165.225.66.38:11588"
-      - "165.225.66.42:11588"
-      - "165.225.66.41:11588"
-      - "185.191.239.248:3128"
-      - "165.225.66.42:11589"
+      - "🇨🇭_瑞士"
       - "165.225.66.41:11589"
+      - "165.225.66.42:11589"
+      - "165.225.66.38:11588"
+      - "185.85.111.18:80"
       - "165.225.66.43:11588"
-      - "91.92.155.207:1080"
+      - "165.225.66.40:11588"
+      - "165.225.66.41:11588"
+      - "165.225.66.42:11588"
+      - "185.191.239.248:3128"
+      - "62.220.129.81:8080"
+      - "74.242.169.16:3128"
       - "194.87.96.195:8081"
-      - "91.92.155.207:3128"
+      - "51.103.137.65:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

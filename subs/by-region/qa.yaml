@@ -1,0 +1,48 @@
+# 地区-QA | 6 nodes
+proxies:
+  - name: "176.202.211.206:8080"
+    type: http
+    server: 176.202.211.206
+    port: 8080
+    # full params preserved via source subscription
+  - name: "176.202.16.185:8080"
+    type: http
+    server: 176.202.16.185
+    port: 8080
+    # full params preserved via source subscription
+  - name: "37.211.40.43:8080"
+    type: http
+    server: 37.211.40.43
+    port: 8080
+    # full params preserved via source subscription
+  - name: "78.101.203.116:8080"
+    type: http
+    server: 78.101.203.116
+    port: 8080
+    # full params preserved via source subscription
+  - name: "176.202.184.21:8080"
+    type: http
+    server: 176.202.184.21
+    port: 8080
+    # full params preserved via source subscription
+  - name: "37.210.74.196:8080"
+    type: http
+    server: 37.210.74.196
+    port: 8080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-QA"
+    type: url-test
+    proxies:
+      - "176.202.211.206:8080"
+      - "176.202.16.185:8080"
+      - "37.211.40.43:8080"
+      - "78.101.203.116:8080"
+      - "176.202.184.21:8080"
+      - "37.210.74.196:8080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-QA

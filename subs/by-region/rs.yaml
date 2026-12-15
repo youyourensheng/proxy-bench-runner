@@ -1,4 +1,4 @@
-# 地区-RS | 16 nodes
+# 地区-RS | 18 nodes
 proxies:
   - name: "荷兰 002"
     type: trojan
@@ -34,6 +34,21 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "212.200.223.89:8080"
+    type: http
+    server: 212.200.223.89
+    port: 8080
+    # full params preserved via source subscription
+  - name: "82.117.211.42:8085"
+    type: http
+    server: 82.117.211.42
+    port: 8085
+    # full params preserved via source subscription
+  - name: "93.87.38.20:1090"
+    type: http
+    server: 93.87.38.20
+    port: 1090
+    # full params preserved via source subscription
   - name: "87.250.63.90:8080"
     type: http
     server: 87.250.63.90
@@ -43,11 +58,6 @@ proxies:
     type: http
     server: 109.245.231.73
     port: 8192
-    # full params preserved via source subscription
-  - name: "93.87.38.20:1090"
-    type: http
-    server: 93.87.38.20
-    port: 1090
     # full params preserved via source subscription
   - name: "79.101.45.94:54037"
     type: http
@@ -84,10 +94,10 @@ proxies:
     server: 188.255.237.254
     port: 6666
     # full params preserved via source subscription
-  - name: "195.178.56.37:8080"
+  - name: "77.46.138.33:33608"
     type: http
-    server: 195.178.56.37
-    port: 8080
+    server: 77.46.138.33
+    port: 33608
     # full params preserved via source subscription
   - name: "79.101.45.94:56921"
     type: http
@@ -103,9 +113,11 @@ proxy-groups:
       - "荷兰 003"
       - "荷兰 007"
       - "塞尔维亚 001"
+      - "212.200.223.89:8080"
+      - "82.117.211.42:8085"
+      - "93.87.38.20:1090"
       - "87.250.63.90:8080"
       - "109.245.231.73:8192"
-      - "93.87.38.20:1090"
       - "79.101.45.94:54037"
       - "87.250.63.90:80"
       - "92.42.248.130:8888"
@@ -113,7 +125,7 @@ proxy-groups:
       - "178.253.203.53:8888"
       - "178.254.138.209:8080"
       - "188.255.237.254:6666"
-      - "195.178.56.37:8080"
+      - "77.46.138.33:33608"
       - "79.101.45.94:56921"
     url: http://www.gstatic.com/generate_204
     interval: 300

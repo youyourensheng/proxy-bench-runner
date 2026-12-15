@@ -1,8 +1,18 @@
-# 地区-BO | 9 nodes
+# 地区-BO | 11 nodes
 proxies:
-  - name: "190.181.26.194:80"
+  - name: "49.0.190.114:3128"
     type: http
-    server: 190.181.26.194
+    server: 49.0.190.114
+    port: 3128
+    # full params preserved via source subscription
+  - name: "190.186.18.161:999"
+    type: http
+    server: 190.186.18.161
+    port: 999
+    # full params preserved via source subscription
+  - name: "190.186.237.103:80"
+    type: http
+    server: 190.186.237.103
     port: 80
     # full params preserved via source subscription
   - name: "181.115.207.115:1080"
@@ -10,15 +20,15 @@ proxies:
     server: 181.115.207.115
     port: 1080
     # full params preserved via source subscription
-  - name: "190.186.237.103:80"
-    type: http
-    server: 190.186.237.103
-    port: 80
-    # full params preserved via source subscription
   - name: "186.121.214.210:32650"
     type: http
     server: 186.121.214.210
     port: 32650
+    # full params preserved via source subscription
+  - name: "190.104.20.82:8080"
+    type: http
+    server: 190.104.20.82
+    port: 8080
     # full params preserved via source subscription
   - name: "190.104.1.19:999"
     type: http
@@ -50,10 +60,12 @@ proxy-groups:
   - name: "地区-BO"
     type: url-test
     proxies:
-      - "190.181.26.194:80"
-      - "181.115.207.115:1080"
+      - "49.0.190.114:3128"
+      - "190.186.18.161:999"
       - "190.186.237.103:80"
+      - "181.115.207.115:1080"
       - "186.121.214.210:32650"
+      - "190.104.20.82:8080"
       - "190.104.1.19:999"
       - "190.104.20.84:8080"
       - "190.186.1.65:999"

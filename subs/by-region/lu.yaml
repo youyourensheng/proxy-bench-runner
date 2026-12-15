@@ -1,4 +1,4 @@
-# 地区-LU | 6 nodes
+# 地区-LU | 5 nodes
 proxies:
   - name: "卢森堡 001"
     type: vless
@@ -36,15 +36,10 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "107.189.11.28:8443"
-    type: socks5
-    server: 107.189.11.28
-    port: 8443
-    # full params preserved via source subscription
-  - name: "104.244.78.150:5555"
+  - name: "217.28.41.156:8080"
     type: http
-    server: 104.244.78.150
-    port: 5555
+    server: 217.28.41.156
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -55,8 +50,7 @@ proxy-groups:
       - "法国 021"
       - "法国 031"
       - "法国 084"
-      - "107.189.11.28:8443"
-      - "104.244.78.150:5555"
+      - "217.28.41.156:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

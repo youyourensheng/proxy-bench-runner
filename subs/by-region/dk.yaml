@@ -1,6 +1,15 @@
 # 地区-DK | 5 nodes
 proxies:
-  - name: "罗马尼亚 005"
+  - name: "法国 077"
+    type: vless
+    server: 141.227.172.235
+    port: 57249
+    uuid: "de332b56-8cae-4cf7-92a1-19e9f5647ce0"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "罗马尼亚 006"
     type: vmess
     server: 193.29.107.237
     port: 30000
@@ -10,15 +19,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "丹麦 002"
-    type: vless
-    server: 87.58.159.20
-    port: 443
-    uuid: "awlix_ir"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
   - name: "91.132.92.231:80"
     type: http
     server: 91.132.92.231
@@ -39,8 +39,8 @@ proxy-groups:
   - name: "地区-DK"
     type: url-test
     proxies:
-      - "罗马尼亚 005"
-      - "丹麦 002"
+      - "法国 077"
+      - "罗马尼亚 006"
       - "91.132.92.231:80"
       - "194.150.110.134:80"
       - "146.70.80.76:80"

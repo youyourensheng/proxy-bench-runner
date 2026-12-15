@@ -1,5 +1,10 @@
-# 地区-AF | 5 nodes
+# 地区-AF | 6 nodes
 proxies:
+  - name: "203.171.115.116:8080"
+    type: http
+    server: 203.171.115.116
+    port: 8080
+    # full params preserved via source subscription
   - name: "103.96.233.10:1080"
     type: socks5
     server: 103.96.233.10
@@ -30,6 +35,7 @@ proxy-groups:
   - name: "地区-AF"
     type: url-test
     proxies:
+      - "203.171.115.116:8080"
       - "103.96.233.10:1080"
       - "103.112.177.114:80"
       - "103.112.177.114:8080"

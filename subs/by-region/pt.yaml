@@ -1,0 +1,46 @@
+# 地区-PT | 5 nodes
+proxies:
+  - name: "法国 050"
+    type: vless
+    server: 141.227.176.171
+    port: 36090
+    uuid: "8347825d-e85b-4735-b27d-7c60ca32bd0c"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "94.60.14.97:3128"
+    type: http
+    server: 94.60.14.97
+    port: 3128
+    # full params preserved via source subscription
+  - name: "176.61.151.123:80"
+    type: http
+    server: 176.61.151.123
+    port: 80
+    # full params preserved via source subscription
+  - name: "185.228.160.145:1080"
+    type: http
+    server: 185.228.160.145
+    port: 1080
+    # full params preserved via source subscription
+  - name: "94.62.145.142:1080"
+    type: socks5
+    server: 94.62.145.142
+    port: 1080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-PT"
+    type: url-test
+    proxies:
+      - "法国 050"
+      - "94.60.14.97:3128"
+      - "176.61.151.123:80"
+      - "185.228.160.145:1080"
+      - "94.62.145.142:1080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-PT

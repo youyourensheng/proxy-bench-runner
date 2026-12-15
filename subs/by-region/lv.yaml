@@ -1,4 +1,4 @@
-# 地区-LV | 12 nodes
+# 地区-LV | 10 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -24,47 +24,42 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "👁68@oneclickvpnkeys"
-    type: hysteria2
-    server: 185.236.22.181
+  - name: "🇱🇻_拉脱维亚"
+    type: vless
+    server: 217.60.60.38
     port: 443
-    password: "1e66c28d-0132-43a2-9cd7-713bce32aed7"
-    tls: false
-    sni: "media.embrofree.org"
+    uuid: "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    network: "ws"
+    tls: true
+    servername: "iok.yunn.me"
+    sni: "iok.yunn.me"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
     port: 80
     # full params preserved via source subscription
-  - name: "195.123.212.87:3056"
-    type: http
-    server: 195.123.212.87
-    port: 3056
-    # full params preserved via source subscription
-  - name: "31.57.158.84:1080"
-    type: http
-    server: 31.57.158.84
-    port: 1080
-    # full params preserved via source subscription
-  - name: "109.248.161.54:8081"
-    type: http
-    server: 109.248.161.54
-    port: 8081
-    # full params preserved via source subscription
-  - name: "31.58.137.19:8888"
-    type: http
-    server: 31.58.137.19
-    port: 8888
+  - name: "31.170.18.129:4153"
+    type: socks5
+    server: 31.170.18.129
+    port: 4153
     # full params preserved via source subscription
   - name: "195.13.182.212:8080"
     type: socks5
     server: 195.13.182.212
     port: 8080
     # full params preserved via source subscription
-  - name: "195.13.182.212:443"
+  - name: "31.170.18.1:4153"
     type: socks5
-    server: 195.13.182.212
-    port: 443
+    server: 31.170.18.1
+    port: 4153
+    # full params preserved via source subscription
+  - name: "31.170.17.141:4153"
+    type: socks5
+    server: 31.170.17.141
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
@@ -75,14 +70,12 @@ proxy-groups:
       - "⚡03"
       - "⚡02"
       - "拉脱维亚 001"
-      - "👁68@oneclickvpnkeys"
+      - "🇱🇻_拉脱维亚"
       - "77.38.244.214:80"
-      - "195.123.212.87:3056"
-      - "31.57.158.84:1080"
-      - "109.248.161.54:8081"
-      - "31.58.137.19:8888"
+      - "31.170.18.129:4153"
       - "195.13.182.212:8080"
-      - "195.13.182.212:443"
+      - "31.170.18.1:4153"
+      - "31.170.17.141:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

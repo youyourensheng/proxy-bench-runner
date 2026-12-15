@@ -1,6 +1,6 @@
-# 地区-SE | 24 nodes
+# 地区-SE | 29 nodes
 proxies:
-  - name: "vless-2014769658"
+  - name: "vless-1960820239"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -10,26 +10,28 @@ proxies:
     servername: "138-124-86-230.sslip.io"
     skip-cert-verify: false
     udp: true
-  - name: "vless-2158697890"
+  - name: "vless-2165841719"
     type: vless
-    server: 136.148.214.36
-    port: 443
-    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    server: 138.199.55.246
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
-    servername: "6d0d3ct.se5.h1clayd.shop"
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
-  - name: "vless-2150223050"
+    client-fingerprint: "edge"
+  - name: "vless-2008695918"
     type: vless
-    server: 177.3.209.36
-    port: 443
-    uuid: "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
-    network: "ws"
+    server: 62.93.166.155
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
     tls: true
-    servername: "se3.mmgse.dynv6.net"
-    skip-cert-verify: false
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
+    client-fingerprint: "random"
   - name: "hysteria2-1908518020"
     type: hysteria2
     server: 50.7.38.243
@@ -37,6 +39,11 @@ proxies:
     password: "d4ca9415f0eac7897472e1e5b86d2e96"
     sni: "promo.betust.net"
     skip-cert-verify: true
+  - name: "🇸🇪"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    # full params preserved via source subscription
   - name: "@daredevill_404"
     type: ss
     server: 172.238.244.13
@@ -97,88 +104,114 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇸🇪[www.v2nodes.com] ss-SE-1615..."
-    type: ss
-    server: 138.199.55.243
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "每天更新，请加电报群防止失联"
+  - name: "🇸🇪_瑞典 (2)"
     type: vless
-    server: 150.241.87.52
+    server: 177.3.209.36
     port: 443
-    uuid: "ecc0e60a-f2cc-4266-8353-b228df89730a"
+    uuid: "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
+    network: "ws"
     tls: true
-    servername: "pl.galacticworld.online"
-    sni: "pl.galacticworld.online"
-    flow: "xtls-rprx-vision"
+    servername: "se3.mmgse.dynv6.net"
+    sni: "se3.mmgse.dynv6.net"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "qq"
-  - name: "194.14.207.87:8001"
-    type: http
-    server: 194.14.207.87
-    port: 8001
+    client-fingerprint: "chrome"
+  - name: "🇸🇪_瑞典 (3)"
+    type: vless
+    server: 136.148.214.36
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    tls: true
+    servername: "6d0d3ct.se5.h1clayd.shop"
+    sni: "6d0d3ct.se5.h1clayd.shop"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "188.150.229.60:5678"
+    type: socks5
+    server: 188.150.229.60
+    port: 5678
     # full params preserved via source subscription
-  - name: "13.51.171.185:8080"
+  - name: "56.228.13.15:10805"
     type: http
-    server: 13.51.171.185
-    port: 8080
+    server: 56.228.13.15
+    port: 10805
+    # full params preserved via source subscription
+  - name: "56.228.13.15:25885"
+    type: http
+    server: 56.228.13.15
+    port: 25885
+    # full params preserved via source subscription
+  - name: "56.228.13.15:6102"
+    type: http
+    server: 56.228.13.15
+    port: 6102
+    # full params preserved via source subscription
+  - name: "56.228.13.15:13578"
+    type: http
+    server: 56.228.13.15
+    port: 13578
     # full params preserved via source subscription
   - name: "147.45.72.17:3128"
     type: http
     server: 147.45.72.17
     port: 3128
     # full params preserved via source subscription
-  - name: "147.45.72.17:3129"
+  - name: "13.51.171.185:8080"
     type: http
-    server: 147.45.72.17
-    port: 3129
+    server: 13.51.171.185
+    port: 8080
+    # full params preserved via source subscription
+  - name: "194.14.207.87:8001"
+    type: http
+    server: 194.14.207.87
+    port: 8001
+    # full params preserved via source subscription
+  - name: "46.59.120.87:81"
+    type: http
+    server: 46.59.120.87
+    port: 81
     # full params preserved via source subscription
   - name: "194.14.207.87:80"
     type: http
     server: 194.14.207.87
     port: 80
     # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
-    type: http
-    server: 176.74.197.163
-    port: 36918
-    # full params preserved via source subscription
-  - name: "81.228.44.187:65530"
-    type: socks5
-    server: 81.228.44.187
-    port: 65530
-    # full params preserved via source subscription
-  - name: "147.45.77.182:1080"
-    type: socks5
-    server: 147.45.77.182
-    port: 1080
-    # full params preserved via source subscription
-  - name: "185.6.9.176:8072"
-    type: http
-    server: 185.6.9.176
-    port: 8072
-    # full params preserved via source subscription
   - name: "46.246.98.97:1080"
     type: socks5
     server: 46.246.98.97
     port: 1080
+    # full params preserved via source subscription
+  - name: "62.60.186.155:8080"
+    type: http
+    server: 62.60.186.155
+    port: 8080
+    # full params preserved via source subscription
+  - name: "176.74.197.163:36918"
+    type: http
+    server: 176.74.197.163
+    port: 36918
     # full params preserved via source subscription
   - name: "176.74.192.44:24822"
     type: http
     server: 176.74.192.44
     port: 24822
     # full params preserved via source subscription
+  - name: "185.6.9.176:8072"
+    type: http
+    server: 185.6.9.176
+    port: 8072
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-2014769658"
-      - "vless-2158697890"
-      - "vless-2150223050"
+      - "vless-1960820239"
+      - "vless-2165841719"
+      - "vless-2008695918"
       - "hysteria2-1908518020"
+      - "🇸🇪"
       - "@daredevill_404"
       - "中国 019"
       - "法国 034"
@@ -186,19 +219,23 @@ proxy-groups:
       - "法国 076"
       - "瑞典 008"
       - "瑞典 009"
-      - "🇸🇪[www.v2nodes.com] ss-SE-1615..."
-      - "每天更新，请加电报群防止失联"
-      - "194.14.207.87:8001"
-      - "13.51.171.185:8080"
+      - "🇸🇪_瑞典 (2)"
+      - "🇸🇪_瑞典 (3)"
+      - "188.150.229.60:5678"
+      - "56.228.13.15:10805"
+      - "56.228.13.15:25885"
+      - "56.228.13.15:6102"
+      - "56.228.13.15:13578"
       - "147.45.72.17:3128"
-      - "147.45.72.17:3129"
+      - "13.51.171.185:8080"
+      - "194.14.207.87:8001"
+      - "46.59.120.87:81"
       - "194.14.207.87:80"
-      - "176.74.197.163:36918"
-      - "81.228.44.187:65530"
-      - "147.45.77.182:1080"
-      - "185.6.9.176:8072"
       - "46.246.98.97:1080"
+      - "62.60.186.155:8080"
+      - "176.74.197.163:36918"
       - "176.74.192.44:24822"
+      - "185.6.9.176:8072"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
