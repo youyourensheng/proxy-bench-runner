@@ -1,4 +1,4 @@
-# 地区-LT | 12 nodes
+# 地区-LT | 10 nodes
 proxies:
   - name: "⚡03"
     type: ss
@@ -22,33 +22,28 @@ proxies:
     # full params preserved via source subscription
   - name: "立陶宛 004"
     type: vless
-    server: 88.216.69.54
-    port: 2096
-    uuid: "12345678-1234-1234-1234-123456789123"
-    network: "ws"
+    server: 84.32.209.103
+    port: 443
+    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
+    network: "grpc"
     tls: true
-    servername: "sni.aizrf.com"
+    servername: "edge-lt.lindenpixel.com"
     skip-cert-verify: false
     udp: true
+    client-fingerprint: "chrome"
   - name: "立陶宛 005"
     type: vless
-    server: 185.8.105.254
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
+    server: 88.216.127.89
+    port: 443
+    uuid: "72bbc413-5e5a-4ccc-900e-6be220b0de03"
+    network: "tcp"
     tls: true
+    servername: "app.streamru19.net"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
+    client-fingerprint: "chrome"
   - name: "立陶宛 008"
-    type: vless
-    server: 84.32.9.86
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 009"
     type: vmess
     server: 85.206.168.71
     port: 30000
@@ -58,32 +53,20 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇱🇹_立陶宛"
-    type: vless
-    server: 88.216.127.89
-    port: 443
-    uuid: "72bbc413-5e5a-4ccc-900e-6be220b0de03"
-    tls: true
-    servername: "app.streamru19.net"
-    sni: "app.streamru19.net"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "88.119.139.237:53281"
+  - name: "84.55.46.85:8000"
     type: http
-    server: 88.119.139.237
-    port: 53281
+    server: 84.55.46.85
+    port: 8000
+    # full params preserved via source subscription
+  - name: "84.55.46.85:8080"
+    type: http
+    server: 84.55.46.85
+    port: 8080
     # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
-    # full params preserved via source subscription
-  - name: "46.36.65.117:1080"
-    type: http
-    server: 46.36.65.117
-    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -97,11 +80,9 @@ proxy-groups:
       - "立陶宛 004"
       - "立陶宛 005"
       - "立陶宛 008"
-      - "立陶宛 009"
-      - "🇱🇹_立陶宛"
-      - "88.119.139.237:53281"
+      - "84.55.46.85:8000"
+      - "84.55.46.85:8080"
       - "193.216.224.108:8192"
-      - "46.36.65.117:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

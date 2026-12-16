@@ -1,4 +1,4 @@
-# 地区-UZ | 7 nodes
+# 地区-UZ | 6 nodes
 proxies:
   - name: "乌兹别克斯坦 001"
     type: vmess
@@ -14,19 +14,14 @@ proxies:
     server: 195.158.8.123
     port: 3128
     # full params preserved via source subscription
-  - name: "90.156.160.234:3128"
+  - name: "111.88.135.15:3128"
     type: http
-    server: 90.156.160.234
+    server: 111.88.135.15
     port: 3128
     # full params preserved via source subscription
-  - name: "90.156.160.235:8080"
+  - name: "94.158.53.145:3128"
     type: http
-    server: 90.156.160.235
-    port: 8080
-    # full params preserved via source subscription
-  - name: "93.188.80.28:3128"
-    type: http
-    server: 93.188.80.28
+    server: 94.158.53.145
     port: 3128
     # full params preserved via source subscription
   - name: "83.222.7.47:3333"
@@ -34,10 +29,10 @@ proxies:
     server: 83.222.7.47
     port: 3333
     # full params preserved via source subscription
-  - name: "90.156.160.234:3129"
+  - name: "111.88.135.15:1080"
     type: http
-    server: 90.156.160.234
-    port: 3129
+    server: 111.88.135.15
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -46,11 +41,10 @@ proxy-groups:
     proxies:
       - "乌兹别克斯坦 001"
       - "195.158.8.123:3128"
-      - "90.156.160.234:3128"
-      - "90.156.160.235:8080"
-      - "93.188.80.28:3128"
+      - "111.88.135.15:3128"
+      - "94.158.53.145:3128"
       - "83.222.7.47:3333"
-      - "90.156.160.234:3129"
+      - "111.88.135.15:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

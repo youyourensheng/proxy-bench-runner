@@ -1,25 +1,16 @@
-# 地区-CY | 7 nodes
+# 地区-CY | 5 nodes
 proxies:
-  - name: "乌克兰 001"
-    type: vless
-    server: 213.111.177.107
-    port: 443
-    uuid: "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
-    network: "ws"
-    tls: true
-    servername: "vlso5.1d.mom"
-    skip-cert-verify: true
-  - name: "澳大利亚 002"
+  - name: "澳大利亚 001"
     type: vmess
-    server: 203.24.108.9
+    server: 203.24.108.10
     port: 443
     cipher: "auto"
-    uuid: "56a2188b-2ab7-402c-b9b8-34847fdf0958"
+    uuid: "17b2a313-37a0-4945-a8e4-e63375506b4a"
     alterId: "0"
     network: "ws"
     tls: true
     skip-cert-verify: false
-  - name: "澳大利亚 020"
+  - name: "澳大利亚 023"
     type: vmess
     server: 203.24.108.8
     port: 443
@@ -29,25 +20,15 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "澳大利亚 021"
-    type: vmess
-    server: 203.24.108.10
-    port: 443
-    cipher: "auto"
-    uuid: "17b2a313-37a0-4945-a8e4-e63375506b4a"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "109.110.227.231:32810"
-    type: http
-    server: 109.110.227.231
-    port: 32810
-    # full params preserved via source subscription
-  - name: "87.228.228.101:4145"
+  - name: "212.31.100.138:4153"
     type: socks5
-    server: 87.228.228.101
-    port: 4145
+    server: 212.31.100.138
+    port: 4153
+    # full params preserved via source subscription
+  - name: "109.110.227.229:32810"
+    type: http
+    server: 109.110.227.229
+    port: 32810
     # full params preserved via source subscription
   - name: "185.37.186.159:4145"
     type: http
@@ -59,12 +40,10 @@ proxy-groups:
   - name: "地区-CY"
     type: url-test
     proxies:
-      - "乌克兰 001"
-      - "澳大利亚 002"
-      - "澳大利亚 020"
-      - "澳大利亚 021"
-      - "109.110.227.231:32810"
-      - "87.228.228.101:4145"
+      - "澳大利亚 001"
+      - "澳大利亚 023"
+      - "212.31.100.138:4153"
+      - "109.110.227.229:32810"
       - "185.37.186.159:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300

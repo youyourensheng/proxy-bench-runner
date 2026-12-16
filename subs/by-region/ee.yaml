@@ -1,4 +1,4 @@
-# 地区-EE | 7 nodes
+# 地区-EE | 8 nodes
 proxies:
   - name: "vless-2164176198"
     type: vless
@@ -11,7 +11,32 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2159849325"
+  - name: "vless-2169262621"
+    type: vless
+    server: 31.58.212.162
+    port: 443
+    uuid: "95967c4e-f3ed-441c-b593-1b1e70f6154a"
+    network: "tcp"
+    tls: true
+    servername: "eng.milas.top"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "📡电报频道:@clashv8"
+    type: ss
+    server: 5.8.1.2
+    port: 6
+    # full params preserved via source subscription
+  - name: "捷克 002"
+    type: vless
+    server: 95.85.224.3
+    port: 8443
+    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "🇳🇱 荷兰 | NLD 5"
     type: vless
     server: 79.182.72.116
     port: 443
@@ -21,32 +46,18 @@ proxies:
     servername: "4cbbbbt.nl28.hopnode.icu"
     udp: true
     client-fingerprint: "firefox"
-  - name: "vless-2152760524"
+  - name: "爱沙尼亚 (2)"
     type: vless
     server: 79.182.72.1
     port: 443
     uuid: "63752397-93b6-4508-960e-d02af372e220"
-    network: "tcp"
     tls: true
     servername: "4d4f0et.ee5.safetunn.shop"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "📡电报频道:@clashv8"
-    type: ss
-    server: 5.8.1.2
-    port: 6
-    # full params preserved via source subscription
-  - name: "法国 015"
-    type: vless
-    server: 45.80.108.54
-    port: 2096
-    uuid: "12345678-1234-1234-1234-123456789123"
-    network: "ws"
-    tls: true
-    servername: "sni.aizrf.com"
+    sni: "4d4f0et.ee5.safetunn.shop"
     skip-cert-verify: false
     udp: true
-  - name: "🇪🇪_爱沙尼亚"
+    client-fingerprint: "firefox"
+  - name: "爱沙尼亚 (7)"
     type: vless
     server: 79.182.72.146
     port: 443
@@ -69,11 +80,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2164176198"
-      - "vless-2159849325"
-      - "vless-2152760524"
+      - "vless-2169262621"
       - "📡电报频道:@clashv8"
-      - "法国 015"
-      - "🇪🇪_爱沙尼亚"
+      - "捷克 002"
+      - "🇳🇱 荷兰 | NLD 5"
+      - "爱沙尼亚 (2)"
+      - "爱沙尼亚 (7)"
       - "185.157.111.3:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300

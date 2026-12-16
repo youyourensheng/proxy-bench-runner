@@ -1,15 +1,15 @@
 # 地区-DK | 5 nodes
 proxies:
-  - name: "法国 077"
+  - name: "丹麦 003"
     type: vless
-    server: 141.227.172.235
-    port: 57249
-    uuid: "de332b56-8cae-4cf7-92a1-19e9f5647ce0"
-    network: "grpc"
+    server: 87.58.159.20
+    port: 443
+    uuid: "awlix_ir"
+    network: "tcp"
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "罗马尼亚 006"
+  - name: "罗马尼亚 007"
     type: vmess
     server: 193.29.107.237
     port: 30000
@@ -19,14 +19,14 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "91.132.92.231:80"
-    type: http
-    server: 91.132.92.231
-    port: 80
-    # full params preserved via source subscription
   - name: "194.150.110.134:80"
     type: http
     server: 194.150.110.134
+    port: 80
+    # full params preserved via source subscription
+  - name: "91.132.92.231:80"
+    type: http
+    server: 91.132.92.231
     port: 80
     # full params preserved via source subscription
   - name: "146.70.80.76:80"
@@ -39,10 +39,10 @@ proxy-groups:
   - name: "地区-DK"
     type: url-test
     proxies:
-      - "法国 077"
-      - "罗马尼亚 006"
-      - "91.132.92.231:80"
+      - "丹麦 003"
+      - "罗马尼亚 007"
       - "194.150.110.134:80"
+      - "91.132.92.231:80"
       - "146.70.80.76:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

@@ -1,4 +1,4 @@
-# 地区-MY | 25 nodes
+# 地区-MY | 32 nodes
 proxies:
   - name: "shadowsocks-2162060453"
     type: ss
@@ -7,12 +7,39 @@ proxies:
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
+  - name: "shadowsocks-2169453942"
+    type: ss
+    server: 47.81.145.184
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+  - name: "vless-2166213978"
+    type: vless
+    server: 104.233.251.223
+    port: 443
+    uuid: "2ff1811e-b948-43c4-8f43-2f0f004ced75"
+    network: "tcp"
+    tls: true
+    servername: "www.17173.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
   - name: "⚡09"
     type: ss
     server: 47.254.200.156
     port: 443
     # full params preserved via source subscription
-  - name: "中国 014"
+  - name: "马来西亚 002"
+    type: vmess
+    server: 47.250.135.244
+    port: 10000
+    cipher: "auto"
+    uuid: "aedc66b8-99d7-4a21-8310-61870e7f870d"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "中国 093"
     type: vmess
     server: 154.90.39.63
     port: 45343
@@ -26,45 +53,66 @@ proxies:
     server: 47.250.84.25
     port: 443
     password: "5931134d1cde66bf83a54acdfebe7ab2"
+  - name: "🇲🇾 马来西亚 | MYS"
+    type: ss
+    server: 152.233.3.33
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "47.250.159.65:18081"
+    type: socks5
+    server: 47.250.159.65
+    port: 18081
+    # full params preserved via source subscription
   - name: "47.250.177.202:5060"
     type: http
     server: 47.250.177.202
     port: 5060
     # full params preserved via source subscription
-  - name: "47.250.155.254:3129"
-    type: http
-    server: 47.250.155.254
-    port: 3129
+  - name: "47.250.159.65:8889"
+    type: socks5
+    server: 47.250.159.65
+    port: 8889
     # full params preserved via source subscription
   - name: "47.250.11.111:4002"
     type: http
     server: 47.250.11.111
     port: 4002
     # full params preserved via source subscription
+  - name: "47.250.51.110:6379"
+    type: http
+    server: 47.250.51.110
+    port: 6379
+    # full params preserved via source subscription
+  - name: "47.250.51.110:1234"
+    type: http
+    server: 47.250.51.110
+    port: 1234
+    # full params preserved via source subscription
+  - name: "47.250.155.254:8004"
+    type: http
+    server: 47.250.155.254
+    port: 8004
+    # full params preserved via source subscription
   - name: "47.250.51.110:80"
     type: socks5
     server: 47.250.51.110
     port: 80
     # full params preserved via source subscription
-  - name: "103.1.105.10:4153"
-    type: socks5
-    server: 103.1.105.10
-    port: 4153
-    # full params preserved via source subscription
-  - name: "47.250.155.254:8080"
+  - name: "47.250.155.254:80"
     type: http
     server: 47.250.155.254
-    port: 8080
+    port: 80
     # full params preserved via source subscription
-  - name: "60.54.19.46:1080"
-    type: socks5
-    server: 60.54.19.46
-    port: 1080
-    # full params preserved via source subscription
-  - name: "58.84.16.214:1231"
+  - name: "47.250.155.254:1081"
     type: http
-    server: 58.84.16.214
-    port: 1231
+    server: 47.250.155.254
+    port: 1081
+    # full params preserved via source subscription
+  - name: "47.250.159.65:50"
+    type: socks5
+    server: 47.250.159.65
+    port: 50
     # full params preserved via source subscription
   - name: "219.93.101.63:80"
     type: http
@@ -81,25 +129,30 @@ proxies:
     server: 219.93.101.62
     port: 80
     # full params preserved via source subscription
+  - name: "175.139.233.76:80"
+    type: http
+    server: 175.139.233.76
+    port: 80
+    # full params preserved via source subscription
   - name: "180.74.105.95:8080"
     type: http
     server: 180.74.105.95
     port: 8080
     # full params preserved via source subscription
+  - name: "58.84.16.214:1231"
+    type: http
+    server: 58.84.16.214
+    port: 1231
+    # full params preserved via source subscription
+  - name: "115.133.22.97:6666"
+    type: http
+    server: 115.133.22.97
+    port: 6666
+    # full params preserved via source subscription
   - name: "47.254.198.237:3128"
     type: http
     server: 47.254.198.237
     port: 3128
-    # full params preserved via source subscription
-  - name: "45.117.228.97:4145"
-    type: socks5
-    server: 45.117.228.97
-    port: 4145
-    # full params preserved via source subscription
-  - name: "219.94.75.2:8080"
-    type: http
-    server: 219.94.75.2
-    port: 8080
     # full params preserved via source subscription
   - name: "47.250.56.98:19190"
     type: http
@@ -121,11 +174,6 @@ proxies:
     server: 175.139.179.65
     port: 42580
     # full params preserved via source subscription
-  - name: "1.9.164.242:35471"
-    type: http
-    server: 1.9.164.242
-    port: 35471
-    # full params preserved via source subscription
   - name: "175.139.179.65:41527"
     type: http
     server: 175.139.179.65
@@ -137,29 +185,36 @@ proxy-groups:
     type: url-test
     proxies:
       - "shadowsocks-2162060453"
+      - "shadowsocks-2169453942"
+      - "vless-2166213978"
       - "⚡09"
-      - "中国 014"
+      - "马来西亚 002"
+      - "中国 093"
       - "🇲🇾[www.v2nodes.com] trojan-MY-... #1"
+      - "🇲🇾 马来西亚 | MYS"
+      - "47.250.159.65:18081"
       - "47.250.177.202:5060"
-      - "47.250.155.254:3129"
+      - "47.250.159.65:8889"
       - "47.250.11.111:4002"
+      - "47.250.51.110:6379"
+      - "47.250.51.110:1234"
+      - "47.250.155.254:8004"
       - "47.250.51.110:80"
-      - "103.1.105.10:4153"
-      - "47.250.155.254:8080"
-      - "60.54.19.46:1080"
-      - "58.84.16.214:1231"
+      - "47.250.155.254:80"
+      - "47.250.155.254:1081"
+      - "47.250.159.65:50"
       - "219.93.101.63:80"
       - "219.93.101.60:80"
       - "219.93.101.62:80"
+      - "175.139.233.76:80"
       - "180.74.105.95:8080"
+      - "58.84.16.214:1231"
+      - "115.133.22.97:6666"
       - "47.254.198.237:3128"
-      - "45.117.228.97:4145"
-      - "219.94.75.2:8080"
       - "47.250.56.98:19190"
       - "1.9.83.210:1337"
       - "118.100.180.50:8080"
       - "175.139.179.65:42580"
-      - "1.9.164.242:35471"
       - "175.139.179.65:41527"
     url: http://www.gstatic.com/generate_204
     interval: 300

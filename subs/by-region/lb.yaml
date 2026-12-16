@@ -1,24 +1,19 @@
-# 地区-LB | 6 nodes
+# 地区-LB | 5 nodes
 proxies:
-  - name: "185.82.98.18:8080"
-    type: http
-    server: 185.82.98.18
-    port: 8080
+  - name: "185.114.89.74:1080"
+    type: socks5
+    server: 185.114.89.74
+    port: 1080
     # full params preserved via source subscription
   - name: "185.82.99.101:92"
     type: http
     server: 185.82.99.101
     port: 92
     # full params preserved via source subscription
-  - name: "185.82.99.204:92"
+  - name: "85.112.65.130:8080"
     type: http
-    server: 185.82.99.204
-    port: 92
-    # full params preserved via source subscription
-  - name: "185.114.89.74:1080"
-    type: socks5
-    server: 185.114.89.74
-    port: 1080
+    server: 85.112.65.130
+    port: 8080
     # full params preserved via source subscription
   - name: "185.82.99.202:9093"
     type: http
@@ -35,10 +30,9 @@ proxy-groups:
   - name: "地区-LB"
     type: url-test
     proxies:
-      - "185.82.98.18:8080"
-      - "185.82.99.101:92"
-      - "185.82.99.204:92"
       - "185.114.89.74:1080"
+      - "185.82.99.101:92"
+      - "85.112.65.130:8080"
       - "185.82.99.202:9093"
       - "185.82.96.162:9093"
     url: http://www.gstatic.com/generate_204

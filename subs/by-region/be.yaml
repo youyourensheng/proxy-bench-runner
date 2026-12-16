@@ -1,6 +1,66 @@
-# 地区-BE | 6 nodes
+# 地区-BE | 17 nodes
 proxies:
-  - name: "罗马尼亚 004"
+  - name: "vmess-2169828294"
+    type: vmess
+    server: 82.152.192.110
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2170064747"
+    type: vmess
+    server: 82.152.192.118
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2170064723"
+    type: vmess
+    server: 82.152.192.64
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2169787291"
+    type: vmess
+    server: 195.86.42.144
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "vmess-2170064733"
+    type: vmess
+    server: 82.152.192.21
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "罗马尼亚 006"
     type: vmess
     server: 37.120.236.251
     port: 443
@@ -10,25 +70,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "法国 052"
-    type: vless
-    server: 141.227.136.11
-    port: 11716
-    uuid: "98b988ba-fe55-402e-824a-6f7bb3436f22"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 064"
-    type: vless
-    server: 141.227.136.29
-    port: 13833
-    uuid: "b33105c5-e37d-4ad1-a3b9-102390b3e1b8"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "罗马尼亚 007"
+  - name: "罗马尼亚 008"
     type: vmess
     server: 37.120.236.252
     port: 443
@@ -50,17 +92,68 @@ proxies:
     server: 34.140.137.151
     port: 80
     # full params preserved via source subscription
+  - name: "45.128.133.141:1080"
+    type: http
+    server: 45.128.133.141
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.128.133.153:1080"
+    type: http
+    server: 45.128.133.153
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.128.133.169:1080"
+    type: http
+    server: 45.128.133.169
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.128.133.193:1080"
+    type: http
+    server: 45.128.133.193
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.128.133.205:1080"
+    type: http
+    server: 45.128.133.205
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.128.133.209:1080"
+    type: http
+    server: 45.128.133.209
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.128.133.225:1080"
+    type: http
+    server: 45.128.133.225
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.128.133.241:1080"
+    type: http
+    server: 45.128.133.241
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "罗马尼亚 004"
-      - "法国 052"
-      - "法国 064"
-      - "罗马尼亚 007"
+      - "vmess-2169828294"
+      - "vmess-2170064747"
+      - "vmess-2170064723"
+      - "vmess-2169787291"
+      - "vmess-2170064733"
+      - "罗马尼亚 006"
+      - "罗马尼亚 008"
       - "BE_speednode_0001"
       - "34.140.137.151:80"
+      - "45.128.133.141:1080"
+      - "45.128.133.153:1080"
+      - "45.128.133.169:1080"
+      - "45.128.133.193:1080"
+      - "45.128.133.205:1080"
+      - "45.128.133.209:1080"
+      - "45.128.133.225:1080"
+      - "45.128.133.241:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
