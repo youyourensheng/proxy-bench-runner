@@ -11,7 +11,18 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2169262621"
+  - name: "vless-2171907607"
+    type: vless
+    server: 158.173.197.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "raw"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vless-2170491531"
     type: vless
     server: 31.58.212.162
     port: 443
@@ -21,43 +32,33 @@ proxies:
     servername: "eng.milas.top"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
   - name: "📡电报频道:@clashv8"
     type: ss
     server: 5.8.1.2
     port: 6
     # full params preserved via source subscription
-  - name: "捷克 002"
+  - name: "法国 015"
     type: vless
-    server: 95.85.224.3
+    server: 45.80.108.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
+    tls: true
+    servername: "sni.aizrf.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇪🇪_爱沙尼亚 (2)"
+    type: vless
+    server: 5.45.119.170
     port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    network: "grpc"
+    uuid: "4859c235-2530-4062-9a0b-ea859cbbf861"
     tls: true
+    servername: "1.proxy2.us.ci."
+    sni: "1.proxy2.us.ci."
     skip-cert-verify: false
     udp: true
-  - name: "🇳🇱 荷兰 | NLD 5"
-    type: vless
-    server: 79.182.72.116
-    port: 443
-    uuid: "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2"
-    network: "tcp"
-    tls: true
-    servername: "4cbbbbt.nl28.hopnode.icu"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "爱沙尼亚 (2)"
-    type: vless
-    server: 79.182.72.1
-    port: 443
-    uuid: "63752397-93b6-4508-960e-d02af372e220"
-    tls: true
-    servername: "4d4f0et.ee5.safetunn.shop"
-    sni: "4d4f0et.ee5.safetunn.shop"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "爱沙尼亚 (7)"
+  - name: "🇪🇪_爱沙尼亚"
     type: vless
     server: 79.182.72.146
     port: 443
@@ -69,24 +70,30 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "185.157.111.3:5678"
-    type: socks5
-    server: 185.157.111.3
-    port: 5678
-    # full params preserved via source subscription
+  - name: "🇪🇪_爱沙尼亚 (7)"
+    type: vless
+    server: 79.182.72.116
+    port: 443
+    uuid: "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2"
+    tls: true
+    servername: "4cbbbbt.nl28.hopnode.icu"
+    sni: "4cbbbbt.nl28.hopnode.icu"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
       - "vless-2164176198"
-      - "vless-2169262621"
+      - "vless-2171907607"
+      - "vless-2170491531"
       - "📡电报频道:@clashv8"
-      - "捷克 002"
-      - "🇳🇱 荷兰 | NLD 5"
-      - "爱沙尼亚 (2)"
-      - "爱沙尼亚 (7)"
-      - "185.157.111.3:5678"
+      - "法国 015"
+      - "🇪🇪_爱沙尼亚 (2)"
+      - "🇪🇪_爱沙尼亚"
+      - "🇪🇪_爱沙尼亚 (7)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

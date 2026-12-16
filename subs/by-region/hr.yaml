@@ -1,23 +1,6 @@
 # 地区-HR | 5 nodes
 proxies:
-  - name: "shadowsocks-2169848538"
-    type: ss
-    server: 82.47.142.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇭🇷 HR_177"
-    type: vmess
-    server: 82.47.142.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "🇭🇷 HR_85"
+  - name: "vless-2170321861"
     type: vless
     server: 82.47.142.7
     port: 52014
@@ -26,11 +9,22 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
+    udp: true
     client-fingerprint: "random"
+  - name: "[17544]"
+    type: ss
+    server: 82.47.142.9
+    port: 19999
+    # full params preserved via source subscription
   - name: "188.129.8.242:81"
     type: http
     server: 188.129.8.242
     port: 81
+    # full params preserved via source subscription
+  - name: "91.208.100.76:1080"
+    type: http
+    server: 91.208.100.76
+    port: 1080
     # full params preserved via source subscription
   - name: "85.222.163.82:8080"
     type: http
@@ -42,10 +36,10 @@ proxy-groups:
   - name: "地区-HR"
     type: url-test
     proxies:
-      - "shadowsocks-2169848538"
-      - "🇭🇷 HR_177"
-      - "🇭🇷 HR_85"
+      - "vless-2170321861"
+      - "[17544]"
       - "188.129.8.242:81"
+      - "91.208.100.76:1080"
       - "85.222.163.82:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

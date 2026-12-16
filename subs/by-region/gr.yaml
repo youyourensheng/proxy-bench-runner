@@ -1,5 +1,16 @@
-# 地区-GR | 5 nodes
+# 地区-GR | 7 nodes
 proxies:
+  - name: "vless-2171253405"
+    type: vless
+    server: 82.47.179.25
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "罗马尼亚 003"
     type: trojan
     server: 185.126.238.84
@@ -7,41 +18,48 @@ proxies:
     password: "UexGnX2+RhN8PB6GMyUL-8fNYvR1=JBzxm"
     network: "tcp"
     sni: "185.126.238.84"
-  - name: "🇬🇷 希腊 | GRC"
-    type: vmess
-    server: 82.47.179.24
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "乌克兰 009"
+    type: vless
+    server: 95.164.38.6
+    port: 2052
+    uuid: "35aa4cf8-c13c-58db-bd62-9de92225030f"
+    network: "ws"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "150.140.148.235:80"
+    servername: "www-domain.no1.v2vless.sitespeedtest.net"
+    skip-cert-verify: false
+    udp: true
+  - name: "94.68.245.147:8080"
     type: http
-    server: 150.140.148.235
-    port: 80
+    server: 94.68.245.147
+    port: 8080
+    # full params preserved via source subscription
+  - name: "188.164.201.197:666"
+    type: http
+    server: 188.164.201.197
+    port: 666
+    # full params preserved via source subscription
+  - name: "194.177.207.44:3128"
+    type: http
+    server: 194.177.207.44
+    port: 3128
     # full params preserved via source subscription
   - name: "80.106.247.145:53410"
     type: http
     server: 80.106.247.145
     port: 53410
     # full params preserved via source subscription
-  - name: "62.74.238.62:4153"
-    type: http
-    server: 62.74.238.62
-    port: 4153
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-GR"
     type: url-test
     proxies:
+      - "vless-2171253405"
       - "罗马尼亚 003"
-      - "🇬🇷 希腊 | GRC"
-      - "150.140.148.235:80"
+      - "乌克兰 009"
+      - "94.68.245.147:8080"
+      - "188.164.201.197:666"
+      - "194.177.207.44:3128"
       - "80.106.247.145:53410"
-      - "62.74.238.62:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

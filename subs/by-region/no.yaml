@@ -1,6 +1,6 @@
-# 地区-NO | 5 nodes
+# 地区-NO | 11 nodes
 proxies:
-  - name: "vless-2169848533"
+  - name: "vless-2171499223"
     type: vless
     server: 82.40.51.16
     port: 52014
@@ -10,42 +10,116 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
-  - name: "🇳🇴 挪威 | NOR"
+    client-fingerprint: "chrome"
+  - name: "vmess-2170337369"
     type: vmess
     server: 82.40.51.15
     port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
+    network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-  - name: "84.214.150.146:8080"
-    type: http
-    server: 84.214.150.146
-    port: 8080
-    # full params preserved via source subscription
+    udp: true
+  - name: "法国 010"
+    type: vless
+    server: 141.227.166.102
+    port: 31156
+    uuid: "05ff0220-851a-43e4-9525-0b5cad8e6c57"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 044"
+    type: vless
+    server: 141.227.166.177
+    port: 37421
+    uuid: "75de6b1d-5180-41de-b2e8-471c99c3c780"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 046"
+    type: vless
+    server: 141.227.166.78
+    port: 35728
+    uuid: "7bd98eb6-5408-492c-a9f2-54776a68aeb6"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 055"
+    type: vless
+    server: 141.227.166.102
+    port: 31155
+    uuid: "9d8928b6-947a-45a2-9c57-90a7556d36c9"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 057"
+    type: vless
+    server: 141.227.166.22
+    port: 11230
+    uuid: "a1015799-6c9a-4bab-8ad0-8c9444d46fa0"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 060"
+    type: vless
+    server: 141.227.166.55
+    port: 20421
+    uuid: "a9a5a7ed-d852-4b3b-af5d-6e8d721300b5"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "🇳🇴 挪威 | NOR"
+    type: vmess
+    server: 82.40.51.17
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "免费VPN：tt.vg/FJOE2Mm"
+    type: trojan
+    server: 194.5.98.83
+    port: 8443
+    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
+    network: "ws"
+    tls: true
+    servername: "likejennie.pages.dev"
+    sni: "likejennie.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "84.215.39.64:8118"
     type: http
     server: 84.215.39.64
     port: 8118
-    # full params preserved via source subscription
-  - name: "195.181.152.71:3128"
-    type: http
-    server: 195.181.152.71
-    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NO"
     type: url-test
     proxies:
-      - "vless-2169848533"
+      - "vless-2171499223"
+      - "vmess-2170337369"
+      - "法国 010"
+      - "法国 044"
+      - "法国 046"
+      - "法国 055"
+      - "法国 057"
+      - "法国 060"
       - "🇳🇴 挪威 | NOR"
-      - "84.214.150.146:8080"
+      - "免费VPN：tt.vg/FJOE2Mm"
       - "84.215.39.64:8118"
-      - "195.181.152.71:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

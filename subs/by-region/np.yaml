@@ -1,6 +1,6 @@
-# 地区-NP | 20 nodes
+# 地区-NP | 21 nodes
 proxies:
-  - name: "vmess-2169869117"
+  - name: "vmess-2169787295"
     type: vmess
     server: 147.136.86.6
     port: 11371
@@ -10,26 +10,31 @@ proxies:
     network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
-  - name: "118.91.175.146:5678"
+  - name: "103.180.240.54:1080"
     type: socks5
-    server: 118.91.175.146
-    port: 5678
+    server: 103.180.240.54
+    port: 1080
     # full params preserved via source subscription
-  - name: "36.253.25.10:8181"
-    type: http
-    server: 36.253.25.10
-    port: 8181
+  - name: "103.167.187.4:1080"
+    type: socks5
+    server: 103.167.187.4
+    port: 1080
     # full params preserved via source subscription
-  - name: "110.44.115.83:8080"
+  - name: "202.79.35.143:4153"
+    type: socks5
+    server: 202.79.35.143
+    port: 4153
+    # full params preserved via source subscription
+  - name: "139.5.75.83:8080"
     type: http
-    server: 110.44.115.83
+    server: 139.5.75.83
     port: 8080
     # full params preserved via source subscription
-  - name: "103.180.240.43:1080"
+  - name: "182.93.75.162:1080"
     type: socks5
-    server: 103.180.240.43
+    server: 182.93.75.162
     port: 1080
     # full params preserved via source subscription
   - name: "124.41.231.181:1080"
@@ -40,6 +45,11 @@ proxies:
   - name: "110.34.1.156:1080"
     type: socks5
     server: 110.34.1.156
+    port: 1080
+    # full params preserved via source subscription
+  - name: "110.34.8.100:1080"
+    type: socks5
+    server: 110.34.8.100
     port: 1080
     # full params preserved via source subscription
   - name: "103.1.93.184:55443"
@@ -102,23 +112,20 @@ proxies:
     server: 182.93.82.191
     port: 8080
     # full params preserved via source subscription
-  - name: "43.245.94.242:4153"
-    type: http
-    server: 43.245.94.242
-    port: 4153
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
-      - "vmess-2169869117"
-      - "118.91.175.146:5678"
-      - "36.253.25.10:8181"
-      - "110.44.115.83:8080"
-      - "103.180.240.43:1080"
+      - "vmess-2169787295"
+      - "103.180.240.54:1080"
+      - "103.167.187.4:1080"
+      - "202.79.35.143:4153"
+      - "139.5.75.83:8080"
+      - "182.93.75.162:1080"
       - "124.41.231.181:1080"
       - "110.34.1.156:1080"
+      - "110.34.8.100:1080"
       - "103.1.93.184:55443"
       - "103.1.93.46:80"
       - "103.124.97.12:8080"
@@ -131,7 +138,6 @@ proxy-groups:
       - "139.5.73.71:8080"
       - "182.93.65.239:8080"
       - "182.93.82.191:8080"
-      - "43.245.94.242:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,9 +1,24 @@
 # 地区-LY | 32 nodes
 proxies:
+  - name: "102.68.131.31:8080"
+    type: http
+    server: 102.68.131.31
+    port: 8080
+    # full params preserved via source subscription
   - name: "102.38.9.242:1080"
     type: socks5
     server: 102.38.9.242
     port: 1080
+    # full params preserved via source subscription
+  - name: "102.38.6.153:1080"
+    type: socks5
+    server: 102.38.6.153
+    port: 1080
+    # full params preserved via source subscription
+  - name: "154.73.29.33:8080"
+    type: http
+    server: 154.73.29.33
+    port: 8080
     # full params preserved via source subscription
   - name: "154.127.70.1:1981"
     type: http
@@ -15,35 +30,25 @@ proxies:
     server: 102.68.128.211
     port: 8080
     # full params preserved via source subscription
-  - name: "165.16.58.130:8080"
+  - name: "165.16.27.43:1981"
     type: http
-    server: 165.16.58.130
-    port: 8080
+    server: 165.16.27.43
+    port: 1981
     # full params preserved via source subscription
-  - name: "102.38.21.1:18000"
-    type: http
-    server: 102.38.21.1
-    port: 18000
+  - name: "165.16.99.209:1080"
+    type: socks5
+    server: 165.16.99.209
+    port: 1080
     # full params preserved via source subscription
   - name: "102.68.128.212:8080"
     type: http
     server: 102.68.128.212
     port: 8080
     # full params preserved via source subscription
-  - name: "102.38.21.2:18000"
+  - name: "102.38.13.9:19000"
     type: http
-    server: 102.38.21.2
-    port: 18000
-    # full params preserved via source subscription
-  - name: "62.68.48.22:8080"
-    type: http
-    server: 62.68.48.22
-    port: 8080
-    # full params preserved via source subscription
-  - name: "165.16.99.209:1080"
-    type: socks5
-    server: 165.16.99.209
-    port: 1080
+    server: 102.38.13.9
+    port: 19000
     # full params preserved via source subscription
   - name: "41.254.41.250:8080"
     type: http
@@ -155,25 +160,21 @@ proxies:
     server: 165.16.80.98
     port: 1976
     # full params preserved via source subscription
-  - name: "102.38.21.2:19000"
-    type: http
-    server: 102.38.21.2
-    port: 19000
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LY"
     type: url-test
     proxies:
+      - "102.68.131.31:8080"
       - "102.38.9.242:1080"
+      - "102.38.6.153:1080"
+      - "154.73.29.33:8080"
       - "154.127.70.1:1981"
       - "102.68.128.211:8080"
-      - "165.16.58.130:8080"
-      - "102.38.21.1:18000"
-      - "102.68.128.212:8080"
-      - "102.38.21.2:18000"
-      - "62.68.48.22:8080"
+      - "165.16.27.43:1981"
       - "165.16.99.209:1080"
+      - "102.68.128.212:8080"
+      - "102.38.13.9:19000"
       - "41.254.41.250:8080"
       - "102.38.17.193:8080"
       - "102.38.5.129:8080"
@@ -196,7 +197,6 @@ proxy-groups:
       - "165.16.60.205:8080"
       - "165.16.80.98:1981"
       - "165.16.80.98:1976"
-      - "102.38.21.2:19000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

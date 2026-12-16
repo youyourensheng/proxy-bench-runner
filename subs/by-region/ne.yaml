@@ -1,6 +1,6 @@
-# 地区-NE | 7 nodes
+# 地区-NE | 5 nodes
 proxies:
-  - name: "塞舌尔"
+  - name: "🇸🇨_塞舌尔 (2)"
     type: vless
     server: 196.196.148.227
     port: 443
@@ -10,7 +10,7 @@ proxies:
     sni: "6d0d3ct.se5.h1clayd.shop"
     skip-cert-verify: false
     udp: true
-  - name: "塞舌尔 (4)"
+  - name: "🇸🇨_塞舌尔 (7)"
     type: vless
     server: 196.196.148.234
     port: 443
@@ -21,19 +21,8 @@ proxies:
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "firefox"
-  - name: "塞舌尔 (10)"
-    type: vless
-    server: 196.196.148.85
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    tls: true
-    servername: "5d0319t.nl7.h1clayd.click"
-    sni: "5d0319t.nl7.h1clayd.click"
-    skip-cert-verify: false
-    udp: true
     client-fingerprint: "chrome"
-  - name: "塞舌尔 (22)"
+  - name: "🇸🇨_塞舌尔 (8)"
     type: vless
     server: 196.196.148.187
     port: 443
@@ -45,19 +34,14 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "129.222.104.140:1080"
-    type: socks5
-    server: 129.222.104.140
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.221:1080"
-    type: http
-    server: 129.222.104.221
-    port: 1080
-    # full params preserved via source subscription
   - name: "129.222.104.125:1080"
-    type: socks5
+    type: http
     server: 129.222.104.125
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.137:1080"
+    type: http
+    server: 129.222.104.137
     port: 1080
     # full params preserved via source subscription
 
@@ -65,13 +49,11 @@ proxy-groups:
   - name: "地区-NE"
     type: url-test
     proxies:
-      - "塞舌尔"
-      - "塞舌尔 (4)"
-      - "塞舌尔 (10)"
-      - "塞舌尔 (22)"
-      - "129.222.104.140:1080"
-      - "129.222.104.221:1080"
+      - "🇸🇨_塞舌尔 (2)"
+      - "🇸🇨_塞舌尔 (7)"
+      - "🇸🇨_塞舌尔 (8)"
       - "129.222.104.125:1080"
+      - "129.222.104.137:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,15 +1,5 @@
-# 地区-AL | 14 nodes
+# 地区-AL | 13 nodes
 proxies:
-  - name: "vless-2170094392"
-    type: vless
-    server: 147.45.221.88
-    port: 443
-    uuid: "5b8b7a66-9e15-473b-8c67-ac3fa7191808"
-    network: "grpc"
-    tls: true
-    servername: "nd2.efv.me"
-    skip-cert-verify: false
-    udp: true
   - name: "@cnetvpn"
     type: ss
     server: 130.49.189.158
@@ -23,29 +13,24 @@ proxies:
     network: "tcp"
     sni: "🔒"
     skip-cert-verify: true
-  - name: "80.78.78.106:65530"
+  - name: "80.78.74.66:65530"
     type: socks5
-    server: 80.78.78.106
+    server: 80.78.74.66
     port: 65530
     # full params preserved via source subscription
-  - name: "37.26.86.206:47464"
+  - name: "66.186.199.33:8080"
     type: http
-    server: 37.26.86.206
-    port: 47464
-    # full params preserved via source subscription
-  - name: "79.106.44.66:2095"
-    type: http
-    server: 79.106.44.66
-    port: 2095
-    # full params preserved via source subscription
-  - name: "77.242.21.133:8080"
-    type: http
-    server: 77.242.21.133
+    server: 66.186.199.33
     port: 8080
     # full params preserved via source subscription
-  - name: "79.106.229.208:8989"
+  - name: "84.22.42.41:8080"
     type: http
-    server: 79.106.229.208
+    server: 84.22.42.41
+    port: 8080
+    # full params preserved via source subscription
+  - name: "79.106.165.246:8989"
+    type: http
+    server: 79.106.165.246
     port: 8989
     # full params preserved via source subscription
   - name: "217.24.245.58:8079"
@@ -58,10 +43,15 @@ proxies:
     server: 185.196.182.22
     port: 8080
     # full params preserved via source subscription
-  - name: "79.106.165.246:8989"
-    type: http
-    server: 79.106.165.246
-    port: 8989
+  - name: "79.106.170.158:4145"
+    type: socks5
+    server: 79.106.170.158
+    port: 4145
+    # full params preserved via source subscription
+  - name: "80.78.74.56:65530"
+    type: socks5
+    server: 80.78.74.56
+    port: 65530
     # full params preserved via source subscription
   - name: "80.91.116.129:8081"
     type: http
@@ -83,17 +73,16 @@ proxy-groups:
   - name: "地区-AL"
     type: url-test
     proxies:
-      - "vless-2170094392"
       - "@cnetvpn"
       - "保加利亚 001"
-      - "80.78.78.106:65530"
-      - "37.26.86.206:47464"
-      - "79.106.44.66:2095"
-      - "77.242.21.133:8080"
-      - "79.106.229.208:8989"
+      - "80.78.74.66:65530"
+      - "66.186.199.33:8080"
+      - "84.22.42.41:8080"
+      - "79.106.165.246:8989"
       - "217.24.245.58:8079"
       - "185.196.182.22:8080"
-      - "79.106.165.246:8989"
+      - "79.106.170.158:4145"
+      - "80.78.74.56:65530"
       - "80.91.116.129:8081"
       - "80.91.125.115:8088"
       - "185.23.110.106:8080"
