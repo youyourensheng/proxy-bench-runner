@@ -1,8 +1,13 @@
-# 地区-IQ | 14 nodes
+# 地区-IQ | 12 nodes
 proxies:
   - name: "109.224.22.34:51372"
     type: socks5
     server: 109.224.22.34
+    port: 51372
+    # full params preserved via source subscription
+  - name: "109.224.22.35:51372"
+    type: socks5
+    server: 109.224.22.35
     port: 51372
     # full params preserved via source subscription
   - name: "185.135.69.34:80"
@@ -15,14 +20,14 @@ proxies:
     server: 185.95.186.165
     port: 48293
     # full params preserved via source subscription
-  - name: "109.224.2.58:8080"
+  - name: "62.201.217.194:8080"
     type: http
-    server: 109.224.2.58
+    server: 62.201.217.194
     port: 8080
     # full params preserved via source subscription
-  - name: "31.7.86.35:1080"
+  - name: "91.106.39.249:1080"
     type: socks5
-    server: 31.7.86.35
+    server: 91.106.39.249
     port: 1080
     # full params preserved via source subscription
   - name: "45.81.144.23:8080"
@@ -35,11 +40,6 @@ proxies:
     server: 95.170.219.13
     port: 8080
     # full params preserved via source subscription
-  - name: "62.201.217.194:8080"
-    type: http
-    server: 62.201.217.194
-    port: 8080
-    # full params preserved via source subscription
   - name: "62.201.223.174:8186"
     type: http
     server: 62.201.223.174
@@ -50,25 +50,15 @@ proxies:
     server: 65.20.171.253
     port: 8080
     # full params preserved via source subscription
-  - name: "185.194.11.178:8080"
+  - name: "62.201.223.7:8183"
     type: http
-    server: 185.194.11.178
-    port: 8080
+    server: 62.201.223.7
+    port: 8183
     # full params preserved via source subscription
-  - name: "185.194.11.180:8080"
+  - name: "62.201.223.9:8186"
     type: http
-    server: 185.194.11.180
-    port: 8080
-    # full params preserved via source subscription
-  - name: "202.164.201.49:8888"
-    type: http
-    server: 202.164.201.49
-    port: 8888
-    # full params preserved via source subscription
-  - name: "37.238.134.130:31772"
-    type: http
-    server: 37.238.134.130
-    port: 31772
+    server: 62.201.223.9
+    port: 8186
     # full params preserved via source subscription
 
 proxy-groups:
@@ -76,19 +66,17 @@ proxy-groups:
     type: url-test
     proxies:
       - "109.224.22.34:51372"
+      - "109.224.22.35:51372"
       - "185.135.69.34:80"
       - "185.95.186.165:48293"
-      - "109.224.2.58:8080"
-      - "31.7.86.35:1080"
+      - "62.201.217.194:8080"
+      - "91.106.39.249:1080"
       - "45.81.144.23:8080"
       - "95.170.219.13:8080"
-      - "62.201.217.194:8080"
       - "62.201.223.174:8186"
       - "65.20.171.253:8080"
-      - "185.194.11.178:8080"
-      - "185.194.11.180:8080"
-      - "202.164.201.49:8888"
-      - "37.238.134.130:31772"
+      - "62.201.223.7:8183"
+      - "62.201.223.9:8186"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

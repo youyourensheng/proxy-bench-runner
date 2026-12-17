@@ -1,4 +1,4 @@
-# 地区-FI | 19 nodes
+# 地区-FI | 40 nodes
 proxies:
   - name: "vless-2171899096"
     type: vless
@@ -7,7 +7,25 @@ proxies:
     uuid: "c57dfe75-f85d-45db-a59a-56ec1563ea84"
     network: "tcp"
     udp: true
-  - name: "vless-2169828279"
+  - name: "vless-2170328333"
+    type: vless
+    server: 77.83.247.149
+    port: 443
+    uuid: "22ddd10f-c3c9-5f31-a315-1b8928b4a38c"
+    network: "tcp"
+    tls: true
+    servername: "www.cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "shadowsocks-2174437879"
+    type: ss
+    server: 107.149.35.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "vless-2171499224"
     type: vless
     server: 107.149.35.16
     port: 52014
@@ -16,16 +34,6 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "vless-2167011827"
-    type: vless
-    server: 95.216.27.15
-    port: 2054
-    uuid: "68015e8f-7a89-458d-88e0-fb31d607c3e0"
-    network: "tcp"
-    tls: true
-    servername: "www.google.com"
     udp: true
     client-fingerprint: "chrome"
   - name: "@v2rayng3"
@@ -125,30 +133,145 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "65.109.231.48:8080"
+  - name: "Telegram:@v2rayng3"
+    type: hysteria2
+    server: 31.76.80.69
+    port: 443
+    password: "6aab8efdf13945829ae3699c342be406"
+    tls: false
+    sni: "fiproxy1.lockdwn.com"
+    skip-cert-verify: false
+  - name: "🇫🇮_芬兰"
+    type: vless
+    server: 164.5.225.144
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+    sni: "55661dt.nl9.hopnode.icu"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇫🇮_芬兰 (2)"
+    type: vless
+    server: 164.5.225.125
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+    sni: "55661dt.nl9.hopnode.icu"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "65.108.159.129:5678"
     type: http
-    server: 65.109.231.48
+    server: 65.108.159.129
+    port: 5678
+    # full params preserved via source subscription
+  - name: "65.108.159.129:8080"
+    type: http
+    server: 65.108.159.129
     port: 8080
     # full params preserved via source subscription
-  - name: "65.109.230.25:8080"
+  - name: "65.108.159.129:8081"
     type: http
-    server: 65.109.230.25
-    port: 8080
+    server: 65.108.159.129
+    port: 8081
+    # full params preserved via source subscription
+  - name: "65.108.159.129:1080"
+    type: http
+    server: 65.108.159.129
+    port: 1080
+    # full params preserved via source subscription
+  - name: "65.108.159.129:999"
+    type: http
+    server: 65.108.159.129
+    port: 999
+    # full params preserved via source subscription
+  - name: "65.108.159.129:5153"
+    type: http
+    server: 65.108.159.129
+    port: 5153
+    # full params preserved via source subscription
+  - name: "77.42.95.221:8888"
+    type: http
+    server: 77.42.95.221
+    port: 8888
+    # full params preserved via source subscription
+  - name: "65.108.159.129:3128"
+    type: http
+    server: 65.108.159.129
+    port: 3128
+    # full params preserved via source subscription
+  - name: "65.108.159.129:4145"
+    type: http
+    server: 65.108.159.129
+    port: 4145
+    # full params preserved via source subscription
+  - name: "95.216.49.153:80"
+    type: http
+    server: 95.216.49.153
+    port: 80
+    # full params preserved via source subscription
+  - name: "51.195.34.91:10003"
+    type: http
+    server: 51.195.34.91
+    port: 10003
     # full params preserved via source subscription
   - name: "95.216.230.239:80"
     type: http
     server: 95.216.230.239
     port: 80
     # full params preserved via source subscription
-  - name: "31.76.42.91:3128"
+  - name: "65.109.231.48:8080"
     type: http
-    server: 31.76.42.91
-    port: 3128
+    server: 65.109.231.48
+    port: 8080
     # full params preserved via source subscription
   - name: "95.217.104.21:17942"
     type: http
     server: 95.217.104.21
     port: 17942
+    # full params preserved via source subscription
+  - name: "65.109.230.25:8080"
+    type: http
+    server: 65.109.230.25
+    port: 8080
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10803"
+    type: socks5
+    server: 65.21.252.66
+    port: 10803
+    # full params preserved via source subscription
+  - name: "65.21.186.173:3129"
+    type: http
+    server: 65.21.186.173
+    port: 3129
+    # full params preserved via source subscription
+  - name: "65.108.59.44:8080"
+    type: http
+    server: 65.108.59.44
+    port: 8080
+    # full params preserved via source subscription
+  - name: "65.109.140.254:8080"
+    type: http
+    server: 65.109.140.254
+    port: 8080
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10814"
+    type: socks5
+    server: 65.21.252.66
+    port: 10814
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10808"
+    type: socks5
+    server: 65.21.252.66
+    port: 10808
+    # full params preserved via source subscription
+  - name: "65.21.252.66:10813"
+    type: socks5
+    server: 65.21.252.66
+    port: 10813
     # full params preserved via source subscription
 
 proxy-groups:
@@ -156,8 +279,9 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2171899096"
-      - "vless-2169828279"
-      - "vless-2167011827"
+      - "vless-2170328333"
+      - "shadowsocks-2174437879"
+      - "vless-2171499224"
       - "@v2rayng3"
       - "ss-213.176.92.148"
       - "@VPsave"
@@ -169,11 +293,31 @@ proxy-groups:
       - "芬兰 003"
       - "芬兰 004"
       - "芬兰 005"
-      - "65.109.231.48:8080"
-      - "65.109.230.25:8080"
+      - "Telegram:@v2rayng3"
+      - "🇫🇮_芬兰"
+      - "🇫🇮_芬兰 (2)"
+      - "65.108.159.129:5678"
+      - "65.108.159.129:8080"
+      - "65.108.159.129:8081"
+      - "65.108.159.129:1080"
+      - "65.108.159.129:999"
+      - "65.108.159.129:5153"
+      - "77.42.95.221:8888"
+      - "65.108.159.129:3128"
+      - "65.108.159.129:4145"
+      - "95.216.49.153:80"
+      - "51.195.34.91:10003"
       - "95.216.230.239:80"
-      - "31.76.42.91:3128"
+      - "65.109.231.48:8080"
       - "95.217.104.21:17942"
+      - "65.109.230.25:8080"
+      - "65.21.252.66:10803"
+      - "65.21.186.173:3129"
+      - "65.108.59.44:8080"
+      - "65.109.140.254:8080"
+      - "65.21.252.66:10814"
+      - "65.21.252.66:10808"
+      - "65.21.252.66:10813"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

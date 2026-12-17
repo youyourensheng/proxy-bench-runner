@@ -1,4 +1,4 @@
-# 地区-AM | 5 nodes
+# 地区-AM | 6 nodes
 proxies:
   - name: "乌克兰 004"
     type: vless
@@ -9,25 +9,30 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "130.193.123.34:5678"
+  - name: "185.215.53.253:3629"
     type: socks5
-    server: 130.193.123.34
-    port: 5678
+    server: 185.215.53.253
+    port: 3629
+    # full params preserved via source subscription
+  - name: "185.215.53.193:3629"
+    type: socks5
+    server: 185.215.53.193
+    port: 3629
+    # full params preserved via source subscription
+  - name: "195.250.92.58:8080"
+    type: http
+    server: 195.250.92.58
+    port: 8080
     # full params preserved via source subscription
   - name: "81.89.220.11:3128"
     type: http
     server: 81.89.220.11
     port: 3128
     # full params preserved via source subscription
-  - name: "81.16.1.71:5678"
+  - name: "62.89.9.10:8080"
     type: http
-    server: 81.16.1.71
-    port: 5678
-    # full params preserved via source subscription
-  - name: "37.252.66.125:46324"
-    type: http
-    server: 37.252.66.125
-    port: 46324
+    server: 62.89.9.10
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -35,10 +40,11 @@ proxy-groups:
     type: url-test
     proxies:
       - "乌克兰 004"
-      - "130.193.123.34:5678"
+      - "185.215.53.253:3629"
+      - "185.215.53.193:3629"
+      - "195.250.92.58:8080"
       - "81.89.220.11:3128"
-      - "81.16.1.71:5678"
-      - "37.252.66.125:46324"
+      - "62.89.9.10:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

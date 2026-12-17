@@ -1,16 +1,16 @@
-# 地区-AT | 12 nodes
+# 地区-AT | 18 nodes
 proxies:
-  - name: "vmess-2172268269"
+  - name: "vmess-2169888119"
     type: vmess
-    server: 31.77.117.17
-    port: 1270
+    server: 154.47.19.226
+    port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
     network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
-    skip-cert-verify: true
+    skip-cert-verify: false
     udp: true
   - name: "🇦🇹139728"
     type: ss
@@ -71,22 +71,61 @@ proxies:
     servername: "fs.qicai99.com"
     skip-cert-verify: false
     udp: true
+  - name: "🇦🇹 奥地利 | AUT"
+    type: vmess
+    server: 95.177.87.58
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇦🇹_奥地利"
+    type: ss
+    server: 154.47.19.43
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "90.146.196.18:8080"
+    type: http
+    server: 90.146.196.18
+    port: 8080
+    # full params preserved via source subscription
+  - name: "62.99.138.162:80"
+    type: http
+    server: 62.99.138.162
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.33.126.130:80"
+    type: http
+    server: 213.33.126.130
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
   - name: "194.182.187.78:3128"
     type: http
     server: 194.182.187.78
     port: 3128
     # full params preserved via source subscription
-  - name: "83.218.186.22:5678"
+  - name: "194.182.187.78:1080"
     type: socks5
-    server: 83.218.186.22
-    port: 5678
+    server: 194.182.187.78
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "vmess-2172268269"
+      - "vmess-2169888119"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
@@ -96,8 +135,14 @@ proxy-groups:
       - "罗马尼亚 002"
       - "欧洲 002"
       - "荷兰 037"
+      - "🇦🇹 奥地利 | AUT"
+      - "🇦🇹_奥地利"
+      - "90.146.196.18:8080"
+      - "62.99.138.162:80"
+      - "213.33.126.130:80"
+      - "213.143.113.82:80"
       - "194.182.187.78:3128"
-      - "83.218.186.22:5678"
+      - "194.182.187.78:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

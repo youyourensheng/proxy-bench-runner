@@ -1,11 +1,38 @@
-# 地区-BE | 8 nodes
+# 地区-BE | 22 nodes
 proxies:
-  - name: "shadowsocks-2171699227"
-    type: ss
-    server: 82.152.192.250
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-2172665556"
+    type: vless
+    server: 82.152.192.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "vless-2174470750"
+    type: vless
+    server: 82.152.192.30
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "vmess-2170116065"
+    type: vmess
+    server: 82.152.192.64
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
     udp: true
   - name: "vmess-2171045231"
     type: vmess
@@ -19,41 +46,27 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "vmess-2172611784"
-    type: vmess
-    server: 82.152.192.21
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
+  - name: "shadowsocks-2175252689"
+    type: ss
+    server: 82.152.192.162
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vmess-2171835952"
-    type: vmess
-    server: 82.152.192.183
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+  - name: "shadowsocks-2175252810"
+    type: ss
+    server: 82.152.192.111
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vless-2173363286"
-    type: vless
-    server: 82.152.192.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
+  - name: "shadowsocks-2171699227"
+    type: ss
+    server: 82.152.192.250
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    client-fingerprint: "chrome"
   - name: "荷兰 012"
     type: vmess
     server: 195.86.42.144
@@ -84,19 +97,140 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "🇧🇪 比利时 | BEL"
+    type: vmess
+    server: 82.152.192.92
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇧🇪 比利时 | BEL 2"
+    type: vmess
+    server: 82.152.192.31
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "BE_speednode_0001"
+    type: http
+    server: 146.70.123.98
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "🇧🇪_比利时 (3)"
+    type: vmess
+    server: 82.152.192.110
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    sni: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (5)"
+    type: ss
+    server: 82.152.192.242
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (6)"
+    type: ss
+    server: 82.152.192.95
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (8)"
+    type: ss
+    server: 82.152.192.87
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (9)"
+    type: ss
+    server: 82.152.192.226
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (10)"
+    type: ss
+    server: 82.152.192.218
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (12)"
+    type: ss
+    server: 82.152.192.194
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (13)"
+    type: ss
+    server: 82.152.192.154
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "34.140.137.151:80"
+    type: http
+    server: 34.140.137.151
+    port: 80
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "shadowsocks-2171699227"
+      - "vless-2172665556"
+      - "vless-2174470750"
+      - "vmess-2170116065"
       - "vmess-2171045231"
-      - "vmess-2172611784"
-      - "vmess-2171835952"
-      - "vless-2173363286"
+      - "shadowsocks-2175252689"
+      - "shadowsocks-2175252810"
+      - "shadowsocks-2171699227"
       - "荷兰 012"
       - "罗马尼亚 006"
       - "罗马尼亚 008"
+      - "🇧🇪 比利时 | BEL"
+      - "🇧🇪 比利时 | BEL 2"
+      - "BE_speednode_0001"
+      - "🇧🇪_比利时 (3)"
+      - "🇧🇪_比利时 (5)"
+      - "🇧🇪_比利时 (6)"
+      - "🇧🇪_比利时 (8)"
+      - "🇧🇪_比利时 (9)"
+      - "🇧🇪_比利时 (10)"
+      - "🇧🇪_比利时 (12)"
+      - "🇧🇪_比利时 (13)"
+      - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

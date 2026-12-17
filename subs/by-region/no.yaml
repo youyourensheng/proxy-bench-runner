@@ -1,6 +1,6 @@
-# 地区-NO | 6 nodes
+# 地区-NO | 5 nodes
 proxies:
-  - name: "vless-2169848533"
+  - name: "vless-2169888572"
     type: vless
     server: 82.40.51.16
     port: 52014
@@ -11,42 +11,25 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
-  - name: "vmess-2170337369"
+  - name: "🇳🇴 挪威 | NOR"
     type: vmess
-    server: 82.40.51.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "vmess-2170937750"
-    type: vmess
-    server: 82.40.51.17
+    server: 217.79.117.20
     port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
-    network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇳🇴_挪威"
+    type: ss
+    server: 82.40.51.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
     skip-cert-verify: false
     udp: true
-  - name: "免费VPN：tt.vg/FJOE2Mm"
-    type: trojan
-    server: 194.5.98.83
-    port: 8443
-    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
-    network: "ws"
-    tls: true
-    servername: "likejennie.pages.dev"
-    sni: "likejennie.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
   - name: "84.214.150.146:8080"
     type: http
     server: 84.214.150.146
@@ -62,10 +45,9 @@ proxy-groups:
   - name: "地区-NO"
     type: url-test
     proxies:
-      - "vless-2169848533"
-      - "vmess-2170337369"
-      - "vmess-2170937750"
-      - "免费VPN：tt.vg/FJOE2Mm"
+      - "vless-2169888572"
+      - "🇳🇴 挪威 | NOR"
+      - "🇳🇴_挪威"
       - "84.214.150.146:8080"
       - "84.215.39.64:8118"
     url: http://www.gstatic.com/generate_204

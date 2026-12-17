@@ -1,17 +1,17 @@
-# 地区-EE | 5 nodes
+# 地区-EE | 8 nodes
 proxies:
-  - name: "vless-2172052062"
+  - name: "vless-2171907607"
     type: vless
     server: 158.173.197.7
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
+    network: "raw"
     tls: true
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2170119116"
+  - name: "vless-2164176198"
     type: vless
     server: 31.58.212.10
     port: 443
@@ -22,17 +22,17 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2170491531"
+  - name: "vless-2175138274"
     type: vless
-    server: 31.58.212.162
+    server: 178.130.46.77
     port: 443
-    uuid: "95967c4e-f3ed-441c-b593-1b1e70f6154a"
-    network: "tcp"
+    uuid: "f4e6c89d-42e8-4a96-9a29-99645f97f755"
+    network: "raw"
     tls: true
-    servername: "eng.milas.top"
+    servername: "www.netlify.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
   - name: "📡电报频道:@clashv8"
     type: ss
     server: 5.8.1.2
@@ -47,16 +47,50 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "🇪🇪_爱沙尼亚 (3)"
+    type: vless
+    server: 5.45.119.170
+    port: 8443
+    uuid: "4859c235-2530-4062-9a0b-ea859cbbf861"
+    tls: true
+    servername: "1.proxy2.us.ci."
+    sni: "1.proxy2.us.ci."
+    skip-cert-verify: false
+    udp: true
+  - name: "🇪🇪_爱沙尼亚"
+    type: vless
+    server: 79.182.72.146
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    tls: true
+    servername: "6eceedt.tr2.safetunn.shop"
+    sni: "6eceedt.tr2.safetunn.shop"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇪🇪_爱沙尼亚 (2)"
+    type: ss
+    server: 5.253.176.70
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "vless-2172052062"
-      - "vless-2170119116"
-      - "vless-2170491531"
+      - "vless-2171907607"
+      - "vless-2164176198"
+      - "vless-2175138274"
       - "📡电报频道:@clashv8"
       - "捷克 003"
+      - "🇪🇪_爱沙尼亚 (3)"
+      - "🇪🇪_爱沙尼亚"
+      - "🇪🇪_爱沙尼亚 (2)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

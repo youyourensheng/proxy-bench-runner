@@ -1,4 +1,4 @@
-# 地区-RS | 15 nodes
+# 地区-RS | 21 nodes
 proxies:
   - name: "荷兰 003"
     type: trojan
@@ -109,25 +109,55 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "212.200.223.89:8080"
+  - name: "95.140.113.74:6666"
     type: http
-    server: 212.200.223.89
-    port: 8080
-    # full params preserved via source subscription
-  - name: "77.46.138.233:8080"
-    type: http
-    server: 77.46.138.233
-    port: 8080
+    server: 95.140.113.74
+    port: 6666
     # full params preserved via source subscription
   - name: "87.250.63.90:8080"
     type: http
     server: 87.250.63.90
     port: 8080
     # full params preserved via source subscription
+  - name: "109.111.242.134:6666"
+    type: http
+    server: 109.111.242.134
+    port: 6666
+    # full params preserved via source subscription
+  - name: "95.140.118.34:1080"
+    type: socks5
+    server: 95.140.118.34
+    port: 1080
+    # full params preserved via source subscription
+  - name: "109.245.231.73:8192"
+    type: http
+    server: 109.245.231.73
+    port: 8192
+    # full params preserved via source subscription
+  - name: "79.101.45.94:54037"
+    type: http
+    server: 79.101.45.94
+    port: 54037
+    # full params preserved via source subscription
   - name: "87.250.63.90:80"
     type: http
     server: 87.250.63.90
     port: 80
+    # full params preserved via source subscription
+  - name: "92.42.248.130:8888"
+    type: http
+    server: 92.42.248.130
+    port: 8888
+    # full params preserved via source subscription
+  - name: "109.111.251.158:6666"
+    type: http
+    server: 109.111.251.158
+    port: 6666
+    # full params preserved via source subscription
+  - name: "79.101.45.94:56921"
+    type: http
+    server: 79.101.45.94
+    port: 56921
     # full params preserved via source subscription
 
 proxy-groups:
@@ -145,10 +175,16 @@ proxy-groups:
       - "荷兰 047"
       - "荷兰 050"
       - "塞尔维亚 001"
-      - "212.200.223.89:8080"
-      - "77.46.138.233:8080"
+      - "95.140.113.74:6666"
       - "87.250.63.90:8080"
+      - "109.111.242.134:6666"
+      - "95.140.118.34:1080"
+      - "109.245.231.73:8192"
+      - "79.101.45.94:54037"
       - "87.250.63.90:80"
+      - "92.42.248.130:8888"
+      - "109.111.251.158:6666"
+      - "79.101.45.94:56921"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

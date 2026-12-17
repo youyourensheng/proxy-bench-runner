@@ -1,6 +1,17 @@
-# 地区-SE | 11 nodes
+# 地区-SE | 23 nodes
 proxies:
-  - name: "vless-2171899094"
+  - name: "vless-2174437885"
+    type: vless
+    server: 194.45.47.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "vless-2174996159"
     type: vless
     server: 62.93.166.132
     port: 52014
@@ -10,7 +21,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
+    client-fingerprint: "chrome"
   - name: "vless-2171214080"
     type: vless
     server: 62.93.166.168
@@ -22,6 +33,11 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
+  - name: "🇸🇪"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
     server: 45.159.13.9
@@ -99,13 +115,76 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "🇦🇪_阿拉伯联合酋长国 (2)"
+    type: vmess
+    server: 151.247.88.44
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    sni: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇸🇪_瑞典 (2)"
+    type: ss
+    server: 45.159.13.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "188.150.229.60:5678"
+    type: socks5
+    server: 188.150.229.60
+    port: 5678
+    # full params preserved via source subscription
+  - name: "147.45.72.17:3128"
+    type: http
+    server: 147.45.72.17
+    port: 3128
+    # full params preserved via source subscription
+  - name: "90.226.82.203:1080"
+    type: socks5
+    server: 90.226.82.203
+    port: 1080
+    # full params preserved via source subscription
+  - name: "176.74.197.163:36918"
+    type: http
+    server: 176.74.197.163
+    port: 36918
+    # full params preserved via source subscription
+  - name: "217.64.149.146:8118"
+    type: http
+    server: 217.64.149.146
+    port: 8118
+    # full params preserved via source subscription
+  - name: "176.74.192.44:24822"
+    type: http
+    server: 176.74.192.44
+    port: 24822
+    # full params preserved via source subscription
+  - name: "79.136.112.244:1080"
+    type: http
+    server: 79.136.112.244
+    port: 1080
+    # full params preserved via source subscription
+  - name: "185.6.9.176:8072"
+    type: http
+    server: 185.6.9.176
+    port: 8072
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "vless-2171899094"
+      - "vless-2174437885"
+      - "vless-2174996159"
       - "vless-2171214080"
+      - "🇸🇪"
       - "🇸🇪"
       - "@daredevill_404"
       - "瑞士 001"
@@ -115,6 +194,16 @@ proxy-groups:
       - "瑞典 008"
       - "瑞典 014"
       - "瑞典 015"
+      - "🇦🇪_阿拉伯联合酋长国 (2)"
+      - "🇸🇪_瑞典 (2)"
+      - "188.150.229.60:5678"
+      - "147.45.72.17:3128"
+      - "90.226.82.203:1080"
+      - "176.74.197.163:36918"
+      - "217.64.149.146:8118"
+      - "176.74.192.44:24822"
+      - "79.136.112.244:1080"
+      - "185.6.9.176:8072"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

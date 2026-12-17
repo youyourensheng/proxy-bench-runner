@@ -1,4 +1,4 @@
-# 地区-LV | 10 nodes
+# 地区-LV | 11 nodes
 proxies:
   - name: "vless-2169848526"
     type: vless
@@ -11,30 +11,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
-  - name: "vmess-2169787312"
-    type: vmess
-    server: 87.82.206.17
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "vmess-2169875734"
-    type: vmess
-    server: 87.82.206.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
   - name: "ss-109.248.148.141"
     type: ss
     server: 109.248.148.141
@@ -66,19 +42,34 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "77.38.244.214:80"
-    type: http
-    server: 77.38.244.214
-    port: 80
-    # full params preserved via source subscription
-  - name: "31.170.19.1:4153"
+  - name: "159.148.146.65:5678"
     type: socks5
-    server: 31.170.19.1
+    server: 159.148.146.65
+    port: 5678
+    # full params preserved via source subscription
+  - name: "195.13.182.211:8080"
+    type: socks5
+    server: 195.13.182.211
+    port: 8080
+    # full params preserved via source subscription
+  - name: "31.58.171.182:3128"
+    type: http
+    server: 31.58.171.182
+    port: 3128
+    # full params preserved via source subscription
+  - name: "31.170.19.4:4153"
+    type: socks5
+    server: 31.170.19.4
     port: 4153
     # full params preserved via source subscription
-  - name: "31.170.17.141:4153"
+  - name: "31.170.18.129:4153"
     type: http
-    server: 31.170.17.141
+    server: 31.170.18.129
+    port: 4153
+    # full params preserved via source subscription
+  - name: "31.170.19.1:4153"
+    type: http
+    server: 31.170.19.1
     port: 4153
     # full params preserved via source subscription
 
@@ -87,15 +78,16 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2169848526"
-      - "vmess-2169787312"
-      - "vmess-2169875734"
       - "ss-109.248.148.141"
       - "⚡06"
       - "拉脱维亚 001"
       - "🇱🇻_拉脱维亚"
-      - "77.38.244.214:80"
+      - "159.148.146.65:5678"
+      - "195.13.182.211:8080"
+      - "31.58.171.182:3128"
+      - "31.170.19.4:4153"
+      - "31.170.18.129:4153"
       - "31.170.19.1:4153"
-      - "31.170.17.141:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
