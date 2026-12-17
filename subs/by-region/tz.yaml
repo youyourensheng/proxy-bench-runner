@@ -1,18 +1,13 @@
-# 地区-TZ | 7 nodes
+# 地区-TZ | 6 nodes
 proxies:
-  - name: "165.16.192.202:1080"
-    type: socks5
-    server: 165.16.192.202
-    port: 1080
+  - name: "41.78.170.178:8040"
+    type: http
+    server: 41.78.170.178
+    port: 8040
     # full params preserved via source subscription
-  - name: "165.16.192.85:1080"
+  - name: "165.16.192.6:1080"
     type: socks5
-    server: 165.16.192.85
-    port: 1080
-    # full params preserved via source subscription
-  - name: "165.16.192.45:1080"
-    type: socks5
-    server: 165.16.192.45
+    server: 165.16.192.6
     port: 1080
     # full params preserved via source subscription
   - name: "102.223.9.53:80"
@@ -20,14 +15,14 @@ proxies:
     server: 102.223.9.53
     port: 80
     # full params preserved via source subscription
-  - name: "102.214.45.70:1080"
+  - name: "41.75.211.54:1080"
     type: socks5
-    server: 102.214.45.70
+    server: 41.75.211.54
     port: 1080
     # full params preserved via source subscription
-  - name: "165.16.192.6:1080"
+  - name: "165.16.192.45:1080"
     type: socks5
-    server: 165.16.192.6
+    server: 165.16.192.45
     port: 1080
     # full params preserved via source subscription
   - name: "154.72.72.130:8080"
@@ -40,12 +35,11 @@ proxy-groups:
   - name: "地区-TZ"
     type: url-test
     proxies:
-      - "165.16.192.202:1080"
-      - "165.16.192.85:1080"
-      - "165.16.192.45:1080"
-      - "102.223.9.53:80"
-      - "102.214.45.70:1080"
+      - "41.78.170.178:8040"
       - "165.16.192.6:1080"
+      - "102.223.9.53:80"
+      - "41.75.211.54:1080"
+      - "165.16.192.45:1080"
       - "154.72.72.130:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

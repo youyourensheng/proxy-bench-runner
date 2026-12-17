@@ -1,13 +1,23 @@
-# 地区-FI | 46 nodes
+# 地区-FI | 31 nodes
 proxies:
-  - name: "vless-2166218873"
+  - name: "vless-2171899096"
     type: vless
     server: 65.109.182.74
     port: 8585
     uuid: "c57dfe75-f85d-45db-a59a-56ec1563ea84"
     network: "tcp"
     udp: true
-  - name: "vless-2169888569"
+  - name: "vless-2171237898"
+    type: vless
+    server: 95.216.27.15
+    port: 2054
+    uuid: "68015e8f-7a89-458d-88e0-fb31d607c3e0"
+    network: "raw"
+    tls: true
+    servername: "www.google.com"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vless-2171499224"
     type: vless
     server: 107.149.35.16
     port: 52014
@@ -16,27 +26,6 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "vless-2169790204"
-    type: vless
-    server: 45.144.53.235
-    port: 443
-    uuid: "3a308c69-233d-4f01-95cb-e9a3e394ee5f"
-    network: "tcp"
-    tls: true
-    servername: "gmb.khinikadze.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2167011827"
-    type: vless
-    server: 95.216.27.15
-    port: 2054
-    uuid: "68015e8f-7a89-458d-88e0-fb31d607c3e0"
-    network: "tcp"
-    tls: true
-    servername: "www.google.com"
     udp: true
     client-fingerprint: "chrome"
   - name: "@v2rayng3"
@@ -54,7 +43,7 @@ proxies:
     server: 213.176.92.148
     port: 40647
     # full params preserved via source subscription
-  - name: "中国 012"
+  - name: "中国 014"
     type: vless
     server: 62.60.229.255
     port: 443
@@ -66,116 +55,58 @@ proxies:
     udp: true
     client-fingerprint: "chrome"
   - name: "芬兰 001"
+    type: vmess
+    server: 185.212.149.7
+    port: 52080
+    cipher: "auto"
+    uuid: "ec3c8b97-f308-4fee-aa16-95e2c7595acd"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "瑞士 008"
     type: vless
-    server: 95.217.206.161
-    port: 443
-    uuid: "01d68a9b-be48-4c7b-b4f9-71b29c4cfaca"
+    server: 138.124.244.77
+    port: 8443
+    uuid: "8787dd0a-095a-414e-804f-a7d16a1ae166"
     network: "tcp"
     tls: true
-    servername: "api.chandplus.com"
+    servername: "fi1.hys.braidx.tech"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
   - name: "芬兰 002"
     type: vless
-    server: 95.217.158.184
-    port: 2020
-    uuid: "24a4aa9b-b341-4717-9d4a-00d74c2b84e0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "伊朗 070"
-    type: vless
-    server: 37.27.2.66
-    port: 39871
-    uuid: "30115cd1-bdaa-4d08-8afb-4b511763252e"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 033"
-    type: vless
-    server: 141.227.170.126
+    server: 196.196.203.58
     port: 443
-    uuid: "56af1b51-d10f-41b5-b324-3e7d334aef88"
-    network: "grpc"
+    uuid: "a7db48c8-f072-4dac-ac17-32eb6f04d11d"
+    network: "xhttp"
     tls: true
+    servername: "a7db48c8.adhara.sarl"
     skip-cert-verify: false
     udp: true
-  - name: "法国 038"
+    client-fingerprint: "chrome"
+  - name: "伊朗 143"
     type: vless
-    server: 141.227.170.178
-    port: 21232
-    uuid: "5e0eddef-95cd-4109-9807-0f32062939f3"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 045"
-    type: vless
-    server: 141.227.170.131
-    port: 39113
-    uuid: "787979c0-3691-4612-86a1-e0f1101d5eb2"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 049"
-    type: vless
-    server: 141.227.170.31
-    port: 30749
-    uuid: "80152525-b807-400b-8a19-1c9c73432484"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "伊朗 107"
-    type: vless
-    server: 37.27.250.184
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "荷兰 032"
-    type: vless
-    server: 45.140.147.142
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "荷兰 033"
-    type: vless
-    server: 45.140.147.74
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 088"
-    type: vless
-    server: 141.227.170.186
-    port: 34024
-    uuid: "f894d5ed-530d-4f9f-ab7d-468bf8ac5dda"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "瑞典 009"
-    type: vmess
-    server: 148.135.184.84
-    port: 35500
-    cipher: "auto"
-    uuid: "744847f4-8549-4bab-a8e4-6b410d271c16"
-    alterId: "0"
+    server: 46.62.152.237
+    port: 8009
+    uuid: "d5d738da-85e7-5ed0-fad0-491488c77ccf"
     network: "tcp"
-    skip-cert-verify: true
+    tls: true
+    servername: "hy.cksurge.ir"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "芬兰 003"
+    type: vless
+    server: 135.181.41.45
+    port: 443
+    uuid: "telegram-id-ArV2ray"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "芬兰 004"
     type: vmess
     server: 95.216.186.191
     port: 80
@@ -184,7 +115,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "芬兰 004"
+  - name: "芬兰 005"
     type: vmess
     server: 91.132.197.5
     port: 443
@@ -231,84 +162,49 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
+  - name: "77.42.95.221:8889"
+    type: http
+    server: 77.42.95.221
+    port: 8889
+    # full params preserved via source subscription
+  - name: "95.217.167.252:11110"
+    type: socks5
+    server: 95.217.167.252
+    port: 11110
+    # full params preserved via source subscription
   - name: "65.108.159.129:8081"
     type: http
     server: 65.108.159.129
     port: 8081
-    # full params preserved via source subscription
-  - name: "77.42.95.221:8888"
-    type: http
-    server: 77.42.95.221
-    port: 8888
     # full params preserved via source subscription
   - name: "95.216.49.153:80"
     type: http
     server: 95.216.49.153
     port: 80
     # full params preserved via source subscription
-  - name: "144.31.66.195:8888"
+  - name: "51.195.34.91:10003"
     type: http
-    server: 144.31.66.195
-    port: 8888
-    # full params preserved via source subscription
-  - name: "95.217.104.21:17942"
-    type: http
-    server: 95.217.104.21
-    port: 17942
+    server: 51.195.34.91
+    port: 10003
     # full params preserved via source subscription
   - name: "95.216.230.239:80"
     type: http
     server: 95.216.230.239
     port: 80
     # full params preserved via source subscription
-  - name: "65.109.230.25:8080"
-    type: http
-    server: 65.109.230.25
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.92.153.153:1080"
+  - name: "95.216.117.50:9050"
     type: socks5
-    server: 85.92.153.153
-    port: 1080
-    # full params preserved via source subscription
-  - name: "31.77.134.91:3128"
-    type: http
-    server: 31.77.134.91
-    port: 3128
-    # full params preserved via source subscription
-  - name: "85.92.153.31:1080"
-    type: socks5
-    server: 85.92.153.31
-    port: 1080
-    # full params preserved via source subscription
-  - name: "65.21.252.66:10805"
-    type: http
-    server: 65.21.252.66
-    port: 10805
-    # full params preserved via source subscription
-  - name: "65.21.252.66:10802"
-    type: http
-    server: 65.21.252.66
-    port: 10802
-    # full params preserved via source subscription
-  - name: "65.21.252.66:10807"
-    type: http
-    server: 65.21.252.66
-    port: 10807
-    # full params preserved via source subscription
-  - name: "51.195.34.91:10003"
-    type: http
-    server: 51.195.34.91
-    port: 10003
-    # full params preserved via source subscription
-  - name: "65.21.252.66:10809"
-    type: socks5
-    server: 65.21.252.66
-    port: 10809
+    server: 95.216.117.50
+    port: 9050
     # full params preserved via source subscription
   - name: "31.76.42.91:3128"
     type: http
     server: 31.76.42.91
+    port: 3128
+    # full params preserved via source subscription
+  - name: "31.77.134.91:3128"
+    type: http
+    server: 31.77.134.91
     port: 3128
     # full params preserved via source subscription
   - name: "65.21.186.173:3129"
@@ -321,10 +217,10 @@ proxies:
     server: 135.181.79.30
     port: 8118
     # full params preserved via source subscription
-  - name: "65.21.252.66:10808"
-    type: socks5
-    server: 65.21.252.66
-    port: 10808
+  - name: "51.195.34.91:10009"
+    type: http
+    server: 51.195.34.91
+    port: 10009
     # full params preserved via source subscription
   - name: "31.77.134.91:1080"
     type: socks5
@@ -336,51 +232,36 @@ proxy-groups:
   - name: "地区-FI"
     type: url-test
     proxies:
-      - "vless-2166218873"
-      - "vless-2169888569"
-      - "vless-2169790204"
-      - "vless-2167011827"
+      - "vless-2171899096"
+      - "vless-2171237898"
+      - "vless-2171499224"
       - "@v2rayng3"
       - "ss-213.176.92.148"
       - "@VPsave"
-      - "中国 012"
+      - "中国 014"
       - "芬兰 001"
+      - "瑞士 008"
       - "芬兰 002"
-      - "伊朗 070"
-      - "法国 033"
-      - "法国 038"
-      - "法国 045"
-      - "法国 049"
-      - "伊朗 107"
-      - "荷兰 032"
-      - "荷兰 033"
-      - "法国 088"
-      - "瑞典 009"
+      - "伊朗 143"
       - "芬兰 003"
       - "芬兰 004"
+      - "芬兰 005"
       - "Telegram:@v2rayng3"
       - "@OutlineReleasedKey #2"
       - "🇫🇮_芬兰"
       - "🇫🇮_芬兰 (2)"
+      - "77.42.95.221:8889"
+      - "95.217.167.252:11110"
       - "65.108.159.129:8081"
-      - "77.42.95.221:8888"
       - "95.216.49.153:80"
-      - "144.31.66.195:8888"
-      - "95.217.104.21:17942"
-      - "95.216.230.239:80"
-      - "65.109.230.25:8080"
-      - "85.92.153.153:1080"
-      - "31.77.134.91:3128"
-      - "85.92.153.31:1080"
-      - "65.21.252.66:10805"
-      - "65.21.252.66:10802"
-      - "65.21.252.66:10807"
       - "51.195.34.91:10003"
-      - "65.21.252.66:10809"
+      - "95.216.230.239:80"
+      - "95.216.117.50:9050"
       - "31.76.42.91:3128"
+      - "31.77.134.91:3128"
       - "65.21.186.173:3129"
       - "135.181.79.30:8118"
-      - "65.21.252.66:10808"
+      - "51.195.34.91:10009"
       - "31.77.134.91:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

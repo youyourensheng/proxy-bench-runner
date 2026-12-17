@@ -1,14 +1,19 @@
-# 地区-PR | 5 nodes
+# 地区-PR | 6 nodes
 proxies:
   - name: "67.206.213.202:55555"
     type: socks5
     server: 67.206.213.202
     port: 55555
     # full params preserved via source subscription
-  - name: "172.99.187.33:4145"
-    type: socks5
-    server: 172.99.187.33
-    port: 4145
+  - name: "192.203.0.118:999"
+    type: http
+    server: 192.203.0.118
+    port: 999
+    # full params preserved via source subscription
+  - name: "192.203.0.166:999"
+    type: http
+    server: 192.203.0.166
+    port: 999
     # full params preserved via source subscription
   - name: "72.50.33.170:999"
     type: http
@@ -31,7 +36,8 @@ proxy-groups:
     type: url-test
     proxies:
       - "67.206.213.202:55555"
-      - "172.99.187.33:4145"
+      - "192.203.0.118:999"
+      - "192.203.0.166:999"
       - "72.50.33.170:999"
       - "198.52.241.15:999"
       - "67.206.213.202:3120"

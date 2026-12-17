@@ -1,5 +1,11 @@
-# 协议-ShadowsocksR | 1 nodes
+# 协议-ShadowsocksR | 2 nodes
 proxies:
+  - name: "SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080"
+    type: ssr
+    server: 107.151.182.253
+    port: 8080
+    cipher: "rc4-md5"
+    password: "14fFPrbezE3HDZzsMOr6"
   - name: "SSR-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:989"
     type: ssr
     server: 79.127.233.170
@@ -11,6 +17,7 @@ proxy-groups:
   - name: "协议-ShadowsocksR"
     type: url-test
     proxies:
+      - "SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080"
       - "SSR-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:989"
     url: http://www.gstatic.com/generate_204
     interval: 300

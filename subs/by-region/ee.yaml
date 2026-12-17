@@ -1,6 +1,6 @@
-# 地区-EE | 8 nodes
+# 地区-EE | 9 nodes
 proxies:
-  - name: "vless-2164176198"
+  - name: "vless-2169029010"
     type: vless
     server: 31.58.212.10
     port: 443
@@ -10,19 +10,19 @@ proxies:
     servername: "eng.milas.top"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2171907607"
+    client-fingerprint: "firefox"
+  - name: "vless-2172052062"
     type: vless
     server: 158.173.197.7
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "raw"
+    network: "tcp"
     tls: true
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2170491531"
+  - name: "vless-2169262621"
     type: vless
     server: 31.58.212.162
     port: 443
@@ -32,20 +32,19 @@ proxies:
     servername: "eng.milas.top"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
   - name: "📡电报频道:@clashv8"
     type: ss
     server: 5.8.1.2
     port: 6
     # full params preserved via source subscription
-  - name: "法国 015"
+  - name: "捷克 003"
     type: vless
-    server: 45.80.108.54
-    port: 2096
-    uuid: "12345678-1234-1234-1234-123456789123"
-    network: "ws"
+    server: 95.85.224.3
+    port: 8443
+    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
+    network: "grpc"
     tls: true
-    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
   - name: "🇪🇪_爱沙尼亚 (2)"
@@ -81,19 +80,25 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
+  - name: "176.112.157.20:8080"
+    type: http
+    server: 176.112.157.20
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "vless-2164176198"
-      - "vless-2171907607"
-      - "vless-2170491531"
+      - "vless-2169029010"
+      - "vless-2172052062"
+      - "vless-2169262621"
       - "📡电报频道:@clashv8"
-      - "法国 015"
+      - "捷克 003"
       - "🇪🇪_爱沙尼亚 (2)"
       - "🇪🇪_爱沙尼亚"
       - "🇪🇪_爱沙尼亚 (7)"
+      - "176.112.157.20:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-LV | 7 nodes
+# 地区-LV | 10 nodes
 proxies:
   - name: "vless-2169848526"
     type: vless
@@ -11,7 +11,7 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
-  - name: "vmess-2169875731"
+  - name: "vmess-2169787312"
     type: vmess
     server: 87.82.206.17
     port: 1270
@@ -21,9 +21,9 @@ proxies:
     network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
-  - name: "vmess-2170295610"
+  - name: "vmess-2169875734"
     type: vmess
     server: 87.82.206.15
     port: 11371
@@ -33,12 +33,17 @@ proxies:
     network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
-    skip-cert-verify: true
+    skip-cert-verify: false
     udp: true
   - name: "ss-109.248.148.141"
     type: ss
     server: 109.248.148.141
     port: 11471
+    # full params preserved via source subscription
+  - name: "⚡06"
+    type: ss
+    server: 185.135.86.175
+    port: 9094
     # full params preserved via source subscription
   - name: "拉脱维亚 001"
     type: vless
@@ -61,9 +66,19 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "31.170.18.129:4153"
+  - name: "77.38.244.214:80"
     type: http
-    server: 31.170.18.129
+    server: 77.38.244.214
+    port: 80
+    # full params preserved via source subscription
+  - name: "31.170.19.1:4153"
+    type: socks5
+    server: 31.170.19.1
+    port: 4153
+    # full params preserved via source subscription
+  - name: "31.170.17.141:4153"
+    type: http
+    server: 31.170.17.141
     port: 4153
     # full params preserved via source subscription
 
@@ -72,12 +87,15 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2169848526"
-      - "vmess-2169875731"
-      - "vmess-2170295610"
+      - "vmess-2169787312"
+      - "vmess-2169875734"
       - "ss-109.248.148.141"
+      - "⚡06"
       - "拉脱维亚 001"
       - "🇱🇻_拉脱维亚"
-      - "31.170.18.129:4153"
+      - "77.38.244.214:80"
+      - "31.170.19.1:4153"
+      - "31.170.17.141:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

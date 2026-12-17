@@ -1,19 +1,19 @@
-# 地区-MM | 6 nodes
+# 地区-MM | 7 nodes
 proxies:
-  - name: "202.165.92.206:8080"
+  - name: "203.81.75.202:8080"
     type: http
-    server: 202.165.92.206
+    server: 203.81.75.202
     port: 8080
+    # full params preserved via source subscription
+  - name: "203.81.81.226:8055"
+    type: http
+    server: 203.81.81.226
+    port: 8055
     # full params preserved via source subscription
   - name: "185.133.213.86:8074"
     type: http
     server: 185.133.213.86
     port: 8074
-    # full params preserved via source subscription
-  - name: "103.204.178.120:8080"
-    type: http
-    server: 103.204.178.120
-    port: 8080
     # full params preserved via source subscription
   - name: "74.50.211.62:8080"
     type: http
@@ -23,6 +23,11 @@ proxies:
   - name: "103.27.118.138:8080"
     type: http
     server: 103.27.118.138
+    port: 8080
+    # full params preserved via source subscription
+  - name: "103.226.26.26:8080"
+    type: http
+    server: 103.226.26.26
     port: 8080
     # full params preserved via source subscription
   - name: "65.18.114.254:55443"
@@ -35,11 +40,12 @@ proxy-groups:
   - name: "地区-MM"
     type: url-test
     proxies:
-      - "202.165.92.206:8080"
+      - "203.81.75.202:8080"
+      - "203.81.81.226:8055"
       - "185.133.213.86:8074"
-      - "103.204.178.120:8080"
       - "74.50.211.62:8080"
       - "103.27.118.138:8080"
+      - "103.226.26.26:8080"
       - "65.18.114.254:55443"
     url: http://www.gstatic.com/generate_204
     interval: 300
