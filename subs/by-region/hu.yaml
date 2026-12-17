@@ -1,16 +1,16 @@
-# 地区-HU | 15 nodes
+# 地区-HU | 12 nodes
 proxies:
-  - name: "法国 012"
-    type: vmess
-    server: 212.11.29.35
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
+  - name: "法国 026"
+    type: vless
+    server: 141.11.203.139
+    port: 443
+    uuid: "401374e6-df77-41fb-f638-dad8184f175b"
+    network: "grpc"
     tls: true
-    skip-cert-verify: true
-  - name: "匈牙利 003"
+    servername: "pqh23v5.hiddendom.shop"
+    skip-cert-verify: false
+    udp: true
+  - name: "匈牙利 001"
     type: vmess
     server: 185.128.26.70
     port: 443
@@ -25,59 +25,44 @@ proxies:
     server: 46.107.230.122
     port: 1080
     # full params preserved via source subscription
-  - name: "94.21.216.125:9999"
-    type: http
-    server: 94.21.216.125
-    port: 9999
-    # full params preserved via source subscription
-  - name: "85.238.74.91:8080"
-    type: http
-    server: 85.238.74.91
-    port: 8080
-    # full params preserved via source subscription
-  - name: "91.147.235.162:4153"
+  - name: "86.101.58.81:1080"
     type: socks5
-    server: 91.147.235.162
-    port: 4153
-    # full params preserved via source subscription
-  - name: "89.132.170.211:4145"
-    type: socks5
-    server: 89.132.170.211
-    port: 4145
-    # full params preserved via source subscription
-  - name: "86.101.56.237:1080"
-    type: socks5
-    server: 86.101.56.237
+    server: 86.101.58.81
     port: 1080
     # full params preserved via source subscription
-  - name: "185.47.162.118:1080"
-    type: http
-    server: 185.47.162.118
-    port: 1080
-    # full params preserved via source subscription
-  - name: "80.98.239.126:1080"
+  - name: "178.48.13.177:80"
     type: socks5
-    server: 80.98.239.126
-    port: 1080
+    server: 178.48.13.177
+    port: 80
     # full params preserved via source subscription
   - name: "78.131.12.138:1080"
     type: socks5
     server: 78.131.12.138
     port: 1080
     # full params preserved via source subscription
-  - name: "185.152.180.248:1080"
+  - name: "94.21.216.125:9999"
     type: http
-    server: 185.152.180.248
-    port: 1080
+    server: 94.21.216.125
+    port: 9999
     # full params preserved via source subscription
   - name: "185.174.17.62:1080"
-    type: http
+    type: socks5
     server: 185.174.17.62
     port: 1080
+    # full params preserved via source subscription
+  - name: "89.132.170.211:4145"
+    type: socks5
+    server: 89.132.170.211
+    port: 4145
     # full params preserved via source subscription
   - name: "89.134.180.27:1080"
     type: socks5
     server: 89.134.180.27
+    port: 1080
+    # full params preserved via source subscription
+  - name: "80.98.239.126:1080"
+    type: socks5
+    server: 80.98.239.126
     port: 1080
     # full params preserved via source subscription
   - name: "31.46.33.59:53281"
@@ -90,20 +75,17 @@ proxy-groups:
   - name: "地区-HU"
     type: url-test
     proxies:
-      - "法国 012"
-      - "匈牙利 003"
+      - "法国 026"
+      - "匈牙利 001"
       - "46.107.230.122:1080"
-      - "94.21.216.125:9999"
-      - "85.238.74.91:8080"
-      - "91.147.235.162:4153"
-      - "89.132.170.211:4145"
-      - "86.101.56.237:1080"
-      - "185.47.162.118:1080"
-      - "80.98.239.126:1080"
+      - "86.101.58.81:1080"
+      - "178.48.13.177:80"
       - "78.131.12.138:1080"
-      - "185.152.180.248:1080"
+      - "94.21.216.125:9999"
       - "185.174.17.62:1080"
+      - "89.132.170.211:4145"
       - "89.134.180.27:1080"
+      - "80.98.239.126:1080"
       - "31.46.33.59:53281"
     url: http://www.gstatic.com/generate_204
     interval: 300

@@ -1,6 +1,6 @@
 # 地区-EE | 8 nodes
 proxies:
-  - name: "vless-2171907607"
+  - name: "vless-2174049141"
     type: vless
     server: 158.173.197.7
     port: 52014
@@ -11,40 +11,46 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2164176198"
-    type: vless
-    server: 31.58.212.10
-    port: 443
-    uuid: "95967c4e-f3ed-441c-b593-1b1e70f6154a"
-    network: "tcp"
-    tls: true
-    servername: "eng.milas.top"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2175138274"
+  - name: "vless-2176776316"
     type: vless
     server: 178.130.46.77
     port: 443
     uuid: "f4e6c89d-42e8-4a96-9a29-99645f97f755"
-    network: "raw"
+    network: "tcp"
     tls: true
     servername: "www.netlify.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
+  - name: "vless-2176030731"
+    type: vless
+    server: 158.173.197.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "📡电报频道:@clashv8"
     type: ss
     server: 5.8.1.2
     port: 6
     # full params preserved via source subscription
-  - name: "捷克 003"
+  - name: "⚡03"
+    type: ss
+    server: 5.253.176.70
+    port: 19999
+    # full params preserved via source subscription
+  - name: "法国 015"
     type: vless
-    server: 95.85.224.3
-    port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    network: "grpc"
+    server: 45.80.108.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
     tls: true
+    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
   - name: "🇪🇪_爱沙尼亚 (3)"
@@ -69,28 +75,19 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚 (2)"
-    type: ss
-    server: 5.253.176.70
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "vless-2171907607"
-      - "vless-2164176198"
-      - "vless-2175138274"
+      - "vless-2174049141"
+      - "vless-2176776316"
+      - "vless-2176030731"
       - "📡电报频道:@clashv8"
-      - "捷克 003"
+      - "⚡03"
+      - "法国 015"
       - "🇪🇪_爱沙尼亚 (3)"
       - "🇪🇪_爱沙尼亚"
-      - "🇪🇪_爱沙尼亚 (2)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

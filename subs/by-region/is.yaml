@@ -1,0 +1,56 @@
+# 地区-IS | 5 nodes
+proxies:
+  - name: "vless-2176030758"
+    type: vless
+    server: 158.173.199.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vless-2176678182"
+    type: vless
+    server: 158.173.199.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "🇮🇸245599"
+    type: ss
+    server: 158.173.199.9
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇮🇸"
+    type: ss
+    server: 45.133.192.254
+    port: 19999
+    # full params preserved via source subscription
+  - name: "冰岛 001"
+    type: trojan
+    server: 37.235.49.118
+    port: 443
+    password: "p=Xuu4jK_lJ9rOKw5+7BsW798DZ-01cv4S"
+    network: "tcp"
+    skip-cert-verify: false
+
+proxy-groups:
+  - name: "地区-IS"
+    type: url-test
+    proxies:
+      - "vless-2176030758"
+      - "vless-2176678182"
+      - "🇮🇸245599"
+      - "🇮🇸"
+      - "冰岛 001"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-IS

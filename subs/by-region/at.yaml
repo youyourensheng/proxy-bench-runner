@@ -1,16 +1,11 @@
-# 地区-AT | 18 nodes
+# 地区-AT | 19 nodes
 proxies:
-  - name: "vmess-2169888119"
-    type: vmess
-    server: 154.47.19.226
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+  - name: "shadowsocks-2175252803"
+    type: ss
+    server: 154.47.19.43
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇦🇹139728"
     type: ss
@@ -51,24 +46,31 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "欧洲 002"
-    type: vmess
-    server: 154.47.19.225
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "荷兰 012"
+    type: vless
+    server: 45.88.183.156
+    port: 12794
+    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
     network: "tcp"
     tls: true
-    skip-cert-verify: true
-  - name: "荷兰 037"
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 019"
     type: vless
-    server: 193.219.97.198
-    port: 443
-    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
-    network: "ws"
+    server: 141.227.164.187
+    port: 57923
+    uuid: "1ede815e-b941-4232-9a43-57821d473ec4"
+    network: "grpc"
     tls: true
-    servername: "fs.qicai99.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 036"
+    type: vless
+    server: 45.88.183.164
+    port: 49355
+    uuid: "ef246c6f-6e7d-4286-af33-5485544b0ba8"
+    network: "tcp"
+    tls: true
     skip-cert-verify: false
     udp: true
   - name: "🇦🇹 奥地利 | AUT"
@@ -81,19 +83,20 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-  - name: "🇦🇹_奥地利"
-    type: ss
-    server: 154.47.19.43
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "90.146.196.18:8080"
+  - name: "194.182.187.78:3128"
     type: http
-    server: 90.146.196.18
-    port: 8080
+    server: 194.182.187.78
+    port: 3128
+    # full params preserved via source subscription
+  - name: "178.189.56.158:4153"
+    type: socks5
+    server: 178.189.56.158
+    port: 4153
+    # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
+    port: 80
     # full params preserved via source subscription
   - name: "62.99.138.162:80"
     type: http
@@ -105,15 +108,10 @@ proxies:
     server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
-  - name: "213.143.113.82:80"
+  - name: "90.146.196.18:8080"
     type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
-  - name: "194.182.187.78:3128"
-    type: http
-    server: 194.182.187.78
-    port: 3128
+    server: 90.146.196.18
+    port: 8080
     # full params preserved via source subscription
   - name: "194.182.187.78:1080"
     type: socks5
@@ -125,7 +123,7 @@ proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "vmess-2169888119"
+      - "shadowsocks-2175252803"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
@@ -133,15 +131,16 @@ proxy-groups:
       - "🇦🇹"
       - "@OutlineReleasedKey"
       - "罗马尼亚 002"
-      - "欧洲 002"
-      - "荷兰 037"
+      - "荷兰 012"
+      - "法国 019"
+      - "荷兰 036"
       - "🇦🇹 奥地利 | AUT"
-      - "🇦🇹_奥地利"
-      - "90.146.196.18:8080"
+      - "194.182.187.78:3128"
+      - "178.189.56.158:4153"
+      - "213.143.113.82:80"
       - "62.99.138.162:80"
       - "213.33.126.130:80"
-      - "213.143.113.82:80"
-      - "194.182.187.78:3128"
+      - "90.146.196.18:8080"
       - "194.182.187.78:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

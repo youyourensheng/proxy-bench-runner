@@ -37,6 +37,11 @@ proxies:
     client-fingerprint: "chrome"
   - name: "TW - zhuhai.uk"
     type: http
+    server: 2902c46c8493@er8u54dh.df6h451rh.xin
+    port: 443
+    # full params preserved via source subscription
+  - name: "TW - zhuhai.uk 02"
+    type: http
     server: 1366755a-391c-4625-a12b-4237a6e5a5a2@vv.woyaosongwaimai.top
     port: 55005
     # full params preserved via source subscription
@@ -49,13 +54,6 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "KR - zhuhai.uk 02"
-    type: anytls
-    server: h1.woyaosongwaimai.top
-    port: 55014
-    password: "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5"
-    skip-cert-verify: true
-    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -66,8 +64,8 @@ proxy-groups:
       - "🇹🇼 台湾|@ripaojiedian"
       - "🇭🇰 香港|@ripaojiedian"
       - "TW - zhuhai.uk"
+      - "TW - zhuhai.uk 02"
       - "TW - zhuhai.uk"
-      - "KR - zhuhai.uk 02"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,6 +1,6 @@
 # 地区-LU | 6 nodes
 proxies:
-  - name: "vless-2169888564"
+  - name: "vless-2171132305"
     type: vless
     server: 158.173.198.7
     port: 52014
@@ -10,19 +10,18 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "random"
-  - name: "vmess-2170934350"
-    type: vmess
-    server: 158.173.198.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+    client-fingerprint: "chrome"
+  - name: "vless-2176634234"
+    type: vless
+    server: 158.173.198.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
+    client-fingerprint: "chrome"
   - name: "卢森堡 001"
     type: vless
     server: 107.189.5.203
@@ -64,8 +63,8 @@ proxy-groups:
   - name: "地区-LU"
     type: url-test
     proxies:
-      - "vless-2169888564"
-      - "vmess-2170934350"
+      - "vless-2171132305"
+      - "vless-2176634234"
       - "卢森堡 001"
       - "法国 021"
       - "法国 031"

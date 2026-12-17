@@ -1,16 +1,5 @@
-# 地区-SK | 7 nodes
+# 地区-SK | 6 nodes
 proxies:
-  - name: "vless-2174321043"
-    type: vless
-    server: 178.83.150.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
   - name: "🇸🇰 斯洛伐克 | SVK"
     type: vmess
     server: 217.79.119.67
@@ -45,23 +34,22 @@ proxies:
     server: 80.87.217.6
     port: 8080
     # full params preserved via source subscription
-  - name: "78.98.170.186:8080"
+  - name: "158.255.250.22:8000"
     type: http
-    server: 78.98.170.186
-    port: 8080
+    server: 158.255.250.22
+    port: 8000
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SK"
     type: url-test
     proxies:
-      - "vless-2174321043"
       - "🇸🇰 斯洛伐克 | SVK"
       - "🇸🇰_斯洛伐克"
       - "185.98.208.98:28000"
       - "80.87.213.45:8080"
       - "80.87.217.6:8080"
-      - "78.98.170.186:8080"
+      - "158.255.250.22:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
