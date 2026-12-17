@@ -1,6 +1,6 @@
-# 地区-HU | 10 nodes
+# 地区-HU | 6 nodes
 proxies:
-  - name: "vmess-2170337384"
+  - name: "法国 012"
     type: vmess
     server: 212.11.29.35
     port: 1270
@@ -9,9 +9,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: true
-    servername: "xmfhlpy.com"
     skip-cert-verify: true
-    udp: true
   - name: "匈牙利 003"
     type: vmess
     server: 185.128.26.70
@@ -22,25 +20,15 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "86.101.58.81:1080"
-    type: socks5
-    server: 86.101.58.81
-    port: 1080
+  - name: "85.238.74.91:8080"
+    type: http
+    server: 85.238.74.91
+    port: 8080
     # full params preserved via source subscription
   - name: "94.21.216.125:9999"
     type: http
     server: 94.21.216.125
     port: 9999
-    # full params preserved via source subscription
-  - name: "86.101.56.237:1080"
-    type: socks5
-    server: 86.101.56.237
-    port: 1080
-    # full params preserved via source subscription
-  - name: "80.98.239.126:1080"
-    type: socks5
-    server: 80.98.239.126
-    port: 1080
     # full params preserved via source subscription
   - name: "89.134.180.27:1080"
     type: socks5
@@ -52,31 +40,17 @@ proxies:
     server: 89.132.170.211
     port: 4145
     # full params preserved via source subscription
-  - name: "31.46.33.59:53281"
-    type: http
-    server: 31.46.33.59
-    port: 53281
-    # full params preserved via source subscription
-  - name: "92.249.219.47:59587"
-    type: http
-    server: 92.249.219.47
-    port: 59587
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-HU"
     type: url-test
     proxies:
-      - "vmess-2170337384"
+      - "法国 012"
       - "匈牙利 003"
-      - "86.101.58.81:1080"
+      - "85.238.74.91:8080"
       - "94.21.216.125:9999"
-      - "86.101.56.237:1080"
-      - "80.98.239.126:1080"
       - "89.134.180.27:1080"
       - "89.132.170.211:4145"
-      - "31.46.33.59:53281"
-      - "92.249.219.47:59587"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

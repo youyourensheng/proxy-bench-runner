@@ -1,4 +1,4 @@
-# 地区-SE | 22 nodes
+# 地区-SE | 11 nodes
 proxies:
   - name: "vless-2171899094"
     type: vless
@@ -22,51 +22,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2165841719"
-    type: vless
-    server: 138.199.55.246
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "edge"
-  - name: "vmess-2170064708"
-    type: vmess
-    server: 151.247.88.87
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "vmess-2171045262"
-    type: vmess
-    server: 151.247.88.44
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "vless-2092013899"
-    type: vless
-    server: 138.124.86.230
-    port: 48115
-    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
-    network: "grpc"
-    tls: true
-    servername: "138-124-86-230.sslip.io"
-    skip-cert-verify: false
-    udp: true
   - name: "🇸🇪"
     type: ss
     server: 45.159.13.9
@@ -77,6 +32,15 @@ proxies:
     server: 172.238.244.13
     port: 17000
     # full params preserved via source subscription
+  - name: "瑞士 001"
+    type: vless
+    server: 138.124.86.230
+    port: 48115
+    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
+    network: "grpc"
+    tls: true
+    servername: "138-124-86-230.sslip.io"
+    client-fingerprint: "firefox"
   - name: "西班牙 006"
     type: vmess
     server: 62.93.166.184
@@ -135,59 +99,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🏳[www.v2nodes.com] ss- #15"
-    type: ss
-    server: 138.199.55.243
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇸🇪 瑞典 | SWE 2"
-    type: vmess
-    server: 62.93.166.180
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "🇦🇪_阿拉伯联合酋长国 (5)"
-    type: vmess
-    server: 151.247.88.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "188.150.229.60:5678"
-    type: socks5
-    server: 188.150.229.60
-    port: 5678
-    # full params preserved via source subscription
-  - name: "193.181.35.139:8118"
-    type: http
-    server: 193.181.35.139
-    port: 8118
-    # full params preserved via source subscription
-  - name: "176.74.192.44:24822"
-    type: http
-    server: 176.74.192.44
-    port: 24822
-    # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
-    type: http
-    server: 176.74.197.163
-    port: 36918
-    # full params preserved via source subscription
-  - name: "185.6.9.176:8072"
-    type: http
-    server: 185.6.9.176
-    port: 8072
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
@@ -195,26 +106,15 @@ proxy-groups:
     proxies:
       - "vless-2171899094"
       - "vless-2171214080"
-      - "vless-2165841719"
-      - "vmess-2170064708"
-      - "vmess-2171045262"
-      - "vless-2092013899"
       - "🇸🇪"
       - "@daredevill_404"
+      - "瑞士 001"
       - "西班牙 006"
       - "瑞典 002"
       - "伊朗 081"
       - "瑞典 008"
       - "瑞典 014"
       - "瑞典 015"
-      - "🏳[www.v2nodes.com] ss- #15"
-      - "🇸🇪 瑞典 | SWE 2"
-      - "🇦🇪_阿拉伯联合酋长国 (5)"
-      - "188.150.229.60:5678"
-      - "193.181.35.139:8118"
-      - "176.74.192.44:24822"
-      - "176.74.197.163:36918"
-      - "185.6.9.176:8072"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

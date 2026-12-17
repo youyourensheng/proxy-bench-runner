@@ -1,6 +1,13 @@
-# 地区-MD | 12 nodes
+# 地区-MD | 7 nodes
 proxies:
-  - name: "vless-2172698377"
+  - name: "shadowsocks-2169787301"
+    type: ss
+    server: 158.173.196.73
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "vless-2171046782"
     type: vless
     server: 158.173.196.71
     port: 52014
@@ -11,25 +18,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "shadowsocks-2169787301"
-    type: ss
-    server: 158.173.196.73
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "vmess-2170337376"
-    type: vmess
-    server: 158.173.196.72
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
   - name: "乌克兰 007"
     type: vmess
     server: 94.131.9.155
@@ -38,6 +26,16 @@ proxies:
     uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
     alterId: "0"
     network: "tcp"
+    skip-cert-verify: true
+  - name: "丹麦 004"
+    type: vmess
+    server: 158.173.196.72
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
     skip-cert-verify: true
   - name: "伊朗 116"
     type: vless
@@ -67,48 +65,18 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "45.86.86.179:3128"
-    type: http
-    server: 45.86.86.179
-    port: 3128
-    # full params preserved via source subscription
-  - name: "5.56.92.25:8090"
-    type: http
-    server: 5.56.92.25
-    port: 8090
-    # full params preserved via source subscription
-  - name: "87.248.171.0:49650"
-    type: http
-    server: 87.248.171.0
-    port: 49650
-    # full params preserved via source subscription
-  - name: "77.89.196.202:4153"
-    type: http
-    server: 77.89.196.202
-    port: 4153
-    # full params preserved via source subscription
-  - name: "37.26.136.224:4153"
-    type: http
-    server: 37.26.136.224
-    port: 4153
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "vless-2172698377"
       - "shadowsocks-2169787301"
-      - "vmess-2170337376"
+      - "vless-2171046782"
       - "乌克兰 007"
+      - "丹麦 004"
       - "伊朗 116"
       - "乌克兰 018"
       - "摩尔多瓦 001"
-      - "45.86.86.179:3128"
-      - "5.56.92.25:8090"
-      - "87.248.171.0:49650"
-      - "77.89.196.202:4153"
-      - "37.26.136.224:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

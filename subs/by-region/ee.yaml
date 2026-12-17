@@ -1,16 +1,5 @@
-# 地区-EE | 9 nodes
+# 地区-EE | 5 nodes
 proxies:
-  - name: "vless-2169029010"
-    type: vless
-    server: 31.58.212.10
-    port: 443
-    uuid: "95967c4e-f3ed-441c-b593-1b1e70f6154a"
-    network: "tcp"
-    tls: true
-    servername: "eng.milas.top"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
   - name: "vless-2172052062"
     type: vless
     server: 158.173.197.7
@@ -22,7 +11,18 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2169262621"
+  - name: "vless-2170119116"
+    type: vless
+    server: 31.58.212.10
+    port: 443
+    uuid: "95967c4e-f3ed-441c-b593-1b1e70f6154a"
+    network: "tcp"
+    tls: true
+    servername: "eng.milas.top"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vless-2170491531"
     type: vless
     server: 31.58.212.162
     port: 443
@@ -32,7 +32,7 @@ proxies:
     servername: "eng.milas.top"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
   - name: "📡电报频道:@clashv8"
     type: ss
     server: 5.8.1.2
@@ -47,58 +47,16 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇪🇪_爱沙尼亚 (2)"
-    type: vless
-    server: 5.45.119.170
-    port: 8443
-    uuid: "4859c235-2530-4062-9a0b-ea859cbbf861"
-    tls: true
-    servername: "1.proxy2.us.ci."
-    sni: "1.proxy2.us.ci."
-    skip-cert-verify: false
-    udp: true
-  - name: "🇪🇪_爱沙尼亚"
-    type: vless
-    server: 79.182.72.146
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    tls: true
-    servername: "6eceedt.tr2.safetunn.shop"
-    sni: "6eceedt.tr2.safetunn.shop"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚 (7)"
-    type: vless
-    server: 79.182.72.116
-    port: 443
-    uuid: "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2"
-    tls: true
-    servername: "4cbbbbt.nl28.hopnode.icu"
-    sni: "4cbbbbt.nl28.hopnode.icu"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "176.112.157.20:8080"
-    type: http
-    server: 176.112.157.20
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "vless-2169029010"
       - "vless-2172052062"
-      - "vless-2169262621"
+      - "vless-2170119116"
+      - "vless-2170491531"
       - "📡电报频道:@clashv8"
       - "捷克 003"
-      - "🇪🇪_爱沙尼亚 (2)"
-      - "🇪🇪_爱沙尼亚"
-      - "🇪🇪_爱沙尼亚 (7)"
-      - "176.112.157.20:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

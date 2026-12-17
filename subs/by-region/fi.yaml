@@ -1,4 +1,4 @@
-# 地区-FI | 31 nodes
+# 地区-FI | 19 nodes
 proxies:
   - name: "vless-2171899096"
     type: vless
@@ -7,17 +7,7 @@ proxies:
     uuid: "c57dfe75-f85d-45db-a59a-56ec1563ea84"
     network: "tcp"
     udp: true
-  - name: "vless-2171237898"
-    type: vless
-    server: 95.216.27.15
-    port: 2054
-    uuid: "68015e8f-7a89-458d-88e0-fb31d607c3e0"
-    network: "raw"
-    tls: true
-    servername: "www.google.com"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2171499224"
+  - name: "vless-2169828279"
     type: vless
     server: 107.149.35.16
     port: 52014
@@ -26,6 +16,16 @@ proxies:
     tls: true
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "vless-2167011827"
+    type: vless
+    server: 95.216.27.15
+    port: 2054
+    uuid: "68015e8f-7a89-458d-88e0-fb31d607c3e0"
+    network: "tcp"
+    tls: true
+    servername: "www.google.com"
     udp: true
     client-fingerprint: "chrome"
   - name: "@v2rayng3"
@@ -125,107 +125,30 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "Telegram:@v2rayng3"
-    type: hysteria2
-    server: 31.76.80.69
-    port: 443
-    password: "6aab8efdf13945829ae3699c342be406"
-    tls: false
-    sni: "fiproxy1.lockdwn.com"
-    skip-cert-verify: false
-  - name: "@OutlineReleasedKey #2"
-    type: hysteria2
-    server: 31.76.21.209
-    port: 443
-    password: "KeEPe6sQMHPMhcquOfu2x0nDArSinU2N"
-    tls: false
-    sni: "pine60.gazette.help"
-  - name: "🇫🇮_芬兰"
-    type: vless
-    server: 164.5.225.144
-    port: 443
-    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
-    tls: true
-    servername: "55661dt.nl9.hopnode.icu"
-    sni: "55661dt.nl9.hopnode.icu"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇫🇮_芬兰 (2)"
-    type: vless
-    server: 164.5.225.125
-    port: 443
-    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
-    tls: true
-    servername: "55661dt.nl9.hopnode.icu"
-    sni: "55661dt.nl9.hopnode.icu"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "77.42.95.221:8889"
+  - name: "65.109.231.48:8080"
     type: http
-    server: 77.42.95.221
-    port: 8889
+    server: 65.109.231.48
+    port: 8080
     # full params preserved via source subscription
-  - name: "95.217.167.252:11110"
-    type: socks5
-    server: 95.217.167.252
-    port: 11110
-    # full params preserved via source subscription
-  - name: "65.108.159.129:8081"
+  - name: "65.109.230.25:8080"
     type: http
-    server: 65.108.159.129
-    port: 8081
-    # full params preserved via source subscription
-  - name: "95.216.49.153:80"
-    type: http
-    server: 95.216.49.153
-    port: 80
-    # full params preserved via source subscription
-  - name: "51.195.34.91:10003"
-    type: http
-    server: 51.195.34.91
-    port: 10003
+    server: 65.109.230.25
+    port: 8080
     # full params preserved via source subscription
   - name: "95.216.230.239:80"
     type: http
     server: 95.216.230.239
     port: 80
     # full params preserved via source subscription
-  - name: "95.216.117.50:9050"
-    type: socks5
-    server: 95.216.117.50
-    port: 9050
-    # full params preserved via source subscription
   - name: "31.76.42.91:3128"
     type: http
     server: 31.76.42.91
     port: 3128
     # full params preserved via source subscription
-  - name: "31.77.134.91:3128"
+  - name: "95.217.104.21:17942"
     type: http
-    server: 31.77.134.91
-    port: 3128
-    # full params preserved via source subscription
-  - name: "65.21.186.173:3129"
-    type: http
-    server: 65.21.186.173
-    port: 3129
-    # full params preserved via source subscription
-  - name: "135.181.79.30:8118"
-    type: http
-    server: 135.181.79.30
-    port: 8118
-    # full params preserved via source subscription
-  - name: "51.195.34.91:10009"
-    type: http
-    server: 51.195.34.91
-    port: 10009
-    # full params preserved via source subscription
-  - name: "31.77.134.91:1080"
-    type: socks5
-    server: 31.77.134.91
-    port: 1080
+    server: 95.217.104.21
+    port: 17942
     # full params preserved via source subscription
 
 proxy-groups:
@@ -233,8 +156,8 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2171899096"
-      - "vless-2171237898"
-      - "vless-2171499224"
+      - "vless-2169828279"
+      - "vless-2167011827"
       - "@v2rayng3"
       - "ss-213.176.92.148"
       - "@VPsave"
@@ -246,23 +169,11 @@ proxy-groups:
       - "芬兰 003"
       - "芬兰 004"
       - "芬兰 005"
-      - "Telegram:@v2rayng3"
-      - "@OutlineReleasedKey #2"
-      - "🇫🇮_芬兰"
-      - "🇫🇮_芬兰 (2)"
-      - "77.42.95.221:8889"
-      - "95.217.167.252:11110"
-      - "65.108.159.129:8081"
-      - "95.216.49.153:80"
-      - "51.195.34.91:10003"
+      - "65.109.231.48:8080"
+      - "65.109.230.25:8080"
       - "95.216.230.239:80"
-      - "95.216.117.50:9050"
       - "31.76.42.91:3128"
-      - "31.77.134.91:3128"
-      - "65.21.186.173:3129"
-      - "135.181.79.30:8118"
-      - "51.195.34.91:10009"
-      - "31.77.134.91:1080"
+      - "95.217.104.21:17942"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
