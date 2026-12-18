@@ -1,13 +1,8 @@
-# 地区-PY | 12 nodes
+# 地区-PY | 5 nodes
 proxies:
-  - name: "179.189.219.98:4145"
-    type: socks5
-    server: 179.189.219.98
-    port: 4145
-    # full params preserved via source subscription
-  - name: "181.119.238.58:999"
+  - name: "37.230.58.20:999"
     type: http
-    server: 181.119.238.58
+    server: 37.230.58.20
     port: 999
     # full params preserved via source subscription
   - name: "190.128.228.182:80"
@@ -30,53 +25,16 @@ proxies:
     server: 138.186.63.138
     port: 80
     # full params preserved via source subscription
-  - name: "181.94.197.37:8080"
-    type: http
-    server: 181.94.197.37
-    port: 8080
-    # full params preserved via source subscription
-  - name: "190.128.131.126:8080"
-    type: http
-    server: 190.128.131.126
-    port: 8080
-    # full params preserved via source subscription
-  - name: "181.78.94.23:9991"
-    type: http
-    server: 181.78.94.23
-    port: 9991
-    # full params preserved via source subscription
-  - name: "37.230.57.112:999"
-    type: http
-    server: 37.230.57.112
-    port: 999
-    # full params preserved via source subscription
-  - name: "45.179.193.122:999"
-    type: http
-    server: 45.179.193.122
-    port: 999
-    # full params preserved via source subscription
-  - name: "181.94.197.37:13049"
-    type: socks5
-    server: 181.94.197.37
-    port: 13049
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PY"
     type: url-test
     proxies:
-      - "179.189.219.98:4145"
-      - "181.119.238.58:999"
+      - "37.230.58.20:999"
       - "190.128.228.182:80"
       - "170.83.242.250:999"
       - "181.120.28.228:80"
       - "138.186.63.138:80"
-      - "181.94.197.37:8080"
-      - "190.128.131.126:8080"
-      - "181.78.94.23:9991"
-      - "37.230.57.112:999"
-      - "45.179.193.122:999"
-      - "181.94.197.37:13049"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

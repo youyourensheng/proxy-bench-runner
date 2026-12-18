@@ -1,16 +1,29 @@
-# 地区-JP | 212 nodes
+# 地区-JP | 164 nodes
 proxies:
   - name: "JP VLESS-27 | free-nodes"
     type: vless
     server: 80594c83-d684-48e5-a5fc-ee08fcba622c@104.18.32.1
     port: 443
     # full params preserved via source subscription
-  - name: "hysteria2-2169202648"
+  - name: "hysteria2-2169428472"
+    type: hysteria2
+    server: 8.211.175.236
+    port: 8443
+    password: "u63SxILNwtrQZ7Y1ZrFaZfsA"
+    sni: "bing.com,jp,jp"
+    skip-cert-verify: true
+  - name: "hysteria2-2181555255"
+    type: hysteria2
+    server: 185.184.223.135
+    port: 443
+    password: "9df5fd4683520f3ca1b87bf140efd3e3"
+    skip-cert-verify: true
+  - name: "hysteria2-2162190747"
     type: hysteria2
     server: 129.225.181.46
     port: 8443
     password: "oracle_hy2_pass_2026"
-    sni: "129.225.181.46,jp"
+    sni: "bing.com%25252cjp"
     skip-cert-verify: true
   - name: "shadowsocks-2178648967"
     type: ss
@@ -26,7 +39,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "trojan-2158596865"
+  - name: "trojan-2152930221"
     type: trojan
     server: 94.177.131.173
     port: 443
@@ -34,17 +47,6 @@ proxies:
     sni: "logical-kodiak.otter826.click"
     skip-cert-verify: false
     udp: true
-  - name: "vless-2181972866"
-    type: vless
-    server: 82.47.148.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
   - name: "vless-2176857899"
     type: vless
     server: 82.47.148.25
@@ -56,7 +58,7 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2181821069"
+  - name: "vless-2181581207"
     type: vless
     server: 82.47.148.16
     port: 52014
@@ -67,17 +69,6 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
-  - name: "vless-2181972857"
-    type: vless
-    server: 177.3.88.104
-    port: 46977
-    uuid: "5ace207a-c6e5-4d76-9341-c0726e628fe1"
-    network: "tcp"
-    tls: true
-    servername: "www.amazon.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
   - name: "vless-2161636398"
     type: vless
     server: 103.137.215.121
@@ -100,17 +91,26 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vmess-2178360043"
-    type: vmess
-    server: 82.47.148.24
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "vless-2181972866"
+    type: vless
+    server: 82.47.148.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vless-2170213989"
+    type: vless
+    server: 85.234.83.253
+    port: 443
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    network: "tcp"
+    tls: true
+    servername: "85.234.83.253"
+    skip-cert-verify: true
     udp: true
   - name: "vmess-2180854335"
     type: vmess
@@ -124,9 +124,9 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "vmess-2174593266"
+  - name: "vmess-2181972904"
     type: vmess
-    server: 163.8.44.8
+    server: 82.47.148.8
     port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -134,7 +134,7 @@ proxies:
     network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
-    skip-cert-verify: true
+    skip-cert-verify: false
     udp: true
   - name: "vmess-2179945378"
     type: vmess
@@ -148,10 +148,10 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "vmess-2182709679"
+  - name: "vmess-2178360043"
     type: vmess
-    server: 82.47.148.8
-    port: 1270
+    server: 82.47.148.24
+    port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
@@ -160,10 +160,34 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
+  - name: "vmess-2174593266"
+    type: vmess
+    server: 163.8.44.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
   - name: "vmess-2182709655"
     type: vmess
     server: 82.47.148.15
     port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2182411465"
+    type: vmess
+    server: 82.47.148.26
+    port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
@@ -184,7 +208,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "vmess-2181972894"
+  - name: "vmess-2182411456"
     type: vmess
     server: 82.47.148.35
     port: 1270
@@ -196,53 +220,6 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "hysteria2-2152788660"
-    type: hysteria2
-    server: 8.209.253.145
-    port: 16888
-    password: "Qgzr9bt3Mk1I7JBPePZa1Q=="
-    sni: "8.209.253.145"
-    skip-cert-verify: true
-  - name: "vless-2158696828"
-    type: vless
-    server: 116.206.93.33
-    port: 443
-    uuid: "6860a77e-bade-46f9-a014-07a9d5403e1f"
-    network: "raw"
-    tls: true
-    servername: "www.apple.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2176633115"
-    type: vless
-    server: 38.207.136.179
-    port: 443
-    uuid: "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6"
-    network: "tcp"
-    tls: true
-    servername: "www.apple.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "vmess-2182411465"
-    type: vmess
-    server: 82.47.148.26
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "hysteria2-2181555255"
-    type: hysteria2
-    server: 185.184.223.135
-    port: 443
-    password: "9df5fd4683520f3ca1b87bf140efd3e3"
-    skip-cert-verify: true
   - name: "vmess-2181972851"
     type: vmess
     server: 82.47.148.6
@@ -255,39 +232,51 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "hysteria2-2128485259"
-    type: hysteria2
-    server: 8.211.175.236
-    port: 8443
-    password: "u63SxILNwtrQZ7Y1ZrFaZfsA"
-    sni: "bing.com,jp"
-    skip-cert-verify: true
-  - name: "vless-2046935360"
+  - name: "vless-2164156260"
+    type: vless
+    server: 116.206.93.33
+    port: 443
+    uuid: "6860a77e-bade-46f9-a014-07a9d5403e1f"
+    network: "tcp"
+    tls: true
+    servername: "www.apple.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "vless-2176633115"
+    type: vless
+    server: 38.207.136.179
+    port: 443
+    uuid: "aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6"
+    network: "tcp"
+    tls: true
+    servername: "www.apple.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "shadowsocks-2072887522"
+    type: ss
+    server: 8.216.8.185
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "vless-2056837088"
     type: vless
     server: 158.101.151.157
     port: 443
     uuid: "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a"
-    network: "raw"
+    network: "tcp"
     tls: true
     servername: "www.microsoft.com"
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2129066335"
+  - name: "vless-2050889348"
     type: vless
-    server: 139.162.91.235
+    server: 139.162.91.247
     port: 443
-    uuid: "df11261b-e25e-4dd5-8f41-752e00d53f00"
-    network: "ws"
-    tls: true
-    servername: "itunes.apple.com"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2097913337"
-    type: vless
-    server: 45.76.100.165
-    port: 443
-    uuid: "53427844-5ef5-4030-abbf-ec359c61e81d"
+    uuid: "8cfdacf8-e781-42f0-9872-8d1d22469de5"
     network: "ws"
     tls: true
     servername: "itunes.apple.com"
@@ -303,34 +292,22 @@ proxies:
     servername: "itunes.apple.com"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vmess-2075662561"
-    type: vmess
-    server: 161.33.20.255
-    port: 8880
-    cipher: "auto"
-    uuid: "e0856508-d693-450a-a099-455091dc4f25"
-    alterId: "0"
-    network: "ws"
-    udp: true
-  - name: "shadowsocks-2072887518"
-    type: ss
-    server: 8.216.9.41
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "shadowsocks-2072887492"
-    type: ss
-    server: 8.216.9.190
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-    udp: true
-  - name: "vless-2069911775"
+  - name: "vless-2183558626"
     type: vless
-    server: 139.162.91.182
+    server: 177.3.88.104
+    port: 46977
+    uuid: "5ace207a-c6e5-4d76-9341-c0726e628fe1"
+    network: "tcp"
+    tls: true
+    servername: "www.amazon.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vless-2129066335"
+    type: vless
+    server: 139.162.91.235
     port: 443
-    uuid: "b4ec7f6b-b41e-4018-9f76-19204e138db9"
+    uuid: "df11261b-e25e-4dd5-8f41-752e00d53f00"
     network: "ws"
     tls: true
     servername: "itunes.apple.com"
@@ -346,6 +323,16 @@ proxies:
     servername: "itunes.apple.com"
     udp: true
     client-fingerprint: "chrome"
+  - name: "vless-2097913337"
+    type: vless
+    server: 45.76.100.165
+    port: 443
+    uuid: "53427844-5ef5-4030-abbf-ec359c61e81d"
+    network: "ws"
+    tls: true
+    servername: "itunes.apple.com"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "vless-2041509420"
     type: vless
     server: 139.162.91.137
@@ -356,7 +343,57 @@ proxies:
     servername: "itunes.apple.com"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vmess-2000303127"
+  - name: "vless-2173817975"
+    type: vless
+    server: 5.104.83.202
+    port: 443
+    uuid: "4e4f1f70-5e56-4a76-bb9d-db087f4690c4"
+    network: "ws"
+    tls: true
+    servername: "jp3.yohototo.top"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2075662561"
+    type: vmess
+    server: 161.33.20.255
+    port: 8880
+    cipher: "auto"
+    uuid: "e0856508-d693-450a-a099-455091dc4f25"
+    alterId: "0"
+    network: "ws"
+    udp: true
+  - name: "shadowsocks-2072887561"
+    type: ss
+    server: 8.216.8.176
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "shadowsocks-2072887492"
+    type: ss
+    server: 8.216.9.190
+    port: 5555
+    cipher: "aes-256-gcm"
+    password: "123456"
+    udp: true
+  - name: "shadowsocks-1827146658"
+    type: ss
+    server: 84.247.155.196
+    port: 80
+    cipher: "aes-256-gcm"
+    password: "3eOFeNssde7PYYMv"
+    udp: true
+  - name: "vless-2069911775"
+    type: vless
+    server: 139.162.91.182
+    port: 443
+    uuid: "b4ec7f6b-b41e-4018-9f76-19204e138db9"
+    network: "ws"
+    tls: true
+    servername: "itunes.apple.com"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "vmess-2000299648"
     type: vmess
     server: 141.11.139.102
     port: 32515
@@ -365,11 +402,6 @@ proxies:
     alterId: "0"
     network: "tcp"
     udp: true
-  - name: "@v2rayng3"
-    type: ss
-    server: 84.247.155.196
-    port: 80
-    # full params preserved via source subscription
   - name: "برای"
     type: ss
     server: 47.245.32.129
@@ -385,7 +417,7 @@ proxies:
     server: 47.245.42.226
     port: 5555
     # full params preserved via source subscription
-  - name: "Tel-@ProxyMtAlpha🗼3"
+  - name: "برای"
     type: ss
     server: 47.74.0.207
     port: 5555
@@ -395,7 +427,12 @@ proxies:
     server: 47.74.17.125
     port: 5555
     # full params preserved via source subscription
-  - name: "Tel-@ProxyMtAlpha🗼2"
+  - name: "🇯🇵"
+    type: ss
+    server: 47.74.18.249
+    port: 5555
+    # full params preserved via source subscription
+  - name: "برای"
     type: ss
     server: 47.74.40.77
     port: 5555
@@ -420,6 +457,11 @@ proxies:
     server: 8.209.221.183
     port: 5555
     # full params preserved via source subscription
+  - name: "🇯🇵"
+    type: ss
+    server: 8.209.221.90
+    port: 5555
+    # full params preserved via source subscription
   - name: "برای"
     type: ss
     server: 8.209.222.150
@@ -427,12 +469,7 @@ proxies:
     # full params preserved via source subscription
   - name: "🇯🇵"
     type: ss
-    server: 8.209.236.2
-    port: 5555
-    # full params preserved via source subscription
-  - name: "🇯🇵"
-    type: ss
-    server: 8.209.245.25
+    server: 8.209.249.190
     port: 5555
     # full params preserved via source subscription
   - name: "برای"
@@ -442,7 +479,7 @@ proxies:
     # full params preserved via source subscription
   - name: "🇯🇵"
     type: ss
-    server: 8.211.174.60
+    server: 8.211.130.59
     port: 5555
     # full params preserved via source subscription
   - name: "برای"
@@ -455,14 +492,14 @@ proxies:
     server: 8.216.11.25
     port: 5555
     # full params preserved via source subscription
-  - name: "🇯🇵"
-    type: ss
-    server: 8.216.14.14
-    port: 5555
-    # full params preserved via source subscription
   - name: "برای"
     type: ss
     server: 8.216.14.94
+    port: 5555
+    # full params preserved via source subscription
+  - name: "🇯🇵"
+    type: ss
+    server: 8.216.15.30
     port: 5555
     # full params preserved via source subscription
   - name: "T.me/Vpn_Mafia"
@@ -480,6 +517,16 @@ proxies:
     server: 8.216.16.98
     port: 5555
     # full params preserved via source subscription
+  - name: "🇯🇵"
+    type: ss
+    server: 8.216.17.189
+    port: 5555
+    # full params preserved via source subscription
+  - name: "🇯🇵"
+    type: ss
+    server: 8.216.17.52
+    port: 5555
+    # full params preserved via source subscription
   - name: "برای"
     type: ss
     server: 8.216.17.86
@@ -490,17 +537,12 @@ proxies:
     server: 8.216.18.139
     port: 5555
     # full params preserved via source subscription
-  - name: "🇯🇵"
-    type: ss
-    server: 8.216.18.167
-    port: 5555
-    # full params preserved via source subscription
   - name: "T.me/Vpn_Mafia"
     type: ss
     server: 8.216.18.170
     port: 5555
     # full params preserved via source subscription
-  - name: "Tel-@ProxyMtAlpha🗼"
+  - name: "برای"
     type: ss
     server: 8.216.18.173
     port: 5555
@@ -540,11 +582,6 @@ proxies:
     server: 8.216.6.19
     port: 5555
     # full params preserved via source subscription
-  - name: "🇯🇵"
-    type: ss
-    server: 8.216.6.223
-    port: 5555
-    # full params preserved via source subscription
   - name: "برای"
     type: ss
     server: 8.216.7.10
@@ -560,10 +597,20 @@ proxies:
     server: 8.216.9.151
     port: 5555
     # full params preserved via source subscription
-  - name: "🇯🇵JP-🚀@VPNine1"
-    type: vless
-    server: b0651b2b-9e49-490e-9581-14d0ae09fe1e@my001.dw.sh-cloudflare.sbs
-    port: 18801
+  - name: "🇯🇵"
+    type: ss
+    server: 8.216.9.154
+    port: 5555
+    # full params preserved via source subscription
+  - name: "🇯🇵"
+    type: ss
+    server: 8.216.9.217
+    port: 5555
+    # full params preserved via source subscription
+  - name: "🇯🇵"
+    type: ss
+    server: 8.216.9.42
+    port: 5555
     # full params preserved via source subscription
   - name: "日本 001"
     type: vmess
@@ -941,15 +988,6 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "澳大利亚 019"
-    type: vless
-    server: 43.163.241.110
-    port: 24477
-    uuid: "2bc72bec-0c2a-4c6b-aa9f-138bfce7ba0d"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
   - name: "日本 042"
     type: vless
     server: 14.137.238.40
@@ -996,15 +1034,6 @@ proxies:
     alterId: "0"
     network: "ws"
     tls: true
-    skip-cert-verify: true
-  - name: "捷克 012"
-    type: vmess
-    server: 109.123.230.157
-    port: 80
-    cipher: "auto"
-    uuid: "59517e0b-ae1c-41d3-9c44-c44cea6f7546"
-    alterId: "0"
-    network: "ws"
     skip-cert-verify: true
   - name: "日本 047"
     type: vmess
@@ -1075,15 +1104,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "澳大利亚 026"
-    type: vmess
-    server: 140.83.63.38
-    port: 24445
-    cipher: "auto"
-    uuid: "94c5ef37-4d82-49f9-c624-f01259374a17"
-    alterId: "64"
-    network: "tcp"
-    skip-cert-verify: true
   - name: "日本 054"
     type: vmess
     server: 139.162.125.97
@@ -1102,80 +1122,30 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
-  - name: "@OutlineReleasedKey #1"
-    type: hysteria2
-    server: 38.207.136.9
-    port: 443
-    password: "FuxeHy2_2026Pass"
-    tls: false
-    sni: "jp.fuxe-source.top"
-    skip-cert-verify: true
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #4"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625..."
     type: ss
-    server: 8.216.17.52
+    server: 8.209.245.25
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #5"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #2"
     type: ss
-    server: 8.216.9.154
+    server: 8.216.18.167
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #6"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #3"
     type: ss
-    server: 8.216.9.42
+    server: 8.216.14.14
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
-  - name: "🏳[www.v2nodes.com] ss- #14"
+  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #8"
     type: ss
-    server: 8.216.15.30
+    server: 8.216.6.223
     port: 5555
     cipher: "aes-256-gcm"
     password: "123456"
-  - name: "🏳[www.v2nodes.com] ss- #16"
-    type: ss
-    server: 8.211.130.59
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #10"
-    type: ss
-    server: 8.216.9.217
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #12"
-    type: ss
-    server: 47.74.18.249
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #13"
-    type: ss
-    server: 8.209.249.190
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "🇯🇵[www.v2nodes.com] ss-JP-1625... #14"
-    type: ss
-    server: 8.209.221.90
-    port: 5555
-    cipher: "aes-256-gcm"
-    password: "123456"
-  - name: "日期：12-18"
-    type: vless
-    server: 154.31.112.237
-    port: 26418
-    uuid: "3bc49f62-2cc0-4d2c-90ef-1460b7ca6a01"
-    network: "ws"
-    tls: true
-    servername: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
-    sni: "wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
   - name: "🇯🇵_日本 (6)"
     type: vless
     server: 36.50.84.115
@@ -1224,18 +1194,6 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇯🇵_日本 (13)"
-    type: vless
-    server: 139.162.91.247
-    port: 443
-    uuid: "8cfdacf8-e781-42f0-9872-8d1d22469de5"
-    network: "ws"
-    tls: true
-    servername: "itunes.apple.com"
-    sni: "itunes.apple.com"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
   - name: "🇯🇵_日本 (23)"
     type: vless
     server: 107.148.1.38
@@ -1250,183 +1208,41 @@ proxies:
     client-fingerprint: "chrome"
   - name: "JP - zhuhai.uk"
     type: socks5
-    server: tB4vN7qP:J5rM2xL9@103.248.150.238
-    port: 42000
-    # full params preserved via source subscription
-  - name: "JP - zhuhai.uk"
+    server: 101.36.104.46
+    port: 10808
+  - name: "JP - zhuhai.uk 02"
     type: socks5
-    server: 103.248.150.238
-    port: 42000
-    password: "J5rM2xL9"
-  - name: "43.207.113.167:42804"
+    server: 101.36.104.239
+    port: 10808
+  - name: "116.80.96.104:3172"
     type: http
-    server: 43.207.113.167
-    port: 42804
-    # full params preserved via source subscription
-  - name: "43.207.113.167:34186"
-    type: http
-    server: 43.207.113.167
-    port: 34186
-    # full params preserved via source subscription
-  - name: "43.207.113.167:8787"
-    type: http
-    server: 43.207.113.167
-    port: 8787
-    # full params preserved via source subscription
-  - name: "43.207.113.167:44580"
-    type: http
-    server: 43.207.113.167
-    port: 44580
-    # full params preserved via source subscription
-  - name: "139.162.78.109:3128"
-    type: http
-    server: 139.162.78.109
-    port: 3128
-    # full params preserved via source subscription
-  - name: "8.221.141.88:7500"
-    type: http
-    server: 8.221.141.88
-    port: 7500
-    # full params preserved via source subscription
-  - name: "47.74.46.81:31433"
-    type: http
-    server: 47.74.46.81
-    port: 31433
-    # full params preserved via source subscription
-  - name: "47.74.46.81:50"
-    type: http
-    server: 47.74.46.81
-    port: 50
-    # full params preserved via source subscription
-  - name: "47.91.29.151:4002"
-    type: http
-    server: 47.91.29.151
-    port: 4002
-    # full params preserved via source subscription
-  - name: "8.221.141.88:11"
-    type: http
-    server: 8.221.141.88
-    port: 11
-    # full params preserved via source subscription
-  - name: "8.221.138.111:8045"
-    type: http
-    server: 8.221.138.111
-    port: 8045
-    # full params preserved via source subscription
-  - name: "8.221.138.111:46691"
-    type: http
-    server: 8.221.138.111
-    port: 46691
-    # full params preserved via source subscription
-  - name: "8.221.141.88:4145"
-    type: http
-    server: 8.221.141.88
-    port: 4145
-    # full params preserved via source subscription
-  - name: "8.221.139.222:5060"
-    type: http
-    server: 8.221.139.222
-    port: 5060
-    # full params preserved via source subscription
-  - name: "8.221.138.111:3128"
-    type: http
-    server: 8.221.138.111
-    port: 3128
-    # full params preserved via source subscription
-  - name: "8.221.141.88:3142"
-    type: http
-    server: 8.221.141.88
-    port: 3142
-    # full params preserved via source subscription
-  - name: "47.74.46.81:98"
-    type: http
-    server: 47.74.46.81
-    port: 98
-    # full params preserved via source subscription
-  - name: "47.74.46.81:8047"
-    type: http
-    server: 47.74.46.81
-    port: 8047
-    # full params preserved via source subscription
-  - name: "8.221.138.111:3129"
-    type: http
-    server: 8.221.138.111
-    port: 3129
-    # full params preserved via source subscription
-  - name: "8.221.138.111:8083"
-    type: http
-    server: 8.221.138.111
-    port: 8083
-    # full params preserved via source subscription
-  - name: "8.221.141.88:9098"
-    type: http
-    server: 8.221.141.88
-    port: 9098
-    # full params preserved via source subscription
-  - name: "8.221.141.88:5631"
-    type: http
-    server: 8.221.141.88
-    port: 5631
-    # full params preserved via source subscription
-  - name: "139.162.78.109:8080"
-    type: http
-    server: 139.162.78.109
-    port: 8080
-    # full params preserved via source subscription
-  - name: "116.80.96.100:3172"
-    type: http
-    server: 116.80.96.100
+    server: 116.80.96.104
     port: 3172
+    # full params preserved via source subscription
+  - name: "163.44.126.97:3128"
+    type: http
+    server: 163.44.126.97
+    port: 3128
+    # full params preserved via source subscription
+  - name: "137.220.146.140:20000"
+    type: http
+    server: 137.220.146.140
+    port: 20000
     # full params preserved via source subscription
   - name: "116.80.96.102:3172"
     type: http
     server: 116.80.96.102
     port: 3172
     # full params preserved via source subscription
-  - name: "160.251.142.232:80"
+  - name: "116.80.96.224:3172"
     type: http
-    server: 160.251.142.232
-    port: 80
-    # full params preserved via source subscription
-  - name: "116.80.96.95:3172"
-    type: http
-    server: 116.80.96.95
+    server: 116.80.96.224
     port: 3172
     # full params preserved via source subscription
-  - name: "211.128.96.206:80"
+  - name: "116.80.93.114:3172"
     type: http
-    server: 211.128.96.206
-    port: 80
-    # full params preserved via source subscription
-  - name: "13.230.34.30:80"
-    type: http
-    server: 13.230.34.30
-    port: 80
-    # full params preserved via source subscription
-  - name: "89.116.88.19:80"
-    type: http
-    server: 89.116.88.19
-    port: 80
-    # full params preserved via source subscription
-  - name: "48.210.225.96:80"
-    type: http
-    server: 48.210.225.96
-    port: 80
-    # full params preserved via source subscription
-  - name: "203.99.240.179:80"
-    type: http
-    server: 203.99.240.179
-    port: 80
-    # full params preserved via source subscription
-  - name: "203.99.240.182:80"
-    type: http
-    server: 203.99.240.182
-    port: 80
-    # full params preserved via source subscription
-  - name: "133.232.93.66:80"
-    type: http
-    server: 133.232.93.66
-    port: 80
+    server: 116.80.93.114
+    port: 3172
     # full params preserved via source subscription
   - name: "210.48.237.116:8080"
     type: http
@@ -1458,85 +1274,10 @@ proxies:
     server: 43.251.117.226
     port: 45787
     # full params preserved via source subscription
-  - name: "45.43.60.220:8080"
+  - name: "61.118.38.234:5678"
     type: http
-    server: 45.43.60.220
-    port: 8080
-    # full params preserved via source subscription
-  - name: "152.69.202.88:1080"
-    type: socks5
-    server: 152.69.202.88
-    port: 1080
-    # full params preserved via source subscription
-  - name: "172.104.107.194:8080"
-    type: http
-    server: 172.104.107.194
-    port: 8080
-    # full params preserved via source subscription
-  - name: "5.181.178.46:8080"
-    type: http
-    server: 5.181.178.46
-    port: 8080
-    # full params preserved via source subscription
-  - name: "103.142.141.71:80"
-    type: http
-    server: 103.142.141.71
-    port: 80
-    # full params preserved via source subscription
-  - name: "160.16.105.145:8080"
-    type: http
-    server: 160.16.105.145
-    port: 8080
-    # full params preserved via source subscription
-  - name: "172.104.80.244:8080"
-    type: http
-    server: 172.104.80.244
-    port: 8080
-    # full params preserved via source subscription
-  - name: "132.226.7.23:30277"
-    type: socks5
-    server: 132.226.7.23
-    port: 30277
-    # full params preserved via source subscription
-  - name: "218.41.170.110:20000"
-    type: http
-    server: 218.41.170.110
-    port: 20000
-    # full params preserved via source subscription
-  - name: "203.78.235.132:3128"
-    type: http
-    server: 203.78.235.132
-    port: 3128
-    # full params preserved via source subscription
-  - name: "47.79.33.142:3129"
-    type: http
-    server: 47.79.33.142
-    port: 3129
-    # full params preserved via source subscription
-  - name: "8.209.255.13:3129"
-    type: http
-    server: 8.209.255.13
-    port: 3129
-    # full params preserved via source subscription
-  - name: "101.36.104.46:10808"
-    type: socks5
-    server: 101.36.104.46
-    port: 10808
-    # full params preserved via source subscription
-  - name: "138.3.218.141:54261"
-    type: socks5
-    server: 138.3.218.141
-    port: 54261
-    # full params preserved via source subscription
-  - name: "43.163.197.253:8118"
-    type: http
-    server: 43.163.197.253
-    port: 8118
-    # full params preserved via source subscription
-  - name: "103.68.185.25:32650"
-    type: http
-    server: 103.68.185.25
-    port: 32650
+    server: 61.118.38.234
+    port: 5678
     # full params preserved via source subscription
 
 proxy-groups:
@@ -1544,70 +1285,75 @@ proxy-groups:
     type: url-test
     proxies:
       - "JP VLESS-27 | free-nodes"
-      - "hysteria2-2169202648"
+      - "hysteria2-2169428472"
+      - "hysteria2-2181555255"
+      - "hysteria2-2162190747"
       - "shadowsocks-2178648967"
       - "shadowsocks-2170321900"
-      - "trojan-2158596865"
-      - "vless-2181972866"
+      - "trojan-2152930221"
       - "vless-2176857899"
-      - "vless-2181821069"
-      - "vless-2181972857"
+      - "vless-2181581207"
       - "vless-2161636398"
       - "vless-2181972867"
-      - "vmess-2178360043"
+      - "vless-2181972866"
+      - "vless-2170213989"
       - "vmess-2180854335"
-      - "vmess-2174593266"
+      - "vmess-2181972904"
       - "vmess-2179945378"
-      - "vmess-2182709679"
+      - "vmess-2178360043"
+      - "vmess-2174593266"
       - "vmess-2182709655"
-      - "vmess-2182709656"
-      - "vmess-2181972894"
-      - "hysteria2-2152788660"
-      - "vless-2158696828"
-      - "vless-2176633115"
       - "vmess-2182411465"
-      - "hysteria2-2181555255"
+      - "vmess-2182709656"
+      - "vmess-2182411456"
       - "vmess-2181972851"
-      - "hysteria2-2128485259"
-      - "vless-2046935360"
-      - "vless-2129066335"
-      - "vless-2097913337"
+      - "vless-2164156260"
+      - "vless-2176633115"
+      - "shadowsocks-2072887522"
+      - "vless-2056837088"
+      - "vless-2050889348"
       - "vless-2107276051"
-      - "vmess-2075662561"
-      - "shadowsocks-2072887518"
-      - "shadowsocks-2072887492"
-      - "vless-2069911775"
+      - "vless-2183558626"
+      - "vless-2129066335"
       - "vless-2041509429"
+      - "vless-2097913337"
       - "vless-2041509420"
-      - "vmess-2000303127"
-      - "@v2rayng3"
+      - "vless-2173817975"
+      - "vmess-2075662561"
+      - "shadowsocks-2072887561"
+      - "shadowsocks-2072887492"
+      - "shadowsocks-1827146658"
+      - "vless-2069911775"
+      - "vmess-2000299648"
       - "برای"
       - "برای"
       - "برای"
-      - "Tel-@ProxyMtAlpha🗼3"
+      - "برای"
       - "@VPsave"
-      - "Tel-@ProxyMtAlpha🗼2"
+      - "🇯🇵"
       - "برای"
       - "برای"
       - "برای"
       - "برای"
       - "برای"
       - "🇯🇵"
+      - "برای"
       - "🇯🇵"
       - "برای"
       - "🇯🇵"
       - "برای"
       - "@v2rayyng7Irancell💛"
-      - "🇯🇵"
-      - "برای"
-      - "T.me/Vpn_Mafia"
-      - "T.me/Vpn_Mafia"
-      - "برای"
-      - "برای"
       - "برای"
       - "🇯🇵"
       - "T.me/Vpn_Mafia"
-      - "Tel-@ProxyMtAlpha🗼"
+      - "T.me/Vpn_Mafia"
+      - "برای"
+      - "🇯🇵"
+      - "🇯🇵"
+      - "برای"
+      - "برای"
+      - "T.me/Vpn_Mafia"
+      - "برای"
       - "برای"
       - "برای"
       - "برای"
@@ -1615,11 +1361,12 @@ proxy-groups:
       - "برای"
       - "ZikkOVpnBot"
       - "@v2rayyng7Irancell💛"
-      - "🇯🇵"
       - "برای"
       - "T.me/Vpn_Mafia"
       - "برای"
-      - "🇯🇵JP-🚀@VPNine1"
+      - "🇯🇵"
+      - "🇯🇵"
+      - "🇯🇵"
       - "日本 001"
       - "日本 002"
       - "日本 003"
@@ -1663,13 +1410,11 @@ proxy-groups:
       - "澳大利亚 015"
       - "日本 039"
       - "日本 041"
-      - "澳大利亚 019"
       - "日本 042"
       - "日本 043"
       - "日本 044"
       - "日本 045"
       - "日本 046"
-      - "捷克 012"
       - "日本 047"
       - "日本 048"
       - "日本 049"
@@ -1677,84 +1422,32 @@ proxy-groups:
       - "日本 051"
       - "日本 052"
       - "日本 053"
-      - "澳大利亚 026"
       - "日本 054"
       - "日本 055"
-      - "@OutlineReleasedKey #1"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #4"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #5"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #6"
-      - "🏳[www.v2nodes.com] ss- #14"
-      - "🏳[www.v2nodes.com] ss- #16"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #10"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #12"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #13"
-      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #14"
-      - "日期：12-18"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625..."
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #2"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #3"
+      - "🇯🇵[www.v2nodes.com] ss-JP-1625... #8"
       - "🇯🇵_日本 (6)"
       - "🇯🇵_日本 (7)"
       - "🇯🇵_日本 (8)"
       - "🇯🇵_日本 (9)"
-      - "🇯🇵_日本 (13)"
       - "🇯🇵_日本 (23)"
       - "JP - zhuhai.uk"
-      - "JP - zhuhai.uk"
-      - "43.207.113.167:42804"
-      - "43.207.113.167:34186"
-      - "43.207.113.167:8787"
-      - "43.207.113.167:44580"
-      - "139.162.78.109:3128"
-      - "8.221.141.88:7500"
-      - "47.74.46.81:31433"
-      - "47.74.46.81:50"
-      - "47.91.29.151:4002"
-      - "8.221.141.88:11"
-      - "8.221.138.111:8045"
-      - "8.221.138.111:46691"
-      - "8.221.141.88:4145"
-      - "8.221.139.222:5060"
-      - "8.221.138.111:3128"
-      - "8.221.141.88:3142"
-      - "47.74.46.81:98"
-      - "47.74.46.81:8047"
-      - "8.221.138.111:3129"
-      - "8.221.138.111:8083"
-      - "8.221.141.88:9098"
-      - "8.221.141.88:5631"
-      - "139.162.78.109:8080"
-      - "116.80.96.100:3172"
+      - "JP - zhuhai.uk 02"
+      - "116.80.96.104:3172"
+      - "163.44.126.97:3128"
+      - "137.220.146.140:20000"
       - "116.80.96.102:3172"
-      - "160.251.142.232:80"
-      - "116.80.96.95:3172"
-      - "211.128.96.206:80"
-      - "13.230.34.30:80"
-      - "89.116.88.19:80"
-      - "48.210.225.96:80"
-      - "203.99.240.179:80"
-      - "203.99.240.182:80"
-      - "133.232.93.66:80"
+      - "116.80.96.224:3172"
+      - "116.80.93.114:3172"
       - "210.48.237.116:8080"
       - "8.209.246.166:8888"
       - "210.148.141.4:8080"
       - "61.118.38.234:60808"
       - "223.135.172.52:20000"
       - "43.251.117.226:45787"
-      - "45.43.60.220:8080"
-      - "152.69.202.88:1080"
-      - "172.104.107.194:8080"
-      - "5.181.178.46:8080"
-      - "103.142.141.71:80"
-      - "160.16.105.145:8080"
-      - "172.104.80.244:8080"
-      - "132.226.7.23:30277"
-      - "218.41.170.110:20000"
-      - "203.78.235.132:3128"
-      - "47.79.33.142:3129"
-      - "8.209.255.13:3129"
-      - "101.36.104.46:10808"
-      - "138.3.218.141:54261"
-      - "43.163.197.253:8118"
-      - "103.68.185.25:32650"
+      - "61.118.38.234:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

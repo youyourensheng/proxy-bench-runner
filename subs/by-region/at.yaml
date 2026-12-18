@@ -1,4 +1,4 @@
-# 地区-AT | 17 nodes
+# 地区-AT | 10 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -20,7 +20,7 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
-  - name: "@Selinc"
+  - name: "🇦🇹"
     type: ss
     server: 152.53.1.57
     port: 8388
@@ -28,6 +28,16 @@ proxies:
   - name: "🇦🇹17"
     type: ss
     server: 31.77.117.18
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇦🇹246392"
+    type: ss
+    server: 31.77.117.18
+    port: 199991
+    # full params preserved via source subscription
+  - name: "@proxy_online_net"
+    type: ss
+    server: 31.77.117.9
     port: 19999
     # full params preserved via source subscription
   - name: "罗马尼亚 005"
@@ -49,68 +59,6 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "欧洲 004"
-    type: vmess
-    server: 154.47.19.45
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "荷兰 043"
-    type: vless
-    server: 193.219.97.198
-    port: 443
-    uuid: "99c5b713-dedf-4a10-8070-916ff3f49b0e"
-    network: "ws"
-    tls: true
-    servername: "fs.qicai99.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇦🇹_奥地利"
-    type: vless
-    server: 138.124.210.73
-    port: 443
-    uuid: "04bceda2-98aa-4de4-bdf5-868773e552bb"
-    tls: true
-    servername: "cdn.external.exit68.eclipsecore.is"
-    sni: "cdn.external.exit68.eclipsecore.is"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "ios"
-  - name: "62.99.138.162:80"
-    type: http
-    server: 62.99.138.162
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
-    port: 80
-    # full params preserved via source subscription
-  - name: "90.146.196.18:8080"
-    type: http
-    server: 90.146.196.18
-    port: 8080
-    # full params preserved via source subscription
-  - name: "194.182.187.78:3128"
-    type: http
-    server: 194.182.187.78
-    port: 3128
-    # full params preserved via source subscription
-  - name: "194.182.187.78:1080"
-    type: socks5
-    server: 194.182.187.78
-    port: 1080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
@@ -120,19 +68,12 @@ proxy-groups:
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "@Selinc"
+      - "🇦🇹"
       - "🇦🇹17"
+      - "🇦🇹246392"
+      - "@proxy_online_net"
       - "罗马尼亚 005"
       - "欧洲 002"
-      - "欧洲 004"
-      - "荷兰 043"
-      - "🇦🇹_奥地利"
-      - "62.99.138.162:80"
-      - "213.143.113.82:80"
-      - "213.33.126.130:80"
-      - "90.146.196.18:8080"
-      - "194.182.187.78:3128"
-      - "194.182.187.78:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

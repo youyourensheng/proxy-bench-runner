@@ -1,6 +1,6 @@
-# 地区-IE | 47 nodes
+# 地区-IE | 56 nodes
 proxies:
-  - name: "vless-2180369046"
+  - name: "vless-2179118278"
     type: vless
     server: 185.204.92.7
     port: 52014
@@ -10,7 +10,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
+    client-fingerprint: "chrome"
   - name: "vless-2176493948"
     type: vless
     server: 185.204.92.16
@@ -45,9 +45,38 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
+  - name: "vmess-2183414909"
+    type: vmess
+    server: 185.204.92.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2172650380"
+    type: vmess
+    server: 149.34.243.244
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
   - name: "@vmesskhodam"
     type: ss
     server: 3.254.102.136
+    port: 443
+    # full params preserved via source subscription
+  - name: "13943@proxy_online_net"
+    type: ss
+    server: 3.250.78.235
     port: 443
     # full params preserved via source subscription
   - name: "@meliproxyy"
@@ -55,19 +84,24 @@ proxies:
     server: 54.155.125.202
     port: 443
     # full params preserved via source subscription
-  - name: "🇩🇪"
-    type: ss
-    server: 54.194.98.102
-    port: 443
-    # full params preserved via source subscription
-  - name: "🇩🇪05"
+  - name: "🇩🇪14"
     type: ss
     server: 54.75.68.43
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇮🇪IE-🚀@VPNine1"
+    type: ss
+    server: 63.35.162.253
     port: 443
     # full params preserved via source subscription
   - name: "Channel"
     type: ss
     server: 108.129.118.103
+    port: 443
+    # full params preserved via source subscription
+  - name: "13933@proxy_online_net"
+    type: ss
+    server: 108.129.166.24
     port: 443
     # full params preserved via source subscription
   - name: "13906@proxy_online_net"
@@ -80,7 +114,12 @@ proxies:
     server: 3.250.33.119
     port: 443
     # full params preserved via source subscription
-  - name: "@vasl_bashim"
+  - name: "13932@proxy_online_net"
+    type: ss
+    server: 3.250.68.83
+    port: 443
+    # full params preserved via source subscription
+  - name: "@V2rayNPVTConfig"
     type: ss
     server: 3.251.64.206
     port: 443
@@ -135,9 +174,19 @@ proxies:
     server: 52.215.77.131
     port: 443
     # full params preserved via source subscription
+  - name: "13930@proxy_online_net"
+    type: ss
+    server: 54.194.31.254
+    port: 443
+    # full params preserved via source subscription
   - name: "@mehrosaboran"
     type: ss
     server: 54.194.37.36
+    port: 443
+    # full params preserved via source subscription
+  - name: "@V2ray_Alpha🧶"
+    type: ss
+    server: 54.194.98.102
     port: 443
     # full params preserved via source subscription
   - name: "@mehrosaboran"
@@ -168,6 +217,41 @@ proxies:
   - name: "@ghand_sheken"
     type: ss
     server: 63.35.163.200
+    port: 443
+    # full params preserved via source subscription
+  - name: "13934@proxy_online_net"
+    type: ss
+    server: 54.247.42.13
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇮🇪IE-🚀@VPNine1"
+    type: ss
+    server: 54.77.246.189
+    port: 443
+    # full params preserved via source subscription
+  - name: "13954@proxy_online_net"
+    type: ss
+    server: 54.247.16.233
+    port: 443
+    # full params preserved via source subscription
+  - name: "13946@proxy_online_net"
+    type: ss
+    server: 3.250.41.2
+    port: 443
+    # full params preserved via source subscription
+  - name: "13931@proxy_online_net"
+    type: ss
+    server: 46.137.39.8
+    port: 443
+    # full params preserved via source subscription
+  - name: "13940@proxy_online_net"
+    type: ss
+    server: 3.250.10.240
+    port: 443
+    # full params preserved via source subscription
+  - name: "13948@proxy_online_net"
+    type: ss
+    server: 3.252.202.155
     port: 443
     # full params preserved via source subscription
   - name: "ss-52.236.66.41"
@@ -239,62 +323,28 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "保加利亚 002"
-    type: vmess
-    server: 149.34.243.244
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "爱尔兰 004"
-    type: vmess
-    server: 185.108.128.57
-    port: 30000
-    cipher: "auto"
-    uuid: "5aab3936-16d7-4377-8c33-0d77f2d295ee"
-    alterId: "64"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "IE_speednode_0009"
-    type: http
-    server: 34.249.214.108
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-  - name: "IE_speednode_0010"
-    type: http
-    server: 18.200.158.139
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
-  - name: "45.94.73.133:8080"
-    type: http
-    server: 45.94.73.133
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "vless-2180369046"
+      - "vless-2179118278"
       - "vless-2176493948"
       - "vmess-2179705706"
       - "vmess-2181958729"
+      - "vmess-2183414909"
+      - "vmess-2172650380"
       - "@vmesskhodam"
+      - "13943@proxy_online_net"
       - "@meliproxyy"
-      - "🇩🇪"
-      - "🇩🇪05"
+      - "🇩🇪14"
+      - "🇮🇪IE-🚀@VPNine1"
       - "Channel"
+      - "13933@proxy_online_net"
       - "13906@proxy_online_net"
       - "@bored_vpn"
-      - "@vasl_bashim"
+      - "13932@proxy_online_net"
+      - "@V2rayNPVTConfig"
       - "🇩🇪18@shadowsockskeys"
       - "@mehrosaboran"
       - "@appsooner"
@@ -305,13 +355,22 @@ proxy-groups:
       - "@Shh_Proxy-New¹⁰"
       - "🇮🇪"
       - "🇩🇪15@shadowsockskeys"
+      - "13930@proxy_online_net"
       - "@mehrosaboran"
+      - "@V2ray_Alpha🧶"
       - "@mehrosaboran"
       - "🇩🇪"
       - "@V2ray_Alpha🌝"
       - "خرید"
       - "@v2ray313"
       - "@ghand_sheken"
+      - "13934@proxy_online_net"
+      - "🇮🇪IE-🚀@VPNine1"
+      - "13954@proxy_online_net"
+      - "13946@proxy_online_net"
+      - "13931@proxy_online_net"
+      - "13940@proxy_online_net"
+      - "13948@proxy_online_net"
       - "ss-52.236.66.41"
       - "YFZ"
       - "@V2rayLs"
@@ -325,11 +384,6 @@ proxy-groups:
       - "@V2rayLs"
       - "@confiig_hub"
       - "爱尔兰 001"
-      - "保加利亚 002"
-      - "爱尔兰 004"
-      - "IE_speednode_0009"
-      - "IE_speednode_0010"
-      - "45.94.73.133:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
