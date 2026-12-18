@@ -1,6 +1,6 @@
-# 地区-ES | 34 nodes
+# 地区-ES | 32 nodes
 proxies:
-  - name: "🇪🇸"
+  - name: "@ghand_sheken"
     type: ss
     server: 108.181.121.170
     port: 443
@@ -10,9 +10,19 @@ proxies:
     server: 140.174.184.5
     port: 8388
     # full params preserved via source subscription
-  - name: "🇪🇸"
+  - name: "🇪🇸05"
+    type: ss
+    server: 93.177.115.72
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@vpnsal"
     type: ss
     server: 93.177.115.81
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇪🇸"
+    type: ss
+    server: 93.177.115.9
     port: 19999
     # full params preserved via source subscription
   - name: "西班牙 001"
@@ -70,32 +80,48 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇪🇸[www.v2nodes.com] ss-ES-1625... #1"
+  - name: "🇪🇸 西班牙 | ESP"
+    type: vmess
+    server: 151.247.78.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "ProxyPool | 🇪🇸 西班牙 | ESP"
     type: ss
-    server: 93.177.115.9
+    server: 93.177.115.18
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇪🇸 西班牙 | ESP"
-    type: vless
-    server: 93.177.115.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
   - name: "🇪🇸 西班牙 | ESP 2"
-    type: vless
-    server: 93.177.115.43
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
+    type: vmess
+    server: 151.247.78.24
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
     tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇪🇸 西班牙 | ESP 3"
+    type: ss
+    server: 93.177.115.45
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇪🇸 西班牙 | ESP 4"
+    type: vmess
+    server: 93.177.115.78
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
   - name: "🇪🇸_西班牙"
     type: ss
     server: 62.93.179.119
@@ -114,69 +140,29 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "15.217.214.40:12345"
+  - name: "15.217.107.97:34307"
     type: http
-    server: 15.217.214.40
-    port: 12345
+    server: 15.217.107.97
+    port: 34307
     # full params preserved via source subscription
-  - name: "35.43.85.195:35582"
+  - name: "15.217.107.97:46661"
     type: http
-    server: 35.43.85.195
-    port: 35582
+    server: 15.217.107.97
+    port: 46661
     # full params preserved via source subscription
-  - name: "35.43.85.195:39650"
+  - name: "15.217.107.97:28257"
     type: http
-    server: 35.43.85.195
-    port: 39650
-    # full params preserved via source subscription
-  - name: "35.43.85.195:23943"
-    type: http
-    server: 35.43.85.195
-    port: 23943
-    # full params preserved via source subscription
-  - name: "35.43.85.195:10957"
-    type: http
-    server: 35.43.85.195
-    port: 10957
-    # full params preserved via source subscription
-  - name: "35.43.85.195:54768"
-    type: http
-    server: 35.43.85.195
-    port: 54768
-    # full params preserved via source subscription
-  - name: "15.217.214.40:2648"
-    type: http
-    server: 15.217.214.40
-    port: 2648
-    # full params preserved via source subscription
-  - name: "35.43.85.195:7739"
-    type: http
-    server: 35.43.85.195
-    port: 7739
-    # full params preserved via source subscription
-  - name: "35.43.85.195:51664"
-    type: http
-    server: 35.43.85.195
-    port: 51664
-    # full params preserved via source subscription
-  - name: "35.43.85.195:48846"
-    type: http
-    server: 35.43.85.195
-    port: 48846
-    # full params preserved via source subscription
-  - name: "80.78.128.94:8080"
-    type: http
-    server: 80.78.128.94
-    port: 8080
+    server: 15.217.107.97
+    port: 28257
     # full params preserved via source subscription
   - name: "195.114.209.50:80"
     type: http
     server: 195.114.209.50
     port: 80
     # full params preserved via source subscription
-  - name: "82.165.14.250:3128"
+  - name: "45.13.185.217:3128"
     type: http
-    server: 82.165.14.250
+    server: 45.13.185.217
     port: 3128
     # full params preserved via source subscription
   - name: "37.10.74.41:8080"
@@ -184,10 +170,30 @@ proxies:
     server: 37.10.74.41
     port: 8080
     # full params preserved via source subscription
+  - name: "83.56.15.57:5678"
+    type: socks5
+    server: 83.56.15.57
+    port: 5678
+    # full params preserved via source subscription
+  - name: "90.161.220.67:3128"
+    type: http
+    server: 90.161.220.67
+    port: 3128
+    # full params preserved via source subscription
   - name: "79.116.43.39:80"
     type: http
     server: 79.116.43.39
     port: 80
+    # full params preserved via source subscription
+  - name: "45.136.34.161:12350"
+    type: http
+    server: 45.136.34.161
+    port: 12350
+    # full params preserved via source subscription
+  - name: "185.44.232.30:53281"
+    type: http
+    server: 185.44.232.30
+    port: 53281
     # full params preserved via source subscription
   - name: "178.33.162.89:58574"
     type: http
@@ -204,23 +210,15 @@ proxies:
     server: 81.0.63.214
     port: 8080
     # full params preserved via source subscription
-  - name: "185.103.181.2:8080"
-    type: http
-    server: 185.103.181.2
-    port: 8080
-    # full params preserved via source subscription
-  - name: "188.240.192.92:8090"
-    type: http
-    server: 188.240.192.92
-    port: 8090
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "🇪🇸"
+      - "@ghand_sheken"
       - "configprxy"
+      - "🇪🇸05"
+      - "@vpnsal"
       - "🇪🇸"
       - "西班牙 001"
       - "乌克兰 002"
@@ -228,31 +226,27 @@ proxy-groups:
       - "法国 024"
       - "法国 075"
       - "西班牙 003"
-      - "🇪🇸[www.v2nodes.com] ss-ES-1625... #1"
       - "🇪🇸 西班牙 | ESP"
+      - "ProxyPool | 🇪🇸 西班牙 | ESP"
       - "🇪🇸 西班牙 | ESP 2"
+      - "🇪🇸 西班牙 | ESP 3"
+      - "🇪🇸 西班牙 | ESP 4"
       - "🇪🇸_西班牙"
       - "🇪🇸_西班牙 (2)"
-      - "15.217.214.40:12345"
-      - "35.43.85.195:35582"
-      - "35.43.85.195:39650"
-      - "35.43.85.195:23943"
-      - "35.43.85.195:10957"
-      - "35.43.85.195:54768"
-      - "15.217.214.40:2648"
-      - "35.43.85.195:7739"
-      - "35.43.85.195:51664"
-      - "35.43.85.195:48846"
-      - "80.78.128.94:8080"
+      - "15.217.107.97:34307"
+      - "15.217.107.97:46661"
+      - "15.217.107.97:28257"
       - "195.114.209.50:80"
-      - "82.165.14.250:3128"
+      - "45.13.185.217:3128"
       - "37.10.74.41:8080"
+      - "83.56.15.57:5678"
+      - "90.161.220.67:3128"
       - "79.116.43.39:80"
+      - "45.136.34.161:12350"
+      - "185.44.232.30:53281"
       - "178.33.162.89:58574"
       - "188.164.199.199:36938"
       - "81.0.63.214:8080"
-      - "185.103.181.2:8080"
-      - "188.240.192.92:8090"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

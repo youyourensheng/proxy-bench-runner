@@ -1,16 +1,5 @@
-# 地区-LV | 9 nodes
+# 地区-LV | 14 nodes
 proxies:
-  - name: "vless-2169888556"
-    type: vless
-    server: 87.82.206.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
   - name: "ss-109.248.148.141"
     type: ss
     server: 109.248.148.141
@@ -37,29 +26,59 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "31.170.18.129:4153"
-    type: socks5
-    server: 31.170.18.129
-    port: 4153
-    # full params preserved via source subscription
-  - name: "31.170.19.1:4153"
-    type: socks5
-    server: 31.170.19.1
-    port: 4153
-    # full params preserved via source subscription
-  - name: "31.170.19.4:4153"
+  - name: "77.38.244.214:80"
     type: http
-    server: 31.170.19.4
-    port: 4153
+    server: 77.38.244.214
+    port: 80
+    # full params preserved via source subscription
+  - name: "31.58.171.182:3128"
+    type: http
+    server: 31.58.171.182
+    port: 3128
+    # full params preserved via source subscription
+  - name: "31.58.171.182:8081"
+    type: http
+    server: 31.58.171.182
+    port: 8081
     # full params preserved via source subscription
   - name: "31.170.17.141:4153"
     type: socks5
     server: 31.170.17.141
     port: 4153
     # full params preserved via source subscription
-  - name: "195.13.182.211:8080"
+  - name: "195.13.182.212:443"
     type: socks5
-    server: 195.13.182.211
+    server: 195.13.182.212
+    port: 443
+    # full params preserved via source subscription
+  - name: "195.13.182.210:20612"
+    type: http
+    server: 195.13.182.210
+    port: 20612
+    # full params preserved via source subscription
+  - name: "31.170.17.225:4153"
+    type: http
+    server: 31.170.17.225
+    port: 4153
+    # full params preserved via source subscription
+  - name: "195.13.182.212:20612"
+    type: http
+    server: 195.13.182.212
+    port: 20612
+    # full params preserved via source subscription
+  - name: "195.13.182.212:8080"
+    type: socks5
+    server: 195.13.182.212
+    port: 8080
+    # full params preserved via source subscription
+  - name: "195.13.182.210:443"
+    type: socks5
+    server: 195.13.182.210
+    port: 443
+    # full params preserved via source subscription
+  - name: "195.13.182.210:8080"
+    type: socks5
+    server: 195.13.182.210
     port: 8080
     # full params preserved via source subscription
 
@@ -67,15 +86,20 @@ proxy-groups:
   - name: "地区-LV"
     type: url-test
     proxies:
-      - "vless-2169888556"
       - "ss-109.248.148.141"
       - "拉脱维亚 001"
       - "🇱🇻_拉脱维亚"
-      - "31.170.18.129:4153"
-      - "31.170.19.1:4153"
-      - "31.170.19.4:4153"
+      - "77.38.244.214:80"
+      - "31.58.171.182:3128"
+      - "31.58.171.182:8081"
       - "31.170.17.141:4153"
-      - "195.13.182.211:8080"
+      - "195.13.182.212:443"
+      - "195.13.182.210:20612"
+      - "31.170.17.225:4153"
+      - "195.13.182.212:20612"
+      - "195.13.182.212:8080"
+      - "195.13.182.210:443"
+      - "195.13.182.210:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

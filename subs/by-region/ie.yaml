@@ -1,6 +1,6 @@
-# 地区-IE | 50 nodes
+# 地区-IE | 49 nodes
 proxies:
-  - name: "vmess-2174518167"
+  - name: "vmess-2176194004"
     type: vmess
     server: 185.204.92.17
     port: 1270
@@ -10,8 +10,19 @@ proxies:
     network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
-    skip-cert-verify: true
+    skip-cert-verify: false
     udp: true
+  - name: "vless-2178648985"
+    type: vless
+    server: 185.204.92.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "vless-2176493948"
     type: vless
     server: 185.204.92.16
@@ -28,16 +39,6 @@ proxies:
     server: 3.254.102.136
     port: 443
     # full params preserved via source subscription
-  - name: "🇩🇪08"
-    type: ss
-    server: 176.34.155.68
-    port: 443
-    # full params preserved via source subscription
-  - name: "🇩🇪06"
-    type: ss
-    server: 34.247.81.221
-    port: 443
-    # full params preserved via source subscription
   - name: "🇩🇪01"
     type: ss
     server: 54.155.125.202
@@ -51,6 +52,11 @@ proxies:
   - name: "@v2ray_phoenix"
     type: ss
     server: 108.130.57.172
+    port: 443
+    # full params preserved via source subscription
+  - name: "13906@proxy_online_net"
+    type: ss
+    server: 176.34.155.68
     port: 443
     # full params preserved via source subscription
   - name: "@bored_vpn"
@@ -183,7 +189,7 @@ proxies:
     server: 74.234.59.81
     port: 443
     # full params preserved via source subscription
-  - name: "ss-168.63.59.158"
+  - name: "Tel-@ProxyMtAlpha♥️11"
     type: ss
     server: 168.63.59.158
     port: 443
@@ -279,24 +285,19 @@ proxies:
     server: 45.94.73.133
     port: 8080
     # full params preserved via source subscription
-  - name: "137.135.187.185:80"
-    type: http
-    server: 137.135.187.185
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "vmess-2174518167"
+      - "vmess-2176194004"
+      - "vless-2178648985"
       - "vless-2176493948"
       - "@vmesskhodam"
-      - "🇩🇪08"
-      - "🇩🇪06"
       - "🇩🇪01"
       - "@bored_vpn"
       - "@v2ray_phoenix"
+      - "13906@proxy_online_net"
       - "@bored_vpn"
       - "@mehrosaboran"
       - "@appsooner"
@@ -323,7 +324,7 @@ proxy-groups:
       - "ss-52.236.66.41"
       - "YFZ"
       - "@V2rayLs"
-      - "ss-168.63.59.158"
+      - "Tel-@ProxyMtAlpha♥️11"
       - "Channel"
       - "@appsooner"
       - "@cnetvpn"
@@ -338,7 +339,6 @@ proxy-groups:
       - "IE_speednode_0009"
       - "IE_speednode_0010"
       - "45.94.73.133:8080"
-      - "137.135.187.185:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

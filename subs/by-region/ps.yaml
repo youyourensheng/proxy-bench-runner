@@ -1,64 +1,46 @@
-# 地区-PS | 9 nodes
+# 地区-PS | 6 nodes
 proxies:
-  - name: "103.231.105.158:4145"
+  - name: "93.184.9.9:1080"
     type: socks5
-    server: 103.231.105.158
-    port: 4145
+    server: 93.184.9.9
+    port: 1080
     # full params preserved via source subscription
-  - name: "213.6.68.210:4145"
-    type: socks5
-    server: 213.6.68.210
-    port: 4145
-    # full params preserved via source subscription
-  - name: "178.214.80.12:1976"
+  - name: "213.6.249.37:19000"
     type: http
-    server: 178.214.80.12
-    port: 1976
-    # full params preserved via source subscription
-  - name: "84.242.51.241:4145"
-    type: http
-    server: 84.242.51.241
-    port: 4145
+    server: 213.6.249.37
+    port: 19000
     # full params preserved via source subscription
   - name: "213.6.232.222:1080"
     type: socks5
     server: 213.6.232.222
     port: 1080
     # full params preserved via source subscription
-  - name: "185.33.170.165:9999"
-    type: http
-    server: 185.33.170.165
-    port: 9999
+  - name: "213.6.193.82:1080"
+    type: socks5
+    server: 213.6.193.82
+    port: 1080
     # full params preserved via source subscription
-  - name: "185.33.170.233:9999"
-    type: http
-    server: 185.33.170.233
-    port: 9999
+  - name: "213.6.193.90:1080"
+    type: socks5
+    server: 213.6.193.90
+    port: 1080
     # full params preserved via source subscription
-  - name: "185.33.170.167:9999"
-    type: http
-    server: 185.33.170.167
-    port: 9999
-    # full params preserved via source subscription
-  - name: "213.6.197.162:19000"
-    type: http
-    server: 213.6.197.162
-    port: 19000
+  - name: "213.6.241.27:1080"
+    type: socks5
+    server: 213.6.241.27
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PS"
     type: url-test
     proxies:
-      - "103.231.105.158:4145"
-      - "213.6.68.210:4145"
-      - "178.214.80.12:1976"
-      - "84.242.51.241:4145"
+      - "93.184.9.9:1080"
+      - "213.6.249.37:19000"
       - "213.6.232.222:1080"
-      - "185.33.170.165:9999"
-      - "185.33.170.233:9999"
-      - "185.33.170.167:9999"
-      - "213.6.197.162:19000"
+      - "213.6.193.82:1080"
+      - "213.6.193.90:1080"
+      - "213.6.241.27:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

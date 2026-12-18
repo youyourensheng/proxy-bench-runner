@@ -1,6 +1,6 @@
-# 地区-MD | 23 nodes
+# 地区-MD | 25 nodes
 proxies:
-  - name: "vless-2172286083"
+  - name: "vless-2171046782"
     type: vless
     server: 158.173.196.71
     port: 52014
@@ -11,7 +11,7 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇲🇩"
+  - name: "@ICV2RAY"
     type: ss
     server: 158.173.196.73
     port: 19999
@@ -172,6 +172,21 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "🇲🇩 摩尔多瓦 | MDA"
+    type: vless
+    server: 158.173.196.80
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
+  - name: "89.28.81.217:8443"
+    type: http
+    server: 89.28.81.217
+    port: 8443
+    # full params preserved via source subscription
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
@@ -197,8 +212,8 @@ proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "vless-2172286083"
-      - "🇲🇩"
+      - "vless-2171046782"
+      - "@ICV2RAY"
       - "乌克兰 005"
       - "荷兰 024"
       - "荷兰 025"
@@ -216,6 +231,8 @@ proxy-groups:
       - "乌克兰 021"
       - "乌克兰 022"
       - "摩尔多瓦 001"
+      - "🇲🇩 摩尔多瓦 | MDA"
+      - "89.28.81.217:8443"
       - "45.86.86.179:3128"
       - "89.28.16.242:1080"
       - "5.56.92.25:8090"

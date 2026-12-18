@@ -1,18 +1,18 @@
-# 地区-TW | 37 nodes
+# 地区-TW | 34 nodes
 proxies:
   - name: "TW TROJAN-29 | free-nodes"
     type: trojan
     server: 2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top
     port: 443
     # full params preserved via source subscription
-  - name: "shadowsocks-2174909785"
+  - name: "shadowsocks-2169787297"
     type: ss
-    server: 136.176.200.18
+    server: 136.176.200.9
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vmess-2174731134"
+  - name: "vmess-2174593273"
     type: vmess
     server: 136.176.200.8
     port: 1270
@@ -22,9 +22,21 @@ proxies:
     network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "vmess-2170491529"
+    type: vmess
+    server: 136.176.200.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "vmess-2171699225"
+  - name: "vmess-2171835957"
     type: vmess
     server: 136.176.200.15
     port: 11371
@@ -36,32 +48,31 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "vmess-2174173914"
-    type: vmess
-    server: 136.176.200.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "raw"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "shadowsocks-2169787297"
+  - name: "shadowsocks-2174909785"
     type: ss
-    server: 136.176.200.9
+    server: 136.176.200.18
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "hysteria2-2170104374"
+  - name: "hysteria2-2175266119"
     type: hysteria2
     server: 103.115.109.49
     port: 443
     password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
-    sni: "https%25253a%25252f%25252ft.me%25252fwangcai2%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3"
+    sni: "off,tw"
     skip-cert-verify: true
+  - name: "vless-2179988919"
+    type: vless
+    server: 61.228.115.2
+    port: 8443
+    uuid: "003be168-dcbe-4039-84c3-4af09cf9935e"
+    network: "tcp"
+    tls: true
+    servername: "v1-dy.ixigua.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
   - name: "中国 007"
     type: vless
     server: 211.76.176.127
@@ -138,15 +149,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇹🇼[www.v2nodes.com] vless-TW-3..."
-    type: vless
-    server: 140.115.53.51
-    port: 443
-    uuid: "43da38b6-16fa-47ee-a872-c225f6d7121c"
-    network: "ws"
-    tls: true
-    servername: "senflarelink-node-p46avr.pages.dev"
-    client-fingerprint: "chrome"
   - name: "🇹🇼 台湾2|@ripaojiedian"
     type: anytls
     server: a54ge.df6h451rh.xin
@@ -182,24 +184,29 @@ proxies:
     sni: "zhilegelian444.bpca2026.top"
     skip-cert-verify: true
     udp: true
+  - name: "211.22.151.163:60909"
+    type: socks5
+    server: 211.22.151.163
+    port: 60909
+    # full params preserved via source subscription
   - name: "34.81.160.132:80"
     type: http
     server: 34.81.160.132
     port: 80
     # full params preserved via source subscription
-  - name: "220.134.5.4:8080"
-    type: http
-    server: 220.134.5.4
-    port: 8080
-    # full params preserved via source subscription
-  - name: "220.132.41.160:1088"
-    type: socks5
-    server: 220.132.41.160
-    port: 1088
-    # full params preserved via source subscription
   - name: "114.34.145.135:8080"
     type: http
     server: 114.34.145.135
+    port: 8080
+    # full params preserved via source subscription
+  - name: "35.189.183.169:3128"
+    type: http
+    server: 35.189.183.169
+    port: 3128
+    # full params preserved via source subscription
+  - name: "27.147.28.73:8080"
+    type: http
+    server: 27.147.28.73
     port: 8080
     # full params preserved via source subscription
   - name: "35.194.228.247:3128"
@@ -212,40 +219,25 @@ proxies:
     server: 104.199.219.13
     port: 3128
     # full params preserved via source subscription
-  - name: "211.22.151.163:60909"
-    type: socks5
-    server: 211.22.151.163
-    port: 60909
-    # full params preserved via source subscription
   - name: "34.80.202.6:3128"
     type: http
     server: 34.80.202.6
     port: 3128
     # full params preserved via source subscription
-  - name: "37.128.252.5:1080"
-    type: socks5
-    server: 37.128.252.5
-    port: 1080
-    # full params preserved via source subscription
-  - name: "35.189.183.169:3128"
+  - name: "220.128.223.136:8083"
     type: http
-    server: 35.189.183.169
-    port: 3128
-    # full params preserved via source subscription
-  - name: "210.201.86.72:8080"
-    type: http
-    server: 210.201.86.72
-    port: 8080
-    # full params preserved via source subscription
-  - name: "203.73.62.104:60808"
-    type: http
-    server: 203.73.62.104
-    port: 60808
+    server: 220.128.223.136
+    port: 8083
     # full params preserved via source subscription
   - name: "125.227.225.157:3389"
     type: http
     server: 125.227.225.157
     port: 3389
+    # full params preserved via source subscription
+  - name: "61.216.156.222:60808"
+    type: http
+    server: 61.216.156.222
+    port: 60808
     # full params preserved via source subscription
   - name: "118.163.13.200:8080"
     type: http
@@ -257,23 +249,19 @@ proxies:
     server: 118.163.120.181
     port: 58837
     # full params preserved via source subscription
-  - name: "178.93.151.99:8080"
-    type: http
-    server: 178.93.151.99
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-TW"
     type: url-test
     proxies:
       - "TW TROJAN-29 | free-nodes"
-      - "shadowsocks-2174909785"
-      - "vmess-2174731134"
-      - "vmess-2171699225"
-      - "vmess-2174173914"
       - "shadowsocks-2169787297"
-      - "hysteria2-2170104374"
+      - "vmess-2174593273"
+      - "vmess-2170491529"
+      - "vmess-2171835957"
+      - "shadowsocks-2174909785"
+      - "hysteria2-2175266119"
+      - "vless-2179988919"
       - "中国 007"
       - "加拿大 006"
       - "中国 008"
@@ -283,27 +271,23 @@ proxy-groups:
       - "亚太地区 001"
       - "亚太地区 002"
       - "中国 052"
-      - "🇹🇼[www.v2nodes.com] vless-TW-3..."
       - "🇹🇼 台湾2|@ripaojiedian"
       - "🇹🇼 台湾3|@ripaojiedian"
       - "🇹🇼 台湾|@ripaojiedian"
       - "台湾1|@ripaojiedian"
+      - "211.22.151.163:60909"
       - "34.81.160.132:80"
-      - "220.134.5.4:8080"
-      - "220.132.41.160:1088"
       - "114.34.145.135:8080"
+      - "35.189.183.169:3128"
+      - "27.147.28.73:8080"
       - "35.194.228.247:3128"
       - "104.199.219.13:3128"
-      - "211.22.151.163:60909"
       - "34.80.202.6:3128"
-      - "37.128.252.5:1080"
-      - "35.189.183.169:3128"
-      - "210.201.86.72:8080"
-      - "203.73.62.104:60808"
+      - "220.128.223.136:8083"
       - "125.227.225.157:3389"
+      - "61.216.156.222:60808"
       - "118.163.13.200:8080"
       - "118.163.120.181:58837"
-      - "178.93.151.99:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

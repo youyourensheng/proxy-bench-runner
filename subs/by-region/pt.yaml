@@ -1,10 +1,5 @@
-# 地区-PT | 7 nodes
+# 地区-PT | 5 nodes
 proxies:
-  - name: "🇵🇹"
-    type: ss
-    server: 185.231.233.146
-    port: 19999
-    # full params preserved via source subscription
   - name: "法国 050"
     type: vless
     server: 141.227.176.171
@@ -14,6 +9,12 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "🇵🇹[www.v2nodes.com] ss-PT-1625..."
+    type: ss
+    server: 185.231.233.146
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇵🇹_葡萄牙"
     type: ss
     server: 185.222.203.9
@@ -28,16 +29,6 @@ proxies:
     server: 176.61.151.123
     port: 80
     # full params preserved via source subscription
-  - name: "94.60.14.97:3128"
-    type: http
-    server: 94.60.14.97
-    port: 3128
-    # full params preserved via source subscription
-  - name: "94.60.14.97:3129"
-    type: http
-    server: 94.60.14.97
-    port: 3129
-    # full params preserved via source subscription
   - name: "94.62.145.142:1080"
     type: socks5
     server: 94.62.145.142
@@ -48,12 +39,10 @@ proxy-groups:
   - name: "地区-PT"
     type: url-test
     proxies:
-      - "🇵🇹"
       - "法国 050"
+      - "🇵🇹[www.v2nodes.com] ss-PT-1625..."
       - "🇵🇹_葡萄牙"
       - "176.61.151.123:80"
-      - "94.60.14.97:3128"
-      - "94.60.14.97:3129"
       - "94.62.145.142:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

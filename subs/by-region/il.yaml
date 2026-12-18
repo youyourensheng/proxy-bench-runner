@@ -1,26 +1,33 @@
 # 地区-IL | 5 nodes
 proxies:
-  - name: "vless-2174249101"
-    type: vless
-    server: 109.66.98.59
-    port: 443
-    uuid: "e9ba22e6-6a65-404a-a117-7a512332506e"
-    network: "tcp"
-    tls: true
-    servername: "e9cc2et.se-p1.hopnode.icu"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇮🇱"
+  - name: "🇮🇱[www.v2nodes.com] ss-IL-1625..."
     type: ss
     server: 79.176.255.9
     port: 19999
-    # full params preserved via source subscription
-  - name: "93.184.8.22:1080"
-    type: socks5
-    server: 93.184.8.22
-    port: 1080
-    # full params preserved via source subscription
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇮🇱 以色列 | ISR"
+    type: vless
+    server: 79.176.255.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
+  - name: "🇳🇱_荷兰"
+    type: vless
+    server: 109.66.98.59
+    port: 443
+    uuid: "90b92c89-a06d-4e83-8ea9-75f95bdb3824"
+    tls: true
+    servername: "e9cc2et.se-p1.hopnode.icu"
+    sni: "e9cc2et.se-p1.hopnode.icu"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
   - name: "45.130.99.42:8080"
     type: http
     server: 45.130.99.42
@@ -36,9 +43,9 @@ proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
-      - "vless-2174249101"
-      - "🇮🇱"
-      - "93.184.8.22:1080"
+      - "🇮🇱[www.v2nodes.com] ss-IL-1625..."
+      - "🇮🇱 以色列 | ISR"
+      - "🇳🇱_荷兰"
       - "45.130.99.42:8080"
       - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204

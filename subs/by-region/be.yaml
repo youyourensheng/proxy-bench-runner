@@ -1,13 +1,6 @@
-# 地区-BE | 24 nodes
+# 地区-BE | 22 nodes
 proxies:
-  - name: "shadowsocks-2171699227"
-    type: ss
-    server: 82.152.192.250
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "vless-2176847537"
+  - name: "vless-2176837146"
     type: vless
     server: 82.152.192.30
     port: 52014
@@ -18,42 +11,12 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "vless-2173348784"
-    type: vless
-    server: 82.152.192.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "shadowsocks-2175252689"
-    type: ss
-    server: 82.152.192.162
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "shadowsocks-2175252714"
     type: ss
     server: 82.152.192.154
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "vmess-2171045223"
-    type: vmess
-    server: 82.152.192.64
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
     udp: true
   - name: "⚡01"
     type: ss
@@ -103,26 +66,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇧🇪 比利时 | BEL"
-    type: vmess
-    server: 82.152.192.92
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "🇧🇪 比利时 | BEL 2"
-    type: vmess
-    server: 82.152.192.31
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
   - name: "BE_speednode_0001"
     type: http
     server: 146.70.123.98
@@ -130,6 +73,26 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
+  - name: "ProxyPool | 🇧🇪 比利时 | BEL"
+    type: vmess
+    server: 82.152.192.77
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇧🇪 比利时 | BEL 3"
+    type: vmess
+    server: 82.152.192.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
   - name: "🇧🇪_比利时"
     type: vmess
     server: 82.152.192.38
@@ -164,6 +127,27 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     sni: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (4)"
+    type: vmess
+    server: 82.152.192.64
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    sni: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇧🇪_比利时 (7)"
+    type: ss
+    server: 82.152.192.162
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
     skip-cert-verify: false
     udp: true
   - name: "🇧🇪_比利时 (8)"
@@ -221,24 +205,22 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "shadowsocks-2171699227"
-      - "vless-2176847537"
-      - "vless-2173348784"
-      - "shadowsocks-2175252689"
+      - "vless-2176837146"
       - "shadowsocks-2175252714"
-      - "vmess-2171045223"
       - "⚡01"
       - "⚡02"
       - "罗马尼亚 004"
       - "法国 052"
       - "法国 064"
       - "罗马尼亚 007"
-      - "🇧🇪 比利时 | BEL"
-      - "🇧🇪 比利时 | BEL 2"
       - "BE_speednode_0001"
+      - "ProxyPool | 🇧🇪 比利时 | BEL"
+      - "🇧🇪 比利时 | BEL 3"
       - "🇧🇪_比利时"
       - "🇧🇪_比利时 (2)"
       - "🇧🇪_比利时 (3)"
+      - "🇧🇪_比利时 (4)"
+      - "🇧🇪_比利时 (7)"
       - "🇧🇪_比利时 (8)"
       - "🇧🇪_比利时 (9)"
       - "🇧🇪_比利时 (10)"

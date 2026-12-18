@@ -1,6 +1,6 @@
-# 地区-LT | 9 nodes
+# 地区-LT | 11 nodes
 proxies:
-  - name: "vless-2171381624"
+  - name: "vless-2175746655"
     type: vless
     server: 87.86.208.16
     port: 52014
@@ -10,12 +10,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
-  - name: "⚡03"
-    type: ss
-    server: 195.238.126.20
-    port: 9012
-    # full params preserved via source subscription
+    client-fingerprint: "firefox"
   - name: "立陶宛 004"
     type: vless
     server: 88.216.69.54
@@ -54,40 +49,52 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇱🇹 立陶宛 | LTU"
-    type: vmess
-    server: 87.86.208.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "81.7.112.174:4145"
+  - name: "84.55.46.85:8080"
+    type: http
+    server: 84.55.46.85
+    port: 8080
+    # full params preserved via source subscription
+  - name: "88.222.65.45:3128"
+    type: http
+    server: 88.222.65.45
+    port: 3128
+    # full params preserved via source subscription
+  - name: "88.119.139.237:53281"
+    type: http
+    server: 88.119.139.237
+    port: 53281
+    # full params preserved via source subscription
+  - name: "46.36.74.66:1080"
     type: socks5
-    server: 81.7.112.174
-    port: 4145
+    server: 46.36.74.66
+    port: 1080
     # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
     # full params preserved via source subscription
+  - name: "84.55.46.85:8000"
+    type: http
+    server: 84.55.46.85
+    port: 8000
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
-      - "vless-2171381624"
-      - "⚡03"
+      - "vless-2175746655"
       - "立陶宛 004"
       - "立陶宛 005"
       - "立陶宛 008"
       - "立陶宛 009"
-      - "🇱🇹 立陶宛 | LTU"
-      - "81.7.112.174:4145"
+      - "84.55.46.85:8080"
+      - "88.222.65.45:3128"
+      - "88.119.139.237:53281"
+      - "46.36.74.66:1080"
       - "193.216.224.108:8192"
+      - "84.55.46.85:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

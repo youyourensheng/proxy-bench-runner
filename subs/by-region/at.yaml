@@ -1,12 +1,5 @@
-# 地区-AT | 19 nodes
+# 地区-AT | 15 nodes
 proxies:
-  - name: "shadowsocks-2175252803"
-    type: ss
-    server: 154.47.19.43
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "🇦🇹139728"
     type: ss
     server: 138.124.90.40
@@ -73,31 +66,15 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇦🇹 奥地利 | AUT"
-    type: vmess
-    server: 95.177.87.58
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "194.182.187.78:3128"
-    type: http
-    server: 194.182.187.78
-    port: 3128
-    # full params preserved via source subscription
-  - name: "178.189.56.158:4153"
-    type: socks5
-    server: 178.189.56.158
-    port: 4153
-    # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
+  - name: "🇦🇹_奥地利"
+    type: ss
+    server: 154.47.19.43
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
   - name: "62.99.138.162:80"
     type: http
     server: 62.99.138.162
@@ -108,22 +85,21 @@ proxies:
     server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
   - name: "90.146.196.18:8080"
     type: http
     server: 90.146.196.18
     port: 8080
-    # full params preserved via source subscription
-  - name: "194.182.187.78:1080"
-    type: socks5
-    server: 194.182.187.78
-    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "shadowsocks-2175252803"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
@@ -134,14 +110,11 @@ proxy-groups:
       - "荷兰 012"
       - "法国 019"
       - "荷兰 036"
-      - "🇦🇹 奥地利 | AUT"
-      - "194.182.187.78:3128"
-      - "178.189.56.158:4153"
-      - "213.143.113.82:80"
+      - "🇦🇹_奥地利"
       - "62.99.138.162:80"
       - "213.33.126.130:80"
+      - "213.143.113.82:80"
       - "90.146.196.18:8080"
-      - "194.182.187.78:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
