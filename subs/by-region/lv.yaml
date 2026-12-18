@@ -1,4 +1,4 @@
-# 地区-LV | 9 nodes
+# 地区-LV | 10 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -50,20 +50,25 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "77.38.244.214:80"
-    type: http
-    server: 77.38.244.214
-    port: 80
-    # full params preserved via source subscription
   - name: "195.13.182.210:20612"
     type: http
     server: 195.13.182.210
     port: 20612
     # full params preserved via source subscription
-  - name: "195.13.182.210:443"
+  - name: "31.58.171.182:8081"
+    type: http
+    server: 31.58.171.182
+    port: 8081
+    # full params preserved via source subscription
+  - name: "31.58.171.182:3128"
+    type: http
+    server: 31.58.171.182
+    port: 3128
+    # full params preserved via source subscription
+  - name: "31.170.18.1:4153"
     type: socks5
-    server: 195.13.182.210
-    port: 443
+    server: 31.170.18.1
+    port: 4153
     # full params preserved via source subscription
   - name: "195.13.182.210:8080"
     type: socks5
@@ -80,9 +85,10 @@ proxy-groups:
       - "🇱🇻_拉脱维亚"
       - "🇱🇻_拉脱维亚 (2)"
       - "🇱🇻_拉脱维亚 (3)"
-      - "77.38.244.214:80"
       - "195.13.182.210:20612"
-      - "195.13.182.210:443"
+      - "31.58.171.182:8081"
+      - "31.58.171.182:3128"
+      - "31.170.18.1:4153"
       - "195.13.182.210:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

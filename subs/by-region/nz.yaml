@@ -1,0 +1,56 @@
+# 地区-NZ | 5 nodes
+proxies:
+  - name: "伊朗 009"
+    type: vmess
+    server: 151.241.36.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+  - name: "新西兰 005"
+    type: vless
+    server: 202.37.33.80
+    port: 443
+    uuid: "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    network: "ws"
+    tls: true
+    servername: "freeceshi6.frii.site"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇳🇿_新西兰"
+    type: ss
+    server: 151.241.36.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "218.100.23.130:8080"
+    type: http
+    server: 218.100.23.130
+    port: 8080
+    # full params preserved via source subscription
+  - name: "103.5.109.253:8085"
+    type: http
+    server: 103.5.109.253
+    port: 8085
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-NZ"
+    type: url-test
+    proxies:
+      - "伊朗 009"
+      - "新西兰 005"
+      - "🇳🇿_新西兰"
+      - "218.100.23.130:8080"
+      - "103.5.109.253:8085"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-NZ

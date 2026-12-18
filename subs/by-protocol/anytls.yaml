@@ -35,22 +35,23 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "KR - zhuhai.uk"
+  - name: "SG - zhuhai.uk"
     type: http
-    server: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5@h1.woyaosongwaimai.top
-    port: 55014
+    server: 087d2d6f-3eac-4d3f-84d8-c9619d65abae@see.dongliyun.click
+    port: 35326
     # full params preserved via source subscription
-  - name: "TW - zhuhai.uk"
-    type: http
-    server: 0324fbc29561@a54ge.df6h451rh.xin
-    port: 443
-    # full params preserved via source subscription
-  - name: "KR - zhuhai.uk"
+  - name: "SG - zhuhai.uk"
+    type: anytls
+    server: see.dongliyun.click
+    port: 35326
+    password: "087d2d6f-3eac-4d3f-84d8-c9619d65abae"
+    skip-cert-verify: true
+    udp: true
+  - name: "KR - zhuhai.uk 02"
     type: anytls
     server: h1.woyaosongwaimai.top
     port: 55014
     password: "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5"
-    sni: "atlkr1.jueduibupao.top"
     skip-cert-verify: true
     udp: true
 
@@ -62,9 +63,9 @@ proxy-groups:
       - "🇹🇼 台湾3|@ripaojiedian"
       - "🇹🇼 台湾|@ripaojiedian"
       - "🇭🇰 香港|@ripaojiedian"
-      - "KR - zhuhai.uk"
-      - "TW - zhuhai.uk"
-      - "KR - zhuhai.uk"
+      - "SG - zhuhai.uk"
+      - "SG - zhuhai.uk"
+      - "KR - zhuhai.uk 02"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

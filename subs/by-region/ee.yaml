@@ -1,23 +1,53 @@
-# 地区-EE | 6 nodes
+# 地区-EE | 9 nodes
 proxies:
+  - name: "vless-2173414245"
+    type: vless
+    server: 158.173.197.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
   - name: "📡电报频道:@clashv8"
     type: ss
     server: 5.8.1.2
     port: 6
     # full params preserved via source subscription
-  - name: "⚡03"
+  - name: "@VPsave"
     type: ss
     server: 5.253.176.70
     port: 19999
     # full params preserved via source subscription
-  - name: "法国 015"
-    type: vless
-    server: 45.80.108.54
-    port: 2096
-    uuid: "12345678-1234-1234-1234-123456789123"
-    network: "ws"
+  - name: "丹麦 009"
+    type: vmess
+    server: 158.173.197.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
     tls: true
-    servername: "sni.aizrf.com"
+    skip-cert-verify: true
+  - name: "丹麦 010"
+    type: vmess
+    server: 158.173.197.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "捷克 007"
+    type: vless
+    server: 95.85.224.3
+    port: 8443
+    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
+    network: "grpc"
+    tls: true
     skip-cert-verify: false
     udp: true
   - name: "🇪🇪_爱沙尼亚 (2)"
@@ -57,9 +87,12 @@ proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
+      - "vless-2173414245"
       - "📡电报频道:@clashv8"
-      - "⚡03"
-      - "法国 015"
+      - "@VPsave"
+      - "丹麦 009"
+      - "丹麦 010"
+      - "捷克 007"
       - "🇪🇪_爱沙尼亚 (2)"
       - "🇪🇪_爱沙尼亚"
       - "🇪🇪_爱沙尼亚 (3)"

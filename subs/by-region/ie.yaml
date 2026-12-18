@@ -1,6 +1,6 @@
-# 地区-IE | 52 nodes
+# 地区-IE | 47 nodes
 proxies:
-  - name: "vless-2178648985"
+  - name: "vless-2180369046"
     type: vless
     server: 185.204.92.7
     port: 52014
@@ -10,7 +10,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
+    client-fingerprint: "firefox"
   - name: "vless-2176493948"
     type: vless
     server: 185.204.92.16
@@ -22,7 +22,7 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "firefox"
-  - name: "vmess-2175441822"
+  - name: "vmess-2179705706"
     type: vmess
     server: 185.204.92.17
     port: 1270
@@ -31,7 +31,6 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: true
-    servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
   - name: "vmess-2181958729"
@@ -46,21 +45,19 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "shadowsocks-2175263155"
-    type: ss
-    server: 3.251.64.206
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
-    udp: true
   - name: "@vmesskhodam"
     type: ss
     server: 3.254.102.136
     port: 443
     # full params preserved via source subscription
-  - name: "@filembad"
+  - name: "@meliproxyy"
     type: ss
     server: 54.155.125.202
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇩🇪"
+    type: ss
+    server: 54.194.98.102
     port: 443
     # full params preserved via source subscription
   - name: "🇩🇪05"
@@ -73,11 +70,6 @@ proxies:
     server: 108.129.118.103
     port: 443
     # full params preserved via source subscription
-  - name: "@v2ray_phoenix"
-    type: ss
-    server: 108.130.57.172
-    port: 443
-    # full params preserved via source subscription
   - name: "13906@proxy_online_net"
     type: ss
     server: 176.34.155.68
@@ -86,6 +78,16 @@ proxies:
   - name: "@bored_vpn"
     type: ss
     server: 3.250.33.119
+    port: 443
+    # full params preserved via source subscription
+  - name: "@vasl_bashim"
+    type: ss
+    server: 3.251.64.206
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇩🇪18@shadowsockskeys"
+    type: ss
+    server: 3.251.98.238
     port: 443
     # full params preserved via source subscription
   - name: "@mehrosaboran"
@@ -108,30 +110,15 @@ proxies:
     server: 34.244.187.159
     port: 443
     # full params preserved via source subscription
-  - name: "@v2ray_phoenix"
-    type: ss
-    server: 34.245.102.218
-    port: 443
-    # full params preserved via source subscription
   - name: "@ghand_sheken"
     type: ss
     server: 34.245.179.150
-    port: 443
-    # full params preserved via source subscription
-  - name: "@v2ray_phoenix"
-    type: ss
-    server: 34.249.66.115
     port: 443
     # full params preserved via source subscription
   - name: "@B2Hub"
     type: ss
     server: 34.249.66.115
     port: 4432222222222
-    # full params preserved via source subscription
-  - name: "Channel"
-    type: ss
-    server: 34.250.250.116
-    port: 443
     # full params preserved via source subscription
   - name: "@Shh_Proxy-New¹⁰"
     type: ss
@@ -151,11 +138,6 @@ proxies:
   - name: "@mehrosaboran"
     type: ss
     server: 54.194.37.36
-    port: 443
-    # full params preserved via source subscription
-  - name: "@V2ray_Alpha🧶"
-    type: ss
-    server: 54.194.98.102
     port: 443
     # full params preserved via source subscription
   - name: "@mehrosaboran"
@@ -203,7 +185,7 @@ proxies:
     server: 74.234.59.81
     port: 443
     # full params preserved via source subscription
-  - name: "@ConfigV2RayNG"
+  - name: "@FarazV2ray"
     type: ss
     server: 168.63.59.158
     port: 443
@@ -257,25 +239,17 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "法国 042"
-    type: vless
-    server: 141.227.162.18
-    port: 59995
-    uuid: "7467739e-fe86-43a4-93ae-1669886e80d5"
-    network: "grpc"
+  - name: "保加利亚 002"
+    type: vmess
+    server: 149.34.243.244
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
     tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 061"
-    type: vless
-    server: 141.227.162.200
-    port: 51222
-    uuid: "b07eb1ae-cffb-495f-9469-0963ada74d0f"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "爱尔兰 002"
+    skip-cert-verify: true
+  - name: "爱尔兰 004"
     type: vmess
     server: 185.108.128.57
     port: 30000
@@ -299,47 +273,39 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "108.131.152.118:8090"
+  - name: "45.94.73.133:8080"
     type: http
-    server: 108.131.152.118
-    port: 8090
-    # full params preserved via source subscription
-  - name: "108.131.152.118:41820"
-    type: http
-    server: 108.131.152.118
-    port: 41820
+    server: 45.94.73.133
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "vless-2178648985"
+      - "vless-2180369046"
       - "vless-2176493948"
-      - "vmess-2175441822"
+      - "vmess-2179705706"
       - "vmess-2181958729"
-      - "shadowsocks-2175263155"
       - "@vmesskhodam"
-      - "@filembad"
+      - "@meliproxyy"
+      - "🇩🇪"
       - "🇩🇪05"
       - "Channel"
-      - "@v2ray_phoenix"
       - "13906@proxy_online_net"
       - "@bored_vpn"
+      - "@vasl_bashim"
+      - "🇩🇪18@shadowsockskeys"
       - "@mehrosaboran"
       - "@appsooner"
       - "@V2ray_confiig"
       - "@mehrosaboran"
-      - "@v2ray_phoenix"
       - "@ghand_sheken"
-      - "@v2ray_phoenix"
       - "@B2Hub"
-      - "Channel"
       - "@Shh_Proxy-New¹⁰"
       - "🇮🇪"
       - "🇩🇪15@shadowsockskeys"
       - "@mehrosaboran"
-      - "@V2ray_Alpha🧶"
       - "@mehrosaboran"
       - "🇩🇪"
       - "@V2ray_Alpha🌝"
@@ -349,7 +315,7 @@ proxy-groups:
       - "ss-52.236.66.41"
       - "YFZ"
       - "@V2rayLs"
-      - "@ConfigV2RayNG"
+      - "@FarazV2ray"
       - "@prrofile_purple"
       - "Channel"
       - "@appsooner"
@@ -359,13 +325,11 @@ proxy-groups:
       - "@V2rayLs"
       - "@confiig_hub"
       - "爱尔兰 001"
-      - "法国 042"
-      - "法国 061"
-      - "爱尔兰 002"
+      - "保加利亚 002"
+      - "爱尔兰 004"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
-      - "108.131.152.118:8090"
-      - "108.131.152.118:41820"
+      - "45.94.73.133:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

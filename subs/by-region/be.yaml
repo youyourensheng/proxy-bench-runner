@@ -1,56 +1,5 @@
-# 地区-BE | 21 nodes
+# 地区-BE | 13 nodes
 proxies:
-  - name: "shadowsocks-2175252810"
-    type: ss
-    server: 82.152.192.111
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "vless-2175838436"
-    type: vless
-    server: 82.152.192.30
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "vless-2173348784"
-    type: vless
-    server: 82.152.192.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2176494706"
-    type: vless
-    server: 82.152.192.160
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "vless-2176494707"
-    type: vless
-    server: 82.152.192.58
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
   - name: "⚡10"
     type: ss
     server: 82.152.192.103
@@ -58,7 +7,7 @@ proxies:
     # full params preserved via source subscription
   - name: "⚡05"
     type: ss
-    server: 82.152.192.242
+    server: 82.152.192.234
     port: 19999
     # full params preserved via source subscription
   - name: "⚡03"
@@ -66,12 +15,22 @@ proxies:
     server: 82.152.192.53
     port: 19999
     # full params preserved via source subscription
-  - name: "⚡06"
+  - name: "⚡04"
     type: ss
-    server: 82.152.192.95
+    server: 82.152.192.60
     port: 19999
     # full params preserved via source subscription
-  - name: "罗马尼亚 004"
+  - name: "荷兰 013"
+    type: vmess
+    server: 195.86.42.144
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "罗马尼亚 015"
     type: vmess
     server: 37.120.236.251
     port: 443
@@ -81,25 +40,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "法国 052"
-    type: vless
-    server: 141.227.136.11
-    port: 11716
-    uuid: "98b988ba-fe55-402e-824a-6f7bb3436f22"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 064"
-    type: vless
-    server: 141.227.136.29
-    port: 13833
-    uuid: "b33105c5-e37d-4ad1-a3b9-102390b3e1b8"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "罗马尼亚 007"
+  - name: "罗马尼亚 017"
     type: vmess
     server: 37.120.236.252
     port: 443
@@ -116,26 +57,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "ProxyPool | 🇧🇪 比利时 | BEL"
-    type: vmess
-    server: 82.152.192.77
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "🇧🇪 比利时 | BEL 3"
-    type: vmess
-    server: 82.152.192.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
   - name: "🇧🇪_比利时"
     type: vless
     server: 82.152.192.93
@@ -201,22 +122,14 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "shadowsocks-2175252810"
-      - "vless-2175838436"
-      - "vless-2173348784"
-      - "vless-2176494706"
-      - "vless-2176494707"
       - "⚡10"
       - "⚡05"
       - "⚡03"
-      - "⚡06"
-      - "罗马尼亚 004"
-      - "法国 052"
-      - "法国 064"
-      - "罗马尼亚 007"
+      - "⚡04"
+      - "荷兰 013"
+      - "罗马尼亚 015"
+      - "罗马尼亚 017"
       - "BE_speednode_0001"
-      - "ProxyPool | 🇧🇪 比利时 | BEL"
-      - "🇧🇪 比利时 | BEL 3"
       - "🇧🇪_比利时"
       - "🇧🇪_比利时 (2)"
       - "🇧🇪_比利时 (3)"

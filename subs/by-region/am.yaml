@@ -1,6 +1,6 @@
-# 地区-AM | 9 nodes
+# 地区-AM | 7 nodes
 proxies:
-  - name: "乌克兰 004"
+  - name: "乌克兰 020"
     type: vless
     server: 85.90.207.152
     port: 23009
@@ -9,14 +9,9 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "37.186.66.36:3629"
+  - name: "81.16.9.222:3629"
     type: socks5
-    server: 37.186.66.36
-    port: 3629
-    # full params preserved via source subscription
-  - name: "185.215.53.205:3629"
-    type: socks5
-    server: 185.215.53.205
+    server: 81.16.9.222
     port: 3629
     # full params preserved via source subscription
   - name: "195.250.92.58:8080"
@@ -24,19 +19,19 @@ proxies:
     server: 195.250.92.58
     port: 8080
     # full params preserved via source subscription
-  - name: "185.215.53.129:3629"
-    type: socks5
-    server: 185.215.53.129
-    port: 3629
-    # full params preserved via source subscription
-  - name: "81.16.9.222:3629"
-    type: socks5
-    server: 81.16.9.222
-    port: 3629
-    # full params preserved via source subscription
   - name: "185.215.53.253:3629"
     type: socks5
     server: 185.215.53.253
+    port: 3629
+    # full params preserved via source subscription
+  - name: "185.215.53.217:3629"
+    type: socks5
+    server: 185.215.53.217
+    port: 3629
+    # full params preserved via source subscription
+  - name: "185.215.53.129:3629"
+    type: socks5
+    server: 185.215.53.129
     port: 3629
     # full params preserved via source subscription
   - name: "81.89.220.11:3128"
@@ -44,25 +39,18 @@ proxies:
     server: 81.89.220.11
     port: 3128
     # full params preserved via source subscription
-  - name: "62.89.9.10:8080"
-    type: http
-    server: 62.89.9.10
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AM"
     type: url-test
     proxies:
-      - "乌克兰 004"
-      - "37.186.66.36:3629"
-      - "185.215.53.205:3629"
-      - "195.250.92.58:8080"
-      - "185.215.53.129:3629"
+      - "乌克兰 020"
       - "81.16.9.222:3629"
+      - "195.250.92.58:8080"
       - "185.215.53.253:3629"
+      - "185.215.53.217:3629"
+      - "185.215.53.129:3629"
       - "81.89.220.11:3128"
-      - "62.89.9.10:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

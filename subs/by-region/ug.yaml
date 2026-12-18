@@ -1,14 +1,19 @@
-# 地区-UG | 5 nodes
+# 地区-UG | 6 nodes
 proxies:
-  - name: "196.0.111.186:46048"
-    type: socks5
-    server: 196.0.111.186
-    port: 46048
+  - name: "154.72.195.174:1080"
+    type: http
+    server: 154.72.195.174
+    port: 1080
     # full params preserved via source subscription
-  - name: "196.0.113.10:31651"
+  - name: "196.0.111.194:34638"
+    type: http
+    server: 196.0.111.194
+    port: 34638
+    # full params preserved via source subscription
+  - name: "160.119.151.50:1080"
     type: socks5
-    server: 196.0.113.10
-    port: 31651
+    server: 160.119.151.50
+    port: 1080
     # full params preserved via source subscription
   - name: "154.72.202.230:1080"
     type: socks5
@@ -20,21 +25,22 @@ proxies:
     server: 102.223.88.29
     port: 8080
     # full params preserved via source subscription
-  - name: "196.0.113.10:56861"
-    type: http
-    server: 196.0.113.10
-    port: 56861
+  - name: "196.0.111.194:48009"
+    type: socks5
+    server: 196.0.111.194
+    port: 48009
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-UG"
     type: url-test
     proxies:
-      - "196.0.111.186:46048"
-      - "196.0.113.10:31651"
+      - "154.72.195.174:1080"
+      - "196.0.111.194:34638"
+      - "160.119.151.50:1080"
       - "154.72.202.230:1080"
       - "102.223.88.29:8080"
-      - "196.0.113.10:56861"
+      - "196.0.111.194:48009"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

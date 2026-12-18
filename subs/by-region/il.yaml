@@ -1,22 +1,24 @@
-# 地区-IL | 9 nodes
+# 地区-IL | 12 nodes
 proxies:
-  - name: "shadowsocks-2170854286"
+  - name: "🇮🇱"
     type: ss
     server: 79.176.255.9
     port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇮🇱 以色列 | ISR"
-    type: vless
-    server: 79.176.255.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    # full params preserved via source subscription
+  - name: "🇮🇱"
+    type: ss
+    server: 79.176.255.18
+    port: 19999
+    # full params preserved via source subscription
+  - name: "以色列 001"
+    type: vmess
+    server: 79.176.255.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
     network: "tcp"
     tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
   - name: "🇳🇱_荷兰 (2)"
     type: vless
     server: 109.66.98.89
@@ -52,40 +54,53 @@ proxies:
     sni: "15b171g.nl7.h1clayd.click"
     skip-cert-verify: false
     udp: true
-  - name: "51.17.99.135:2061"
+  - name: "51.16.4.39:443"
     type: http
-    server: 51.17.99.135
-    port: 2061
+    server: 51.16.4.39
+    port: 443
     # full params preserved via source subscription
-  - name: "51.17.99.135:10808"
+  - name: "51.16.4.39:1737"
     type: http
-    server: 51.17.99.135
-    port: 10808
+    server: 51.16.4.39
+    port: 1737
     # full params preserved via source subscription
-  - name: "51.17.99.135:9052"
-    type: http
-    server: 51.17.99.135
-    port: 9052
+  - name: "93.184.7.73:1080"
+    type: socks5
+    server: 93.184.7.73
+    port: 1080
     # full params preserved via source subscription
-  - name: "51.17.99.135:10336"
+  - name: "147.236.181.86:50009"
     type: http
-    server: 51.17.99.135
-    port: 10336
+    server: 147.236.181.86
+    port: 50009
+    # full params preserved via source subscription
+  - name: "45.130.99.42:8080"
+    type: http
+    server: 45.130.99.42
+    port: 8080
+    # full params preserved via source subscription
+  - name: "62.219.20.3:8111"
+    type: http
+    server: 62.219.20.3
+    port: 8111
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
-      - "shadowsocks-2170854286"
-      - "🇮🇱 以色列 | ISR"
+      - "🇮🇱"
+      - "🇮🇱"
+      - "以色列 001"
       - "🇳🇱_荷兰 (2)"
       - "🇳🇱_荷兰 (15)"
       - "🇳🇱_荷兰 (13)"
-      - "51.17.99.135:2061"
-      - "51.17.99.135:10808"
-      - "51.17.99.135:9052"
-      - "51.17.99.135:10336"
+      - "51.16.4.39:443"
+      - "51.16.4.39:1737"
+      - "93.184.7.73:1080"
+      - "147.236.181.86:50009"
+      - "45.130.99.42:8080"
+      - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
