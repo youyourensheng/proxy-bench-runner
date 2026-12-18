@@ -1,12 +1,10 @@
-# 地区-FI | 33 nodes
+# 地区-FI | 30 nodes
 proxies:
-  - name: "vless-2171899096"
-    type: vless
-    server: 65.109.182.74
-    port: 8585
-    uuid: "c57dfe75-f85d-45db-a59a-56ec1563ea84"
-    network: "tcp"
-    udp: true
+  - name: "@filembad"
+    type: ss
+    server: 45.83.84.66
+    port: 1080
+    # full params preserved via source subscription
   - name: "@v2rayng3"
     type: ss
     server: 65.109.178.10
@@ -175,7 +173,7 @@ proxies:
     tls: false
     sni: "fiproxy1.lockdwn.com"
     skip-cert-verify: false
-  - name: "🇫🇮_芬兰"
+  - name: "🇫🇮_芬兰 (2)"
     type: vless
     server: 164.5.225.144
     port: 443
@@ -185,8 +183,8 @@ proxies:
     sni: "55661dt.nl9.hopnode.icu"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "firefox"
-  - name: "🇫🇮_芬兰 (2)"
+    client-fingerprint: "chrome"
+  - name: "🇫🇮_芬兰 (4)"
     type: vless
     server: 164.5.225.125
     port: 443
@@ -197,20 +195,20 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
+  - name: "77.42.95.221:8889"
+    type: http
+    server: 77.42.95.221
+    port: 8889
+    # full params preserved via source subscription
   - name: "77.42.95.221:8888"
     type: http
     server: 77.42.95.221
     port: 8888
     # full params preserved via source subscription
-  - name: "95.216.49.153:80"
+  - name: "65.108.159.129:8081"
     type: http
-    server: 95.216.49.153
-    port: 80
-    # full params preserved via source subscription
-  - name: "51.195.34.91:10013"
-    type: http
-    server: 51.195.34.91
-    port: 10013
+    server: 65.108.159.129
+    port: 8081
     # full params preserved via source subscription
   - name: "95.216.230.239:80"
     type: http
@@ -232,27 +230,12 @@ proxies:
     server: 65.109.231.48
     port: 8080
     # full params preserved via source subscription
-  - name: "65.21.186.173:3129"
-    type: http
-    server: 65.21.186.173
-    port: 3129
-    # full params preserved via source subscription
-  - name: "65.108.59.44:8080"
-    type: http
-    server: 65.108.59.44
-    port: 8080
-    # full params preserved via source subscription
-  - name: "65.109.140.254:8080"
-    type: http
-    server: 65.109.140.254
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-FI"
     type: url-test
     proxies:
-      - "vless-2171899096"
+      - "@filembad"
       - "@v2rayng3"
       - "ss-213.176.92.148"
       - "@VPsave"
@@ -273,18 +256,15 @@ proxy-groups:
       - "芬兰 003"
       - "芬兰 004"
       - "Telegram:@v2rayng3"
-      - "🇫🇮_芬兰"
       - "🇫🇮_芬兰 (2)"
+      - "🇫🇮_芬兰 (4)"
+      - "77.42.95.221:8889"
       - "77.42.95.221:8888"
-      - "95.216.49.153:80"
-      - "51.195.34.91:10013"
+      - "65.108.159.129:8081"
       - "95.216.230.239:80"
       - "65.109.230.25:8080"
       - "95.217.104.21:17942"
       - "65.109.231.48:8080"
-      - "65.21.186.173:3129"
-      - "65.108.59.44:8080"
-      - "65.109.140.254:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

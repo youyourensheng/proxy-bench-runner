@@ -1,11 +1,22 @@
-# 地区-SE | 22 nodes
+# 地区-SE | 26 nodes
 proxies:
+  - name: "vless-2174470740"
+    type: vless
+    server: 194.45.47.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
   - name: "🇸🇪03"
     type: ss
     server: 45.159.13.18
     port: 19999
     # full params preserved via source subscription
-  - name: "@ICV2RAY"
+  - name: "🇸🇪"
     type: ss
     server: 45.159.13.9
     port: 19999
@@ -92,10 +103,44 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇦🇪_阿拉伯联合酋长国 (2)"
+  - name: "🇸🇪_瑞典"
+    type: vless
+    server: 129.151.198.3
+    port: 8443
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    network: "ws"
+    tls: true
+    servername: "alphefedo7865.pages.dev"
+    sni: "alphefedo7865.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇦🇪_阿拉伯联合酋长国 (3)"
+    type: vless
+    server: 151.247.88.88
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇦🇪_阿拉伯联合酋长国 (4)"
+    type: vless
+    server: 151.247.88.61
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇦🇪_阿拉伯联合酋长国 (6)"
     type: vmess
-    server: 151.247.88.44
-    port: 1270
+    server: 151.247.88.78
+    port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
@@ -104,58 +149,85 @@ proxies:
     sni: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "188.150.229.60:5678"
-    type: socks5
-    server: 188.150.229.60
-    port: 5678
+  - name: "🇦🇪_阿拉伯联合酋长国 (8)"
+    type: vless
+    server: 151.247.88.25
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "random"
+  - name: "🇦🇪_阿拉伯联合酋长国 (9)"
+    type: vmess
+    server: 151.247.88.42
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    sni: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "🇦🇪_阿拉伯联合酋长国"
+    type: ss
+    server: 151.247.88.45
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇦🇪_阿拉伯联合酋长国 (5)"
+    type: ss
+    server: 151.247.88.27
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇦🇪_阿拉伯联合酋长国 (7)"
+    type: ss
+    server: 151.247.88.54
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "193.181.35.199:8118"
+    type: http
+    server: 193.181.35.199
+    port: 8118
     # full params preserved via source subscription
   - name: "46.39.105.157:8080"
     type: http
     server: 46.39.105.157
     port: 8080
     # full params preserved via source subscription
-  - name: "147.45.72.17:3128"
-    type: http
-    server: 147.45.72.17
-    port: 3128
-    # full params preserved via source subscription
   - name: "193.181.35.84:8118"
     type: http
     server: 193.181.35.84
     port: 8118
-    # full params preserved via source subscription
-  - name: "147.45.72.17:3129"
-    type: http
-    server: 147.45.72.17
-    port: 3129
-    # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
-    type: http
-    server: 176.74.197.163
-    port: 36918
     # full params preserved via source subscription
   - name: "185.6.9.176:8072"
     type: http
     server: 185.6.9.176
     port: 8072
     # full params preserved via source subscription
-  - name: "176.74.192.44:24822"
-    type: http
-    server: 176.74.192.44
-    port: 24822
-    # full params preserved via source subscription
-  - name: "85.226.30.137:80"
-    type: http
-    server: 85.226.30.137
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
+      - "vless-2174470740"
       - "🇸🇪03"
-      - "@ICV2RAY"
+      - "🇸🇪"
       - "@daredevill_404"
       - "中国 018"
       - "法国 034"
@@ -166,16 +238,19 @@ proxy-groups:
       - "@VPsave #1"
       - "🏳[www.v2nodes.com] vless- #3"
       - "🇸🇪[www.v2nodes.com] ss-SE-1615..."
-      - "🇦🇪_阿拉伯联合酋长国 (2)"
-      - "188.150.229.60:5678"
+      - "🇸🇪_瑞典"
+      - "🇦🇪_阿拉伯联合酋长国 (3)"
+      - "🇦🇪_阿拉伯联合酋长国 (4)"
+      - "🇦🇪_阿拉伯联合酋长国 (6)"
+      - "🇦🇪_阿拉伯联合酋长国 (8)"
+      - "🇦🇪_阿拉伯联合酋长国 (9)"
+      - "🇦🇪_阿拉伯联合酋长国"
+      - "🇦🇪_阿拉伯联合酋长国 (5)"
+      - "🇦🇪_阿拉伯联合酋长国 (7)"
+      - "193.181.35.199:8118"
       - "46.39.105.157:8080"
-      - "147.45.72.17:3128"
       - "193.181.35.84:8118"
-      - "147.45.72.17:3129"
-      - "176.74.197.163:36918"
       - "185.6.9.176:8072"
-      - "176.74.192.44:24822"
-      - "85.226.30.137:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

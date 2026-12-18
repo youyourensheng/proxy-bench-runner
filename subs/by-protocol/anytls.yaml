@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 11 nodes
+# 协议-AnyTLS | 7 nodes
 proxies:
   - name: "🇹🇼 台湾2|@ripaojiedian"
     type: anytls
@@ -35,49 +35,24 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
+  - name: "KR - zhuhai.uk"
+    type: http
+    server: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5@h1.woyaosongwaimai.top
+    port: 55014
+    # full params preserved via source subscription
   - name: "TW - zhuhai.uk"
     type: http
-    server: 2902c46c8493@er8u54dh.df6h451rh.xin
+    server: 0324fbc29561@a54ge.df6h451rh.xin
     port: 443
     # full params preserved via source subscription
-  - name: "US - zhuhai.uk"
-    type: http
-    server: 0324fbc29561@sdf65h46wr.df6h451rh.xin
-    port: 443
-    # full params preserved via source subscription
-  - name: "TW - zhuhai.uk 02"
-    type: http
-    server: 1366755a-391c-4625-a12b-4237a6e5a5a2@vv.woyaosongwaimai.top
-    port: 55005
-    # full params preserved via source subscription
-  - name: "TW - zhuhai.uk 03"
-    type: http
-    server: 2902c46c8493@rtifgjdr.df6h451rh.xin
-    port: 443
-    # full params preserved via source subscription
-  - name: "US - zhuhai.uk"
+  - name: "KR - zhuhai.uk"
     type: anytls
-    server: sdf65h46wr.df6h451rh.xin
-    port: 443
-    password: "0324fbc29561"
+    server: h1.woyaosongwaimai.top
+    port: 55014
+    password: "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5"
+    sni: "atlkr1.jueduibupao.top"
     skip-cert-verify: true
     udp: true
-  - name: "TW - zhuhai.uk 02"
-    type: anytls
-    server: vv.woyaosongwaimai.top
-    port: 55005
-    password: "1366755a-391c-4625-a12b-4237a6e5a5a2"
-    skip-cert-verify: true
-    udp: true
-  - name: "TW - zhuhai.uk 03"
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: 443
-    password: "2902c46c8493"
-    sni: "docs.microsoft.com"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "chrome"
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -87,13 +62,9 @@ proxy-groups:
       - "🇹🇼 台湾3|@ripaojiedian"
       - "🇹🇼 台湾|@ripaojiedian"
       - "🇭🇰 香港|@ripaojiedian"
+      - "KR - zhuhai.uk"
       - "TW - zhuhai.uk"
-      - "US - zhuhai.uk"
-      - "TW - zhuhai.uk 02"
-      - "TW - zhuhai.uk 03"
-      - "US - zhuhai.uk"
-      - "TW - zhuhai.uk 02"
-      - "TW - zhuhai.uk 03"
+      - "KR - zhuhai.uk"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

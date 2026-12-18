@@ -1,8 +1,19 @@
-# 地区-LU | 6 nodes
+# 地区-LU | 7 nodes
 proxies:
-  - name: "vless-2171046756"
+  - name: "vless-2169848523"
     type: vless
     server: 158.173.198.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "vless-2176634234"
+    type: vless
+    server: 158.173.198.16
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -62,7 +73,8 @@ proxy-groups:
   - name: "地区-LU"
     type: url-test
     proxies:
-      - "vless-2171046756"
+      - "vless-2169848523"
+      - "vless-2176634234"
       - "卢森堡 001"
       - "法国 021"
       - "法国 031"

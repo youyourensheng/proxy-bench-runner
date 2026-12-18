@@ -1,6 +1,17 @@
-# 地区-ES | 32 nodes
+# 地区-ES | 31 nodes
 proxies:
-  - name: "@ghand_sheken"
+  - name: "vless-2176678189"
+    type: vless
+    server: 93.177.115.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "🇪🇸"
     type: ss
     server: 108.181.121.170
     port: 443
@@ -9,6 +20,16 @@ proxies:
     type: ss
     server: 140.174.184.5
     port: 8388
+    # full params preserved via source subscription
+  - name: "🇪🇸19"
+    type: ss
+    server: 5.188.181.201
+    port: 9037
+    # full params preserved via source subscription
+  - name: "🇪🇸11"
+    type: ss
+    server: 93.177.115.18
+    port: 19999
     # full params preserved via source subscription
   - name: "🇪🇸05"
     type: ss
@@ -23,6 +44,11 @@ proxies:
   - name: "🇪🇸"
     type: ss
     server: 93.177.115.9
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@ConfigV2RayNG"
+    type: ss
+    server: 93.177.115.45
     port: 19999
     # full params preserved via source subscription
   - name: "西班牙 001"
@@ -90,12 +116,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-  - name: "ProxyPool | 🇪🇸 西班牙 | ESP"
-    type: ss
-    server: 93.177.115.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇪🇸 西班牙 | ESP 2"
     type: vmess
     server: 151.247.78.24
@@ -106,12 +126,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-  - name: "🇪🇸 西班牙 | ESP 3"
-    type: ss
-    server: 93.177.115.45
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇪🇸 西班牙 | ESP 4"
     type: vmess
     server: 93.177.115.78
@@ -123,47 +137,75 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
   - name: "🇪🇸_西班牙"
-    type: ss
-    server: 62.93.179.119
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
+    type: vless
+    server: 93.177.115.43
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
+    client-fingerprint: "chrome"
   - name: "🇪🇸_西班牙 (2)"
     type: ss
-    server: 80.174.120.18
+    server: 93.177.115.63
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "15.217.107.97:34307"
-    type: http
-    server: 15.217.107.97
-    port: 34307
-    # full params preserved via source subscription
-  - name: "15.217.107.97:46661"
-    type: http
-    server: 15.217.107.97
-    port: 46661
-    # full params preserved via source subscription
-  - name: "15.217.107.97:28257"
-    type: http
-    server: 15.217.107.97
-    port: 28257
-    # full params preserved via source subscription
+  - name: "🇪🇸_西班牙 (5)"
+    type: ss
+    server: 93.177.115.27
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇪🇸_西班牙 (6)"
+    type: ss
+    server: 93.177.115.90
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇪🇸_西班牙 (8)"
+    type: ss
+    server: 93.177.115.36
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇪🇸_西班牙 (11)"
+    type: ss
+    server: 93.177.115.54
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇪🇸_西班牙 (12)"
+    type: ss
+    server: 93.177.115.99
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    tls: false
+    skip-cert-verify: false
+    udp: true
   - name: "195.114.209.50:80"
     type: http
     server: 195.114.209.50
     port: 80
-    # full params preserved via source subscription
-  - name: "45.13.185.217:3128"
-    type: http
-    server: 45.13.185.217
-    port: 3128
     # full params preserved via source subscription
   - name: "37.10.74.41:8080"
     type: http
@@ -171,7 +213,7 @@ proxies:
     port: 8080
     # full params preserved via source subscription
   - name: "83.56.15.57:5678"
-    type: socks5
+    type: http
     server: 83.56.15.57
     port: 5678
     # full params preserved via source subscription
@@ -185,41 +227,25 @@ proxies:
     server: 79.116.43.39
     port: 80
     # full params preserved via source subscription
-  - name: "45.136.34.161:12350"
+  - name: "90.161.220.67:3129"
     type: http
-    server: 45.136.34.161
-    port: 12350
-    # full params preserved via source subscription
-  - name: "185.44.232.30:53281"
-    type: http
-    server: 185.44.232.30
-    port: 53281
-    # full params preserved via source subscription
-  - name: "178.33.162.89:58574"
-    type: http
-    server: 178.33.162.89
-    port: 58574
-    # full params preserved via source subscription
-  - name: "188.164.199.199:36938"
-    type: http
-    server: 188.164.199.199
-    port: 36938
-    # full params preserved via source subscription
-  - name: "81.0.63.214:8080"
-    type: http
-    server: 81.0.63.214
-    port: 8080
+    server: 90.161.220.67
+    port: 3129
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ES"
     type: url-test
     proxies:
-      - "@ghand_sheken"
+      - "vless-2176678189"
+      - "🇪🇸"
       - "configprxy"
+      - "🇪🇸19"
+      - "🇪🇸11"
       - "🇪🇸05"
       - "@vpnsal"
       - "🇪🇸"
+      - "@ConfigV2RayNG"
       - "西班牙 001"
       - "乌克兰 002"
       - "乌克兰 003"
@@ -227,26 +253,21 @@ proxy-groups:
       - "法国 075"
       - "西班牙 003"
       - "🇪🇸 西班牙 | ESP"
-      - "ProxyPool | 🇪🇸 西班牙 | ESP"
       - "🇪🇸 西班牙 | ESP 2"
-      - "🇪🇸 西班牙 | ESP 3"
       - "🇪🇸 西班牙 | ESP 4"
       - "🇪🇸_西班牙"
       - "🇪🇸_西班牙 (2)"
-      - "15.217.107.97:34307"
-      - "15.217.107.97:46661"
-      - "15.217.107.97:28257"
+      - "🇪🇸_西班牙 (5)"
+      - "🇪🇸_西班牙 (6)"
+      - "🇪🇸_西班牙 (8)"
+      - "🇪🇸_西班牙 (11)"
+      - "🇪🇸_西班牙 (12)"
       - "195.114.209.50:80"
-      - "45.13.185.217:3128"
       - "37.10.74.41:8080"
       - "83.56.15.57:5678"
       - "90.161.220.67:3128"
       - "79.116.43.39:80"
-      - "45.136.34.161:12350"
-      - "185.44.232.30:53281"
-      - "178.33.162.89:58574"
-      - "188.164.199.199:36938"
-      - "81.0.63.214:8080"
+      - "90.161.220.67:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

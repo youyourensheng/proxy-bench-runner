@@ -1,4 +1,4 @@
-# 地区-AT | 15 nodes
+# 地区-AT | 13 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -67,33 +67,30 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇦🇹_奥地利"
+    type: vless
+    server: 138.124.210.73
+    port: 443
+    uuid: "04bceda2-98aa-4de4-bdf5-868773e552bb"
+    tls: true
+    servername: "cdn.external.exit68.eclipsecore.is"
+    sni: "cdn.external.exit68.eclipsecore.is"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "ios"
+  - name: "🇦🇹_奥地利 (2)"
     type: ss
-    server: 154.47.19.43
+    server: 31.77.117.18
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "62.99.138.162:80"
-    type: http
-    server: 62.99.138.162
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
-  - name: "90.146.196.18:8080"
-    type: http
-    server: 90.146.196.18
-    port: 8080
+  - name: "178.189.56.158:4153"
+    type: socks5
+    server: 178.189.56.158
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
@@ -111,10 +108,8 @@ proxy-groups:
       - "法国 019"
       - "荷兰 036"
       - "🇦🇹_奥地利"
-      - "62.99.138.162:80"
-      - "213.33.126.130:80"
-      - "213.143.113.82:80"
-      - "90.146.196.18:8080"
+      - "🇦🇹_奥地利 (2)"
+      - "178.189.56.158:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

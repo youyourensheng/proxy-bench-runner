@@ -1,4 +1,4 @@
-# 地区-RO | 26 nodes
+# 地区-RO | 24 nodes
 proxies:
   - name: "@Selinc"
     type: ss
@@ -9,6 +9,11 @@ proxies:
     type: ss
     server: 154.46.31.106
     port: 443
+    # full params preserved via source subscription
+  - name: "@filembad"
+    type: ss
+    server: 172.111.130.18
+    port: 19999
     # full params preserved via source subscription
   - name: "法国 008"
     type: vless
@@ -126,6 +131,18 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
+  - name: "🇷🇴_罗马尼亚"
+    type: vless
+    server: 162.249.125.152
+    port: 443
+    uuid: "39a3a902-ac58-4039-8556-a16f7ee3d0fe"
+    tls: true
+    servername: "www.microsoft.com"
+    sni: "www.microsoft.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "185.128.240.2:3128"
     type: http
     server: 185.128.240.2
@@ -146,40 +163,20 @@ proxies:
     server: 86.122.55.7
     port: 1080
     # full params preserved via source subscription
-  - name: "81.12.157.98:5678"
-    type: socks5
-    server: 81.12.157.98
-    port: 5678
-    # full params preserved via source subscription
   - name: "185.128.240.2:3129"
     type: http
     server: 185.128.240.2
     port: 3129
     # full params preserved via source subscription
+  - name: "194.50.50.100:1080"
+    type: socks5
+    server: 194.50.50.100
+    port: 1080
+    # full params preserved via source subscription
   - name: "109.100.133.66:1080"
     type: socks5
     server: 109.100.133.66
     port: 1080
-    # full params preserved via source subscription
-  - name: "46.97.201.138:1080"
-    type: socks5
-    server: 46.97.201.138
-    port: 1080
-    # full params preserved via source subscription
-  - name: "92.80.1.202:8082"
-    type: http
-    server: 92.80.1.202
-    port: 8082
-    # full params preserved via source subscription
-  - name: "82.79.29.12:8182"
-    type: http
-    server: 82.79.29.12
-    port: 8182
-    # full params preserved via source subscription
-  - name: "82.79.213.118:9812"
-    type: http
-    server: 82.79.213.118
-    port: 9812
     # full params preserved via source subscription
 
 proxy-groups:
@@ -188,6 +185,7 @@ proxy-groups:
     proxies:
       - "@Selinc"
       - "🇷🇴139787"
+      - "@filembad"
       - "法国 008"
       - "法国 009"
       - "法国 013"
@@ -201,17 +199,14 @@ proxy-groups:
       - "法国 063"
       - "法国 067"
       - "RO_speednode_0024"
+      - "🇷🇴_罗马尼亚"
       - "185.128.240.2:3128"
       - "109.166.207.162:3629"
       - "188.173.84.36:1080"
       - "86.122.55.7:1080"
-      - "81.12.157.98:5678"
       - "185.128.240.2:3129"
+      - "194.50.50.100:1080"
       - "109.100.133.66:1080"
-      - "46.97.201.138:1080"
-      - "92.80.1.202:8082"
-      - "82.79.29.12:8182"
-      - "82.79.213.118:9812"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

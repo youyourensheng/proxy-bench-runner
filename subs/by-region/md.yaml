@@ -1,6 +1,17 @@
 # 地区-MD | 25 nodes
 proxies:
-  - name: "vless-2171046782"
+  - name: "vless-2180000262"
+    type: vless
+    server: 158.173.196.80
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "vless-2172286083"
     type: vless
     server: 158.173.196.71
     port: 52014
@@ -11,9 +22,19 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "chrome"
-  - name: "@ICV2RAY"
+  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
     type: ss
     server: 158.173.196.73
+    port: 19999
+    # full params preserved via source subscription
+  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
+    type: ss
+    server: 158.173.196.73
+    port: 199991
+    # full params preserved via source subscription
+  - name: "@proxy_online_net"
+    type: ss
+    server: 158.173.196.82
     port: 19999
     # full params preserved via source subscription
   - name: "乌克兰 005"
@@ -172,16 +193,11 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇲🇩 摩尔多瓦 | MDA"
-    type: vless
-    server: 158.173.196.80
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
+  - name: "46.55.3.113:1080"
+    type: socks5
+    server: 46.55.3.113
+    port: 1080
+    # full params preserved via source subscription
   - name: "89.28.81.217:8443"
     type: http
     server: 89.28.81.217
@@ -192,28 +208,16 @@ proxies:
     server: 45.86.86.179
     port: 3128
     # full params preserved via source subscription
-  - name: "89.28.16.242:1080"
-    type: socks5
-    server: 89.28.16.242
-    port: 1080
-    # full params preserved via source subscription
-  - name: "5.56.92.25:8090"
-    type: http
-    server: 5.56.92.25
-    port: 8090
-    # full params preserved via source subscription
-  - name: "87.248.171.0:49650"
-    type: http
-    server: 87.248.171.0
-    port: 49650
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "vless-2171046782"
-      - "@ICV2RAY"
+      - "vless-2180000262"
+      - "vless-2172286083"
+      - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "@proxy_online_net"
       - "乌克兰 005"
       - "荷兰 024"
       - "荷兰 025"
@@ -231,12 +235,9 @@ proxy-groups:
       - "乌克兰 021"
       - "乌克兰 022"
       - "摩尔多瓦 001"
-      - "🇲🇩 摩尔多瓦 | MDA"
+      - "46.55.3.113:1080"
       - "89.28.81.217:8443"
       - "45.86.86.179:3128"
-      - "89.28.16.242:1080"
-      - "5.56.92.25:8090"
-      - "87.248.171.0:49650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

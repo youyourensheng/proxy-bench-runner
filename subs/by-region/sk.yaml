@@ -1,4 +1,4 @@
-# 地区-SK | 7 nodes
+# 地区-SK | 5 nodes
 proxies:
   - name: "🇸🇰 斯洛伐克 | SVK"
     type: vless
@@ -19,30 +19,20 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
+  - name: "185.98.208.98:28000"
+    type: socks5
+    server: 185.98.208.98
+    port: 28000
+    # full params preserved via source subscription
   - name: "176.101.176.9:8080"
     type: http
     server: 176.101.176.9
-    port: 8080
-    # full params preserved via source subscription
-  - name: "80.87.213.45:8080"
-    type: http
-    server: 80.87.213.45
-    port: 8080
-    # full params preserved via source subscription
-  - name: "80.87.217.6:8080"
-    type: http
-    server: 80.87.217.6
     port: 8080
     # full params preserved via source subscription
   - name: "158.255.250.22:8000"
     type: http
     server: 158.255.250.22
     port: 8000
-    # full params preserved via source subscription
-  - name: "78.98.170.186:8080"
-    type: http
-    server: 78.98.170.186
-    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -51,11 +41,9 @@ proxy-groups:
     proxies:
       - "🇸🇰 斯洛伐克 | SVK"
       - "🇸🇰_斯洛伐克"
+      - "185.98.208.98:28000"
       - "176.101.176.9:8080"
-      - "80.87.213.45:8080"
-      - "80.87.217.6:8080"
       - "158.255.250.22:8000"
-      - "78.98.170.186:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

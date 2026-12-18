@@ -1,16 +1,10 @@
-# 地区-LT | 11 nodes
+# 地区-LT | 9 nodes
 proxies:
-  - name: "vless-2175746655"
-    type: vless
-    server: 87.86.208.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
+  - name: "⚡03"
+    type: ss
+    server: 195.238.126.20
+    port: 9012
+    # full params preserved via source subscription
   - name: "立陶宛 004"
     type: vless
     server: 88.216.69.54
@@ -49,11 +43,18 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
-    # full params preserved via source subscription
+  - name: "🇱🇹_立陶宛"
+    type: vless
+    server: 87.86.208.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "88.222.65.45:3128"
     type: http
     server: 88.222.65.45
@@ -64,37 +65,25 @@ proxies:
     server: 88.119.139.237
     port: 53281
     # full params preserved via source subscription
-  - name: "46.36.74.66:1080"
-    type: socks5
-    server: 46.36.74.66
-    port: 1080
-    # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
-    # full params preserved via source subscription
-  - name: "84.55.46.85:8000"
-    type: http
-    server: 84.55.46.85
-    port: 8000
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
-      - "vless-2175746655"
+      - "⚡03"
       - "立陶宛 004"
       - "立陶宛 005"
       - "立陶宛 008"
       - "立陶宛 009"
-      - "84.55.46.85:8080"
+      - "🇱🇹_立陶宛"
       - "88.222.65.45:3128"
       - "88.119.139.237:53281"
-      - "46.36.74.66:1080"
       - "193.216.224.108:8192"
-      - "84.55.46.85:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

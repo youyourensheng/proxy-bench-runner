@@ -1,6 +1,13 @@
-# 地区-BE | 22 nodes
+# 地区-BE | 21 nodes
 proxies:
-  - name: "vless-2176837146"
+  - name: "shadowsocks-2175252810"
+    type: ss
+    server: 82.152.192.111
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "vless-2175838436"
     type: vless
     server: 82.152.192.30
     port: 52014
@@ -10,20 +17,56 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
-  - name: "shadowsocks-2175252714"
-    type: ss
-    server: 82.152.192.154
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    client-fingerprint: "random"
+  - name: "vless-2173348784"
+    type: vless
+    server: 82.152.192.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
-  - name: "⚡01"
+    client-fingerprint: "chrome"
+  - name: "vless-2176494706"
+    type: vless
+    server: 82.152.192.160
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "vless-2176494707"
+    type: vless
+    server: 82.152.192.58
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "⚡10"
+    type: ss
+    server: 82.152.192.103
+    port: 19999
+    # full params preserved via source subscription
+  - name: "⚡05"
     type: ss
     server: 82.152.192.242
     port: 19999
     # full params preserved via source subscription
-  - name: "⚡02"
+  - name: "⚡03"
+    type: ss
+    server: 82.152.192.53
+    port: 19999
+    # full params preserved via source subscription
+  - name: "⚡06"
     type: ss
     server: 82.152.192.95
     port: 19999
@@ -94,121 +137,79 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
   - name: "🇧🇪_比利时"
-    type: vmess
-    server: 82.152.192.38
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+    type: vless
+    server: 82.152.192.93
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
+    client-fingerprint: "chrome"
   - name: "🇧🇪_比利时 (2)"
-    type: vmess
-    server: 82.152.192.233
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+    type: vless
+    server: 82.152.192.85
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
+    client-fingerprint: "chrome"
   - name: "🇧🇪_比利时 (3)"
-    type: vmess
-    server: 82.152.192.110
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+    type: vless
+    server: 82.152.192.192
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
+    client-fingerprint: "chrome"
   - name: "🇧🇪_比利时 (4)"
-    type: vmess
-    server: 82.152.192.64
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+    type: vless
+    server: 82.152.192.216
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-  - name: "🇧🇪_比利时 (7)"
-    type: ss
-    server: 82.152.192.162
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
+    client-fingerprint: "chrome"
+  - name: "🇧🇪_比利时 (5)"
+    type: vless
+    server: 82.152.192.208
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    tls: true
+    servername: "cloudflare.com"
+    sni: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
-  - name: "🇧🇪_比利时 (8)"
-    type: ss
-    server: 82.152.192.87
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇧🇪_比利时 (9)"
-    type: ss
-    server: 82.152.192.226
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇧🇪_比利时 (10)"
-    type: ss
-    server: 82.152.192.218
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇧🇪_比利时 (11)"
-    type: ss
-    server: 82.152.192.111
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇧🇪_比利时 (12)"
-    type: ss
-    server: 82.152.192.194
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "34.140.137.151:80"
-    type: http
-    server: 34.140.137.151
-    port: 80
-    # full params preserved via source subscription
+    client-fingerprint: "chrome"
 
 proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "vless-2176837146"
-      - "shadowsocks-2175252714"
-      - "⚡01"
-      - "⚡02"
+      - "shadowsocks-2175252810"
+      - "vless-2175838436"
+      - "vless-2173348784"
+      - "vless-2176494706"
+      - "vless-2176494707"
+      - "⚡10"
+      - "⚡05"
+      - "⚡03"
+      - "⚡06"
       - "罗马尼亚 004"
       - "法国 052"
       - "法国 064"
@@ -220,13 +221,7 @@ proxy-groups:
       - "🇧🇪_比利时 (2)"
       - "🇧🇪_比利时 (3)"
       - "🇧🇪_比利时 (4)"
-      - "🇧🇪_比利时 (7)"
-      - "🇧🇪_比利时 (8)"
-      - "🇧🇪_比利时 (9)"
-      - "🇧🇪_比利时 (10)"
-      - "🇧🇪_比利时 (11)"
-      - "🇧🇪_比利时 (12)"
-      - "34.140.137.151:80"
+      - "🇧🇪_比利时 (5)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

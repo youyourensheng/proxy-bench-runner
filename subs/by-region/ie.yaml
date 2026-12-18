@@ -1,17 +1,5 @@
-# 地区-IE | 49 nodes
+# 地区-IE | 52 nodes
 proxies:
-  - name: "vmess-2176194004"
-    type: vmess
-    server: 185.204.92.17
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
   - name: "vless-2178648985"
     type: vless
     server: 185.204.92.7
@@ -34,17 +22,53 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "firefox"
+  - name: "vmess-2175441822"
+    type: vmess
+    server: 185.204.92.17
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "vmess-2181958729"
+    type: vmess
+    server: 185.204.92.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "shadowsocks-2175263155"
+    type: ss
+    server: 3.251.64.206
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE="
+    udp: true
   - name: "@vmesskhodam"
     type: ss
     server: 3.254.102.136
     port: 443
     # full params preserved via source subscription
-  - name: "🇩🇪01"
+  - name: "@filembad"
     type: ss
     server: 54.155.125.202
     port: 443
     # full params preserved via source subscription
-  - name: "@bored_vpn"
+  - name: "🇩🇪05"
+    type: ss
+    server: 54.75.68.43
+    port: 443
+    # full params preserved via source subscription
+  - name: "Channel"
     type: ss
     server: 108.129.118.103
     port: 443
@@ -84,11 +108,6 @@ proxies:
     server: 34.244.187.159
     port: 443
     # full params preserved via source subscription
-  - name: "@V2ray_confiig"
-    type: ss
-    server: 34.245.1.129
-    port: 443
-    # full params preserved via source subscription
   - name: "@v2ray_phoenix"
     type: ss
     server: 34.245.102.218
@@ -108,6 +127,11 @@ proxies:
     type: ss
     server: 34.249.66.115
     port: 4432222222222
+    # full params preserved via source subscription
+  - name: "Channel"
+    type: ss
+    server: 34.250.250.116
+    port: 443
     # full params preserved via source subscription
   - name: "@Shh_Proxy-New¹⁰"
     type: ss
@@ -149,16 +173,6 @@ proxies:
     server: 54.247.229.87
     port: 443
     # full params preserved via source subscription
-  - name: "@bored_vpn"
-    type: ss
-    server: 54.75.68.43
-    port: 443
-    # full params preserved via source subscription
-  - name: "@B2Hub"
-    type: ss
-    server: 54.75.87.213
-    port: 4432222222222
-    # full params preserved via source subscription
   - name: "خرید"
     type: ss
     server: 54.77.72.192
@@ -189,9 +203,14 @@ proxies:
     server: 74.234.59.81
     port: 443
     # full params preserved via source subscription
-  - name: "Tel-@ProxyMtAlpha♥️11"
+  - name: "@ConfigV2RayNG"
     type: ss
     server: 168.63.59.158
+    port: 443
+    # full params preserved via source subscription
+  - name: "@prrofile_purple"
+    type: ss
+    server: 20.238.125.195
     port: 443
     # full params preserved via source subscription
   - name: "Channel"
@@ -280,22 +299,30 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "45.94.73.133:8080"
+  - name: "108.131.152.118:8090"
     type: http
-    server: 45.94.73.133
-    port: 8080
+    server: 108.131.152.118
+    port: 8090
+    # full params preserved via source subscription
+  - name: "108.131.152.118:41820"
+    type: http
+    server: 108.131.152.118
+    port: 41820
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "vmess-2176194004"
       - "vless-2178648985"
       - "vless-2176493948"
+      - "vmess-2175441822"
+      - "vmess-2181958729"
+      - "shadowsocks-2175263155"
       - "@vmesskhodam"
-      - "🇩🇪01"
-      - "@bored_vpn"
+      - "@filembad"
+      - "🇩🇪05"
+      - "Channel"
       - "@v2ray_phoenix"
       - "13906@proxy_online_net"
       - "@bored_vpn"
@@ -303,11 +330,11 @@ proxy-groups:
       - "@appsooner"
       - "@V2ray_confiig"
       - "@mehrosaboran"
-      - "@V2ray_confiig"
       - "@v2ray_phoenix"
       - "@ghand_sheken"
       - "@v2ray_phoenix"
       - "@B2Hub"
+      - "Channel"
       - "@Shh_Proxy-New¹⁰"
       - "🇮🇪"
       - "🇩🇪15@shadowsockskeys"
@@ -316,15 +343,14 @@ proxy-groups:
       - "@mehrosaboran"
       - "🇩🇪"
       - "@V2ray_Alpha🌝"
-      - "@bored_vpn"
-      - "@B2Hub"
       - "خرید"
       - "@v2ray313"
       - "@ghand_sheken"
       - "ss-52.236.66.41"
       - "YFZ"
       - "@V2rayLs"
-      - "Tel-@ProxyMtAlpha♥️11"
+      - "@ConfigV2RayNG"
+      - "@prrofile_purple"
       - "Channel"
       - "@appsooner"
       - "@cnetvpn"
@@ -338,7 +364,8 @@ proxy-groups:
       - "爱尔兰 002"
       - "IE_speednode_0009"
       - "IE_speednode_0010"
-      - "45.94.73.133:8080"
+      - "108.131.152.118:8090"
+      - "108.131.152.118:41820"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

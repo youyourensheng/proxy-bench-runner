@@ -1,27 +1,5 @@
-# 地区-EE | 8 nodes
+# 地区-EE | 6 nodes
 proxies:
-  - name: "vless-2176030731"
-    type: vless
-    server: 158.173.197.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "vless-2171574828"
-    type: vless
-    server: 158.173.197.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
   - name: "📡电报频道:@clashv8"
     type: ss
     server: 5.8.1.2
@@ -42,7 +20,7 @@ proxies:
     servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
-  - name: "🇪🇪_爱沙尼亚 (3)"
+  - name: "🇪🇪_爱沙尼亚 (2)"
     type: vless
     server: 5.45.119.170
     port: 8443
@@ -54,34 +32,37 @@ proxies:
     udp: true
   - name: "🇪🇪_爱沙尼亚"
     type: vless
-    server: 79.182.72.146
+    server: 79.182.72.87
     port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    uuid: "cd4d6821-8096-4f63-b853-9e587d72dadc"
     tls: true
-    servername: "6eceedt.tr2.safetunn.shop"
-    sni: "6eceedt.tr2.safetunn.shop"
-    flow: "xtls-rprx-vision"
+    servername: "0dbe20t.pl9.pellwick.top"
+    sni: "0dbe20t.pl9.pellwick.top"
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "185.157.111.3:5678"
-    type: socks5
-    server: 185.157.111.3
-    port: 5678
-    # full params preserved via source subscription
+  - name: "🇪🇪_爱沙尼亚 (3)"
+    type: vless
+    server: 79.182.72.116
+    port: 443
+    uuid: "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2"
+    tls: true
+    servername: "4cbbbbt.nl28.hopnode.icu"
+    sni: "4cbbbbt.nl28.hopnode.icu"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "vless-2176030731"
-      - "vless-2171574828"
       - "📡电报频道:@clashv8"
       - "⚡03"
       - "法国 015"
-      - "🇪🇪_爱沙尼亚 (3)"
+      - "🇪🇪_爱沙尼亚 (2)"
       - "🇪🇪_爱沙尼亚"
-      - "185.157.111.3:5678"
+      - "🇪🇪_爱沙尼亚 (3)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
