@@ -1,25 +1,15 @@
 # 地区-DK | 5 nodes
 proxies:
-  - name: "以色列 004"
-    type: vmess
-    server: 149.88.109.2
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "丹麦 014"
+  - name: "法国 077"
     type: vless
-    server: 87.58.159.20
-    port: 443
-    uuid: "awlix_ir"
-    network: "tcp"
+    server: 141.227.172.235
+    port: 57249
+    uuid: "de332b56-8cae-4cf7-92a1-19e9f5647ce0"
+    network: "grpc"
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "罗马尼亚 016"
+  - name: "罗马尼亚 006"
     type: vmess
     server: 193.29.107.237
     port: 30000
@@ -29,26 +19,31 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "194.150.110.134:80"
+    type: http
+    server: 194.150.110.134
+    port: 80
+    # full params preserved via source subscription
   - name: "91.132.92.231:80"
     type: http
     server: 91.132.92.231
     port: 80
     # full params preserved via source subscription
-  - name: "192.71.168.184:1080"
+  - name: "185.147.72.168:1081"
     type: socks5
-    server: 192.71.168.184
-    port: 1080
+    server: 185.147.72.168
+    port: 1081
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-DK"
     type: url-test
     proxies:
-      - "以色列 004"
-      - "丹麦 014"
-      - "罗马尼亚 016"
+      - "法国 077"
+      - "罗马尼亚 006"
+      - "194.150.110.134:80"
       - "91.132.92.231:80"
-      - "192.71.168.184:1080"
+      - "185.147.72.168:1081"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

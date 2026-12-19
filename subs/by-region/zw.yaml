@@ -1,10 +1,5 @@
 # 地区-ZW | 10 nodes
 proxies:
-  - name: "197.221.235.122:80"
-    type: http
-    server: 197.221.235.122
-    port: 80
-    # full params preserved via source subscription
   - name: "197.221.249.196:80"
     type: http
     server: 197.221.249.196
@@ -20,9 +15,24 @@ proxies:
     server: 41.220.22.6
     port: 80
     # full params preserved via source subscription
+  - name: "41.220.16.211:80"
+    type: http
+    server: 41.220.16.211
+    port: 80
+    # full params preserved via source subscription
+  - name: "41.220.16.223:80"
+    type: http
+    server: 41.220.16.223
+    port: 80
+    # full params preserved via source subscription
   - name: "197.221.234.149:80"
     type: http
     server: 197.221.234.149
+    port: 80
+    # full params preserved via source subscription
+  - name: "197.221.240.178:80"
+    type: http
+    server: 197.221.240.178
     port: 80
     # full params preserved via source subscription
   - name: "41.220.16.219:80"
@@ -35,19 +45,9 @@ proxies:
     server: 41.220.22.7
     port: 80
     # full params preserved via source subscription
-  - name: "41.220.16.211:80"
+  - name: "197.221.235.122:80"
     type: http
-    server: 41.220.16.211
-    port: 80
-    # full params preserved via source subscription
-  - name: "41.220.16.223:80"
-    type: http
-    server: 41.220.16.223
-    port: 80
-    # full params preserved via source subscription
-  - name: "197.221.240.178:80"
-    type: http
-    server: 197.221.240.178
+    server: 197.221.235.122
     port: 80
     # full params preserved via source subscription
 
@@ -55,16 +55,16 @@ proxy-groups:
   - name: "地区-ZW"
     type: url-test
     proxies:
-      - "197.221.235.122:80"
       - "197.221.249.196:80"
       - "197.221.237.248:80"
       - "41.220.22.6:80"
-      - "197.221.234.149:80"
-      - "41.220.16.219:80"
-      - "41.220.22.7:80"
       - "41.220.16.211:80"
       - "41.220.16.223:80"
+      - "197.221.234.149:80"
       - "197.221.240.178:80"
+      - "41.220.16.219:80"
+      - "41.220.22.7:80"
+      - "197.221.235.122:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

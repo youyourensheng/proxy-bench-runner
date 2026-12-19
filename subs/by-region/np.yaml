@@ -1,6 +1,18 @@
-# 地区-NP | 17 nodes
+# 地区-NP | 15 nodes
 proxies:
-  - name: "vmess-2181617109"
+  - name: "vmess-2171554460"
+    type: vmess
+    server: 147.136.86.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "raw"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2178649214"
     type: vmess
     server: 147.136.86.8
     port: 1270
@@ -12,115 +24,91 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "vmess-2169869117"
-    type: vmess
-    server: 147.136.86.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "182.50.65.169:8080"
-    type: http
-    server: 182.50.65.169
-    port: 8080
-    # full params preserved via source subscription
   - name: "43.245.95.178:53805"
     type: http
     server: 43.245.95.178
     port: 53805
     # full params preserved via source subscription
-  - name: "103.114.25.77:8088"
-    type: http
-    server: 103.114.25.77
-    port: 8088
-    # full params preserved via source subscription
-  - name: "139.5.75.83:8080"
-    type: http
-    server: 139.5.75.83
-    port: 8080
-    # full params preserved via source subscription
-  - name: "182.50.65.145:8080"
-    type: http
-    server: 182.50.65.145
-    port: 8080
-    # full params preserved via source subscription
-  - name: "103.167.229.147:8080"
-    type: http
-    server: 103.167.229.147
-    port: 8080
-    # full params preserved via source subscription
-  - name: "103.114.25.2:8088"
-    type: http
-    server: 103.114.25.2
-    port: 8088
-    # full params preserved via source subscription
-  - name: "110.34.13.4:8080"
-    type: http
-    server: 110.34.13.4
-    port: 8080
-    # full params preserved via source subscription
-  - name: "202.79.35.12:1080"
+  - name: "202.166.217.89:1080"
     type: socks5
-    server: 202.79.35.12
+    server: 202.166.217.89
     port: 1080
     # full params preserved via source subscription
-  - name: "124.41.203.53:1080"
-    type: socks5
-    server: 124.41.203.53
-    port: 1080
-    # full params preserved via source subscription
-  - name: "124.41.204.50:1080"
-    type: socks5
-    server: 124.41.204.50
-    port: 1080
-    # full params preserved via source subscription
-  - name: "103.180.241.196:1080"
-    type: socks5
-    server: 103.180.241.196
-    port: 1080
-    # full params preserved via source subscription
-  - name: "124.41.231.181:1080"
-    type: socks5
-    server: 124.41.231.181
-    port: 1080
-    # full params preserved via source subscription
-  - name: "110.34.8.110:8080"
+  - name: "110.44.115.83:8080"
     type: http
-    server: 110.34.8.110
+    server: 110.44.115.83
     port: 8080
     # full params preserved via source subscription
-  - name: "103.114.25.33:8088"
+  - name: "103.124.97.12:8080"
     type: http
-    server: 103.114.25.33
-    port: 8088
+    server: 103.124.97.12
+    port: 8080
+    # full params preserved via source subscription
+  - name: "36.253.25.10:8181"
+    type: http
+    server: 36.253.25.10
+    port: 8181
+    # full params preserved via source subscription
+  - name: "36.253.25.11:8181"
+    type: http
+    server: 36.253.25.11
+    port: 8181
+    # full params preserved via source subscription
+  - name: "124.41.252.82:1080"
+    type: socks5
+    server: 124.41.252.82
+    port: 1080
+    # full params preserved via source subscription
+  - name: "202.166.196.105:48293"
+    type: socks5
+    server: 202.166.196.105
+    port: 48293
+    # full params preserved via source subscription
+  - name: "202.166.219.182:1080"
+    type: socks5
+    server: 202.166.219.182
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.180.241.252:1080"
+    type: socks5
+    server: 103.180.241.252
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.1.93.184:55443"
+    type: http
+    server: 103.1.93.184
+    port: 55443
+    # full params preserved via source subscription
+  - name: "103.1.93.46:80"
+    type: http
+    server: 103.1.93.46
+    port: 80
+    # full params preserved via source subscription
+  - name: "43.245.95.178:3306"
+    type: http
+    server: 43.245.95.178
+    port: 3306
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
-      - "vmess-2181617109"
-      - "vmess-2169869117"
-      - "182.50.65.169:8080"
+      - "vmess-2171554460"
+      - "vmess-2178649214"
       - "43.245.95.178:53805"
-      - "103.114.25.77:8088"
-      - "139.5.75.83:8080"
-      - "182.50.65.145:8080"
-      - "103.167.229.147:8080"
-      - "103.114.25.2:8088"
-      - "110.34.13.4:8080"
-      - "202.79.35.12:1080"
-      - "124.41.203.53:1080"
-      - "124.41.204.50:1080"
-      - "103.180.241.196:1080"
-      - "124.41.231.181:1080"
-      - "110.34.8.110:8080"
-      - "103.114.25.33:8088"
+      - "202.166.217.89:1080"
+      - "110.44.115.83:8080"
+      - "103.124.97.12:8080"
+      - "36.253.25.10:8181"
+      - "36.253.25.11:8181"
+      - "124.41.252.82:1080"
+      - "202.166.196.105:48293"
+      - "202.166.219.182:1080"
+      - "103.180.241.252:1080"
+      - "103.1.93.184:55443"
+      - "103.1.93.46:80"
+      - "43.245.95.178:3306"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

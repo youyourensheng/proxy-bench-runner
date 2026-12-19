@@ -1,17 +1,44 @@
-# 地区-LT | 6 nodes
+# 地区-LT | 11 nodes
 proxies:
+  - name: "⚡05"
+    type: ss
+    server: 87.86.208.18
+    port: 19999
+    # full params preserved via source subscription
+  - name: "⚡14"
+    type: ss
+    server: 87.86.208.9
+    port: 19999
+    # full params preserved via source subscription
   - name: "立陶宛 004"
     type: vless
-    server: 84.32.209.103
-    port: 443
-    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
-    network: "grpc"
+    server: 88.216.69.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
     tls: true
-    servername: "edge-lt.lindenpixel.com"
+    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
-    client-fingerprint: "chrome"
+  - name: "立陶宛 005"
+    type: vless
+    server: 185.8.105.254
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "立陶宛 008"
+    type: vless
+    server: 84.32.9.86
+    port: 8880
+    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "立陶宛 009"
     type: vmess
     server: 85.206.168.71
     port: 30000
@@ -43,22 +70,32 @@ proxies:
     server: 84.55.46.85
     port: 8000
     # full params preserved via source subscription
-  - name: "88.119.139.237:53281"
+  - name: "46.36.74.66:1080"
+    type: socks5
+    server: 46.36.74.66
+    port: 1080
+    # full params preserved via source subscription
+  - name: "193.216.224.108:8192"
     type: http
-    server: 88.119.139.237
-    port: 53281
+    server: 193.216.224.108
+    port: 8192
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
+      - "⚡05"
+      - "⚡14"
       - "立陶宛 004"
+      - "立陶宛 005"
       - "立陶宛 008"
+      - "立陶宛 009"
       - "🇱🇹_立陶宛"
       - "84.55.46.85:8080"
       - "84.55.46.85:8000"
-      - "88.119.139.237:53281"
+      - "46.36.74.66:1080"
+      - "193.216.224.108:8192"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

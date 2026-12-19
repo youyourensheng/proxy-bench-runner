@@ -1,13 +1,5 @@
-# 地区-AE | 18 nodes
+# 地区-AE | 15 nodes
 proxies:
-  - name: "荷兰 002"
-    type: vless
-    server: 95.174.68.188
-    port: 14430
-    uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
-    network: "ws"
-    tls: false
-    servername: "95.174.68.188"
   - name: "法国 001"
     type: vmess
     server: 94.140.0.110
@@ -17,118 +9,99 @@ proxies:
     alterId: "0"
     network: "ws"
     tls: false
-  - name: "匈牙利 001"
-    type: vmess
-    server: 109.61.18.188
-    port: 80
-    cipher: "auto"
-    uuid: "c1122444-af45-4b6b-bc27-ef8de60ba7e2"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "法国 043"
+  - name: "🇦🇪[www.v2nodes.com] vless-AE-1..."
     type: vless
-    server: 94.140.0.74
-    port: 2087
-    uuid: "dca945d2-6d9b-434f-8754-3626a6a75e21"
+    server: 95.174.68.188
+    port: 14430
+    uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
     network: "ws"
-    tls: true
-    servername: "aza002.vaslbash.site"
-    skip-cert-verify: true
-    udp: true
+    tls: false
+    servername: "95.174.68.188"
+  - name: "47.91.110.148:8443"
+    type: socks5
+    server: 47.91.110.148
+    port: 8443
+    # full params preserved via source subscription
+  - name: "47.91.109.17:8000"
+    type: socks5
+    server: 47.91.109.17
+    port: 8000
+    # full params preserved via source subscription
+  - name: "47.91.120.190:8089"
+    type: http
+    server: 47.91.120.190
+    port: 8089
+    # full params preserved via source subscription
   - name: "47.91.115.179:7890"
     type: http
     server: 47.91.115.179
     port: 7890
     # full params preserved via source subscription
-  - name: "47.91.109.17:8118"
+  - name: "47.91.109.17:67"
     type: http
     server: 47.91.109.17
-    port: 8118
+    port: 67
     # full params preserved via source subscription
-  - name: "47.91.109.17:8000"
-    type: http
-    server: 47.91.109.17
-    port: 8000
+  - name: "47.91.110.148:8888"
+    type: socks5
+    server: 47.91.110.148
+    port: 8888
     # full params preserved via source subscription
-  - name: "47.91.109.17:8060"
-    type: http
-    server: 47.91.109.17
-    port: 8060
+  - name: "47.91.110.148:1024"
+    type: socks5
+    server: 47.91.110.148
+    port: 1024
     # full params preserved via source subscription
-  - name: "47.91.110.148:3128"
+  - name: "47.91.110.148:80"
     type: http
     server: 47.91.110.148
-    port: 3128
+    port: 80
     # full params preserved via source subscription
-  - name: "47.91.109.17:123"
-    type: socks5
-    server: 47.91.109.17
-    port: 123
+  - name: "47.91.120.190:8081"
+    type: http
+    server: 47.91.120.190
+    port: 8081
     # full params preserved via source subscription
   - name: "47.91.121.127:8443"
     type: http
     server: 47.91.121.127
     port: 8443
     # full params preserved via source subscription
-  - name: "47.91.110.148:8008"
-    type: http
-    server: 47.91.110.148
-    port: 8008
-    # full params preserved via source subscription
   - name: "47.91.109.17:1337"
     type: socks5
     server: 47.91.109.17
     port: 1337
     # full params preserved via source subscription
-  - name: "47.91.115.179:8090"
+  - name: "47.91.109.17:80"
     type: http
-    server: 47.91.115.179
-    port: 8090
-    # full params preserved via source subscription
-  - name: "47.91.121.127:9080"
-    type: http
-    server: 47.91.121.127
-    port: 9080
-    # full params preserved via source subscription
-  - name: "47.91.109.17:67"
-    type: socks5
     server: 47.91.109.17
-    port: 67
-    # full params preserved via source subscription
-  - name: "47.91.115.179:6969"
-    type: http
-    server: 47.91.115.179
-    port: 6969
-    # full params preserved via source subscription
-  - name: "47.91.120.190:80"
-    type: http
-    server: 47.91.120.190
     port: 80
+    # full params preserved via source subscription
+  - name: "20.74.169.104:8118"
+    type: http
+    server: 20.74.169.104
+    port: 8118
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AE"
     type: url-test
     proxies:
-      - "荷兰 002"
       - "法国 001"
-      - "匈牙利 001"
-      - "法国 043"
-      - "47.91.115.179:7890"
-      - "47.91.109.17:8118"
+      - "🇦🇪[www.v2nodes.com] vless-AE-1..."
+      - "47.91.110.148:8443"
       - "47.91.109.17:8000"
-      - "47.91.109.17:8060"
-      - "47.91.110.148:3128"
-      - "47.91.109.17:123"
-      - "47.91.121.127:8443"
-      - "47.91.110.148:8008"
-      - "47.91.109.17:1337"
-      - "47.91.115.179:8090"
-      - "47.91.121.127:9080"
+      - "47.91.120.190:8089"
+      - "47.91.115.179:7890"
       - "47.91.109.17:67"
-      - "47.91.115.179:6969"
-      - "47.91.120.190:80"
+      - "47.91.110.148:8888"
+      - "47.91.110.148:1024"
+      - "47.91.110.148:80"
+      - "47.91.120.190:8081"
+      - "47.91.121.127:8443"
+      - "47.91.109.17:1337"
+      - "47.91.109.17:80"
+      - "20.74.169.104:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

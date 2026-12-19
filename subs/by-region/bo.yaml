@@ -1,13 +1,18 @@
-# 地区-BO | 6 nodes
+# 地区-BO | 8 nodes
 proxies:
+  - name: "49.0.190.114:3128"
+    type: http
+    server: 49.0.190.114
+    port: 3128
+    # full params preserved via source subscription
+  - name: "181.115.207.114:1080"
+    type: socks5
+    server: 181.115.207.114
+    port: 1080
+    # full params preserved via source subscription
   - name: "190.181.28.186:999"
     type: http
     server: 190.181.28.186
-    port: 999
-    # full params preserved via source subscription
-  - name: "200.58.180.75:999"
-    type: http
-    server: 200.58.180.75
     port: 999
     # full params preserved via source subscription
   - name: "190.186.237.103:80"
@@ -15,32 +20,39 @@ proxies:
     server: 190.186.237.103
     port: 80
     # full params preserved via source subscription
-  - name: "49.0.190.114:1080"
-    type: socks5
-    server: 49.0.190.114
-    port: 1080
-    # full params preserved via source subscription
   - name: "190.186.18.161:999"
     type: http
     server: 190.186.18.161
     port: 999
     # full params preserved via source subscription
-  - name: "49.0.190.114:3128"
+  - name: "49.0.190.114:1080"
     type: http
     server: 49.0.190.114
-    port: 3128
+    port: 1080
+    # full params preserved via source subscription
+  - name: "166.114.65.242:8080"
+    type: http
+    server: 166.114.65.242
+    port: 8080
+    # full params preserved via source subscription
+  - name: "181.115.207.115:1080"
+    type: socks5
+    server: 181.115.207.115
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BO"
     type: url-test
     proxies:
-      - "190.181.28.186:999"
-      - "200.58.180.75:999"
-      - "190.186.237.103:80"
-      - "49.0.190.114:1080"
-      - "190.186.18.161:999"
       - "49.0.190.114:3128"
+      - "181.115.207.114:1080"
+      - "190.181.28.186:999"
+      - "190.186.237.103:80"
+      - "190.186.18.161:999"
+      - "49.0.190.114:1080"
+      - "166.114.65.242:8080"
+      - "181.115.207.115:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-KG | 8 nodes
+# 地区-KG | 9 nodes
 proxies:
   - name: "吉尔吉斯斯坦 001"
     type: vmess
@@ -15,19 +15,29 @@ proxies:
     server: 92.62.74.75
     port: 1080
     # full params preserved via source subscription
-  - name: "31.192.248.55:8080"
+  - name: "212.112.127.20:8080"
     type: http
-    server: 31.192.248.55
+    server: 212.112.127.20
     port: 8080
     # full params preserved via source subscription
-  - name: "212.112.105.250:1080"
+  - name: "212.112.115.211:1080"
     type: socks5
-    server: 212.112.105.250
+    server: 212.112.115.211
     port: 1080
     # full params preserved via source subscription
-  - name: "212.112.115.242:1080"
+  - name: "212.112.98.72:1080"
     type: socks5
-    server: 212.112.115.242
+    server: 212.112.98.72
+    port: 1080
+    # full params preserved via source subscription
+  - name: "213.109.69.84:1080"
+    type: socks5
+    server: 213.109.69.84
+    port: 1080
+    # full params preserved via source subscription
+  - name: "212.112.97.70:1080"
+    type: socks5
+    server: 212.112.97.70
     port: 1080
     # full params preserved via source subscription
   - name: "212.112.113.67:1080"
@@ -35,14 +45,9 @@ proxies:
     server: 212.112.113.67
     port: 1080
     # full params preserved via source subscription
-  - name: "80.72.180.122:1080"
-    type: socks5
-    server: 80.72.180.122
-    port: 1080
-    # full params preserved via source subscription
-  - name: "212.112.127.20:8080"
+  - name: "77.235.19.2:8080"
     type: http
-    server: 212.112.127.20
+    server: 77.235.19.2
     port: 8080
     # full params preserved via source subscription
 
@@ -52,12 +57,13 @@ proxy-groups:
     proxies:
       - "吉尔吉斯斯坦 001"
       - "92.62.74.75:1080"
-      - "31.192.248.55:8080"
-      - "212.112.105.250:1080"
-      - "212.112.115.242:1080"
-      - "212.112.113.67:1080"
-      - "80.72.180.122:1080"
       - "212.112.127.20:8080"
+      - "212.112.115.211:1080"
+      - "212.112.98.72:1080"
+      - "213.109.69.84:1080"
+      - "212.112.97.70:1080"
+      - "212.112.113.67:1080"
+      - "77.235.19.2:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

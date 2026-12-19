@@ -1,29 +1,13 @@
-# 地区-AU | 19 nodes
+# 地区-AU | 18 nodes
 proxies:
-  - name: "shadowsocks-2182187236"
+  - name: "shadowsocks-2169848534"
     type: ss
-    server: 158.173.18.9
+    server: 158.173.18.209
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "trojan-2155585583"
-    type: trojan
-    server: 87.121.33.34
-    port: 443
-    password: "UX82473651"
-    sni: "liked-doe.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "trojan-2155585581"
-    type: trojan
-    server: 87.121.33.113
-    port: 443
-    password: "UX82473651"
-    sni: "glad-mallard.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "vmess-2178253522"
+  - name: "vmess-2176857909"
     type: vmess
     server: 158.173.18.208
     port: 1270
@@ -35,19 +19,28 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "shadowsocks-2169848534"
-    type: ss
-    server: 158.173.18.209
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "trojan-2152929222"
+  - name: "trojan-2155585579"
     type: trojan
     server: 87.121.33.206
     port: 443
     password: "UX82473651"
     sni: "inviting-serval.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "trojan-2152929224"
+    type: trojan
+    server: 87.121.33.34
+    port: 443
+    password: "UX82473651"
+    sni: "liked-doe.otter826.click"
+    skip-cert-verify: false
+    udp: true
+  - name: "trojan-2158596864"
+    type: trojan
+    server: 87.121.33.113
+    port: 443
+    password: "UX82473651"
+    sni: "glad-mallard.otter826.click"
     skip-cert-verify: false
     udp: true
   - name: "🇦🇺139754"
@@ -77,7 +70,7 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: true
     udp: true
-  - name: "澳大利亚 025"
+  - name: "澳大利亚 027"
     type: vmess
     server: 119.252.190.115
     port: 443
@@ -87,39 +80,29 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "16.26.208.68:57577"
+  - name: "16.51.53.116:37101"
     type: http
-    server: 16.26.208.68
-    port: 57577
+    server: 16.51.53.116
+    port: 37101
     # full params preserved via source subscription
-  - name: "16.51.5.77:54630"
+  - name: "16.51.53.116:38404"
     type: http
-    server: 16.51.5.77
-    port: 54630
+    server: 16.51.53.116
+    port: 38404
     # full params preserved via source subscription
-  - name: "16.51.5.77:57742"
+  - name: "61.29.96.146:8000"
     type: http
-    server: 16.51.5.77
-    port: 57742
+    server: 61.29.96.146
+    port: 8000
     # full params preserved via source subscription
-  - name: "16.26.208.68:10228"
+  - name: "180.181.215.232:3128"
     type: http
-    server: 16.26.208.68
-    port: 10228
+    server: 180.181.215.232
+    port: 3128
     # full params preserved via source subscription
-  - name: "16.51.5.77:17171"
+  - name: "61.29.96.146:80"
     type: http
-    server: 16.51.5.77
-    port: 17171
-    # full params preserved via source subscription
-  - name: "16.26.208.68:40823"
-    type: http
-    server: 16.26.208.68
-    port: 40823
-    # full params preserved via source subscription
-  - name: "114.111.151.41:80"
-    type: http
-    server: 114.111.151.41
+    server: 61.29.96.146
     port: 80
     # full params preserved via source subscription
   - name: "152.67.99.80:80"
@@ -132,30 +115,39 @@ proxies:
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
+  - name: "203.206.235.153:50042"
+    type: http
+    server: 203.206.235.153
+    port: 50042
+    # full params preserved via source subscription
+  - name: "103.248.47.230:1080"
+    type: socks5
+    server: 103.248.47.230
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
-      - "shadowsocks-2182187236"
-      - "trojan-2155585583"
-      - "trojan-2155585581"
-      - "vmess-2178253522"
       - "shadowsocks-2169848534"
-      - "trojan-2152929222"
+      - "vmess-2176857909"
+      - "trojan-2155585579"
+      - "trojan-2152929224"
+      - "trojan-2158596864"
       - "🇦🇺139754"
       - "澳大利亚 001"
       - "澳大利亚 014"
-      - "澳大利亚 025"
-      - "16.26.208.68:57577"
-      - "16.51.5.77:54630"
-      - "16.51.5.77:57742"
-      - "16.26.208.68:10228"
-      - "16.51.5.77:17171"
-      - "16.26.208.68:40823"
-      - "114.111.151.41:80"
+      - "澳大利亚 027"
+      - "16.51.53.116:37101"
+      - "16.51.53.116:38404"
+      - "61.29.96.146:8000"
+      - "180.181.215.232:3128"
+      - "61.29.96.146:80"
       - "152.67.99.80:80"
       - "172.105.166.114:31282"
+      - "203.206.235.153:50042"
+      - "103.248.47.230:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

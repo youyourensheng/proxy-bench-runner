@@ -1,0 +1,96 @@
+# 地区-MG | 14 nodes
+proxies:
+  - name: "102.18.59.225:1080"
+    type: socks5
+    server: 102.18.59.225
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.17.38.28:1080"
+    type: http
+    server: 102.17.38.28
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.17.37.191:1080"
+    type: socks5
+    server: 102.17.37.191
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.17.36.102:1080"
+    type: socks5
+    server: 102.17.36.102
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.18.41.107:1080"
+    type: socks5
+    server: 102.18.41.107
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.17.217.254:1080"
+    type: http
+    server: 102.17.217.254
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.18.32.122:1080"
+    type: http
+    server: 102.18.32.122
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.18.30.64:1080"
+    type: http
+    server: 102.18.30.64
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.18.31.217:1080"
+    type: socks5
+    server: 102.18.31.217
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.18.36.130:1080"
+    type: socks5
+    server: 102.18.36.130
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.18.33.131:1080"
+    type: socks5
+    server: 102.18.33.131
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.18.48.27:1080"
+    type: socks5
+    server: 102.18.48.27
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.17.47.48:1080"
+    type: socks5
+    server: 102.17.47.48
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.17.40.205:1080"
+    type: socks5
+    server: 102.17.40.205
+    port: 1080
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-MG"
+    type: url-test
+    proxies:
+      - "102.18.59.225:1080"
+      - "102.17.38.28:1080"
+      - "102.17.37.191:1080"
+      - "102.17.36.102:1080"
+      - "102.18.41.107:1080"
+      - "102.17.217.254:1080"
+      - "102.18.32.122:1080"
+      - "102.18.30.64:1080"
+      - "102.18.31.217:1080"
+      - "102.18.36.130:1080"
+      - "102.18.33.131:1080"
+      - "102.18.48.27:1080"
+      - "102.17.47.48:1080"
+      - "102.17.40.205:1080"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-MG
