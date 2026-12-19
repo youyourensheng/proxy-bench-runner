@@ -1,16 +1,15 @@
-# 地区-IL | 7 nodes
+# 地区-IL | 5 nodes
 proxies:
+  - name: "🇮🇱"
+    type: ss
+    server: 79.176.255.18
+    port: 19999
+    # full params preserved via source subscription
   - name: "🇮🇱"
     type: ss
     server: 79.176.255.9
     port: 19999
     # full params preserved via source subscription
-  - name: "🏳[www.v2nodes.com] ss- #12"
-    type: ss
-    server: 79.176.255.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇳🇱_荷兰"
     type: vless
     server: 109.66.98.89
@@ -40,28 +39,16 @@ proxies:
     server: 93.184.8.22
     port: 1080
     # full params preserved via source subscription
-  - name: "45.130.99.42:8080"
-    type: http
-    server: 45.130.99.42
-    port: 8080
-    # full params preserved via source subscription
-  - name: "62.219.20.3:8111"
-    type: http
-    server: 62.219.20.3
-    port: 8111
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
       - "🇮🇱"
-      - "🏳[www.v2nodes.com] ss- #12"
+      - "🇮🇱"
       - "🇳🇱_荷兰"
       - "🇳🇱_荷兰 (10)"
       - "93.184.8.22:1080"
-      - "45.130.99.42:8080"
-      - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,18 +1,34 @@
-# 地区-BE | 17 nodes
+# 地区-BE | 19 nodes
 proxies:
+  - name: "vless-2187133953"
+    type: vless
+    server: 82.152.192.168
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
   - name: "@proxy_online_net"
     type: ss
     server: 82.152.192.103
     port: 19999
     # full params preserved via source subscription
-  - name: "🇧🇪246794"
+  - name: "@ICV2RAY"
     type: ss
-    server: 82.152.192.250
+    server: 82.152.192.60
     port: 19999
     # full params preserved via source subscription
   - name: "@hex_proxy"
     type: ss
     server: 82.152.192.95
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@ICV2RAY"
+    type: ss
+    server: 82.152.192.9
     port: 19999
     # full params preserved via source subscription
   - name: "罗马尼亚 004"
@@ -162,9 +178,11 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
+      - "vless-2187133953"
       - "@proxy_online_net"
-      - "🇧🇪246794"
+      - "@ICV2RAY"
       - "@hex_proxy"
+      - "@ICV2RAY"
       - "罗马尼亚 004"
       - "法国 052"
       - "法国 064"

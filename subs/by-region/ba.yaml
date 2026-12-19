@@ -8,25 +8,25 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "92.36.202.20:1080"
-    type: socks5
-    server: 92.36.202.20
-    port: 1080
-    # full params preserved via source subscription
-  - name: "185.98.2.220:1080"
-    type: http
-    server: 185.98.2.220
-    port: 1080
-    # full params preserved via source subscription
   - name: "77.77.210.90:21056"
     type: http
     server: 77.77.210.90
     port: 21056
     # full params preserved via source subscription
-  - name: "45.131.118.43:1080"
+  - name: "92.36.202.20:1080"
     type: socks5
-    server: 45.131.118.43
+    server: 92.36.202.20
     port: 1080
+    # full params preserved via source subscription
+  - name: "185.98.1.58:1080"
+    type: socks5
+    server: 185.98.1.58
+    port: 1080
+    # full params preserved via source subscription
+  - name: "185.98.1.58:4153"
+    type: http
+    server: 185.98.1.58
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
@@ -34,10 +34,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇧🇦BA_1|1.5MB/s|P002-260618"
-      - "92.36.202.20:1080"
-      - "185.98.2.220:1080"
       - "77.77.210.90:21056"
-      - "45.131.118.43:1080"
+      - "92.36.202.20:1080"
+      - "185.98.1.58:1080"
+      - "185.98.1.58:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

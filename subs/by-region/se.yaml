@@ -1,8 +1,13 @@
-# 地区-SE | 31 nodes
+# 地区-SE | 30 nodes
 proxies:
   - name: "@proxy_online_net"
     type: ss
     server: 138.199.55.243
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇸🇪"
+    type: ss
+    server: 151.247.88.27
     port: 19999
     # full params preserved via source subscription
   - name: "@proxy_online_net"
@@ -10,7 +15,7 @@ proxies:
     server: 151.247.88.81
     port: 19999
     # full params preserved via source subscription
-  - name: "@proxy_online_net"
+  - name: "@OutlineReleasedKey"
     type: ss
     server: 45.159.13.18
     port: 19999
@@ -96,12 +101,6 @@ proxies:
     tls: true
     servername: "138-124-86-230.sslip.io"
     client-fingerprint: "firefox"
-  - name: "🇸🇪[www.v2nodes.com] ss-SE-1626..."
-    type: ss
-    server: 151.247.88.27
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇸🇪 瑞典 | SWE"
     type: vmess
     server: 151.247.88.60
@@ -174,50 +173,45 @@ proxies:
     tls: false
     skip-cert-verify: true
     udp: true
-  - name: "147.45.72.17:3128"
+  - name: "56.228.13.15:38294"
     type: http
-    server: 147.45.72.17
-    port: 3128
+    server: 56.228.13.15
+    port: 38294
     # full params preserved via source subscription
-  - name: "194.14.207.87:80"
+  - name: "56.228.13.15:24587"
     type: http
-    server: 194.14.207.87
-    port: 80
+    server: 56.228.13.15
+    port: 24587
     # full params preserved via source subscription
-  - name: "194.14.207.87:8001"
+  - name: "56.228.13.15:1592"
     type: http
-    server: 194.14.207.87
-    port: 8001
+    server: 56.228.13.15
+    port: 1592
     # full params preserved via source subscription
-  - name: "217.64.149.146:8118"
+  - name: "56.228.13.15:12135"
     type: http
-    server: 217.64.149.146
-    port: 8118
+    server: 56.228.13.15
+    port: 12135
     # full params preserved via source subscription
-  - name: "46.246.98.97:1080"
+  - name: "56.228.13.15:6102"
+    type: http
+    server: 56.228.13.15
+    port: 6102
+    # full params preserved via source subscription
+  - name: "46.59.120.87:81"
+    type: http
+    server: 46.59.120.87
+    port: 81
+    # full params preserved via source subscription
+  - name: "185.103.101.233:10808"
     type: socks5
-    server: 46.246.98.97
-    port: 1080
+    server: 185.103.101.233
+    port: 10808
     # full params preserved via source subscription
-  - name: "147.45.72.17:3129"
+  - name: "194.154.25.145:8081"
     type: http
-    server: 147.45.72.17
-    port: 3129
-    # full params preserved via source subscription
-  - name: "176.74.192.44:24822"
-    type: http
-    server: 176.74.192.44
-    port: 24822
-    # full params preserved via source subscription
-  - name: "185.6.9.176:8072"
-    type: http
-    server: 185.6.9.176
-    port: 8072
-    # full params preserved via source subscription
-  - name: "77.221.136.153:1080"
-    type: http
-    server: 77.221.136.153
-    port: 1080
+    server: 194.154.25.145
+    port: 8081
     # full params preserved via source subscription
   - name: "176.74.197.163:36918"
     type: http
@@ -230,8 +224,9 @@ proxy-groups:
     type: url-test
     proxies:
       - "@proxy_online_net"
+      - "🇸🇪"
       - "@proxy_online_net"
-      - "@proxy_online_net"
+      - "@OutlineReleasedKey"
       - "@vpnsal"
       - "@daredevill_404"
       - "中国 018"
@@ -242,7 +237,6 @@ proxy-groups:
       - "瑞典 012"
       - "@VPsave #2"
       - "🏳[www.v2nodes.com] vless- #3"
-      - "🇸🇪[www.v2nodes.com] ss-SE-1626..."
       - "🇸🇪 瑞典 | SWE"
       - "🇸🇪 瑞典 | SWE 2"
       - "🇸🇪 瑞典 | SWE 3"
@@ -250,15 +244,14 @@ proxy-groups:
       - "ProxyPool | 🇸🇪 瑞典 | SWE 2"
       - "🇦🇪_阿拉伯联合酋长国 (2)"
       - "🇦🇪_阿拉伯联合酋长国"
-      - "147.45.72.17:3128"
-      - "194.14.207.87:80"
-      - "194.14.207.87:8001"
-      - "217.64.149.146:8118"
-      - "46.246.98.97:1080"
-      - "147.45.72.17:3129"
-      - "176.74.192.44:24822"
-      - "185.6.9.176:8072"
-      - "77.221.136.153:1080"
+      - "56.228.13.15:38294"
+      - "56.228.13.15:24587"
+      - "56.228.13.15:1592"
+      - "56.228.13.15:12135"
+      - "56.228.13.15:6102"
+      - "46.59.120.87:81"
+      - "185.103.101.233:10808"
+      - "194.154.25.145:8081"
       - "176.74.197.163:36918"
     url: http://www.gstatic.com/generate_204
     interval: 300

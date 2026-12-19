@@ -10,34 +10,29 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "92.62.74.75:1080"
-    type: socks5
-    server: 92.62.74.75
-    port: 1080
+  - name: "178.217.168.164:55443"
+    type: http
+    server: 178.217.168.164
+    port: 55443
+    # full params preserved via source subscription
+  - name: "77.235.31.24:8080"
+    type: http
+    server: 77.235.31.24
+    port: 8080
     # full params preserved via source subscription
   - name: "212.112.127.20:8080"
     type: http
     server: 212.112.127.20
     port: 8080
     # full params preserved via source subscription
-  - name: "212.112.115.211:1080"
+  - name: "212.112.106.79:1080"
     type: socks5
-    server: 212.112.115.211
+    server: 212.112.106.79
     port: 1080
     # full params preserved via source subscription
-  - name: "212.112.98.72:1080"
+  - name: "212.112.98.248:1080"
     type: socks5
-    server: 212.112.98.72
-    port: 1080
-    # full params preserved via source subscription
-  - name: "213.109.69.84:1080"
-    type: socks5
-    server: 213.109.69.84
-    port: 1080
-    # full params preserved via source subscription
-  - name: "212.112.97.70:1080"
-    type: socks5
-    server: 212.112.97.70
+    server: 212.112.98.248
     port: 1080
     # full params preserved via source subscription
   - name: "212.112.113.67:1080"
@@ -45,10 +40,15 @@ proxies:
     server: 212.112.113.67
     port: 1080
     # full params preserved via source subscription
-  - name: "77.235.19.2:8080"
-    type: http
-    server: 77.235.19.2
-    port: 8080
+  - name: "212.112.105.250:1080"
+    type: socks5
+    server: 212.112.105.250
+    port: 1080
+    # full params preserved via source subscription
+  - name: "212.112.97.70:1080"
+    type: socks5
+    server: 212.112.97.70
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -56,14 +56,14 @@ proxy-groups:
     type: url-test
     proxies:
       - "吉尔吉斯斯坦 001"
-      - "92.62.74.75:1080"
+      - "178.217.168.164:55443"
+      - "77.235.31.24:8080"
       - "212.112.127.20:8080"
-      - "212.112.115.211:1080"
-      - "212.112.98.72:1080"
-      - "213.109.69.84:1080"
-      - "212.112.97.70:1080"
+      - "212.112.106.79:1080"
+      - "212.112.98.248:1080"
       - "212.112.113.67:1080"
-      - "77.235.19.2:8080"
+      - "212.112.105.250:1080"
+      - "212.112.97.70:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

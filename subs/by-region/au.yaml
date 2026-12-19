@@ -1,4 +1,4 @@
-# 地区-AU | 18 nodes
+# 地区-AU | 21 nodes
 proxies:
   - name: "shadowsocks-2169848534"
     type: ss
@@ -7,7 +7,15 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vmess-2176857909"
+  - name: "trojan-2155585579"
+    type: trojan
+    server: 87.121.33.206
+    port: 443
+    password: "UX82473651"
+    sni: "inviting-serval.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "vmess-2184830599"
     type: vmess
     server: 158.173.18.208
     port: 1270
@@ -19,23 +27,15 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "trojan-2155585579"
-    type: trojan
-    server: 87.121.33.206
-    port: 443
-    password: "UX82473651"
-    sni: "inviting-serval.otter826.click"
-    skip-cert-verify: true
-    udp: true
-  - name: "trojan-2152929224"
+  - name: "trojan-2177339729"
     type: trojan
     server: 87.121.33.34
     port: 443
     password: "UX82473651"
     sni: "liked-doe.otter826.click"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
-  - name: "trojan-2158596864"
+  - name: "trojan-2175769250"
     type: trojan
     server: 87.121.33.113
     port: 443
@@ -80,30 +80,35 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "16.51.53.116:37101"
+  - name: "16.176.232.186:32169"
     type: http
-    server: 16.51.53.116
-    port: 37101
+    server: 16.176.232.186
+    port: 32169
     # full params preserved via source subscription
-  - name: "16.51.53.116:38404"
+  - name: "16.176.232.186:3400"
     type: http
-    server: 16.51.53.116
-    port: 38404
+    server: 16.176.232.186
+    port: 3400
     # full params preserved via source subscription
-  - name: "61.29.96.146:8000"
+  - name: "114.111.151.41:80"
     type: http
-    server: 61.29.96.146
-    port: 8000
+    server: 114.111.151.41
+    port: 80
     # full params preserved via source subscription
   - name: "180.181.215.232:3128"
     type: http
     server: 180.181.215.232
     port: 3128
     # full params preserved via source subscription
-  - name: "61.29.96.146:80"
+  - name: "202.86.48.105:8080"
     type: http
-    server: 61.29.96.146
-    port: 80
+    server: 202.86.48.105
+    port: 8080
+    # full params preserved via source subscription
+  - name: "103.248.47.230:1080"
+    type: socks5
+    server: 103.248.47.230
+    port: 1080
     # full params preserved via source subscription
   - name: "152.67.99.80:80"
     type: http
@@ -115,15 +120,25 @@ proxies:
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
-  - name: "203.206.235.153:50042"
+  - name: "61.29.96.146:80"
     type: http
-    server: 203.206.235.153
-    port: 50042
+    server: 61.29.96.146
+    port: 80
     # full params preserved via source subscription
-  - name: "103.248.47.230:1080"
-    type: socks5
-    server: 103.248.47.230
-    port: 1080
+  - name: "103.83.19.126:80"
+    type: http
+    server: 103.83.19.126
+    port: 80
+    # full params preserved via source subscription
+  - name: "103.162.154.3:8888"
+    type: http
+    server: 103.162.154.3
+    port: 8888
+    # full params preserved via source subscription
+  - name: "61.29.96.146:8000"
+    type: http
+    server: 61.29.96.146
+    port: 8000
     # full params preserved via source subscription
 
 proxy-groups:
@@ -131,23 +146,26 @@ proxy-groups:
     type: url-test
     proxies:
       - "shadowsocks-2169848534"
-      - "vmess-2176857909"
       - "trojan-2155585579"
-      - "trojan-2152929224"
-      - "trojan-2158596864"
+      - "vmess-2184830599"
+      - "trojan-2177339729"
+      - "trojan-2175769250"
       - "🇦🇺139754"
       - "澳大利亚 001"
       - "澳大利亚 014"
       - "澳大利亚 027"
-      - "16.51.53.116:37101"
-      - "16.51.53.116:38404"
-      - "61.29.96.146:8000"
+      - "16.176.232.186:32169"
+      - "16.176.232.186:3400"
+      - "114.111.151.41:80"
       - "180.181.215.232:3128"
-      - "61.29.96.146:80"
+      - "202.86.48.105:8080"
+      - "103.248.47.230:1080"
       - "152.67.99.80:80"
       - "172.105.166.114:31282"
-      - "203.206.235.153:50042"
-      - "103.248.47.230:1080"
+      - "61.29.96.146:80"
+      - "103.83.19.126:80"
+      - "103.162.154.3:8888"
+      - "61.29.96.146:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
