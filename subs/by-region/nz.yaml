@@ -20,6 +20,12 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "🇳🇿 新西兰 | NZL"
+    type: ss
+    server: 151.241.36.9
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇳🇿_新西兰"
     type: ss
     server: 151.241.36.18
@@ -34,11 +40,6 @@ proxies:
     server: 218.100.23.130
     port: 8080
     # full params preserved via source subscription
-  - name: "103.5.109.253:8085"
-    type: http
-    server: 103.5.109.253
-    port: 8085
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NZ"
@@ -46,9 +47,9 @@ proxy-groups:
     proxies:
       - "伊朗 009"
       - "新西兰 005"
+      - "🇳🇿 新西兰 | NZL"
       - "🇳🇿_新西兰"
       - "218.100.23.130:8080"
-      - "103.5.109.253:8085"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

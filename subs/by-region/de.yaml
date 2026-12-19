@@ -1,4 +1,4 @@
-# 地区-DE | 260 nodes
+# 地区-DE | 399 nodes
 proxies:
   - name: "DE VLESS-09 | free-nodes"
     type: vless
@@ -50,13 +50,24 @@ proxies:
     server: 202.50.253.99
     port: 19999
     # full params preserved via source subscription
-  - name: "shadowsocks-2179486796"
+  - name: "shadowsocks-2183395311"
     type: ss
-    server: 64.204.147.144
+    server: 151.242.31.36
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "vless-2176836275"
+    type: vless
+    server: 151.242.31.115
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "𝐂𝐡𝐚𝐧𝐧𝐞𝐥:"
     type: ss
     server: 8.220.81.25
@@ -387,6 +398,11 @@ proxies:
     server: 217.216.246.9
     port: 19999
     # full params preserved via source subscription
+  - name: "🇩🇪01"
+    type: ss
+    server: 64.204.147.144
+    port: 19999
+    # full params preserved via source subscription
   - name: "🇩🇪"
     type: ss
     server: 64.204.147.225
@@ -446,11 +462,6 @@ proxies:
     type: vless
     server: 92165fb6-300f-41a2-8a46-5317c9a12496@48.102.140.2
     port: 28993
-    # full params preserved via source subscription
-  - name: "伊朗+V2CROSS.COM"
-    type: ss
-    server: 151.242.31.171
-    port: 19999
     # full params preserved via source subscription
   - name: "丹麦 002"
     type: vmess
@@ -708,6 +719,16 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
+  - name: "荷兰 014"
+    type: vmess
+    server: 62.41.37.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
   - name: "德国 016"
     type: vmess
     server: x4.topspeedarash.com
@@ -737,6 +758,16 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
+  - name: "西班牙 016"
+    type: vmess
+    server: 217.216.246.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
   - name: "德国 019"
     type: vmess
     server: 45.83.84.66
@@ -755,12 +786,51 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
+  - name: "捷克 003"
+    type: vmess
+    server: 79.127.141.110
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "捷克 004"
+    type: vmess
+    server: 79.127.141.120
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
   - name: "德国 021"
     type: vmess
     server: 128.140.109.232
     port: 80
     cipher: "auto"
     uuid: "05a178f9-e6ba-4006-93d7-3d980cdc3a76"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "波兰 002"
+    type: vmess
+    server: 178.208.179.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "瑞士 013"
+    type: vmess
+    server: 178.83.45.29
+    port: 38998
+    cipher: "auto"
+    uuid: "48422300-458f-4dbb-b0f5-96f45450ab9f"
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
@@ -864,6 +934,15 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "波兰 005"
+    type: vless
+    server: 89.167.17.75
+    port: 443
+    uuid: "19773cc6-89a3-47c6-bc10-885460cd2b7b"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "德国 032"
     type: vless
     server: re9c151c06c2b6380.valzema.ir
@@ -880,6 +959,26 @@ proxies:
     server: ci.cloudof1.ir
     port: 2053
     uuid: "2aad78e0-bb27-49cd-a116-3e5ea45f70df"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "哈萨克斯坦 001"
+    type: vless
+    server: 185.136.12.190
+    port: 443
+    uuid: "2cca8201-c93e-40eb-bd8a-fea4170c169e"
+    network: "xhttp"
+    tls: true
+    servername: "deu683.lackerdeu.org"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "伊朗 090"
+    type: vless
+    server: 91.99.181.193
+    port: 51615
+    uuid: "2eaef053-5fd6-4def-b234-d760690355ff"
     network: "tcp"
     tls: true
     skip-cert-verify: false
@@ -902,6 +1001,17 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "巴西 022"
+    type: vless
+    server: 152.233.35.228
+    port: 8443
+    uuid: "394f6981-a782-4779-9a85-e6cf22935d93"
+    network: "tcp"
+    tls: true
+    servername: "de1.fromblancwithlove.com"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "德国 036"
     type: vless
     server: du5g.altheora.ir
@@ -999,6 +1109,35 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "法国 031"
+    type: vless
+    server: 192.248.182.183
+    port: 39244
+    uuid: "5fc7563b-552d-417f-9409-08ef92284599"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "中国 020"
+    type: vless
+    server: 154.197.75.40
+    port: 8880
+    uuid: "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    network: "ws"
+    tls: true
+    servername: "vms.lifetime37.workers.dev"
+    skip-cert-verify: false
+    udp: true
+  - name: "伊朗 102"
+    type: vless
+    server: 188.245.29.110
+    port: 9090
+    uuid: "63793184-df54-4852-9475-915e779505c4"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
   - name: "德国 046"
     type: vless
     server: 91.107.162.52
@@ -1047,6 +1186,18 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "印度 005"
+    type: vless
+    server: 111.235.151.68
+    port: 9443
+    uuid: "7a46821a-fbd6-36e8-6a92-31b25d114920"
+    network: "tcp"
+    tls: true
+    servername: "demsn.welnax.ir"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "德国 051"
     type: vless
     server: 168.119.48.210
@@ -1094,6 +1245,26 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "丹麦 012"
+    type: vless
+    server: 159.195.207.238
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 040"
+    type: vless
+    server: 45.145.56.134
+    port: 443
+    uuid: "881ae950-6a86-491e-aa90-7087d243637c"
+    network: "grpc"
+    tls: true
+    servername: "de5.omgcloud.ru"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "德国 056"
     type: vless
     server: static.99.177.233.167.clients.your-server.de
@@ -1114,6 +1285,17 @@ proxies:
     network: "tcp"
     tls: true
     servername: "ytsdnol.localip.ir"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "保加利亚 004"
+    type: vless
+    server: 87.120.84.32
+    port: 33843
+    uuid: "93dac4b8-3879-4179-abdb-9666a9e2ca8d"
+    network: "tcp"
+    tls: true
+    servername: "deproxy2.lckdwn.ru"
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
@@ -1149,6 +1331,16 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "荷兰 044"
+    type: vless
+    server: 45.135.194.154
+    port: 443
+    uuid: "9cdf5010-1b94-4f21-8aff-62fb88a50537"
+    network: "ws"
+    tls: true
+    servername: "45.135.194.154"
+    skip-cert-verify: false
+    udp: true
   - name: "德国 061"
     type: vless
     server: 45.83.84.66
@@ -1199,6 +1391,15 @@ proxies:
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
+  - name: "伊朗 124"
+    type: vless
+    server: 91.98.96.161
+    port: 10034
+    uuid: "a44417af-3be2-4ae4-aceb-3286e3910f02"
+    network: "xhttp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "德国 066"
     type: vless
     server: powerbank.doccity.ir
@@ -1218,6 +1419,39 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "巴西 035"
+    type: vless
+    server: 179.254.166.7
+    port: 443
+    uuid: "a5ab68e6-705d-4df6-af68-a6968d11f0bb"
+    network: "grpc"
+    tls: true
+    servername: "slotsecondary.cleanfoodshop.org"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "巴西 037"
+    type: vless
+    server: 179.254.166.6
+    port: 443
+    uuid: "adbd32cd-5086-413b-bb93-66b01ac33f7c"
+    network: "grpc"
+    tls: true
+    servername: "voucherportal.cleanfoodshop.org"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "巴西 038"
+    type: vless
+    server: 179.254.166.8
+    port: 443
+    uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff"
+    network: "grpc"
+    tls: true
+    servername: "rankbackoff.cleanfoodshop.org"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "德国 068"
     type: vless
     server: 81.95.4.189
@@ -1298,6 +1532,17 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "荷兰 048"
+    type: vless
+    server: 45.145.56.45
+    port: 443
+    uuid: "c23c9520-ae93-4380-8328-921fd7bedc5f"
+    network: "grpc"
+    tls: true
+    servername: "45.145.56.78"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "德国 076"
     type: vless
     server: kala.fortresshost.ir
@@ -1309,6 +1554,15 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "伊朗 133"
+    type: vless
+    server: 91.98.96.59
+    port: 40017
+    uuid: "d005cde6-263f-48ac-8b13-74ebf7f3f8ef"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "德国 077"
     type: vless
     server: 49.13.19.156
@@ -1408,6 +1662,25 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "巴西 040"
+    type: vless
+    server: 191.217.215.228
+    port: 2096
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    network: "ws"
+    tls: true
+    servername: "st3b6e5.rumedia-cdn.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "比利时 012"
+    type: vless
+    server: 57.129.117.234
+    port: 14501
+    uuid: "fd1df366-31db-4ac1-87e1-b55cd025c74a"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
   - name: "德国 087"
     type: vless
     server: web.turbooserver.net.tr
@@ -1417,6 +1690,25 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "法国 051"
+    type: vmess
+    server: 45.80.111.169
+    port: 8880
+    cipher: "auto"
+    uuid: "e3dba91f-b31c-473a-8f17-92e1dedda38f"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "比利时 013"
+    type: vmess
+    server: 57.129.25.25
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
   - name: "德国 088"
     type: vmess
     server: 185.16.110.212
@@ -1425,6 +1717,206 @@ proxies:
     uuid: "b209dfbf-6bb0-30b2-a77a-286e230466b5"
     alterId: "0"
     network: "ws"
+    skip-cert-verify: true
+  - name: "比利时 015"
+    type: vmess
+    server: 57.129.24.130
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 016"
+    type: vmess
+    server: 57.129.24.131
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 017"
+    type: vmess
+    server: 57.129.25.22
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 018"
+    type: vmess
+    server: 57.129.25.23
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 019"
+    type: vmess
+    server: 57.129.25.24
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 020"
+    type: vmess
+    server: 57.129.25.26
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 021"
+    type: vmess
+    server: 57.129.28.214
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 022"
+    type: vmess
+    server: 57.129.28.216
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 023"
+    type: vmess
+    server: 57.129.28.213
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 024"
+    type: vmess
+    server: 57.129.28.63
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 025"
+    type: vmess
+    server: 57.129.28.64
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 026"
+    type: vmess
+    server: 57.129.59.195
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 027"
+    type: vmess
+    server: 57.129.59.199
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 028"
+    type: vmess
+    server: 57.129.59.193
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 029"
+    type: vmess
+    server: 57.129.59.200
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 030"
+    type: vmess
+    server: 57.129.59.201
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 031"
+    type: vmess
+    server: 57.129.59.202
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 032"
+    type: vmess
+    server: 57.129.64.157
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 033"
+    type: vmess
+    server: 57.129.64.199
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "比利时 034"
+    type: vmess
+    server: 57.129.64.238
+    port: 443
+    cipher: "auto"
+    uuid: "03fcc618-b93d-6796-6aed-8a38c975d581"
+    alterId: "0"
+    network: "ws"
+    tls: true
     skip-cert-verify: true
   - name: "德国 089"
     type: vmess
@@ -1596,51 +2088,190 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "🇩🇪[www.v2nodes.com] ss-DE-1625... #2"
-    type: ss
-    server: 64.204.147.117
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇩🇪[www.v2nodes.com] ss-DE-1625... #3"
-    type: ss
-    server: 64.204.147.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇩🇪[www.v2nodes.com] trojan-DE-..."
-    type: trojan
-    server: sclass-c2.catcat321.com
-    port: 20003
-    password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
-    sni: "hk.catxstar.com"
-  - name: "🇩🇪 德国 | DEU #6"
-    type: ss
-    server: 151.242.31.36
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "🇩🇪 德国 | DEU #8"
+  - name: "@EXPRESSVPN_420"
+    type: hysteria2
+    server: 128.140.7.223
+    port: 30000
+    password: "71rv8razg7dylovi"
+    tls: false
+    sni: "dash.mahdighofran.xyz"
+    skip-cert-verify: false
+  - name: "🩵+@Azarakhsh_Proxy+🩷"
+    type: hysteria2
+    server: 179.61.132.96
+    port: 8443
+    password: "KevinZakarian"
+    tls: false
+    sni: "179.61.132.96"
+    skip-cert-verify: true
+  - name: "@prrofile_purple | ViP ⚡"
+    type: hysteria2
+    server: 179.61.138.145
+    port: 443
+    password: "Telegram"
+    tls: false
+    sni: "de2.jey.cc.cd"
+    skip-cert-verify: false
+  - name: "Telegram@vpnjey"
+    type: hysteria2
+    server: 179.61.138.145
+    port: 36264
+    password: "VPNJEy"
+    tls: false
+    sni: "de2.jey.cc.cd"
+    skip-cert-verify: true
+  - name: "@KAFING_2"
+    type: hysteria2
+    server: 181.214.99.162
+    port: 35000
+    password: "b4bd0613-ff7c-4f2f-954d-185915e6ddad"
+    tls: false
+    sni: "api.kermanshahi.org"
+    skip-cert-verify: true
+  - name: "@KAFING_2 #2"
+    type: hysteria2
+    server: 5.175.249.174
+    port: 35000
+    password: "b4bd0613-ff7c-4f2f-954d-185915e6ddad"
+    tls: false
+    sni: "api.kermanshahi.org"
+    skip-cert-verify: true
+  - name: "@OutlineReleasedKey #3"
+    type: hysteria2
+    server: 31.58.118.183
+    port: 443
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    tls: false
+    sni: "dc1.evilnet.lat"
+    skip-cert-verify: false
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
+    type: vless
+    server: london1.herfeishoo20.com
+    port: 443
+    uuid: "05c1e0ae-20b2-497e-b3fb-4ec61d80c005"
+    tls: false
+  - name: "🇩🇪[www.v2nodes.com] ss-DE-1626... #1"
     type: ss
     server: 64.204.147.153
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇩🇪 德国 | DEU"
-    type: vless
-    server: 64.204.147.178
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
+  - name: "🇩🇪[www.v2nodes.com] ss-DE-1625..."
+    type: ss
+    server: 151.242.31.171
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇩🇪[www.v2nodes.com] ss-DE-1625... #3"
+    type: ss
+    server: 64.204.147.117
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇩🇪[www.v2nodes.com] ss-DE-1625... #4"
+    type: ss
+    server: 64.204.147.9
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇩🇪 德国 | DEU #1"
+    type: ss
+    server: 151.242.31.144
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇩🇪 德国 | DEU #2"
+    type: ss
+    server: 64.204.147.126
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇩🇪 德国 | DEU 3"
+    type: vmess
+    server: 151.242.31.123
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
     tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇩🇪 德国 | DEU 7"
+    type: vmess
+    server: 82.153.62.114
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇩🇪 德国 | DEU #8"
+    type: ss
+    server: 82.153.62.81
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇩🇪 德国 | DEU 9"
+    type: vmess
+    server: 64.204.147.206
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇩🇪 德国 | DEU 11"
+    type: vmess
+    server: 64.204.147.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "DE_speednode_0003"
+    type: http
+    server: 149.36.50.1
+    port: 443
+    password: "None"
+    tls: true
+    skip-cert-verify: true
     udp: true
-    client-fingerprint: "random"
+  - name: "DK_speednode_0004"
+    type: http
+    server: 158.173.154.1
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "DK_speednode_0005"
+    type: http
+    server: 158.173.154.4
+    port: 9002
+    password: "None"
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "DK_speednode_0006"
+    type: http
+    server: 158.173.154.5
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "🇩🇪 德国 | DEU"
+    type: ss
+    server: 151.242.31.189
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇩🇪 德国 | DEU 2"
     type: vless
-    server: 151.242.31.169
+    server: 64.204.147.151
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -1648,9 +2279,56 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     client-fingerprint: "random"
+  - name: "ProxyPool | 🇩🇪 德国 | DEU 3"
+    type: vmess
+    server: 151.242.31.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
   - name: "🇩🇪 德国 | DEU 4"
+    type: vmess
+    server: 64.204.147.132
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇩🇪 德国 | DEU 5"
+    type: vmess
+    server: 64.204.147.33
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "ProxyPool | 🇩🇪 德国 | DEU 6"
+    type: ss
+    server: 64.204.147.207
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "ProxyPool | 🇩🇪 德国 | DEU 7"
     type: vless
-    server: 82.153.62.106
+    server: r8.pythonmakemigreat.wiki
+    port: 443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    network: "xhttp"
+    tls: true
+    servername: "cdn.study.golangwikito.cfd"
+    udp: true
+    client-fingerprint: "ios"
+  - name: "🇩🇪 德国 | DEU 8"
+    type: vless
+    server: 64.204.147.241
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -1658,6 +2336,50 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     client-fingerprint: "random"
+  - name: "ProxyPool | 🇩🇪 德国 | DEU 9"
+    type: vmess
+    server: 82.153.62.144
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇩🇪 德国 | DEU 10"
+    type: vmess
+    server: 151.242.31.80
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "电报群：t.me/vvkj11"
+    type: vless
+    server: 48.102.219.181
+    port: 443
+    uuid: "12ab0c2c-40f1-4079-9cff-f104ba157a4a"
+    network: "ws"
+    tls: true
+    servername: "de132.tcpnet.fun"
+    sni: "de132.tcpnet.fun"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇫🇷_法国 (4)"
+    type: vless
+    server: 84.247.171.77
+    port: 8443
+    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    network: "ws"
+    tls: true
+    servername: "alphefedo7865.pages.dev"
+    sni: "alphefedo7865.pages.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "🇩🇪_德国 (20)"
     type: vless
     server: 31.76.127.59
@@ -1694,18 +2416,6 @@ proxies:
   - name: "🇩🇪_德国 (5)"
     type: vless
     server: 64.204.147.187
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-    sni: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇩🇪_德国 (6)"
-    type: vless
-    server: 64.204.147.241
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
@@ -1808,18 +2518,20 @@ proxies:
     flow: "xtls-rprx-vision"
     skip-cert-verify: false
     udp: true
+  - name: "🇦🇪_阿拉伯联合酋长国 (2)"
+    type: vless
+    server: 151.245.74.121
+    port: 443
+    uuid: "e9a26cdb-9557-4575-971b-49ce16f905ac"
+    tls: true
+    servername: "anytype.io"
+    sni: "anytype.io"
+    flow: "xtls-rprx-vision"
+    skip-cert-verify: false
+    udp: true
   - name: "🇩🇪_德国 (2)"
     type: ss
     server: 64.204.147.63
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇩🇪_德国 (10)"
-    type: ss
-    server: 151.242.31.144
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -1862,24 +2574,6 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "🇩🇪_德国 (26)"
-    type: ss
-    server: 64.204.147.207
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇩🇪_德国 (27)"
-    type: ss
-    server: 64.204.147.99
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
   - name: "🇩🇪_德国 (28)"
     type: ss
     server: 64.204.147.234
@@ -1898,34 +2592,325 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "🇩🇪_德国 (31)"
-    type: ss
-    server: 64.204.147.126
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "194.58.33.49:3128"
+  - name: "31.214.245.238:8085"
     type: http
-    server: 194.58.33.49
+    server: 31.214.245.238
+    port: 8085
+    # full params preserved via source subscription
+  - name: "18.157.159.247:8086"
+    type: http
+    server: 18.157.159.247
+    port: 8086
+    # full params preserved via source subscription
+  - name: "139.162.185.210:3128"
+    type: http
+    server: 139.162.185.210
     port: 3128
+    # full params preserved via source subscription
+  - name: "94.26.106.100:1080"
+    type: http
+    server: 94.26.106.100
+    port: 1080
+    # full params preserved via source subscription
+  - name: "18.157.159.247:53150"
+    type: http
+    server: 18.157.159.247
+    port: 53150
+    # full params preserved via source subscription
+  - name: "8.209.96.245:6379"
+    type: http
+    server: 8.209.96.245
+    port: 6379
+    # full params preserved via source subscription
+  - name: "46.232.249.203:80"
+    type: http
+    server: 46.232.249.203
+    port: 80
+    # full params preserved via source subscription
+  - name: "18.157.159.247:6537"
+    type: http
+    server: 18.157.159.247
+    port: 6537
+    # full params preserved via source subscription
+  - name: "18.157.159.247:3000"
+    type: http
+    server: 18.157.159.247
+    port: 3000
+    # full params preserved via source subscription
+  - name: "8.209.96.245:3128"
+    type: http
+    server: 8.209.96.245
+    port: 3128
+    # full params preserved via source subscription
+  - name: "47.91.89.3:8443"
+    type: http
+    server: 47.91.89.3
+    port: 8443
+    # full params preserved via source subscription
+  - name: "47.91.89.3:1080"
+    type: http
+    server: 47.91.89.3
+    port: 1080
+    # full params preserved via source subscription
+  - name: "18.157.159.247:17933"
+    type: http
+    server: 18.157.159.247
+    port: 17933
+    # full params preserved via source subscription
+  - name: "8.211.49.86:10801"
+    type: http
+    server: 8.211.49.86
+    port: 10801
+    # full params preserved via source subscription
+  - name: "8.211.51.115:9050"
+    type: http
+    server: 8.211.51.115
+    port: 9050
+    # full params preserved via source subscription
+  - name: "8.211.51.115:3333"
+    type: http
+    server: 8.211.51.115
+    port: 3333
+    # full params preserved via source subscription
+  - name: "47.91.89.3:8080"
+    type: http
+    server: 47.91.89.3
+    port: 8080
+    # full params preserved via source subscription
+  - name: "8.209.96.245:80"
+    type: http
+    server: 8.209.96.245
+    port: 80
+    # full params preserved via source subscription
+  - name: "8.211.49.86:9080"
+    type: http
+    server: 8.211.49.86
+    port: 9080
+    # full params preserved via source subscription
+  - name: "94.26.106.100:4145"
+    type: http
+    server: 94.26.106.100
+    port: 4145
+    # full params preserved via source subscription
+  - name: "94.26.106.100:8080"
+    type: http
+    server: 94.26.106.100
+    port: 8080
+    # full params preserved via source subscription
+  - name: "8.211.51.115:1080"
+    type: http
+    server: 8.211.51.115
+    port: 1080
+    # full params preserved via source subscription
+  - name: "47.91.89.3:80"
+    type: http
+    server: 47.91.89.3
+    port: 80
+    # full params preserved via source subscription
+  - name: "8.211.42.167:8083"
+    type: http
+    server: 8.211.42.167
+    port: 8083
+    # full params preserved via source subscription
+  - name: "94.26.106.100:3128"
+    type: http
+    server: 94.26.106.100
+    port: 3128
+    # full params preserved via source subscription
+  - name: "47.91.89.3:1081"
+    type: http
+    server: 47.91.89.3
+    port: 1081
+    # full params preserved via source subscription
+  - name: "161.35.70.249:80"
+    type: http
+    server: 161.35.70.249
+    port: 80
+    # full params preserved via source subscription
+  - name: "8.211.42.167:544"
+    type: socks5
+    server: 8.211.42.167
+    port: 544
+    # full params preserved via source subscription
+  - name: "8.211.42.167:3128"
+    type: socks5
+    server: 8.211.42.167
+    port: 3128
+    # full params preserved via source subscription
+  - name: "8.211.42.167:8081"
+    type: socks5
+    server: 8.211.42.167
+    port: 8081
+    # full params preserved via source subscription
+  - name: "47.91.89.3:8040"
+    type: http
+    server: 47.91.89.3
+    port: 8040
+    # full params preserved via source subscription
+  - name: "91.107.248.7:80"
+    type: http
+    server: 91.107.248.7
+    port: 80
+    # full params preserved via source subscription
+  - name: "116.203.139.209:5678"
+    type: http
+    server: 116.203.139.209
+    port: 5678
+    # full params preserved via source subscription
+  - name: "128.140.113.110:8081"
+    type: http
+    server: 128.140.113.110
+    port: 8081
+    # full params preserved via source subscription
+  - name: "128.140.113.110:1080"
+    type: http
+    server: 128.140.113.110
+    port: 1080
+    # full params preserved via source subscription
+  - name: "128.140.113.110:5678"
+    type: http
+    server: 128.140.113.110
+    port: 5678
+    # full params preserved via source subscription
+  - name: "128.140.113.110:3128"
+    type: http
+    server: 128.140.113.110
+    port: 3128
+    # full params preserved via source subscription
+  - name: "80.74.54.148:3128"
+    type: http
+    server: 80.74.54.148
+    port: 3128
+    # full params preserved via source subscription
+  - name: "85.214.107.177:80"
+    type: http
+    server: 85.214.107.177
+    port: 80
+    # full params preserved via source subscription
+  - name: "179.253.66.78:3128"
+    type: http
+    server: 179.253.66.78
+    port: 3128
+    # full params preserved via source subscription
+  - name: "213.135.6.13:8080"
+    type: http
+    server: 213.135.6.13
+    port: 8080
+    # full params preserved via source subscription
+  - name: "46.165.213.243:3128"
+    type: http
+    server: 46.165.213.243
+    port: 3128
+    # full params preserved via source subscription
+  - name: "5.252.155.29:3128"
+    type: http
+    server: 5.252.155.29
+    port: 3128
+    # full params preserved via source subscription
+  - name: "5.7.135.228:80"
+    type: http
+    server: 5.7.135.228
+    port: 80
+    # full params preserved via source subscription
+  - name: "185.166.196.14:3128"
+    type: http
+    server: 185.166.196.14
+    port: 3128
+    # full params preserved via source subscription
+  - name: "159.195.53.110:3128"
+    type: http
+    server: 159.195.53.110
+    port: 3128
+    # full params preserved via source subscription
+  - name: "94.198.40.18:80"
+    type: http
+    server: 94.198.40.18
+    port: 80
+    # full params preserved via source subscription
+  - name: "52.58.90.91:80"
+    type: http
+    server: 52.58.90.91
+    port: 80
+    # full params preserved via source subscription
+  - name: "167.235.35.185:3128"
+    type: http
+    server: 167.235.35.185
+    port: 3128
+    # full params preserved via source subscription
+  - name: "5.75.155.221:8888"
+    type: http
+    server: 5.75.155.221
+    port: 8888
+    # full params preserved via source subscription
+  - name: "172.105.90.122:8080"
+    type: http
+    server: 172.105.90.122
+    port: 8080
     # full params preserved via source subscription
   - name: "217.160.249.182:3128"
     type: http
     server: 217.160.249.182
     port: 3128
     # full params preserved via source subscription
-  - name: "27.123.245.70:3128"
+  - name: "116.203.252.129:8080"
     type: http
-    server: 27.123.245.70
+    server: 116.203.252.129
+    port: 8080
+    # full params preserved via source subscription
+  - name: "62.54.177.118:3128"
+    type: http
+    server: 62.54.177.118
     port: 3128
     # full params preserved via source subscription
-  - name: "82.165.182.74:8080"
+  - name: "46.101.102.134:3128"
     type: http
-    server: 82.165.182.74
+    server: 46.101.102.134
+    port: 3128
+    # full params preserved via source subscription
+  - name: "5.75.255.202:8080"
+    type: http
+    server: 5.75.255.202
     port: 8080
+    # full params preserved via source subscription
+  - name: "188.34.156.119:8080"
+    type: http
+    server: 188.34.156.119
+    port: 8080
+    # full params preserved via source subscription
+  - name: "130.61.57.112:6969"
+    type: http
+    server: 130.61.57.112
+    port: 6969
+    # full params preserved via source subscription
+  - name: "92.5.95.105:1080"
+    type: socks5
+    server: 92.5.95.105
+    port: 1080
+    # full params preserved via source subscription
+  - name: "138.201.111.171:8080"
+    type: http
+    server: 138.201.111.171
+    port: 8080
+    # full params preserved via source subscription
+  - name: "116.203.27.109:80"
+    type: http
+    server: 116.203.27.109
+    port: 80
+    # full params preserved via source subscription
+  - name: "177.202.88.184:3128"
+    type: http
+    server: 177.202.88.184
+    port: 3128
+    # full params preserved via source subscription
+  - name: "95.156.200.29:1080"
+    type: socks5
+    server: 95.156.200.29
+    port: 1080
+    # full params preserved via source subscription
+  - name: "172.105.75.108:3128"
+    type: http
+    server: 172.105.75.108
+    port: 3128
     # full params preserved via source subscription
   - name: "78.47.244.211:8080"
     type: http
@@ -1937,69 +2922,104 @@ proxies:
     server: 167.235.231.57
     port: 80
     # full params preserved via source subscription
-  - name: "188.34.156.119:8080"
+  - name: "141.95.127.15:3128"
     type: http
-    server: 188.34.156.119
-    port: 8080
-    # full params preserved via source subscription
-  - name: "116.203.27.109:80"
-    type: http
-    server: 116.203.27.109
-    port: 80
-    # full params preserved via source subscription
-  - name: "94.198.40.18:80"
-    type: http
-    server: 94.198.40.18
-    port: 80
-    # full params preserved via source subscription
-  - name: "5.75.255.202:8080"
-    type: http
-    server: 5.75.255.202
-    port: 8080
-    # full params preserved via source subscription
-  - name: "157.90.217.209:3128"
-    type: http
-    server: 157.90.217.209
+    server: 141.95.127.15
     port: 3128
     # full params preserved via source subscription
-  - name: "138.201.111.171:8080"
+  - name: "46.4.75.218:20000"
     type: http
-    server: 138.201.111.171
-    port: 8080
+    server: 46.4.75.218
+    port: 20000
+    # full params preserved via source subscription
+  - name: "158.101.175.124:5566"
+    type: http
+    server: 158.101.175.124
+    port: 5566
+    # full params preserved via source subscription
+  - name: "79.137.202.109:3128"
+    type: http
+    server: 79.137.202.109
+    port: 3128
+    # full params preserved via source subscription
+  - name: "35.234.87.239:80"
+    type: http
+    server: 35.234.87.239
+    port: 80
     # full params preserved via source subscription
   - name: "139.177.183.22:8080"
     type: http
     server: 139.177.183.22
     port: 8080
     # full params preserved via source subscription
-  - name: "172.105.75.108:3128"
+  - name: "139.162.141.208:8080"
     type: http
-    server: 172.105.75.108
+    server: 139.162.141.208
+    port: 8080
+    # full params preserved via source subscription
+  - name: "37.1.193.26:3129"
+    type: http
+    server: 37.1.193.26
+    port: 3129
+    # full params preserved via source subscription
+  - name: "88.99.148.60:8111"
+    type: http
+    server: 88.99.148.60
+    port: 8111
+    # full params preserved via source subscription
+  - name: "185.166.196.14:3129"
+    type: http
+    server: 185.166.196.14
+    port: 3129
+    # full params preserved via source subscription
+  - name: "157.90.217.209:3128"
+    type: http
+    server: 157.90.217.209
     port: 3128
     # full params preserved via source subscription
-  - name: "144.24.171.189:555"
+  - name: "46.165.213.243:3129"
+    type: http
+    server: 46.165.213.243
+    port: 3129
+    # full params preserved via source subscription
+  - name: "179.253.66.78:3129"
+    type: http
+    server: 179.253.66.78
+    port: 3129
+    # full params preserved via source subscription
+  - name: "80.74.54.148:3129"
+    type: http
+    server: 80.74.54.148
+    port: 3129
+    # full params preserved via source subscription
+  - name: "139.162.185.210:3129"
+    type: http
+    server: 139.162.185.210
+    port: 3129
+    # full params preserved via source subscription
+  - name: "177.202.88.184:3129"
+    type: http
+    server: 177.202.88.184
+    port: 3129
+    # full params preserved via source subscription
+  - name: "47.91.65.23:3129"
+    type: http
+    server: 47.91.65.23
+    port: 3129
+    # full params preserved via source subscription
+  - name: "179.253.66.78:1080"
     type: socks5
-    server: 144.24.171.189
-    port: 555
+    server: 179.253.66.78
+    port: 1080
     # full params preserved via source subscription
-  - name: "141.95.127.15:3128"
-    type: http
-    server: 141.95.127.15
-    port: 3128
+  - name: "5.252.155.29:1080"
+    type: socks5
+    server: 5.252.155.29
+    port: 1080
     # full params preserved via source subscription
-  - name: "167.235.35.185:3128"
+  - name: "5.7.135.228:8080"
     type: http
-    server: 167.235.35.185
-    port: 3128
-    # full params preserved via source subscription
-  - name: "46.101.102.134:3128"
-    type: http
-    server: 46.101.102.134
-    port: 3128
-    # full params preserved via source subscription
-  - name: "172.105.90.122:8080"
-    type: http
-    server: 172.105.90.122
+    server: 5.7.135.228
     port: 8080
     # full params preserved via source subscription
 
@@ -2017,7 +3037,8 @@ proxy-groups:
       - "DE SS-52 | free-nodes"
       - "DE SS-53 | free-nodes"
       - "DE SS-54 | free-nodes"
-      - "shadowsocks-2179486796"
+      - "shadowsocks-2183395311"
+      - "vless-2176836275"
       - "𝐂𝐡𝐚𝐧𝐧𝐞𝐥:"
       - "🇩🇪DE-🚀@VPNine1"
       - "✧𝗝𝗼𝗶𝗻"
@@ -2084,6 +3105,7 @@ proxy-groups:
       - "🇩🇪"
       - "ss-185.176.204.18"
       - "🇩🇪01"
+      - "🇩🇪01"
       - "🇩🇪"
       - "[🇩🇪]t.me/v2ray_configs_pools"
       - "🇩🇪"
@@ -2096,7 +3118,6 @@ proxy-groups:
       - "@meliproxyy"
       - "🇩🇪DE-🚀@VPNine1"
       - "🇩🇪DE-🚀@VPNine1"
-      - "伊朗+V2CROSS.COM"
       - "丹麦 002"
       - "伊朗 001"
       - "丹麦 003"
@@ -2125,12 +3146,18 @@ proxy-groups:
       - "德国 013"
       - "德国 014"
       - "德国 015"
+      - "荷兰 014"
       - "德国 016"
       - "德国 017"
       - "德国 018"
+      - "西班牙 016"
       - "德国 019"
       - "德国 020"
+      - "捷克 003"
+      - "捷克 004"
       - "德国 021"
+      - "波兰 002"
+      - "瑞士 013"
       - "德国 022"
       - "德国 023"
       - "德国 024"
@@ -2141,10 +3168,14 @@ proxy-groups:
       - "德国 029"
       - "德国 030"
       - "德国 031"
+      - "波兰 005"
       - "德国 032"
       - "德国 033"
+      - "哈萨克斯坦 001"
+      - "伊朗 090"
       - "德国 034"
       - "德国 035"
+      - "巴西 022"
       - "德国 036"
       - "德国 037"
       - "德国 038"
@@ -2155,28 +3186,40 @@ proxy-groups:
       - "德国 043"
       - "德国 044"
       - "德国 045"
+      - "法国 031"
+      - "中国 020"
+      - "伊朗 102"
       - "德国 046"
       - "德国 047"
       - "德国 048"
       - "德国 049"
       - "德国 050"
+      - "印度 005"
       - "德国 051"
       - "德国 052"
       - "德国 053"
       - "德国 054"
       - "德国 055"
+      - "丹麦 012"
+      - "荷兰 040"
       - "德国 056"
       - "德国 057"
+      - "保加利亚 004"
       - "德国 058"
       - "德国 059"
       - "德国 060"
+      - "荷兰 044"
       - "德国 061"
       - "德国 062"
       - "德国 063"
       - "德国 064"
       - "德国 065"
+      - "伊朗 124"
       - "德国 066"
       - "德国 067"
+      - "巴西 035"
+      - "巴西 037"
+      - "巴西 038"
       - "德国 068"
       - "德国 069"
       - "德国 070"
@@ -2185,7 +3228,9 @@ proxy-groups:
       - "德国 073"
       - "德国 074"
       - "德国 075"
+      - "荷兰 048"
       - "德国 076"
+      - "伊朗 133"
       - "德国 077"
       - "德国 078"
       - "德国 079"
@@ -2196,8 +3241,32 @@ proxy-groups:
       - "德国 084"
       - "德国 085"
       - "德国 086"
+      - "巴西 040"
+      - "比利时 012"
       - "德国 087"
+      - "法国 051"
+      - "比利时 013"
       - "德国 088"
+      - "比利时 015"
+      - "比利时 016"
+      - "比利时 017"
+      - "比利时 018"
+      - "比利时 019"
+      - "比利时 020"
+      - "比利时 021"
+      - "比利时 022"
+      - "比利时 023"
+      - "比利时 024"
+      - "比利时 025"
+      - "比利时 026"
+      - "比利时 027"
+      - "比利时 028"
+      - "比利时 029"
+      - "比利时 030"
+      - "比利时 031"
+      - "比利时 032"
+      - "比利时 033"
+      - "比利时 034"
       - "德国 089"
       - "德国 090"
       - "德国 091"
@@ -2216,19 +3285,45 @@ proxy-groups:
       - "德国 104"
       - "德国 105"
       - "德国 106"
-      - "🇩🇪[www.v2nodes.com] ss-DE-1625... #2"
+      - "@EXPRESSVPN_420"
+      - "🩵+@Azarakhsh_Proxy+🩷"
+      - "@prrofile_purple | ViP ⚡"
+      - "Telegram@vpnjey"
+      - "@KAFING_2"
+      - "@KAFING_2 #2"
+      - "@OutlineReleasedKey #3"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1626... #1"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1625..."
       - "🇩🇪[www.v2nodes.com] ss-DE-1625... #3"
-      - "🇩🇪[www.v2nodes.com] trojan-DE-..."
-      - "🇩🇪 德国 | DEU #6"
+      - "🇩🇪[www.v2nodes.com] ss-DE-1625... #4"
+      - "🇩🇪 德国 | DEU #1"
+      - "🇩🇪 德国 | DEU #2"
+      - "🇩🇪 德国 | DEU 3"
+      - "🇩🇪 德国 | DEU 7"
       - "🇩🇪 德国 | DEU #8"
+      - "🇩🇪 德国 | DEU 9"
+      - "🇩🇪 德国 | DEU 11"
+      - "DE_speednode_0003"
+      - "DK_speednode_0004"
+      - "DK_speednode_0005"
+      - "DK_speednode_0006"
       - "🇩🇪 德国 | DEU"
       - "🇩🇪 德国 | DEU 2"
+      - "ProxyPool | 🇩🇪 德国 | DEU 3"
       - "🇩🇪 德国 | DEU 4"
+      - "🇩🇪 德国 | DEU 5"
+      - "ProxyPool | 🇩🇪 德国 | DEU 6"
+      - "ProxyPool | 🇩🇪 德国 | DEU 7"
+      - "🇩🇪 德国 | DEU 8"
+      - "ProxyPool | 🇩🇪 德国 | DEU 9"
+      - "🇩🇪 德国 | DEU 10"
+      - "电报群：t.me/vvkj11"
+      - "🇫🇷_法国 (4)"
       - "🇩🇪_德国 (20)"
       - "🇩🇪_德国 (22)"
       - "🇩🇪_德国 (3)"
       - "🇩🇪_德国 (5)"
-      - "🇩🇪_德国 (6)"
       - "🇩🇪_德国 (12)"
       - "🇩🇪_德国 (13)"
       - "🇩🇪_德国 (14)"
@@ -2237,36 +3332,100 @@ proxy-groups:
       - "🇩🇪_德国 (24)"
       - "🇩🇪_德国 (29)"
       - "🇩🇪_德国 (33)"
+      - "🇦🇪_阿拉伯联合酋长国 (2)"
       - "🇩🇪_德国 (2)"
-      - "🇩🇪_德国 (10)"
       - "🇩🇪_德国 (11)"
       - "🇩🇪_德国 (15)"
       - "🇩🇪_德国 (16)"
       - "🇩🇪_德国 (25)"
-      - "🇩🇪_德国 (26)"
-      - "🇩🇪_德国 (27)"
       - "🇩🇪_德国 (28)"
       - "🇩🇪_德国 (30)"
-      - "🇩🇪_德国 (31)"
-      - "194.58.33.49:3128"
+      - "31.214.245.238:8085"
+      - "18.157.159.247:8086"
+      - "139.162.185.210:3128"
+      - "94.26.106.100:1080"
+      - "18.157.159.247:53150"
+      - "8.209.96.245:6379"
+      - "46.232.249.203:80"
+      - "18.157.159.247:6537"
+      - "18.157.159.247:3000"
+      - "8.209.96.245:3128"
+      - "47.91.89.3:8443"
+      - "47.91.89.3:1080"
+      - "18.157.159.247:17933"
+      - "8.211.49.86:10801"
+      - "8.211.51.115:9050"
+      - "8.211.51.115:3333"
+      - "47.91.89.3:8080"
+      - "8.209.96.245:80"
+      - "8.211.49.86:9080"
+      - "94.26.106.100:4145"
+      - "94.26.106.100:8080"
+      - "8.211.51.115:1080"
+      - "47.91.89.3:80"
+      - "8.211.42.167:8083"
+      - "94.26.106.100:3128"
+      - "47.91.89.3:1081"
+      - "161.35.70.249:80"
+      - "8.211.42.167:544"
+      - "8.211.42.167:3128"
+      - "8.211.42.167:8081"
+      - "47.91.89.3:8040"
+      - "91.107.248.7:80"
+      - "116.203.139.209:5678"
+      - "128.140.113.110:8081"
+      - "128.140.113.110:1080"
+      - "128.140.113.110:5678"
+      - "128.140.113.110:3128"
+      - "80.74.54.148:3128"
+      - "85.214.107.177:80"
+      - "179.253.66.78:3128"
+      - "213.135.6.13:8080"
+      - "46.165.213.243:3128"
+      - "5.252.155.29:3128"
+      - "5.7.135.228:80"
+      - "185.166.196.14:3128"
+      - "159.195.53.110:3128"
+      - "94.198.40.18:80"
+      - "52.58.90.91:80"
+      - "167.235.35.185:3128"
+      - "5.75.155.221:8888"
+      - "172.105.90.122:8080"
       - "217.160.249.182:3128"
-      - "27.123.245.70:3128"
-      - "82.165.182.74:8080"
+      - "116.203.252.129:8080"
+      - "62.54.177.118:3128"
+      - "46.101.102.134:3128"
+      - "5.75.255.202:8080"
+      - "188.34.156.119:8080"
+      - "130.61.57.112:6969"
+      - "92.5.95.105:1080"
+      - "138.201.111.171:8080"
+      - "116.203.27.109:80"
+      - "177.202.88.184:3128"
+      - "95.156.200.29:1080"
+      - "172.105.75.108:3128"
       - "78.47.244.211:8080"
       - "167.235.231.57:80"
-      - "188.34.156.119:8080"
-      - "116.203.27.109:80"
-      - "94.198.40.18:80"
-      - "5.75.255.202:8080"
-      - "157.90.217.209:3128"
-      - "138.201.111.171:8080"
-      - "139.177.183.22:8080"
-      - "172.105.75.108:3128"
-      - "144.24.171.189:555"
       - "141.95.127.15:3128"
-      - "167.235.35.185:3128"
-      - "46.101.102.134:3128"
-      - "172.105.90.122:8080"
+      - "46.4.75.218:20000"
+      - "158.101.175.124:5566"
+      - "79.137.202.109:3128"
+      - "35.234.87.239:80"
+      - "139.177.183.22:8080"
+      - "139.162.141.208:8080"
+      - "37.1.193.26:3129"
+      - "88.99.148.60:8111"
+      - "185.166.196.14:3129"
+      - "157.90.217.209:3128"
+      - "46.165.213.243:3129"
+      - "179.253.66.78:3129"
+      - "80.74.54.148:3129"
+      - "139.162.185.210:3129"
+      - "177.202.88.184:3129"
+      - "47.91.65.23:3129"
+      - "179.253.66.78:1080"
+      - "5.252.155.29:1080"
+      - "5.7.135.228:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

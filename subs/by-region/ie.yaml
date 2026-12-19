@@ -1,16 +1,5 @@
-# 地区-IE | 56 nodes
+# 地区-IE | 65 nodes
 proxies:
-  - name: "vless-2179118278"
-    type: vless
-    server: 185.204.92.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "chrome"
   - name: "vless-2176493948"
     type: vless
     server: 185.204.92.16
@@ -22,18 +11,18 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "firefox"
-  - name: "vmess-2179705706"
-    type: vmess
-    server: 185.204.92.17
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "vless-2180369046"
+    type: vless
+    server: 185.204.92.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
-    skip-cert-verify: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
-  - name: "vmess-2181958729"
+    client-fingerprint: "firefox"
+  - name: "vmess-2182429448"
     type: vmess
     server: 185.204.92.6
     port: 11371
@@ -44,6 +33,18 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
+    udp: true
+  - name: "vmess-2174518167"
+    type: vmess
+    server: 185.204.92.17
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
   - name: "vmess-2183414909"
     type: vmess
@@ -56,18 +57,6 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
-    udp: true
-  - name: "vmess-2172650380"
-    type: vmess
-    server: 149.34.243.244
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
     udp: true
   - name: "@vmesskhodam"
     type: ss
@@ -323,17 +312,85 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
+  - name: "保加利亚 002"
+    type: vmess
+    server: 149.34.243.244
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "爱尔兰 004"
+    type: vmess
+    server: 185.108.128.57
+    port: 30000
+    cipher: "auto"
+    uuid: "5aab3936-16d7-4377-8c33-0d77f2d295ee"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "IE_speednode_0009"
+    type: http
+    server: 34.249.214.108
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "IE_speednode_0010"
+    type: http
+    server: 18.200.158.139
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "🇮🇪 爱尔兰 | IRL"
+    type: vless
+    server: 151.245.149.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
+  - name: "52.214.92.206:36259"
+    type: http
+    server: 52.214.92.206
+    port: 36259
+    # full params preserved via source subscription
+  - name: "52.214.92.206:13524"
+    type: http
+    server: 52.214.92.206
+    port: 13524
+    # full params preserved via source subscription
+  - name: "52.214.92.206:18080"
+    type: http
+    server: 52.214.92.206
+    port: 18080
+    # full params preserved via source subscription
+  - name: "52.214.92.206:12130"
+    type: http
+    server: 52.214.92.206
+    port: 12130
+    # full params preserved via source subscription
+  - name: "185.138.114.111:8080"
+    type: http
+    server: 185.138.114.111
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "vless-2179118278"
       - "vless-2176493948"
-      - "vmess-2179705706"
-      - "vmess-2181958729"
+      - "vless-2180369046"
+      - "vmess-2182429448"
+      - "vmess-2174518167"
       - "vmess-2183414909"
-      - "vmess-2172650380"
       - "@vmesskhodam"
       - "13943@proxy_online_net"
       - "@meliproxyy"
@@ -384,6 +441,16 @@ proxy-groups:
       - "@V2rayLs"
       - "@confiig_hub"
       - "爱尔兰 001"
+      - "保加利亚 002"
+      - "爱尔兰 004"
+      - "IE_speednode_0009"
+      - "IE_speednode_0010"
+      - "🇮🇪 爱尔兰 | IRL"
+      - "52.214.92.206:36259"
+      - "52.214.92.206:13524"
+      - "52.214.92.206:18080"
+      - "52.214.92.206:12130"
+      - "185.138.114.111:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

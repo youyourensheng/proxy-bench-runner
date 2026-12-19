@@ -1,4 +1,4 @@
-# 地区-AU | 11 nodes
+# 地区-AU | 18 nodes
 proxies:
   - name: "shadowsocks-2169848534"
     type: ss
@@ -7,22 +7,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "shadowsocks-2182187236"
-    type: ss
-    server: 158.173.18.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "trojan-2152929224"
-    type: trojan
-    server: 87.121.33.34
-    port: 443
-    password: "UX82473651"
-    sni: "liked-doe.otter826.click"
-    skip-cert-verify: false
-    udp: true
-  - name: "vmess-2177092594"
+  - name: "vmess-2179475644"
     type: vmess
     server: 158.173.18.208
     port: 1270
@@ -49,6 +34,21 @@ proxies:
     password: "UX82473651"
     sni: "glad-mallard.otter826.click"
     skip-cert-verify: true
+    udp: true
+  - name: "trojan-2177339729"
+    type: trojan
+    server: 87.121.33.34
+    port: 443
+    password: "UX82473651"
+    sni: "liked-doe.otter826.click"
+    skip-cert-verify: true
+    udp: true
+  - name: "shadowsocks-2182187236"
+    type: ss
+    server: 158.173.18.9
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇦🇺139754"
     type: ss
@@ -77,10 +77,50 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: true
     udp: true
-  - name: "159.196.163.64:80"
-    type: socks5
-    server: 159.196.163.64
+  - name: "澳大利亚 025"
+    type: vmess
+    server: 119.252.190.115
+    port: 443
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "16.51.5.77:46189"
+    type: http
+    server: 16.51.5.77
+    port: 46189
+    # full params preserved via source subscription
+  - name: "114.111.151.41:80"
+    type: http
+    server: 114.111.151.41
     port: 80
+    # full params preserved via source subscription
+  - name: "16.51.5.77:12042"
+    type: http
+    server: 16.51.5.77
+    port: 12042
+    # full params preserved via source subscription
+  - name: "139.99.238.83:8080"
+    type: http
+    server: 139.99.238.83
+    port: 8080
+    # full params preserved via source subscription
+  - name: "61.29.96.146:80"
+    type: http
+    server: 61.29.96.146
+    port: 80
+    # full params preserved via source subscription
+  - name: "61.29.96.146:8000"
+    type: http
+    server: 61.29.96.146
+    port: 8000
+    # full params preserved via source subscription
+  - name: "172.105.166.114:31282"
+    type: http
+    server: 172.105.166.114
+    port: 31282
     # full params preserved via source subscription
   - name: "152.67.99.80:80"
     type: http
@@ -93,15 +133,22 @@ proxy-groups:
     type: url-test
     proxies:
       - "shadowsocks-2169848534"
-      - "shadowsocks-2182187236"
-      - "trojan-2152929224"
-      - "vmess-2177092594"
+      - "vmess-2179475644"
       - "trojan-2155585579"
       - "trojan-2155585581"
+      - "trojan-2177339729"
+      - "shadowsocks-2182187236"
       - "🇦🇺139754"
       - "澳大利亚 001"
       - "澳大利亚 014"
-      - "159.196.163.64:80"
+      - "澳大利亚 025"
+      - "16.51.5.77:46189"
+      - "114.111.151.41:80"
+      - "16.51.5.77:12042"
+      - "139.99.238.83:8080"
+      - "61.29.96.146:80"
+      - "61.29.96.146:8000"
+      - "172.105.166.114:31282"
       - "152.67.99.80:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

@@ -1,13 +1,13 @@
-# 地区-MD | 12 nodes
+# 地区-MD | 9 nodes
 proxies:
+  - name: "🇲🇩"
+    type: ss
+    server: 158.173.196.73
+    port: 19999
+    # full params preserved via source subscription
   - name: "@proxy_online_net"
     type: ss
     server: 158.173.196.82
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@ICV2RAY"
-    type: ss
-    server: 158.173.196.73
     port: 19999
     # full params preserved via source subscription
   - name: "丹麦 006"
@@ -57,48 +57,30 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "45.86.86.179:3128"
-    type: http
-    server: 45.86.86.179
-    port: 3128
-    # full params preserved via source subscription
   - name: "89.28.16.242:1080"
     type: socks5
     server: 89.28.16.242
     port: 1080
     # full params preserved via source subscription
-  - name: "77.89.198.166:1080"
-    type: socks5
-    server: 77.89.198.166
-    port: 1080
-    # full params preserved via source subscription
-  - name: "5.56.92.25:8090"
+  - name: "45.86.86.179:3128"
     type: http
-    server: 5.56.92.25
-    port: 8090
-    # full params preserved via source subscription
-  - name: "87.248.171.0:49650"
-    type: http
-    server: 87.248.171.0
-    port: 49650
+    server: 45.86.86.179
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
+      - "🇲🇩"
       - "@proxy_online_net"
-      - "@ICV2RAY"
       - "丹麦 006"
       - "乌克兰 029"
       - "伊朗 116"
       - "乌克兰 038"
       - "摩尔多瓦 001"
-      - "45.86.86.179:3128"
       - "89.28.16.242:1080"
-      - "77.89.198.166:1080"
-      - "5.56.92.25:8090"
-      - "87.248.171.0:49650"
+      - "45.86.86.179:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

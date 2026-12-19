@@ -1,4 +1,4 @@
-# 地区-LV | 10 nodes
+# 地区-LV | 12 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -14,6 +14,16 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
+  - name: "🇱🇻 拉脱维亚 | LVA"
+    type: vmess
+    server: 87.82.206.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
   - name: "🇱🇻_拉脱维亚"
     type: vless
     server: 31.57.26.184
@@ -50,25 +60,30 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
+  - name: "31.170.19.4:4153"
+    type: socks5
+    server: 31.170.19.4
+    port: 4153
+    # full params preserved via source subscription
+  - name: "77.38.244.214:80"
+    type: http
+    server: 77.38.244.214
+    port: 80
+    # full params preserved via source subscription
+  - name: "31.170.18.129:4153"
+    type: socks5
+    server: 31.170.18.129
+    port: 4153
+    # full params preserved via source subscription
   - name: "195.13.182.210:20612"
     type: http
     server: 195.13.182.210
     port: 20612
     # full params preserved via source subscription
-  - name: "31.58.171.182:8081"
-    type: http
-    server: 31.58.171.182
-    port: 8081
-    # full params preserved via source subscription
-  - name: "31.58.171.182:3128"
-    type: http
-    server: 31.58.171.182
-    port: 3128
-    # full params preserved via source subscription
-  - name: "31.170.18.1:4153"
+  - name: "195.13.182.211:8080"
     type: socks5
-    server: 31.170.18.1
-    port: 4153
+    server: 195.13.182.211
+    port: 8080
     # full params preserved via source subscription
   - name: "195.13.182.210:8080"
     type: socks5
@@ -82,13 +97,15 @@ proxy-groups:
     proxies:
       - "ss-109.248.148.141"
       - "拉脱维亚 001"
+      - "🇱🇻 拉脱维亚 | LVA"
       - "🇱🇻_拉脱维亚"
       - "🇱🇻_拉脱维亚 (2)"
       - "🇱🇻_拉脱维亚 (3)"
+      - "31.170.19.4:4153"
+      - "77.38.244.214:80"
+      - "31.170.18.129:4153"
       - "195.13.182.210:20612"
-      - "31.58.171.182:8081"
-      - "31.58.171.182:3128"
-      - "31.170.18.1:4153"
+      - "195.13.182.211:8080"
       - "195.13.182.210:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

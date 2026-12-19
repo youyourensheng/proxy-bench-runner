@@ -1,10 +1,5 @@
-# 地区-IL | 12 nodes
+# 地区-IL | 11 nodes
 proxies:
-  - name: "🇮🇱"
-    type: ss
-    server: 79.176.255.9
-    port: 19999
-    # full params preserved via source subscription
   - name: "🇮🇱"
     type: ss
     server: 79.176.255.18
@@ -19,6 +14,12 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: true
+  - name: "🇮🇱[www.v2nodes.com] ss-IL-1625..."
+    type: ss
+    server: 79.176.255.9
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇳🇱_荷兰 (2)"
     type: vless
     server: 109.66.98.89
@@ -54,35 +55,30 @@ proxies:
     sni: "15b171g.nl7.h1clayd.click"
     skip-cert-verify: false
     udp: true
-  - name: "51.16.4.39:443"
+  - name: "51.17.99.135:2047"
     type: http
-    server: 51.16.4.39
-    port: 443
+    server: 51.17.99.135
+    port: 2047
     # full params preserved via source subscription
-  - name: "51.16.4.39:1737"
+  - name: "51.17.99.135:10808"
     type: http
-    server: 51.16.4.39
-    port: 1737
+    server: 51.17.99.135
+    port: 10808
     # full params preserved via source subscription
-  - name: "93.184.7.73:1080"
-    type: socks5
-    server: 93.184.7.73
-    port: 1080
+  - name: "51.17.99.135:24710"
+    type: http
+    server: 51.17.99.135
+    port: 24710
+    # full params preserved via source subscription
+  - name: "199.203.152.99:8111"
+    type: http
+    server: 199.203.152.99
+    port: 8111
     # full params preserved via source subscription
   - name: "147.236.181.86:50009"
     type: http
     server: 147.236.181.86
     port: 50009
-    # full params preserved via source subscription
-  - name: "45.130.99.42:8080"
-    type: http
-    server: 45.130.99.42
-    port: 8080
-    # full params preserved via source subscription
-  - name: "62.219.20.3:8111"
-    type: http
-    server: 62.219.20.3
-    port: 8111
     # full params preserved via source subscription
 
 proxy-groups:
@@ -90,17 +86,16 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇮🇱"
-      - "🇮🇱"
       - "以色列 001"
+      - "🇮🇱[www.v2nodes.com] ss-IL-1625..."
       - "🇳🇱_荷兰 (2)"
       - "🇳🇱_荷兰 (15)"
       - "🇳🇱_荷兰 (13)"
-      - "51.16.4.39:443"
-      - "51.16.4.39:1737"
-      - "93.184.7.73:1080"
+      - "51.17.99.135:2047"
+      - "51.17.99.135:10808"
+      - "51.17.99.135:24710"
+      - "199.203.152.99:8111"
       - "147.236.181.86:50009"
-      - "45.130.99.42:8080"
-      - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

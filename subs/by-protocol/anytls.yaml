@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 6 nodes
+# 协议-AnyTLS | 7 nodes
 proxies:
   - name: "🇹🇼 台湾2|@ripaojiedian"
     type: anytls
@@ -35,16 +35,24 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "TW - zhuhai.uk"
-    type: http
-    server: 0324fbc29561@a54ge.df6h451rh.xin
-    port: 443
-    # full params preserved via source subscription
-  - name: "KR - zhuhai.uk"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
     type: anytls
     server: h1.woyaosongwaimai.top
-    port: 55014
+    port: 55005
     password: "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5"
+    sni: "tw2.jueduibupao.top"
+    skip-cert-verify: true
+  - name: "US - zhuhai.uk"
+    type: http
+    server: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5@h1.woyaosongwaimai.top
+    port: 55008
+    # full params preserved via source subscription
+  - name: "US - zhuhai.uk"
+    type: anytls
+    server: h1.woyaosongwaimai.top
+    port: 55008
+    password: "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5"
+    sni: "atlus2.jueduibupao.top"
     skip-cert-verify: true
     udp: true
 
@@ -56,8 +64,9 @@ proxy-groups:
       - "🇹🇼 台湾3|@ripaojiedian"
       - "🇹🇼 台湾|@ripaojiedian"
       - "🇭🇰 香港|@ripaojiedian"
-      - "TW - zhuhai.uk"
-      - "KR - zhuhai.uk"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "US - zhuhai.uk"
+      - "US - zhuhai.uk"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
