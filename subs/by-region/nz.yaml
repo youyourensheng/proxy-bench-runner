@@ -1,5 +1,10 @@
 # 地区-NZ | 5 nodes
 proxies:
+  - name: "🇳🇿"
+    type: ss
+    server: 151.241.36.9
+    port: 19999
+    # full params preserved via source subscription
   - name: "伊朗 009"
     type: vmess
     server: 151.241.36.15
@@ -20,12 +25,6 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇳🇿 新西兰 | NZL"
-    type: ss
-    server: 151.241.36.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇳🇿_新西兰"
     type: ss
     server: 151.241.36.18
@@ -33,7 +32,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     tls: false
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
   - name: "218.100.23.130:8080"
     type: http
@@ -45,9 +44,9 @@ proxy-groups:
   - name: "地区-NZ"
     type: url-test
     proxies:
+      - "🇳🇿"
       - "伊朗 009"
       - "新西兰 005"
-      - "🇳🇿 新西兰 | NZL"
       - "🇳🇿_新西兰"
       - "218.100.23.130:8080"
     url: http://www.gstatic.com/generate_204

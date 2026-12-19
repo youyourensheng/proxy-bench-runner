@@ -1,4 +1,4 @@
-# 地区-AE | 13 nodes
+# 地区-AE | 18 nodes
 proxies:
   - name: "荷兰 002"
     type: vless
@@ -36,50 +36,75 @@ proxies:
     servername: "aza002.vaslbash.site"
     skip-cert-verify: true
     udp: true
-  - name: "47.91.109.17:67"
+  - name: "47.91.115.179:7890"
+    type: http
+    server: 47.91.115.179
+    port: 7890
+    # full params preserved via source subscription
+  - name: "47.91.109.17:8118"
     type: http
     server: 47.91.109.17
-    port: 67
+    port: 8118
     # full params preserved via source subscription
   - name: "47.91.109.17:8000"
-    type: socks5
+    type: http
     server: 47.91.109.17
     port: 8000
+    # full params preserved via source subscription
+  - name: "47.91.109.17:8060"
+    type: http
+    server: 47.91.109.17
+    port: 8060
     # full params preserved via source subscription
   - name: "47.91.110.148:3128"
     type: http
     server: 47.91.110.148
     port: 3128
     # full params preserved via source subscription
-  - name: "47.91.109.17:5060"
+  - name: "47.91.109.17:123"
     type: socks5
     server: 47.91.109.17
-    port: 5060
-    # full params preserved via source subscription
-  - name: "47.91.109.17:1337"
-    type: socks5
-    server: 47.91.109.17
-    port: 1337
+    port: 123
     # full params preserved via source subscription
   - name: "47.91.121.127:8443"
     type: http
     server: 47.91.121.127
     port: 8443
     # full params preserved via source subscription
-  - name: "47.91.115.179:9080"
+  - name: "47.91.110.148:8008"
+    type: http
+    server: 47.91.110.148
+    port: 8008
+    # full params preserved via source subscription
+  - name: "47.91.109.17:1337"
+    type: socks5
+    server: 47.91.109.17
+    port: 1337
+    # full params preserved via source subscription
+  - name: "47.91.115.179:8090"
     type: http
     server: 47.91.115.179
+    port: 8090
+    # full params preserved via source subscription
+  - name: "47.91.121.127:9080"
+    type: http
+    server: 47.91.121.127
     port: 9080
     # full params preserved via source subscription
-  - name: "47.91.115.179:7890"
+  - name: "47.91.109.17:67"
+    type: socks5
+    server: 47.91.109.17
+    port: 67
+    # full params preserved via source subscription
+  - name: "47.91.115.179:6969"
     type: http
     server: 47.91.115.179
-    port: 7890
+    port: 6969
     # full params preserved via source subscription
-  - name: "91.73.223.206:3128"
+  - name: "47.91.120.190:80"
     type: http
-    server: 91.73.223.206
-    port: 3128
+    server: 47.91.120.190
+    port: 80
     # full params preserved via source subscription
 
 proxy-groups:
@@ -90,15 +115,20 @@ proxy-groups:
       - "法国 001"
       - "匈牙利 001"
       - "法国 043"
-      - "47.91.109.17:67"
-      - "47.91.109.17:8000"
-      - "47.91.110.148:3128"
-      - "47.91.109.17:5060"
-      - "47.91.109.17:1337"
-      - "47.91.121.127:8443"
-      - "47.91.115.179:9080"
       - "47.91.115.179:7890"
-      - "91.73.223.206:3128"
+      - "47.91.109.17:8118"
+      - "47.91.109.17:8000"
+      - "47.91.109.17:8060"
+      - "47.91.110.148:3128"
+      - "47.91.109.17:123"
+      - "47.91.121.127:8443"
+      - "47.91.110.148:8008"
+      - "47.91.109.17:1337"
+      - "47.91.115.179:8090"
+      - "47.91.121.127:9080"
+      - "47.91.109.17:67"
+      - "47.91.115.179:6969"
+      - "47.91.120.190:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-CZ | 14 nodes
+# 地区-CZ | 15 nodes
 proxies:
   - name: "@OutlineReleasedKey"
     type: ss
@@ -27,35 +27,30 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "217.75.208.181:8080"
-    type: http
-    server: 217.75.208.181
-    port: 8080
-    # full params preserved via source subscription
   - name: "176.62.237.44:1080"
     type: socks5
     server: 176.62.237.44
     port: 1080
-    # full params preserved via source subscription
-  - name: "188.127.247.152:3128"
-    type: http
-    server: 188.127.247.152
-    port: 3128
-    # full params preserved via source subscription
-  - name: "95.129.101.73:80"
-    type: http
-    server: 95.129.101.73
-    port: 80
     # full params preserved via source subscription
   - name: "85.207.11.133:3128"
     type: http
     server: 85.207.11.133
     port: 3128
     # full params preserved via source subscription
-  - name: "185.73.103.23:3128"
+  - name: "147.231.163.133:80"
     type: http
-    server: 185.73.103.23
-    port: 3128
+    server: 147.231.163.133
+    port: 80
+    # full params preserved via source subscription
+  - name: "95.129.101.73:80"
+    type: http
+    server: 95.129.101.73
+    port: 80
+    # full params preserved via source subscription
+  - name: "77.240.102.149:800"
+    type: http
+    server: 77.240.102.149
+    port: 800
     # full params preserved via source subscription
   - name: "91.139.78.174:3128"
     type: http
@@ -77,6 +72,16 @@ proxies:
     server: 213.151.79.84
     port: 8080
     # full params preserved via source subscription
+  - name: "185.73.103.23:3128"
+    type: http
+    server: 185.73.103.23
+    port: 3128
+    # full params preserved via source subscription
+  - name: "217.75.208.181:8080"
+    type: http
+    server: 217.75.208.181
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CZ"
@@ -86,16 +91,17 @@ proxy-groups:
       - "@Tarkshodeh"
       - "捷克 002"
       - "BR_speednode_0002"
-      - "217.75.208.181:8080"
       - "176.62.237.44:1080"
-      - "188.127.247.152:3128"
-      - "95.129.101.73:80"
       - "85.207.11.133:3128"
-      - "185.73.103.23:3128"
+      - "147.231.163.133:80"
+      - "95.129.101.73:80"
+      - "77.240.102.149:800"
       - "91.139.78.174:3128"
       - "91.139.81.211:1080"
       - "185.71.233.113:8080"
       - "213.151.79.84:8080"
+      - "185.73.103.23:3128"
+      - "217.75.208.181:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

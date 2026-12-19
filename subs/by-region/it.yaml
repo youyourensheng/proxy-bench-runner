@@ -1,4 +1,4 @@
-# 地区-IT | 54 nodes
+# 地区-IT | 48 nodes
 proxies:
   - name: "未知 SS-01 | free-nodes"
     type: ss
@@ -42,6 +42,21 @@ proxies:
     # full params preserved via source subscription
   - name: "🇮🇹"
     type: ss
+    server: 202.50.253.108
+    port: 2999
+    # full params preserved via source subscription
+  - name: "🇮🇹"
+    type: ss
+    server: 202.50.253.119
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇮🇹"
+    type: ss
+    server: 202.50.253.27
+    port: 2999
+    # full params preserved via source subscription
+  - name: "🇮🇹"
+    type: ss
     server: 202.50.253.54
     port: 2999
     # full params preserved via source subscription
@@ -50,15 +65,15 @@ proxies:
     server: 81.22.36.18
     port: 199991
     # full params preserved via source subscription
-  - name: "🇮🇹"
-    type: ss
-    server: 202.50.253.108
-    port: 2999
-    # full params preserved via source subscription
   - name: "@hex_proxy"
     type: ss
     server: 81.22.36.18
     port: 19999
+    # full params preserved via source subscription
+  - name: "🇮🇹"
+    type: ss
+    server: 57.131.27.21
+    port: 8388
     # full params preserved via source subscription
   - name: "新西兰 001"
     type: vmess
@@ -161,24 +176,6 @@ proxies:
     alterId: "0"
     network: "http"
     skip-cert-verify: true
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1625... #1"
-    type: ss
-    server: 202.50.253.119
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1623..."
-    type: ss
-    server: 57.131.27.21
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #5"
-    type: ss
-    server: 202.50.253.27
-    port: 2999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇮🇹 意大利 | ITA #2"
     type: ss
     server: 202.50.253.18
@@ -195,7 +192,7 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     client-fingerprint: "random"
-  - name: "🇮🇹_意大利 (4)"
+  - name: "🇮🇹_意大利 (13)"
     type: vless
     server: 45.147.250.39
     port: 443
@@ -204,22 +201,10 @@ proxies:
     tls: true
     servername: "cj1-e06.pages.dev"
     sni: "cj1-e06.pages.dev"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇮🇹_意大利 (3)"
-    type: vless
-    server: 202.50.253.133
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-    sni: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇺🇦_乌克兰 (2)"
+  - name: "🇺🇦_乌克兰 (6)"
     type: vless
     server: 185.164.175.34
     port: 52014
@@ -228,10 +213,10 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇺🇦_乌克兰 (3)"
+  - name: "🇺🇦_乌克兰 (7)"
     type: vless
     server: 185.164.175.97
     port: 52014
@@ -240,10 +225,10 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇺🇦_乌克兰 (4)"
+  - name: "🇺🇦_乌克兰 (9)"
     type: vless
     server: 185.164.175.115
     port: 52014
@@ -252,69 +237,21 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇺🇦_乌克兰 (12)"
-    type: vmess
-    server: 185.164.175.78
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇺🇦_乌克兰 (13)"
-    type: vmess
-    server: 185.164.175.60
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇺🇦_乌克兰 (14)"
-    type: vmess
-    server: 185.164.175.151
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇮🇹_意大利 (12)"
+  - name: "🇮🇹_意大利 (4)"
     type: vless
-    server: 81.22.36.7
+    server: 202.50.253.133
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     tls: true
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇮🇹_意大利 (18)"
-    type: vmess
-    server: 202.50.253.33
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    sni: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
   - name: "🇮🇹_意大利"
     type: ss
     server: 202.50.253.45
@@ -322,76 +259,61 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     tls: false
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
-  - name: "🇮🇹_意大利 (2)"
+  - name: "🇮🇹_意大利 (12)"
     type: ss
     server: 202.50.253.36
     port: 2999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     tls: false
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
   - name: "46.21.186.252:1080"
     type: socks5
     server: 46.21.186.252
     port: 1080
     # full params preserved via source subscription
-  - name: "84.8.248.36:8686"
+  - name: "87.121.148.126:49200"
     type: http
-    server: 84.8.248.36
-    port: 8686
+    server: 87.121.148.126
+    port: 49200
     # full params preserved via source subscription
-  - name: "91.192.25.158:4145"
-    type: socks5
-    server: 91.192.25.158
-    port: 4145
-    # full params preserved via source subscription
-  - name: "79.52.108.2:8081"
+  - name: "93.42.151.100:4443"
     type: http
-    server: 79.52.108.2
-    port: 8081
+    server: 93.42.151.100
+    port: 4443
     # full params preserved via source subscription
-  - name: "78.134.20.48:8080"
+  - name: "77.242.177.57:3128"
     type: http
-    server: 78.134.20.48
-    port: 8080
-    # full params preserved via source subscription
-  - name: "149.86.206.27:8080"
-    type: http
-    server: 149.86.206.27
-    port: 8080
-    # full params preserved via source subscription
-  - name: "149.86.203.217:8080"
-    type: http
-    server: 149.86.203.217
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.8.148.81:8085"
-    type: http
-    server: 185.8.148.81
-    port: 8085
-    # full params preserved via source subscription
-  - name: "79.59.124.55:8080"
-    type: http
-    server: 79.59.124.55
-    port: 8080
+    server: 77.242.177.57
+    port: 3128
     # full params preserved via source subscription
   - name: "84.8.248.36:3128"
     type: http
     server: 84.8.248.36
     port: 3128
     # full params preserved via source subscription
+  - name: "45.142.134.5:8080"
+    type: http
+    server: 45.142.134.5
+    port: 8080
+    # full params preserved via source subscription
+  - name: "79.59.124.55:8080"
+    type: http
+    server: 79.59.124.55
+    port: 8080
+    # full params preserved via source subscription
   - name: "213.82.87.21:443"
     type: http
     server: 213.82.87.21
     port: 443
     # full params preserved via source subscription
-  - name: "93.55.126.184:8080"
-    type: http
-    server: 93.55.126.184
-    port: 8080
+  - name: "5.95.121.180:4153"
+    type: socks5
+    server: 5.95.121.180
+    port: 4153
     # full params preserved via source subscription
   - name: "178.237.2.126:1080"
     type: socks5
@@ -402,6 +324,16 @@ proxies:
     type: http
     server: 77.89.35.50
     port: 8080
+    # full params preserved via source subscription
+  - name: "93.55.126.190:8080"
+    type: http
+    server: 93.55.126.190
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.242.177.57:3129"
+    type: http
+    server: 77.242.177.57
+    port: 3129
     # full params preserved via source subscription
 
 proxy-groups:
@@ -417,9 +349,12 @@ proxy-groups:
       - "@VPsave"
       - "ss-185.164.175.81"
       - "🇮🇹"
-      - "@vpnsal"
       - "🇮🇹"
+      - "🇮🇹"
+      - "🇮🇹"
+      - "@vpnsal"
       - "@hex_proxy"
+      - "🇮🇹"
       - "新西兰 001"
       - "新西兰 002"
       - "新西兰 003"
@@ -431,37 +366,28 @@ proxy-groups:
       - "法国 036"
       - "法国 037"
       - "伊朗 139"
-      - "🇮🇹[www.v2nodes.com] ss-IT-1625... #1"
-      - "🇮🇹[www.v2nodes.com] ss-IT-1623..."
-      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #5"
       - "🇮🇹 意大利 | ITA #2"
       - "🇮🇹 意大利 | ITA"
+      - "🇮🇹_意大利 (13)"
+      - "🇺🇦_乌克兰 (6)"
+      - "🇺🇦_乌克兰 (7)"
+      - "🇺🇦_乌克兰 (9)"
       - "🇮🇹_意大利 (4)"
-      - "🇮🇹_意大利 (3)"
-      - "🇺🇦_乌克兰 (2)"
-      - "🇺🇦_乌克兰 (3)"
-      - "🇺🇦_乌克兰 (4)"
-      - "🇺🇦_乌克兰 (12)"
-      - "🇺🇦_乌克兰 (13)"
-      - "🇺🇦_乌克兰 (14)"
-      - "🇮🇹_意大利 (12)"
-      - "🇮🇹_意大利 (18)"
       - "🇮🇹_意大利"
-      - "🇮🇹_意大利 (2)"
+      - "🇮🇹_意大利 (12)"
       - "46.21.186.252:1080"
-      - "84.8.248.36:8686"
-      - "91.192.25.158:4145"
-      - "79.52.108.2:8081"
-      - "78.134.20.48:8080"
-      - "149.86.206.27:8080"
-      - "149.86.203.217:8080"
-      - "185.8.148.81:8085"
-      - "79.59.124.55:8080"
+      - "87.121.148.126:49200"
+      - "93.42.151.100:4443"
+      - "77.242.177.57:3128"
       - "84.8.248.36:3128"
+      - "45.142.134.5:8080"
+      - "79.59.124.55:8080"
       - "213.82.87.21:443"
-      - "93.55.126.184:8080"
+      - "5.95.121.180:4153"
       - "178.237.2.126:1080"
       - "77.89.35.50:8080"
+      - "93.55.126.190:8080"
+      - "77.242.177.57:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-LV | 12 nodes
+# 地区-LV | 9 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -24,56 +24,15 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-  - name: "🇱🇻_拉脱维亚"
-    type: vless
-    server: 31.57.26.184
-    port: 8443
-    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
-    network: "ws"
-    tls: true
-    servername: "alphefedo7865.pages.dev"
-    sni: "alphefedo7865.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇱🇻_拉脱维亚 (2)"
-    type: vless
-    server: 188.215.31.134
-    port: 8443
-    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
-    network: "ws"
-    tls: true
-    servername: "alphefedo7865.pages.dev"
-    sni: "alphefedo7865.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇱🇻_拉脱维亚 (3)"
-    type: vless
-    server: 31.57.27.38
-    port: 8443
-    uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
-    network: "ws"
-    tls: true
-    servername: "alphefedo7865.pages.dev"
-    sni: "alphefedo7865.pages.dev"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "31.170.19.4:4153"
-    type: socks5
-    server: 31.170.19.4
-    port: 4153
-    # full params preserved via source subscription
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
     port: 80
     # full params preserved via source subscription
-  - name: "31.170.18.129:4153"
-    type: socks5
-    server: 31.170.18.129
-    port: 4153
+  - name: "31.58.171.182:8081"
+    type: http
+    server: 31.58.171.182
+    port: 8081
     # full params preserved via source subscription
   - name: "195.13.182.210:20612"
     type: http
@@ -84,6 +43,11 @@ proxies:
     type: socks5
     server: 195.13.182.211
     port: 8080
+    # full params preserved via source subscription
+  - name: "195.13.182.210:443"
+    type: socks5
+    server: 195.13.182.210
+    port: 443
     # full params preserved via source subscription
   - name: "195.13.182.210:8080"
     type: socks5
@@ -98,14 +62,11 @@ proxy-groups:
       - "ss-109.248.148.141"
       - "拉脱维亚 001"
       - "🇱🇻 拉脱维亚 | LVA"
-      - "🇱🇻_拉脱维亚"
-      - "🇱🇻_拉脱维亚 (2)"
-      - "🇱🇻_拉脱维亚 (3)"
-      - "31.170.19.4:4153"
       - "77.38.244.214:80"
-      - "31.170.18.129:4153"
+      - "31.58.171.182:8081"
       - "195.13.182.210:20612"
       - "195.13.182.211:8080"
+      - "195.13.182.210:443"
       - "195.13.182.210:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

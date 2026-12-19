@@ -15,19 +15,19 @@ proxies:
     server: 180.149.95.214
     port: 4153
     # full params preserved via source subscription
-  - name: "202.21.101.37:8088"
+  - name: "202.21.115.178:8080"
     type: http
-    server: 202.21.101.37
-    port: 8088
+    server: 202.21.115.178
+    port: 8080
     # full params preserved via source subscription
   - name: "43.242.241.47:8080"
     type: http
     server: 43.242.241.47
     port: 8080
     # full params preserved via source subscription
-  - name: "202.21.115.178:8080"
+  - name: "202.21.106.35:8080"
     type: http
-    server: 202.21.115.178
+    server: 202.21.106.35
     port: 8080
     # full params preserved via source subscription
   - name: "103.11.193.67:8080"
@@ -35,10 +35,10 @@ proxies:
     server: 103.11.193.67
     port: 8080
     # full params preserved via source subscription
-  - name: "202.179.2.250:8080"
-    type: http
-    server: 202.179.2.250
-    port: 8080
+  - name: "203.174.26.129:4153"
+    type: socks5
+    server: 203.174.26.129
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
@@ -47,11 +47,11 @@ proxy-groups:
     proxies:
       - "蒙古 001"
       - "180.149.95.214:4153"
-      - "202.21.101.37:8088"
-      - "43.242.241.47:8080"
       - "202.21.115.178:8080"
+      - "43.242.241.47:8080"
+      - "202.21.106.35:8080"
       - "103.11.193.67:8080"
-      - "202.179.2.250:8080"
+      - "203.174.26.129:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

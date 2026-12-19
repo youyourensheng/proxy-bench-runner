@@ -1,20 +1,5 @@
-# 地区-BE | 15 nodes
+# 地区-BE | 13 nodes
 proxies:
-  - name: "⚡17"
-    type: ss
-    server: 82.152.192.103
-    port: 19999
-    # full params preserved via source subscription
-  - name: "⚡05"
-    type: ss
-    server: 82.152.192.234
-    port: 19999
-    # full params preserved via source subscription
-  - name: "⚡04"
-    type: ss
-    server: 82.152.192.60
-    port: 19999
-    # full params preserved via source subscription
   - name: "荷兰 013"
     type: vmess
     server: 195.86.42.144
@@ -91,7 +76,7 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
   - name: "🇧🇪_比利时 (2)"
@@ -103,7 +88,7 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
   - name: "🇧🇪_比利时 (3)"
@@ -115,7 +100,7 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
   - name: "🇧🇪_比利时 (4)"
@@ -127,7 +112,7 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
   - name: "🇧🇪_比利时 (5)"
@@ -139,17 +124,19 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
+  - name: "34.140.137.151:80"
+    type: http
+    server: 34.140.137.151
+    port: 80
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "⚡17"
-      - "⚡05"
-      - "⚡04"
       - "荷兰 013"
       - "罗马尼亚 015"
       - "罗马尼亚 017"
@@ -162,6 +149,7 @@ proxy-groups:
       - "🇧🇪_比利时 (3)"
       - "🇧🇪_比利时 (4)"
       - "🇧🇪_比利时 (5)"
+      - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

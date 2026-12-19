@@ -30,23 +30,23 @@ proxies:
     servername: "cloudflare.com"
     sni: "cloudflare.com"
     flow: "xtls-rprx-vision"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "46.36.74.66:1080"
-    type: socks5
-    server: 46.36.74.66
-    port: 1080
+  - name: "84.55.46.85:8080"
+    type: http
+    server: 84.55.46.85
+    port: 8080
+    # full params preserved via source subscription
+  - name: "84.55.46.85:8000"
+    type: http
+    server: 84.55.46.85
+    port: 8000
     # full params preserved via source subscription
   - name: "88.119.139.237:53281"
     type: http
     server: 88.119.139.237
     port: 53281
-    # full params preserved via source subscription
-  - name: "193.216.224.108:8192"
-    type: http
-    server: 193.216.224.108
-    port: 8192
     # full params preserved via source subscription
 
 proxy-groups:
@@ -56,9 +56,9 @@ proxy-groups:
       - "立陶宛 004"
       - "立陶宛 008"
       - "🇱🇹_立陶宛"
-      - "46.36.74.66:1080"
+      - "84.55.46.85:8080"
+      - "84.55.46.85:8000"
       - "88.119.139.237:53281"
-      - "193.216.224.108:8192"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

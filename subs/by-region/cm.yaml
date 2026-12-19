@@ -1,44 +1,19 @@
-# 地区-CM | 10 nodes
+# 地区-CM | 11 nodes
 proxies:
-  - name: "102.244.78.61:8082"
-    type: http
-    server: 102.244.78.61
-    port: 8082
-    # full params preserved via source subscription
   - name: "102.244.78.61:8087"
     type: http
     server: 102.244.78.61
     port: 8087
     # full params preserved via source subscription
-  - name: "102.244.78.61:8090"
+  - name: "102.244.78.61:8082"
     type: http
     server: 102.244.78.61
-    port: 8090
-    # full params preserved via source subscription
-  - name: "102.244.78.61:8088"
-    type: http
-    server: 102.244.78.61
-    port: 8088
-    # full params preserved via source subscription
-  - name: "102.244.78.61:8089"
-    type: http
-    server: 102.244.78.61
-    port: 8089
+    port: 8082
     # full params preserved via source subscription
   - name: "102.244.78.61:8083"
     type: http
     server: 102.244.78.61
     port: 8083
-    # full params preserved via source subscription
-  - name: "102.244.78.61:8080"
-    type: http
-    server: 102.244.78.61
-    port: 8080
-    # full params preserved via source subscription
-  - name: "102.244.78.61:8084"
-    type: http
-    server: 102.244.78.61
-    port: 8084
     # full params preserved via source subscription
   - name: "102.244.78.61:8085"
     type: http
@@ -50,21 +25,52 @@ proxies:
     server: 102.244.78.61
     port: 8086
     # full params preserved via source subscription
+  - name: "102.244.78.61:8090"
+    type: http
+    server: 102.244.78.61
+    port: 8090
+    # full params preserved via source subscription
+  - name: "102.244.78.61:8089"
+    type: http
+    server: 102.244.78.61
+    port: 8089
+    # full params preserved via source subscription
+  - name: "102.244.78.61:8080"
+    type: http
+    server: 102.244.78.61
+    port: 8080
+    # full params preserved via source subscription
+  - name: "102.244.78.61:8084"
+    type: http
+    server: 102.244.78.61
+    port: 8084
+    # full params preserved via source subscription
+  - name: "102.244.78.61:8081"
+    type: http
+    server: 102.244.78.61
+    port: 8081
+    # full params preserved via source subscription
+  - name: "102.244.78.61:8088"
+    type: http
+    server: 102.244.78.61
+    port: 8088
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CM"
     type: url-test
     proxies:
-      - "102.244.78.61:8082"
       - "102.244.78.61:8087"
-      - "102.244.78.61:8090"
-      - "102.244.78.61:8088"
-      - "102.244.78.61:8089"
+      - "102.244.78.61:8082"
       - "102.244.78.61:8083"
-      - "102.244.78.61:8080"
-      - "102.244.78.61:8084"
       - "102.244.78.61:8085"
       - "102.244.78.61:8086"
+      - "102.244.78.61:8090"
+      - "102.244.78.61:8089"
+      - "102.244.78.61:8080"
+      - "102.244.78.61:8084"
+      - "102.244.78.61:8081"
+      - "102.244.78.61:8088"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

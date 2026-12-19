@@ -1,4 +1,4 @@
-# 地区-EE | 8 nodes
+# 地区-EE | 7 nodes
 proxies:
   - name: "📡电报频道:@clashv8"
     type: ss
@@ -39,16 +39,6 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇪🇪_爱沙尼亚 (2)"
-    type: vless
-    server: 5.45.119.170
-    port: 8443
-    uuid: "4859c235-2530-4062-9a0b-ea859cbbf861"
-    tls: true
-    servername: "1.proxy2.us.ci."
-    sni: "1.proxy2.us.ci."
-    skip-cert-verify: false
-    udp: true
   - name: "🇪🇪_爱沙尼亚"
     type: vless
     server: 79.182.72.87
@@ -57,10 +47,10 @@ proxies:
     tls: true
     servername: "0dbe20t.pl9.pellwick.top"
     sni: "0dbe20t.pl9.pellwick.top"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "firefox"
-  - name: "🇪🇪_爱沙尼亚 (3)"
+  - name: "🇪🇪_爱沙尼亚 (2)"
     type: vless
     server: 79.182.72.116
     port: 443
@@ -68,7 +58,7 @@ proxies:
     tls: true
     servername: "4cbbbbt.nl28.hopnode.icu"
     sni: "4cbbbbt.nl28.hopnode.icu"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
     client-fingerprint: "firefox"
 
@@ -81,9 +71,8 @@ proxy-groups:
       - "丹麦 009"
       - "丹麦 010"
       - "捷克 007"
-      - "🇪🇪_爱沙尼亚 (2)"
       - "🇪🇪_爱沙尼亚"
-      - "🇪🇪_爱沙尼亚 (3)"
+      - "🇪🇪_爱沙尼亚 (2)"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

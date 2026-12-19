@@ -1,4 +1,4 @@
-# 地区-RO | 10 nodes
+# 地区-RO | 9 nodes
 proxies:
   - name: "@Selinc"
     type: ss
@@ -9,11 +9,6 @@ proxies:
     type: ss
     server: 154.46.31.106
     port: 443
-    # full params preserved via source subscription
-  - name: "⚡07"
-    type: ss
-    server: 172.111.130.18
-    port: 19999
     # full params preserved via source subscription
   - name: "罗马尼亚 007"
     type: vmess
@@ -33,37 +28,30 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "🇷🇴_罗马尼亚"
-    type: vless
-    server: 162.249.125.152
-    port: 443
-    uuid: "39a3a902-ac58-4039-8556-a16f7ee3d0fe"
-    tls: true
-    servername: "www.microsoft.com"
-    sni: "www.microsoft.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "chrome"
+  - name: "185.128.240.2:3128"
+    type: http
+    server: 185.128.240.2
+    port: 3128
+    # full params preserved via source subscription
   - name: "188.211.30.65:8787"
     type: http
     server: 188.211.30.65
     port: 8787
     # full params preserved via source subscription
-  - name: "92.86.92.126:42740"
-    type: socks5
-    server: 92.86.92.126
-    port: 42740
-    # full params preserved via source subscription
-  - name: "89.33.93.134:20000"
+  - name: "89.40.77.249:8787"
     type: http
-    server: 89.33.93.134
-    port: 20000
+    server: 89.40.77.249
+    port: 8787
     # full params preserved via source subscription
-  - name: "89.33.93.134:30000"
+  - name: "89.121.205.186:1080"
     type: socks5
-    server: 89.33.93.134
-    port: 30000
+    server: 89.121.205.186
+    port: 1080
+    # full params preserved via source subscription
+  - name: "185.128.240.2:3129"
+    type: http
+    server: 185.128.240.2
+    port: 3129
     # full params preserved via source subscription
 
 proxy-groups:
@@ -72,14 +60,13 @@ proxy-groups:
     proxies:
       - "@Selinc"
       - "🇷🇴139787"
-      - "⚡07"
       - "罗马尼亚 007"
       - "RO_speednode_0024"
-      - "🇷🇴_罗马尼亚"
+      - "185.128.240.2:3128"
       - "188.211.30.65:8787"
-      - "92.86.92.126:42740"
-      - "89.33.93.134:20000"
-      - "89.33.93.134:30000"
+      - "89.40.77.249:8787"
+      - "89.121.205.186:1080"
+      - "185.128.240.2:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
