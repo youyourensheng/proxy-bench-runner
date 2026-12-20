@@ -1,4 +1,4 @@
-# 地区-AU | 16 nodes
+# 地区-AU | 27 nodes
 proxies:
   - name: "shadowsocks-2169848534"
     type: ss
@@ -6,14 +6,6 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "trojan-2177339729"
-    type: trojan
-    server: 87.121.33.34
-    port: 443
-    password: "UX82473651"
-    sni: "liked-doe.otter826.click"
-    skip-cert-verify: true
     udp: true
   - name: "trojan-2155585579"
     type: trojan
@@ -23,15 +15,23 @@ proxies:
     sni: "inviting-serval.otter826.click"
     skip-cert-verify: true
     udp: true
-  - name: "trojan-2155585581"
+  - name: "trojan-2158596864"
     type: trojan
     server: 87.121.33.113
     port: 443
     password: "UX82473651"
     sni: "glad-mallard.otter826.click"
+    skip-cert-verify: false
+    udp: true
+  - name: "trojan-2155585583"
+    type: trojan
+    server: 87.121.33.34
+    port: 443
+    password: "UX82473651"
+    sni: "liked-doe.otter826.click"
     skip-cert-verify: true
     udp: true
-  - name: "vmess-2177092594"
+  - name: "vmess-2179475644"
     type: vmess
     server: 158.173.18.208
     port: 1270
@@ -43,10 +43,20 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
+  - name: "🇦🇺247869"
+    type: ss
+    server: 1.1.1.1
+    port: 1080
+    # full params preserved via source subscription
   - name: "🇦🇺139754"
     type: ss
     server: 104.156.233.234
     port: 27116
+    # full params preserved via source subscription
+  - name: "🇦🇺AU-🚀@VPNine1"
+    type: ss
+    server: 158.173.18.9
+    port: 19999
     # full params preserved via source subscription
   - name: "澳大利亚 001"
     type: vmess
@@ -80,24 +90,59 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "13.239.253.213:5487"
+  - name: "3.26.199.107:33508"
     type: http
-    server: 13.239.253.213
-    port: 5487
+    server: 3.26.199.107
+    port: 33508
     # full params preserved via source subscription
-  - name: "16.26.208.68:10228"
+  - name: "3.26.199.107:18092"
     type: http
-    server: 16.26.208.68
-    port: 10228
+    server: 3.26.199.107
+    port: 18092
     # full params preserved via source subscription
-  - name: "13.239.253.213:53026"
+  - name: "3.26.199.107:42984"
     type: http
-    server: 13.239.253.213
-    port: 53026
+    server: 3.26.199.107
+    port: 42984
+    # full params preserved via source subscription
+  - name: "3.26.199.107:14389"
+    type: http
+    server: 3.26.199.107
+    port: 14389
+    # full params preserved via source subscription
+  - name: "16.51.53.116:17134"
+    type: http
+    server: 16.51.53.116
+    port: 17134
+    # full params preserved via source subscription
+  - name: "16.51.53.116:44174"
+    type: http
+    server: 16.51.53.116
+    port: 44174
+    # full params preserved via source subscription
+  - name: "16.51.53.116:37101"
+    type: http
+    server: 16.51.53.116
+    port: 37101
+    # full params preserved via source subscription
+  - name: "16.51.53.116:13067"
+    type: http
+    server: 16.51.53.116
+    port: 13067
+    # full params preserved via source subscription
+  - name: "16.51.53.116:9480"
+    type: http
+    server: 16.51.53.116
+    port: 9480
     # full params preserved via source subscription
   - name: "114.111.151.41:80"
     type: http
     server: 114.111.151.41
+    port: 80
+    # full params preserved via source subscription
+  - name: "61.29.96.146:80"
+    type: http
+    server: 61.29.96.146
     port: 80
     # full params preserved via source subscription
   - name: "152.67.99.80:80"
@@ -115,27 +160,48 @@ proxies:
     server: 103.248.47.230
     port: 1080
     # full params preserved via source subscription
+  - name: "51.161.137.166:8080"
+    type: http
+    server: 51.161.137.166
+    port: 8080
+    # full params preserved via source subscription
+  - name: "154.26.154.47:1080"
+    type: http
+    server: 154.26.154.47
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
       - "shadowsocks-2169848534"
-      - "trojan-2177339729"
       - "trojan-2155585579"
-      - "trojan-2155585581"
-      - "vmess-2177092594"
+      - "trojan-2158596864"
+      - "trojan-2155585583"
+      - "vmess-2179475644"
+      - "🇦🇺247869"
       - "🇦🇺139754"
+      - "🇦🇺AU-🚀@VPNine1"
       - "澳大利亚 001"
       - "澳大利亚 014"
       - "澳大利亚 023"
-      - "13.239.253.213:5487"
-      - "16.26.208.68:10228"
-      - "13.239.253.213:53026"
+      - "3.26.199.107:33508"
+      - "3.26.199.107:18092"
+      - "3.26.199.107:42984"
+      - "3.26.199.107:14389"
+      - "16.51.53.116:17134"
+      - "16.51.53.116:44174"
+      - "16.51.53.116:37101"
+      - "16.51.53.116:13067"
+      - "16.51.53.116:9480"
       - "114.111.151.41:80"
+      - "61.29.96.146:80"
       - "152.67.99.80:80"
       - "172.105.166.114:31282"
       - "103.248.47.230:1080"
+      - "51.161.137.166:8080"
+      - "154.26.154.47:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

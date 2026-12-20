@@ -5,17 +5,7 @@ proxies:
     server: 185.231.233.146
     port: 19999
     # full params preserved via source subscription
-  - name: "瑞士 011"
-    type: vmess
-    server: 185.222.203.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "瑞士 012"
+  - name: "瑞士 013"
     type: vmess
     server: 185.222.203.6
     port: 11371
@@ -30,9 +20,14 @@ proxies:
     server: 176.61.151.123
     port: 80
     # full params preserved via source subscription
-  - name: "94.62.145.142:1080"
-    type: socks5
-    server: 94.62.145.142
+  - name: "94.60.14.97:3128"
+    type: http
+    server: 94.60.14.97
+    port: 3128
+    # full params preserved via source subscription
+  - name: "185.228.160.145:1080"
+    type: http
+    server: 185.228.160.145
     port: 1080
     # full params preserved via source subscription
   - name: "94.60.14.97:3129"
@@ -46,10 +41,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇵🇹"
-      - "瑞士 011"
-      - "瑞士 012"
+      - "瑞士 013"
       - "176.61.151.123:80"
-      - "94.62.145.142:1080"
+      - "94.60.14.97:3128"
+      - "185.228.160.145:1080"
       - "94.60.14.97:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300

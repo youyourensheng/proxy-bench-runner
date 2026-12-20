@@ -1,4 +1,4 @@
-# 地区-SE | 42 nodes
+# 地区-SE | 37 nodes
 proxies:
   - name: "@proxy_online_net"
     type: ss
@@ -7,7 +7,7 @@ proxies:
     # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
-    server: 151.247.88.45
+    server: 151.247.88.27
     port: 19999
     # full params preserved via source subscription
   - name: "@proxy_online_net"
@@ -20,7 +20,7 @@ proxies:
     server: 45.159.13.18
     port: 19999
     # full params preserved via source subscription
-  - name: "@vpnsal"
+  - name: "🇸🇪"
     type: ss
     server: 45.159.13.9
     port: 19999
@@ -29,16 +29,6 @@ proxies:
     type: ss
     server: 172.238.244.13
     port: 17000
-    # full params preserved via source subscription
-  - name: "伊朗+V2CROSS.COM"
-    type: ss
-    server: 151.247.88.54
-    port: 19999
-    # full params preserved via source subscription
-  - name: "伊朗+V2CROSS.COM"
-    type: ss
-    server: 151.247.88.27
-    port: 19999
     # full params preserved via source subscription
   - name: "瑞士 001"
     type: vless
@@ -261,81 +251,45 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇦🇪_阿拉伯联合酋长国 (2)"
-    type: vless
-    server: 151.247.88.70
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-    sni: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "random"
-  - name: "🇦🇪_阿拉伯联合酋长国 (3)"
-    type: vless
-    server: 151.247.88.79
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-    sni: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇦🇪_阿拉伯联合酋长国 (4)"
-    type: vless
-    server: 151.247.88.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-    sni: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "chrome"
   - name: "188.150.229.60:5678"
     type: socks5
     server: 188.150.229.60
     port: 5678
     # full params preserved via source subscription
-  - name: "46.59.120.87:81"
+  - name: "147.45.72.17:3128"
     type: http
-    server: 46.59.120.87
-    port: 81
+    server: 147.45.72.17
+    port: 3128
+    # full params preserved via source subscription
+  - name: "147.45.77.182:1080"
+    type: socks5
+    server: 147.45.77.182
+    port: 1080
+    # full params preserved via source subscription
+  - name: "46.246.92.224:1080"
+    type: http
+    server: 46.246.92.224
+    port: 1080
+    # full params preserved via source subscription
+  - name: "89.22.229.181:3128"
+    type: http
+    server: 89.22.229.181
+    port: 3128
     # full params preserved via source subscription
   - name: "176.74.192.44:24822"
     type: http
     server: 176.74.192.44
     port: 24822
     # full params preserved via source subscription
-  - name: "188.150.28.166:3128"
-    type: http
-    server: 188.150.28.166
-    port: 3128
-    # full params preserved via source subscription
-  - name: "109.120.131.122:3128"
-    type: http
-    server: 109.120.131.122
-    port: 3128
-    # full params preserved via source subscription
-  - name: "185.6.9.176:8072"
-    type: http
-    server: 185.6.9.176
-    port: 8072
-    # full params preserved via source subscription
   - name: "176.74.197.163:36918"
     type: http
     server: 176.74.197.163
     port: 36918
     # full params preserved via source subscription
-  - name: "64.188.81.66:10001"
+  - name: "185.6.9.176:8072"
     type: http
-    server: 64.188.81.66
-    port: 10001
+    server: 185.6.9.176
+    port: 8072
     # full params preserved via source subscription
 
 proxy-groups:
@@ -346,10 +300,8 @@ proxy-groups:
       - "🇸🇪"
       - "@proxy_online_net"
       - "@OutlineReleasedKey"
-      - "@vpnsal"
+      - "🇸🇪"
       - "@daredevill_404"
-      - "伊朗+V2CROSS.COM"
-      - "伊朗+V2CROSS.COM"
       - "瑞士 001"
       - "伊朗 006"
       - "伊朗 007"
@@ -373,17 +325,14 @@ proxy-groups:
       - "瑞典 016"
       - "@VPsave #2"
       - "🇸🇪 瑞典 | SWE #1"
-      - "🇦🇪_阿拉伯联合酋长国 (2)"
-      - "🇦🇪_阿拉伯联合酋长国 (3)"
-      - "🇦🇪_阿拉伯联合酋长国 (4)"
       - "188.150.229.60:5678"
-      - "46.59.120.87:81"
+      - "147.45.72.17:3128"
+      - "147.45.77.182:1080"
+      - "46.246.92.224:1080"
+      - "89.22.229.181:3128"
       - "176.74.192.44:24822"
-      - "188.150.28.166:3128"
-      - "109.120.131.122:3128"
-      - "185.6.9.176:8072"
       - "176.74.197.163:36918"
-      - "64.188.81.66:10001"
+      - "185.6.9.176:8072"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

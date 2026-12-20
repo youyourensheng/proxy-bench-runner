@@ -1,4 +1,4 @@
-# 地区-AT | 17 nodes
+# 地区-AT | 19 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -20,7 +20,7 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
-  - name: "🇦🇹"
+  - name: "@Selinc"
     type: ss
     server: 152.53.1.57
     port: 8388
@@ -30,9 +30,19 @@ proxies:
     server: 31.77.117.9
     port: 19999
     # full params preserved via source subscription
-  - name: "@V2rayNPVTConfig"
+  - name: "@vpnsal"
     type: ss
-    server: 154.47.19.38
+    server: 154.47.19.33
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@vpnsal"
+    type: ss
+    server: 154.47.19.43
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@ICV2RAY"
+    type: ss
+    server: 31.77.117.18
     port: 19999
     # full params preserved via source subscription
   - name: "@ICV2RAY"
@@ -59,22 +69,15 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "🇦🇹_奥地利"
-    type: vless
-    server: 185.175.58.196
-    port: 443
-    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
-    network: "ws"
-    tls: true
-    servername: "v5-4b5.pages.dev"
-    sni: "v5-4b5.pages.dev"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "178.115.236.219:8080"
+  - name: "178.189.56.158:4153"
+    type: socks5
+    server: 178.189.56.158
+    port: 4153
+    # full params preserved via source subscription
+  - name: "213.33.126.130:80"
     type: http
-    server: 178.115.236.219
-    port: 8080
+    server: 213.33.126.130
+    port: 80
     # full params preserved via source subscription
   - name: "62.99.138.162:80"
     type: http
@@ -86,20 +89,20 @@ proxies:
     server: 213.143.113.82
     port: 80
     # full params preserved via source subscription
-  - name: "213.33.126.130:80"
+  - name: "194.182.187.78:3128"
     type: http
-    server: 213.33.126.130
-    port: 80
+    server: 194.182.187.78
+    port: 3128
+    # full params preserved via source subscription
+  - name: "178.115.236.219:8080"
+    type: http
+    server: 178.115.236.219
+    port: 8080
     # full params preserved via source subscription
   - name: "90.146.196.18:8080"
     type: http
     server: 90.146.196.18
     port: 8080
-    # full params preserved via source subscription
-  - name: "159.195.246.123:3128"
-    type: http
-    server: 159.195.246.123
-    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -110,19 +113,21 @@ proxy-groups:
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "🇦🇹"
+      - "@Selinc"
       - "@proxy_online_net"
-      - "@V2rayNPVTConfig"
+      - "@vpnsal"
+      - "@vpnsal"
+      - "@ICV2RAY"
       - "@ICV2RAY"
       - "罗马尼亚 007"
       - "欧洲 002"
-      - "🇦🇹_奥地利"
-      - "178.115.236.219:8080"
+      - "178.189.56.158:4153"
+      - "213.33.126.130:80"
       - "62.99.138.162:80"
       - "213.143.113.82:80"
-      - "213.33.126.130:80"
+      - "194.182.187.78:3128"
+      - "178.115.236.219:8080"
       - "90.146.196.18:8080"
-      - "159.195.246.123:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

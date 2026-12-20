@@ -1,6 +1,6 @@
 # 地区-BA | 5 nodes
 proxies:
-  - name: "🇧🇦BA_1|1.5MB/s|P002-260618"
+  - name: "🇧🇦BA_1|1.1MB/s|P002-260618"
     type: http
     server: 185.164.35.16
     port: 9443
@@ -8,14 +8,14 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "77.77.210.90:21056"
-    type: http
-    server: 77.77.210.90
-    port: 21056
-    # full params preserved via source subscription
   - name: "92.36.202.20:1080"
     type: socks5
     server: 92.36.202.20
+    port: 1080
+    # full params preserved via source subscription
+  - name: "45.131.118.43:1080"
+    type: socks5
+    server: 45.131.118.43
     port: 1080
     # full params preserved via source subscription
   - name: "185.98.1.58:1080"
@@ -33,9 +33,9 @@ proxy-groups:
   - name: "地区-BA"
     type: url-test
     proxies:
-      - "🇧🇦BA_1|1.5MB/s|P002-260618"
-      - "77.77.210.90:21056"
+      - "🇧🇦BA_1|1.1MB/s|P002-260618"
       - "92.36.202.20:1080"
+      - "45.131.118.43:1080"
       - "185.98.1.58:1080"
       - "185.98.1.58:4153"
     url: http://www.gstatic.com/generate_204

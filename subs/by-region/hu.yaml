@@ -1,4 +1,4 @@
-# 地区-HU | 6 nodes
+# 地区-HU | 13 nodes
 proxies:
   - name: "匈牙利 002"
     type: vmess
@@ -10,14 +10,9 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "94.21.216.125:9999"
+  - name: "95.214.123.140:8080"
     type: http
-    server: 94.21.216.125
-    port: 9999
-    # full params preserved via source subscription
-  - name: "85.238.74.91:8080"
-    type: http
-    server: 85.238.74.91
+    server: 95.214.123.140
     port: 8080
     # full params preserved via source subscription
   - name: "185.174.17.62:1080"
@@ -30,10 +25,50 @@ proxies:
     server: 80.95.89.141
     port: 8080
     # full params preserved via source subscription
-  - name: "80.98.239.126:1080"
-    type: socks5
-    server: 80.98.239.126
+  - name: "92.249.135.240:8080"
+    type: http
+    server: 92.249.135.240
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.238.74.91:8080"
+    type: http
+    server: 85.238.74.91
+    port: 8080
+    # full params preserved via source subscription
+  - name: "94.21.216.125:9999"
+    type: http
+    server: 94.21.216.125
+    port: 9999
+    # full params preserved via source subscription
+  - name: "89.135.59.77:8090"
+    type: http
+    server: 89.135.59.77
+    port: 8090
+    # full params preserved via source subscription
+  - name: "84.236.116.119:18080"
+    type: http
+    server: 84.236.116.119
+    port: 18080
+    # full params preserved via source subscription
+  - name: "79.172.212.71:1080"
+    type: http
+    server: 79.172.212.71
     port: 1080
+    # full params preserved via source subscription
+  - name: "84.236.15.74:8080"
+    type: http
+    server: 84.236.15.74
+    port: 8080
+    # full params preserved via source subscription
+  - name: "89.186.119.140:8080"
+    type: http
+    server: 89.186.119.140
+    port: 8080
+    # full params preserved via source subscription
+  - name: "31.46.33.59:53281"
+    type: http
+    server: 31.46.33.59
+    port: 53281
     # full params preserved via source subscription
 
 proxy-groups:
@@ -41,11 +76,18 @@ proxy-groups:
     type: url-test
     proxies:
       - "匈牙利 002"
-      - "94.21.216.125:9999"
-      - "85.238.74.91:8080"
+      - "95.214.123.140:8080"
       - "185.174.17.62:1080"
       - "80.95.89.141:8080"
-      - "80.98.239.126:1080"
+      - "92.249.135.240:8080"
+      - "85.238.74.91:8080"
+      - "94.21.216.125:9999"
+      - "89.135.59.77:8090"
+      - "84.236.116.119:18080"
+      - "79.172.212.71:1080"
+      - "84.236.15.74:8080"
+      - "89.186.119.140:8080"
+      - "31.46.33.59:53281"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
