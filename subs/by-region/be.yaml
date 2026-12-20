@@ -1,16 +1,5 @@
-# 地区-BE | 19 nodes
+# 地区-BE | 14 nodes
 proxies:
-  - name: "vless-2187133953"
-    type: vless
-    server: 82.152.192.168
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
   - name: "@proxy_online_net"
     type: ss
     server: 82.152.192.103
@@ -31,7 +20,17 @@ proxies:
     server: 82.152.192.9
     port: 19999
     # full params preserved via source subscription
-  - name: "罗马尼亚 004"
+  - name: "荷兰 018"
+    type: vmess
+    server: 195.86.42.144
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "罗马尼亚 018"
     type: vmess
     server: 37.120.236.251
     port: 443
@@ -41,25 +40,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "法国 052"
-    type: vless
-    server: 141.227.136.11
-    port: 11716
-    uuid: "98b988ba-fe55-402e-824a-6f7bb3436f22"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 064"
-    type: vless
-    server: 141.227.136.29
-    port: 13833
-    uuid: "b33105c5-e37d-4ad1-a3b9-102390b3e1b8"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "罗马尼亚 007"
+  - name: "罗马尼亚 020"
     type: vmess
     server: 37.120.236.252
     port: 443
@@ -74,38 +55,6 @@ proxies:
     server: 146.70.123.98
     port: 443
     tls: true
-    skip-cert-verify: true
-    udp: true
-  - name: "🇧🇪 比利时 | BEL"
-    type: vless
-    server: 82.152.192.78
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "🇧🇪 比利时 | BEL 4"
-    type: vless
-    server: 82.152.192.20
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
-  - name: "🇧🇪 比利时 | BEL 5"
-    type: vmess
-    server: 82.152.192.249
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
   - name: "🇧🇪_比利时"
@@ -178,19 +127,14 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "vless-2187133953"
       - "@proxy_online_net"
       - "@ICV2RAY"
       - "@hex_proxy"
       - "@ICV2RAY"
-      - "罗马尼亚 004"
-      - "法国 052"
-      - "法国 064"
-      - "罗马尼亚 007"
+      - "荷兰 018"
+      - "罗马尼亚 018"
+      - "罗马尼亚 020"
       - "BE_speednode_0001"
-      - "🇧🇪 比利时 | BEL"
-      - "🇧🇪 比利时 | BEL 4"
-      - "🇧🇪 比利时 | BEL 5"
       - "🇧🇪_比利时"
       - "🇧🇪_比利时 (2)"
       - "🇧🇪_比利时 (3)"

@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 4 nodes
+# 协议-AnyTLS | 6 nodes
 proxies:
   - name: "🇹🇼 台湾2|@ripaojiedian"
     type: anytls
@@ -17,7 +17,7 @@ proxies:
     sni: "px.ads.linkedin.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇹🇼 台湾|@ripaojiedian"
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
     type: anytls
     server: mfjh645drfj1dr6j5.df6h451rh.xin
     port: 443
@@ -35,6 +35,21 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
+  - name: "🇭🇰 香港 | HKG"
+    type: anytls
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: "0324fbc29561"
+    sni: "images.ctfassets.net"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵 日本 | JPN"
+    type: anytls
+    server: dnsjp.85s.me
+    port: 55530
+    password: "66a215f0-173b-4d85-9951-fad8140f3c5c"
+    skip-cert-verify: true
+    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -42,8 +57,10 @@ proxy-groups:
     proxies:
       - "🇹🇼 台湾2|@ripaojiedian"
       - "🇹🇼 台湾3|@ripaojiedian"
-      - "🇹🇼 台湾|@ripaojiedian"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
       - "🇭🇰 香港|@ripaojiedian"
+      - "🇭🇰 香港 | HKG"
+      - "🇯🇵 日本 | JPN"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

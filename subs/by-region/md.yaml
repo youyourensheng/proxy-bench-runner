@@ -1,4 +1,4 @@
-# 地区-MD | 5 nodes
+# 地区-MD | 12 nodes
 proxies:
   - name: "🇲🇩"
     type: ss
@@ -10,20 +10,77 @@ proxies:
     server: 158.173.196.73
     port: 19999
     # full params preserved via source subscription
-  - name: "89.28.81.217:8443"
-    type: http
-    server: 89.28.81.217
-    port: 8443
-    # full params preserved via source subscription
-  - name: "89.28.16.242:1080"
-    type: socks5
-    server: 89.28.16.242
-    port: 1080
-    # full params preserved via source subscription
+  - name: "丹麦 004"
+    type: vmess
+    server: 158.173.196.72
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "乌克兰 020"
+    type: vmess
+    server: 94.131.9.155
+    port: 38854
+    cipher: "auto"
+    uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "伊朗 148"
+    type: vless
+    server: 85.133.228.198
+    port: 41546
+    uuid: "@narcod_ping"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "乌克兰 032"
+    type: vmess
+    server: 94.131.14.177
+    port: 2082
+    cipher: "auto"
+    uuid: "2c5fee13-f08b-4ba8-86db-27dd51cb9781"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "摩尔多瓦 001"
+    type: vmess
+    server: 178.175.135.155
+    port: 443
+    cipher: "auto"
+    uuid: "7e4219ae-8bf1-4f79-902b-4f259c64533d"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
     port: 3128
+    # full params preserved via source subscription
+  - name: "81.181.194.200:1080"
+    type: socks5
+    server: 81.181.194.200
+    port: 1080
+    # full params preserved via source subscription
+  - name: "46.55.3.113:1080"
+    type: http
+    server: 46.55.3.113
+    port: 1080
+    # full params preserved via source subscription
+  - name: "5.56.92.25:8090"
+    type: http
+    server: 5.56.92.25
+    port: 8090
+    # full params preserved via source subscription
+  - name: "87.248.171.0:49650"
+    type: http
+    server: 87.248.171.0
+    port: 49650
     # full params preserved via source subscription
 
 proxy-groups:
@@ -32,9 +89,16 @@ proxy-groups:
     proxies:
       - "🇲🇩"
       - "@ICV2RAY"
-      - "89.28.81.217:8443"
-      - "89.28.16.242:1080"
+      - "丹麦 004"
+      - "乌克兰 020"
+      - "伊朗 148"
+      - "乌克兰 032"
+      - "摩尔多瓦 001"
       - "45.86.86.179:3128"
+      - "81.181.194.200:1080"
+      - "46.55.3.113:1080"
+      - "5.56.92.25:8090"
+      - "87.248.171.0:49650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

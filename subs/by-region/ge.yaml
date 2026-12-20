@@ -1,48 +1,33 @@
-# 地区-GE | 9 nodes
+# 地区-GE | 6 nodes
 proxies:
-  - name: "85.117.61.112:8080"
-    type: http
-    server: 85.117.61.112
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.117.61.110:8080"
-    type: http
-    server: 85.117.61.110
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.117.61.74:8080"
-    type: http
-    server: 85.117.61.74
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.117.56.114:8080"
-    type: http
-    server: 85.117.56.114
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.117.56.147:8080"
-    type: http
-    server: 85.117.56.147
-    port: 8080
-    # full params preserved via source subscription
   - name: "85.117.56.115:8080"
     type: http
     server: 85.117.56.115
     port: 8080
     # full params preserved via source subscription
-  - name: "80.241.251.54:8080"
+  - name: "85.117.56.38:8080"
     type: http
-    server: 80.241.251.54
+    server: 85.117.56.38
     port: 8080
     # full params preserved via source subscription
-  - name: "85.117.56.29:8080"
+  - name: "85.117.56.28:8080"
     type: http
-    server: 85.117.56.29
+    server: 85.117.56.28
     port: 8080
     # full params preserved via source subscription
-  - name: "2.57.218.132:8080"
+  - name: "85.117.62.70:8080"
     type: http
-    server: 2.57.218.132
+    server: 85.117.62.70
+    port: 8080
+    # full params preserved via source subscription
+  - name: "45.143.108.11:8080"
+    type: http
+    server: 45.143.108.11
+    port: 8080
+    # full params preserved via source subscription
+  - name: "5.187.9.10:8080"
+    type: http
+    server: 5.187.9.10
     port: 8080
     # full params preserved via source subscription
 
@@ -50,15 +35,12 @@ proxy-groups:
   - name: "地区-GE"
     type: url-test
     proxies:
-      - "85.117.61.112:8080"
-      - "85.117.61.110:8080"
-      - "85.117.61.74:8080"
-      - "85.117.56.114:8080"
-      - "85.117.56.147:8080"
       - "85.117.56.115:8080"
-      - "80.241.251.54:8080"
-      - "85.117.56.29:8080"
-      - "2.57.218.132:8080"
+      - "85.117.56.38:8080"
+      - "85.117.56.28:8080"
+      - "85.117.62.70:8080"
+      - "45.143.108.11:8080"
+      - "5.187.9.10:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

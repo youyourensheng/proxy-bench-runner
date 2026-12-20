@@ -1,6 +1,6 @@
-# 地区-KZ | 8 nodes
+# 地区-KZ | 15 nodes
 proxies:
-  - name: "罗马尼亚 001"
+  - name: "罗马尼亚 006"
     type: vmess
     server: 45.82.31.164
     port: 3389
@@ -9,7 +9,7 @@ proxies:
     alterId: "0"
     network: "http"
     tls: false
-  - name: "哈萨克斯坦 001"
+  - name: "哈萨克斯坦 002"
     type: vmess
     server: 217.76.64.195
     port: 443
@@ -19,7 +19,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "哈萨克斯坦 002"
+  - name: "哈萨克斯坦 003"
     type: vmess
     server: 92.46.108.106
     port: 80
@@ -28,44 +28,86 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "92.240.243.117:81"
-    type: http
-    server: 92.240.243.117
-    port: 81
+  - name: "188.0.153.235:1080"
+    type: socks5
+    server: 188.0.153.235
+    port: 1080
     # full params preserved via source subscription
-  - name: "82.115.62.140:81"
+  - name: "37.221.202.30:8080"
     type: http
-    server: 82.115.62.140
-    port: 81
-    # full params preserved via source subscription
-  - name: "87.255.200.108:60080"
-    type: http
-    server: 87.255.200.108
-    port: 60080
+    server: 37.221.202.30
+    port: 8080
     # full params preserved via source subscription
   - name: "37.208.45.30:1080"
     type: socks5
     server: 37.208.45.30
     port: 1080
     # full params preserved via source subscription
-  - name: "93.185.68.82:8080"
+  - name: "87.255.200.108:60080"
     type: http
-    server: 93.185.68.82
+    server: 87.255.200.108
+    port: 60080
+    # full params preserved via source subscription
+  - name: "77.245.102.106:3128"
+    type: http
+    server: 77.245.102.106
+    port: 3128
+    # full params preserved via source subscription
+  - name: "31.169.30.214:1080"
+    type: socks5
+    server: 31.169.30.214
+    port: 1080
+    # full params preserved via source subscription
+  - name: "95.56.242.36:1080"
+    type: socks5
+    server: 95.56.242.36
+    port: 1080
+    # full params preserved via source subscription
+  - name: "92.46.70.174:1080"
+    type: http
+    server: 92.46.70.174
+    port: 1080
+    # full params preserved via source subscription
+  - name: "85.198.91.145:1081"
+    type: http
+    server: 85.198.91.145
+    port: 1081
+    # full params preserved via source subscription
+  - name: "89.218.175.84:8080"
+    type: http
+    server: 89.218.175.84
     port: 8080
+    # full params preserved via source subscription
+  - name: "176.12.72.62:3128"
+    type: http
+    server: 176.12.72.62
+    port: 3128
+    # full params preserved via source subscription
+  - name: "93.185.74.214:8088"
+    type: http
+    server: 93.185.74.214
+    port: 8088
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KZ"
     type: url-test
     proxies:
-      - "罗马尼亚 001"
-      - "哈萨克斯坦 001"
+      - "罗马尼亚 006"
       - "哈萨克斯坦 002"
-      - "92.240.243.117:81"
-      - "82.115.62.140:81"
-      - "87.255.200.108:60080"
+      - "哈萨克斯坦 003"
+      - "188.0.153.235:1080"
+      - "37.221.202.30:8080"
       - "37.208.45.30:1080"
-      - "93.185.68.82:8080"
+      - "87.255.200.108:60080"
+      - "77.245.102.106:3128"
+      - "31.169.30.214:1080"
+      - "95.56.242.36:1080"
+      - "92.46.70.174:1080"
+      - "85.198.91.145:1081"
+      - "89.218.175.84:8080"
+      - "176.12.72.62:3128"
+      - "93.185.74.214:8088"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

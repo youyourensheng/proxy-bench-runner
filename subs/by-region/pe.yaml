@@ -1,38 +1,43 @@
-# 地区-PE | 18 nodes
+# 地区-PE | 34 nodes
 proxies:
-  - name: "190.119.185.156:999"
+  - name: "38.43.111.74:3128"
     type: http
-    server: 190.119.185.156
+    server: 38.43.111.74
+    port: 3128
+    # full params preserved via source subscription
+  - name: "38.252.213.240:999"
+    type: http
+    server: 38.252.213.240
     port: 999
     # full params preserved via source subscription
-  - name: "190.108.82.244:999"
+  - name: "190.119.132.62:80"
     type: http
-    server: 190.108.82.244
+    server: 190.119.132.62
+    port: 80
+    # full params preserved via source subscription
+  - name: "190.119.132.61:80"
+    type: http
+    server: 190.119.132.61
+    port: 80
+    # full params preserved via source subscription
+  - name: "179.63.6.198:3128"
+    type: http
+    server: 179.63.6.198
+    port: 3128
+    # full params preserved via source subscription
+  - name: "38.183.183.114:999"
+    type: http
+    server: 38.183.183.114
     port: 999
     # full params preserved via source subscription
-  - name: "138.99.176.141:999"
+  - name: "179.1.155.138:999"
     type: http
-    server: 138.99.176.141
+    server: 179.1.155.138
     port: 999
     # full params preserved via source subscription
-  - name: "45.189.117.199:999"
+  - name: "38.137.204.165:999"
     type: http
-    server: 45.189.117.199
-    port: 999
-    # full params preserved via source subscription
-  - name: "170.81.243.95:999"
-    type: http
-    server: 170.81.243.95
-    port: 999
-    # full params preserved via source subscription
-  - name: "190.119.68.43:999"
-    type: http
-    server: 190.119.68.43
-    port: 999
-    # full params preserved via source subscription
-  - name: "177.53.155.27:999"
-    type: http
-    server: 177.53.155.27
+    server: 38.137.204.165
     port: 999
     # full params preserved via source subscription
   - name: "177.53.154.218:999"
@@ -50,25 +55,20 @@ proxies:
     server: 190.238.231.65
     port: 1994
     # full params preserved via source subscription
-  - name: "204.199.174.5:999"
-    type: http
-    server: 204.199.174.5
-    port: 999
-    # full params preserved via source subscription
   - name: "177.53.154.217:999"
     type: http
     server: 177.53.154.217
+    port: 999
+    # full params preserved via source subscription
+  - name: "204.199.174.5:999"
+    type: http
+    server: 204.199.174.5
     port: 999
     # full params preserved via source subscription
   - name: "190.93.227.137:1080"
     type: http
     server: 190.93.227.137
     port: 1080
-    # full params preserved via source subscription
-  - name: "179.43.96.178:8080"
-    type: http
-    server: 179.43.96.178
-    port: 8080
     # full params preserved via source subscription
   - name: "190.187.201.26:8080"
     type: http
@@ -90,29 +90,125 @@ proxies:
     server: 209.14.109.213
     port: 999
     # full params preserved via source subscription
+  - name: "8.242.96.170:999"
+    type: http
+    server: 8.242.96.170
+    port: 999
+    # full params preserved via source subscription
+  - name: "177.53.153.170:999"
+    type: http
+    server: 177.53.153.170
+    port: 999
+    # full params preserved via source subscription
+  - name: "190.43.92.37:1080"
+    type: http
+    server: 190.43.92.37
+    port: 1080
+    # full params preserved via source subscription
+  - name: "190.119.81.43:999"
+    type: http
+    server: 190.119.81.43
+    port: 999
+    # full params preserved via source subscription
+  - name: "200.60.102.51:8080"
+    type: http
+    server: 200.60.102.51
+    port: 8080
+    # full params preserved via source subscription
+  - name: "190.119.41.162:3129"
+    type: http
+    server: 190.119.41.162
+    port: 3129
+    # full params preserved via source subscription
+  - name: "179.63.6.167:999"
+    type: http
+    server: 179.63.6.167
+    port: 999
+    # full params preserved via source subscription
+  - name: "38.225.36.92:999"
+    type: http
+    server: 38.225.36.92
+    port: 999
+    # full params preserved via source subscription
+  - name: "38.226.49.195:999"
+    type: http
+    server: 38.226.49.195
+    port: 999
+    # full params preserved via source subscription
+  - name: "201.230.121.228:999"
+    type: http
+    server: 201.230.121.228
+    port: 999
+    # full params preserved via source subscription
+  - name: "179.63.6.162:999"
+    type: http
+    server: 179.63.6.162
+    port: 999
+    # full params preserved via source subscription
+  - name: "64.76.73.131:999"
+    type: http
+    server: 64.76.73.131
+    port: 999
+    # full params preserved via source subscription
+  - name: "161.132.45.19:1083"
+    type: http
+    server: 161.132.45.19
+    port: 1083
+    # full params preserved via source subscription
+  - name: "45.171.167.1:999"
+    type: http
+    server: 45.171.167.1
+    port: 999
+    # full params preserved via source subscription
+  - name: "45.190.170.254:999"
+    type: http
+    server: 45.190.170.254
+    port: 999
+    # full params preserved via source subscription
+  - name: "190.119.41.162:1080"
+    type: socks5
+    server: 190.119.41.162
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PE"
     type: url-test
     proxies:
-      - "190.119.185.156:999"
-      - "190.108.82.244:999"
-      - "138.99.176.141:999"
-      - "45.189.117.199:999"
-      - "170.81.243.95:999"
-      - "190.119.68.43:999"
-      - "177.53.155.27:999"
+      - "38.43.111.74:3128"
+      - "38.252.213.240:999"
+      - "190.119.132.62:80"
+      - "190.119.132.61:80"
+      - "179.63.6.198:3128"
+      - "38.183.183.114:999"
+      - "179.1.155.138:999"
+      - "38.137.204.165:999"
       - "177.53.154.218:999"
       - "38.19.228.190:999"
       - "190.238.231.65:1994"
-      - "204.199.174.5:999"
       - "177.53.154.217:999"
+      - "204.199.174.5:999"
       - "190.93.227.137:1080"
-      - "179.43.96.178:8080"
       - "190.187.201.26:8080"
       - "190.237.238.70:999"
       - "177.53.155.28:999"
       - "209.14.109.213:999"
+      - "8.242.96.170:999"
+      - "177.53.153.170:999"
+      - "190.43.92.37:1080"
+      - "190.119.81.43:999"
+      - "200.60.102.51:8080"
+      - "190.119.41.162:3129"
+      - "179.63.6.167:999"
+      - "38.225.36.92:999"
+      - "38.226.49.195:999"
+      - "201.230.121.228:999"
+      - "179.63.6.162:999"
+      - "64.76.73.131:999"
+      - "161.132.45.19:1083"
+      - "45.171.167.1:999"
+      - "45.190.170.254:999"
+      - "190.119.41.162:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

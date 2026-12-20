@@ -1,16 +1,6 @@
-# 地区-HU | 9 nodes
+# 地区-HU | 6 nodes
 proxies:
-  - name: "法国 026"
-    type: vless
-    server: 141.11.203.139
-    port: 443
-    uuid: "401374e6-df77-41fb-f638-dad8184f175b"
-    network: "grpc"
-    tls: true
-    servername: "pqh23v5.hiddendom.shop"
-    skip-cert-verify: false
-    udp: true
-  - name: "匈牙利 001"
+  - name: "匈牙利 002"
     type: vmess
     server: 185.128.26.70
     port: 443
@@ -20,27 +10,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇭🇺 匈牙利 | HUN"
-    type: vmess
-    server: 87.229.35.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "89.186.119.140:8080"
-    type: http
-    server: 89.186.119.140
-    port: 8080
-    # full params preserved via source subscription
-  - name: "91.82.46.156:56665"
-    type: http
-    server: 91.82.46.156
-    port: 56665
-    # full params preserved via source subscription
   - name: "94.21.216.125:9999"
     type: http
     server: 94.21.216.125
@@ -51,10 +20,15 @@ proxies:
     server: 85.238.74.91
     port: 8080
     # full params preserved via source subscription
-  - name: "86.101.56.237:1080"
+  - name: "185.174.17.62:1080"
     type: socks5
-    server: 86.101.56.237
+    server: 185.174.17.62
     port: 1080
+    # full params preserved via source subscription
+  - name: "80.95.89.141:8080"
+    type: http
+    server: 80.95.89.141
+    port: 8080
     # full params preserved via source subscription
   - name: "80.98.239.126:1080"
     type: socks5
@@ -66,14 +40,11 @@ proxy-groups:
   - name: "地区-HU"
     type: url-test
     proxies:
-      - "法国 026"
-      - "匈牙利 001"
-      - "🇭🇺 匈牙利 | HUN"
-      - "89.186.119.140:8080"
-      - "91.82.46.156:56665"
+      - "匈牙利 002"
       - "94.21.216.125:9999"
       - "85.238.74.91:8080"
-      - "86.101.56.237:1080"
+      - "185.174.17.62:1080"
+      - "80.95.89.141:8080"
       - "80.98.239.126:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

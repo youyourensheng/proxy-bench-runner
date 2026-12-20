@@ -1,28 +1,5 @@
-# 地区-NP | 11 nodes
+# 地区-NP | 22 nodes
 proxies:
-  - name: "vless-2192590893"
-    type: vless
-    server: 147.136.86.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "vmess-2171554460"
-    type: vmess
-    server: 147.136.86.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "raw"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
   - name: "vmess-2179497651"
     type: vmess
     server: 147.136.86.8
@@ -35,24 +12,68 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "182.50.65.169:8080"
-    type: http
-    server: 182.50.65.169
-    port: 8080
+  - name: "vmess-2169869117"
+    type: vmess
+    server: 147.136.86.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vless-2192590893"
+    type: vless
+    server: 147.136.86.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "🇵🇱 波兰 | POL"
+    type: vless
+    server: 147.136.86.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "202.79.35.143:4153"
+    type: socks5
+    server: 202.79.35.143
+    port: 4153
     # full params preserved via source subscription
-  - name: "110.44.115.83:8080"
+  - name: "103.180.241.252:1080"
+    type: socks5
+    server: 103.180.241.252
+    port: 1080
+    # full params preserved via source subscription
+  - name: "182.93.75.162:1080"
+    type: socks5
+    server: 182.93.75.162
+    port: 1080
+    # full params preserved via source subscription
+  - name: "202.166.217.89:1080"
+    type: socks5
+    server: 202.166.217.89
+    port: 1080
+    # full params preserved via source subscription
+  - name: "182.50.65.145:8080"
     type: http
-    server: 110.44.115.83
+    server: 182.50.65.145
     port: 8080
     # full params preserved via source subscription
   - name: "124.41.240.190:1080"
     type: socks5
     server: 124.41.240.190
-    port: 1080
-    # full params preserved via source subscription
-  - name: "202.166.211.163:1080"
-    type: http
-    server: 202.166.211.163
     port: 1080
     # full params preserved via source subscription
   - name: "110.34.8.110:8080"
@@ -61,18 +82,58 @@ proxies:
     port: 8080
     # full params preserved via source subscription
   - name: "139.5.71.164:1080"
-    type: http
+    type: socks5
     server: 139.5.71.164
     port: 1080
     # full params preserved via source subscription
-  - name: "124.41.228.156:1080"
+  - name: "124.41.203.53:1080"
     type: socks5
+    server: 124.41.203.53
+    port: 1080
+    # full params preserved via source subscription
+  - name: "124.41.215.221:1080"
+    type: socks5
+    server: 124.41.215.221
+    port: 1080
+    # full params preserved via source subscription
+  - name: "124.41.228.156:1080"
+    type: http
     server: 124.41.228.156
     port: 1080
     # full params preserved via source subscription
-  - name: "124.41.224.36:1080"
+  - name: "124.41.226.10:1080"
     type: socks5
-    server: 124.41.224.36
+    server: 124.41.226.10
+    port: 1080
+    # full params preserved via source subscription
+  - name: "124.41.206.207:1080"
+    type: socks5
+    server: 124.41.206.207
+    port: 1080
+    # full params preserved via source subscription
+  - name: "116.90.234.106:1080"
+    type: http
+    server: 116.90.234.106
+    port: 1080
+    # full params preserved via source subscription
+  - name: "202.166.205.232:1080"
+    type: socks5
+    server: 202.166.205.232
+    port: 1080
+    # full params preserved via source subscription
+  - name: "36.253.25.10:8181"
+    type: http
+    server: 36.253.25.10
+    port: 8181
+    # full params preserved via source subscription
+  - name: "202.70.80.153:5678"
+    type: socks5
+    server: 202.70.80.153
+    port: 5678
+    # full params preserved via source subscription
+  - name: "202.166.217.14:1080"
+    type: socks5
+    server: 202.166.217.14
     port: 1080
     # full params preserved via source subscription
 
@@ -80,17 +141,28 @@ proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
-      - "vless-2192590893"
-      - "vmess-2171554460"
       - "vmess-2179497651"
-      - "182.50.65.169:8080"
-      - "110.44.115.83:8080"
+      - "vmess-2169869117"
+      - "vless-2192590893"
+      - "🇵🇱 波兰 | POL"
+      - "202.79.35.143:4153"
+      - "103.180.241.252:1080"
+      - "182.93.75.162:1080"
+      - "202.166.217.89:1080"
+      - "182.50.65.145:8080"
       - "124.41.240.190:1080"
-      - "202.166.211.163:1080"
       - "110.34.8.110:8080"
       - "139.5.71.164:1080"
+      - "124.41.203.53:1080"
+      - "124.41.215.221:1080"
       - "124.41.228.156:1080"
-      - "124.41.224.36:1080"
+      - "124.41.226.10:1080"
+      - "124.41.206.207:1080"
+      - "116.90.234.106:1080"
+      - "202.166.205.232:1080"
+      - "36.253.25.10:8181"
+      - "202.70.80.153:5678"
+      - "202.166.217.14:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
