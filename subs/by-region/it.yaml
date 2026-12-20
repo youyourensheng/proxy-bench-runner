@@ -1,4 +1,4 @@
-# 地区-IT | 16 nodes
+# 地区-IT | 17 nodes
 proxies:
   - name: "未知 SS-01 | free-nodes"
     type: ss
@@ -67,19 +67,24 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "85.208.200.185:8081"
+  - name: "93.55.126.184:8080"
     type: http
-    server: 85.208.200.185
-    port: 8081
+    server: 93.55.126.184
+    port: 8080
     # full params preserved via source subscription
-  - name: "213.82.87.21:443"
+  - name: "85.235.150.219:3128"
     type: http
-    server: 213.82.87.21
-    port: 443
+    server: 85.235.150.219
+    port: 3128
     # full params preserved via source subscription
-  - name: "45.142.134.5:8080"
+  - name: "178.237.2.126:1080"
+    type: socks5
+    server: 178.237.2.126
+    port: 1080
+    # full params preserved via source subscription
+  - name: "93.55.126.190:8080"
     type: http
-    server: 45.142.134.5
+    server: 93.55.126.190
     port: 8080
     # full params preserved via source subscription
 
@@ -100,9 +105,10 @@ proxy-groups:
       - "🇮🇹IT-🚀@VPNine1"
       - "@hex_proxy"
       - "🇮🇹IT_5|2.9MB/s"
-      - "85.208.200.185:8081"
-      - "213.82.87.21:443"
-      - "45.142.134.5:8080"
+      - "93.55.126.184:8080"
+      - "85.235.150.219:3128"
+      - "178.237.2.126:1080"
+      - "93.55.126.190:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,19 +1,18 @@
 # 地区-AU | 10 nodes
 proxies:
-  - name: "trojan-2155585579"
-    type: trojan
-    server: 87.121.33.206
-    port: 443
-    password: "UX82473651"
-    sni: "inviting-serval.otter826.click"
-    skip-cert-verify: true
+  - name: "shadowsocks-2182187236"
+    type: ss
+    server: 158.173.18.9
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "trojan-2177339729"
+  - name: "trojan-2155585581"
     type: trojan
-    server: 87.121.33.34
+    server: 87.121.33.113
     port: 443
     password: "UX82473651"
-    sni: "liked-doe.otter826.click"
+    sni: "glad-mallard.otter826.click"
     skip-cert-verify: true
     udp: true
   - name: "vmess-2184830599"
@@ -28,12 +27,19 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "trojan-2175769250"
+  - name: "shadowsocks-2169848534"
+    type: ss
+    server: 158.173.18.209
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "trojan-2158596863"
     type: trojan
-    server: 87.121.33.113
+    server: 87.121.33.34
     port: 443
     password: "UX82473651"
-    sni: "glad-mallard.otter826.click"
+    sni: "liked-doe.otter826.click"
     skip-cert-verify: false
     udp: true
   - name: "🇦🇺139754"
@@ -63,36 +69,31 @@ proxies:
     servername: "172.105.169.70"
     skip-cert-verify: true
     udp: true
-  - name: "202.86.48.105:8080"
+  - name: "152.67.99.80:80"
     type: http
-    server: 202.86.48.105
-    port: 8080
+    server: 152.67.99.80
+    port: 80
     # full params preserved via source subscription
   - name: "172.105.166.114:31282"
     type: http
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
-  - name: "152.67.99.80:80"
-    type: http
-    server: 152.67.99.80
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
-      - "trojan-2155585579"
-      - "trojan-2177339729"
+      - "shadowsocks-2182187236"
+      - "trojan-2155585581"
       - "vmess-2184830599"
-      - "trojan-2175769250"
+      - "shadowsocks-2169848534"
+      - "trojan-2158596863"
       - "🇦🇺139754"
       - "澳大利亚 001"
       - "澳大利亚 014"
-      - "202.86.48.105:8080"
-      - "172.105.166.114:31282"
       - "152.67.99.80:80"
+      - "172.105.166.114:31282"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,11 +1,11 @@
-# 地区-KR | 43 nodes
+# 地区-KR | 44 nodes
 proxies:
-  - name: "hysteria2-2169103705"
+  - name: "hysteria2-2174730785"
     type: hysteria2
     server: 132.226.226.189
     port: 50160
     password: "1671a252e2a97dc2bda4e515475931da"
-    sni: "132.226.226.189%2ckr"
+    sni: "www.bing.com,kr,kr"
     skip-cert-verify: true
   - name: "shadowsocks-2175252771"
     type: ss
@@ -14,12 +14,41 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "shadowsocks-2169848524"
-    type: ss
+  - name: "vmess-2169848516"
+    type: vmess
     server: 141.164.34.105
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "vmess-2175334248"
+    type: vmess
+    server: 141.164.54.56
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2176774090"
+    type: vmess
+    server: 141.164.37.134
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
   - name: "shadowsocks-2175252826"
     type: ss
@@ -28,17 +57,14 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vmess-2175252716"
+  - name: "vmess-2170387147"
     type: vmess
-    server: 158.247.225.206
-    port: 1270
+    server: 161.118.136.62
+    port: 23620
     cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    uuid: "6843fee4-fb63-4e90-bda9-039e68aa0c43"
     alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    network: "ws"
     udp: true
   - name: "vmess-2178344583"
     type: vmess
@@ -52,69 +78,20 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "vmess-2178344555"
-    type: vmess
-    server: 141.164.37.134
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "vmess-2171703546"
-    type: vmess
-    server: 141.164.34.105
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "vmess-2178344570"
-    type: vmess
-    server: 141.164.54.56
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "vless-2150513212"
+  - name: "vless-1959151161"
     type: vless
     server: 152.69.226.63
     port: 25555
     uuid: "27c5483f-17f4-48ae-9a04-def53d88440d"
     network: "ws"
     udp: true
-  - name: "vmess-2170387147"
-    type: vmess
-    server: 161.118.136.62
-    port: 23620
-    cipher: "auto"
-    uuid: "6843fee4-fb63-4e90-bda9-039e68aa0c43"
-    alterId: "0"
-    network: "ws"
-    udp: true
-  - name: "vless-2168565681"
-    type: vless
-    server: 203.227.191.97
+  - name: "shadowsocks-2194690048"
+    type: ss
+    server: 52.78.238.26
     port: 443
-    uuid: "a816c16c-e49c-4504-b57c-8b984ba79c65"
-    network: "tcp"
-    tls: true
-    servername: "www.apple.com"
-    flow: "xtls-rprx-vision"
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
     udp: true
-    client-fingerprint: "firefox"
   - name: "@OutlineReleasedKey"
     type: ss
     server: 203.236.144.48
@@ -330,53 +307,71 @@ proxies:
     port: 10099
     cipher: "chacha20-ietf-poly1305"
     password: "12242"
-  - name: "49.254.32.54:8001"
+  - name: "🇰🇷_韩国 (2)"
+    type: vmess
+    server: 217.142.138.61
+    port: 80
+    cipher: "auto"
+    uuid: "ac1b933d-afff-4487-93ef-f57130a55dff"
+    alterId: "0"
+    tls: false
+    skip-cert-verify: true
+    udp: true
+  - name: "152.67.222.114:8001"
     type: http
-    server: 49.254.32.54
+    server: 152.67.222.114
     port: 8001
     # full params preserved via source subscription
-  - name: "130.162.157.198:8118"
+  - name: "220.67.2.2:80"
     type: http
-    server: 130.162.157.198
-    port: 8118
+    server: 220.67.2.2
+    port: 80
     # full params preserved via source subscription
   - name: "211.43.214.205:80"
     type: http
     server: 211.43.214.205
     port: 80
     # full params preserved via source subscription
-  - name: "152.67.222.114:8001"
+  - name: "14.46.231.109:8001"
     type: http
-    server: 152.67.222.114
+    server: 14.46.231.109
     port: 8001
     # full params preserved via source subscription
-  - name: "43.155.130.224:443"
-    type: socks5
-    server: 43.155.130.224
-    port: 443
+  - name: "8.220.216.57:3128"
+    type: http
+    server: 8.220.216.57
+    port: 3128
     # full params preserved via source subscription
-  - name: "43.108.34.208:1080"
+  - name: "43.108.108.171:1080"
     type: socks5
-    server: 43.108.34.208
+    server: 43.108.108.171
     port: 1080
+    # full params preserved via source subscription
+  - name: "49.254.32.54:8001"
+    type: http
+    server: 49.254.32.54
+    port: 8001
+    # full params preserved via source subscription
+  - name: "52.79.107.158:8080"
+    type: http
+    server: 52.79.107.158
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KR"
     type: url-test
     proxies:
-      - "hysteria2-2169103705"
+      - "hysteria2-2174730785"
       - "shadowsocks-2175252771"
-      - "shadowsocks-2169848524"
+      - "vmess-2169848516"
+      - "vmess-2175334248"
+      - "vmess-2176774090"
       - "shadowsocks-2175252826"
-      - "vmess-2175252716"
-      - "vmess-2178344583"
-      - "vmess-2178344555"
-      - "vmess-2171703546"
-      - "vmess-2178344570"
-      - "vless-2150513212"
       - "vmess-2170387147"
-      - "vless-2168565681"
+      - "vmess-2178344583"
+      - "vless-1959151161"
+      - "shadowsocks-2194690048"
       - "@OutlineReleasedKey"
       - "中国 003"
       - "澳大利亚 010"
@@ -402,12 +397,15 @@ proxy-groups:
       - "韩国 017"
       - "韩国 018"
       - "🇰🇷[www.v2nodes.com] ss-KR-1126..."
-      - "49.254.32.54:8001"
-      - "130.162.157.198:8118"
-      - "211.43.214.205:80"
+      - "🇰🇷_韩国 (2)"
       - "152.67.222.114:8001"
-      - "43.155.130.224:443"
-      - "43.108.34.208:1080"
+      - "220.67.2.2:80"
+      - "211.43.214.205:80"
+      - "14.46.231.109:8001"
+      - "8.220.216.57:3128"
+      - "43.108.108.171:1080"
+      - "49.254.32.54:8001"
+      - "52.79.107.158:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

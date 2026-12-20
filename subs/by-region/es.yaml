@@ -1,4 +1,4 @@
-# 地区-ES | 16 nodes
+# 地区-ES | 23 nodes
 proxies:
   - name: "@ghand_sheken"
     type: ss
@@ -55,6 +55,11 @@ proxies:
     server: 93.177.115.81
     port: 19999
     # full params preserved via source subscription
+  - name: "西班牙+V2CROSS.COM"
+    type: ss
+    server: 93.177.115.54
+    port: 19999
+    # full params preserved via source subscription
   - name: "西班牙 001"
     type: trojan
     server: 185.18.250.245
@@ -82,15 +87,45 @@ proxies:
     servername: "85.90.217.42"
     skip-cert-verify: true
     udp: true
+  - name: "90.161.186.147:3128"
+    type: http
+    server: 90.161.186.147
+    port: 3128
+    # full params preserved via source subscription
+  - name: "193.38.224.169:8081"
+    type: http
+    server: 193.38.224.169
+    port: 8081
+    # full params preserved via source subscription
   - name: "80.78.128.94:8080"
     type: http
     server: 80.78.128.94
     port: 8080
     # full params preserved via source subscription
-  - name: "79.116.43.39:80"
+  - name: "91.126.244.112:8080"
     type: http
-    server: 79.116.43.39
-    port: 80
+    server: 91.126.244.112
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.130.219.11:4153"
+    type: socks5
+    server: 185.130.219.11
+    port: 4153
+    # full params preserved via source subscription
+  - name: "37.10.74.41:8080"
+    type: http
+    server: 37.10.74.41
+    port: 8080
+    # full params preserved via source subscription
+  - name: "90.161.220.67:3128"
+    type: http
+    server: 90.161.220.67
+    port: 3128
+    # full params preserved via source subscription
+  - name: "90.161.220.67:3129"
+    type: http
+    server: 90.161.220.67
+    port: 3129
     # full params preserved via source subscription
 
 proxy-groups:
@@ -108,11 +143,18 @@ proxy-groups:
       - "🇪🇸"
       - "@VPsave"
       - "@VPsave"
+      - "西班牙+V2CROSS.COM"
       - "西班牙 001"
       - "乌克兰 002"
       - "乌克兰 003"
+      - "90.161.186.147:3128"
+      - "193.38.224.169:8081"
       - "80.78.128.94:8080"
-      - "79.116.43.39:80"
+      - "91.126.244.112:8080"
+      - "185.130.219.11:4153"
+      - "37.10.74.41:8080"
+      - "90.161.220.67:3128"
+      - "90.161.220.67:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

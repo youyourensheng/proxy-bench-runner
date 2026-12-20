@@ -1,4 +1,4 @@
-# 地区-RS | 11 nodes
+# 地区-RS | 6 nodes
 proxies:
   - name: "荷兰 002"
     type: trojan
@@ -24,46 +24,9 @@ proxies:
     servername: "octopusss5.info"
     skip-cert-verify: false
     udp: true
-  - name: "塞尔维亚 001"
-    type: vmess
-    server: 152.89.160.10
-    port: 30000
-    cipher: "auto"
-    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
-    alterId: "64"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "🇷🇸 塞尔维亚 | SRB"
-    type: vless
-    server: 87.86.210.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
-  - name: "🇷🇸_塞尔维亚"
-    type: vless
-    server: 87.86.210.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    tls: true
-    servername: "cloudflare.com"
-    sni: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "212.200.223.89:8080"
+  - name: "77.46.138.233:8080"
     type: http
-    server: 212.200.223.89
-    port: 8080
-    # full params preserved via source subscription
-  - name: "195.178.33.86:8080"
-    type: http
-    server: 195.178.33.86
+    server: 77.46.138.233
     port: 8080
     # full params preserved via source subscription
   - name: "87.250.63.90:8080"
@@ -76,11 +39,6 @@ proxies:
     server: 87.250.63.90
     port: 80
     # full params preserved via source subscription
-  - name: "109.111.251.158:6666"
-    type: http
-    server: 109.111.251.158
-    port: 6666
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-RS"
@@ -89,14 +47,9 @@ proxy-groups:
       - "荷兰 002"
       - "荷兰 003"
       - "荷兰 007"
-      - "塞尔维亚 001"
-      - "🇷🇸 塞尔维亚 | SRB"
-      - "🇷🇸_塞尔维亚"
-      - "212.200.223.89:8080"
-      - "195.178.33.86:8080"
+      - "77.46.138.233:8080"
       - "87.250.63.90:8080"
       - "87.250.63.90:80"
-      - "109.111.251.158:6666"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

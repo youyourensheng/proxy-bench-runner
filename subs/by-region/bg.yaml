@@ -1,48 +1,54 @@
-# 地区-BG | 8 nodes
+# 地区-BG | 10 nodes
 proxies:
   - name: "🇧🇬"
     type: ss
     server: 82.22.99.9
     port: 19999
     # full params preserved via source subscription
-  - name: "乌克兰 006"
-    type: vmess
-    server: 95.164.69.27
-    port: 80
-    cipher: "auto"
-    uuid: "cd4a6d0d-4b26-4ee1-8a42-c2878b5c3b2a"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "213.169.33.8:8001"
+  - name: "194.182.178.90:3128"
     type: http
-    server: 213.169.33.8
-    port: 8001
-    # full params preserved via source subscription
-  - name: "213.169.33.10:8001"
-    type: http
-    server: 213.169.33.10
-    port: 8001
+    server: 194.182.178.90
+    port: 3128
     # full params preserved via source subscription
   - name: "77.238.79.111:8080"
     type: http
     server: 77.238.79.111
     port: 8080
     # full params preserved via source subscription
-  - name: "213.169.33.7:8001"
+  - name: "46.10.209.230:8080"
     type: http
-    server: 213.169.33.7
-    port: 8001
+    server: 46.10.209.230
+    port: 8080
     # full params preserved via source subscription
   - name: "151.237.84.9:8080"
     type: http
     server: 151.237.84.9
     port: 8080
     # full params preserved via source subscription
+  - name: "82.137.90.220:80"
+    type: http
+    server: 82.137.90.220
+    port: 80
+    # full params preserved via source subscription
+  - name: "5.104.174.199:23500"
+    type: http
+    server: 5.104.174.199
+    port: 23500
+    # full params preserved via source subscription
+  - name: "212.233.147.252:1080"
+    type: socks5
+    server: 212.233.147.252
+    port: 1080
+    # full params preserved via source subscription
   - name: "77.238.79.111:5678"
     type: socks5
     server: 77.238.79.111
     port: 5678
+    # full params preserved via source subscription
+  - name: "194.182.178.90:1080"
+    type: socks5
+    server: 194.182.178.90
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -50,13 +56,15 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇧🇬"
-      - "乌克兰 006"
-      - "213.169.33.8:8001"
-      - "213.169.33.10:8001"
+      - "194.182.178.90:3128"
       - "77.238.79.111:8080"
-      - "213.169.33.7:8001"
+      - "46.10.209.230:8080"
       - "151.237.84.9:8080"
+      - "82.137.90.220:80"
+      - "5.104.174.199:23500"
+      - "212.233.147.252:1080"
       - "77.238.79.111:5678"
+      - "194.182.178.90:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

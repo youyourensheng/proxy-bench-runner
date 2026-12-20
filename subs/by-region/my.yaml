@@ -1,4 +1,4 @@
-# 地区-MY | 8 nodes
+# 地区-MY | 7 nodes
 proxies:
   - name: "shadowsocks-2170321890"
     type: ss
@@ -6,6 +6,18 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "vmess-2191997554"
+    type: vmess
+    server: 152.233.3.33
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
     udp: true
   - name: "⚡17"
     type: ss
@@ -22,25 +34,15 @@ proxies:
     server: 47.81.145.184
     port: 443
     # full params preserved via source subscription
-  - name: "1.32.48.93:8081"
-    type: http
-    server: 1.32.48.93
-    port: 8081
-    # full params preserved via source subscription
-  - name: "219.94.75.2:8080"
-    type: http
-    server: 219.94.75.2
-    port: 8080
-    # full params preserved via source subscription
   - name: "219.93.111.125:9412"
     type: http
     server: 219.93.111.125
     port: 9412
     # full params preserved via source subscription
-  - name: "47.254.198.237:3128"
+  - name: "180.74.105.95:8080"
     type: http
-    server: 47.254.198.237
-    port: 3128
+    server: 180.74.105.95
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -48,13 +50,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "shadowsocks-2170321890"
+      - "vmess-2191997554"
       - "⚡17"
       - "🇲🇾"
       - "⚡15"
-      - "1.32.48.93:8081"
-      - "219.94.75.2:8080"
       - "219.93.111.125:9412"
-      - "47.254.198.237:3128"
+      - "180.74.105.95:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,12 +1,5 @@
-# 地区-PL | 18 nodes
+# 地区-PL | 9 nodes
 proxies:
-  - name: "vless-2186995229"
-    type: vless
-    server: 160.21.150.180
-    port: 2083
-    uuid: "e3a869b9-b2cd-4070-a209-0e7ada53de9c"
-    network: "grpc"
-    udp: true
   - name: "🇵🇱139902"
     type: ss
     server: 54.36.174.134
@@ -42,62 +35,21 @@ proxies:
     server: 78.9.232.205
     port: 8080
     # full params preserved via source subscription
-  - name: "185.32.4.210:8090"
-    type: http
-    server: 185.32.4.210
-    port: 8090
-    # full params preserved via source subscription
-  - name: "185.238.238.137:58080"
-    type: http
-    server: 185.238.238.137
-    port: 58080
-    # full params preserved via source subscription
-  - name: "185.238.238.113:58080"
-    type: http
-    server: 185.238.238.113
-    port: 58080
-    # full params preserved via source subscription
-  - name: "185.238.238.169:58080"
-    type: http
-    server: 185.238.238.169
-    port: 58080
-    # full params preserved via source subscription
-  - name: "91.150.189.122:30389"
-    type: http
-    server: 91.150.189.122
-    port: 30389
-    # full params preserved via source subscription
-  - name: "148.253.212.68:8080"
-    type: http
-    server: 148.253.212.68
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.238.238.49:58080"
-    type: http
-    server: 185.238.238.49
-    port: 58080
-    # full params preserved via source subscription
-  - name: "185.32.4.210:8070"
-    type: http
-    server: 185.32.4.210
-    port: 8070
-    # full params preserved via source subscription
-  - name: "31.128.14.126:1080"
-    type: http
-    server: 31.128.14.126
+  - name: "89.230.243.11:1080"
+    type: socks5
+    server: 89.230.243.11
     port: 1080
     # full params preserved via source subscription
-  - name: "91.150.189.122:60647"
-    type: http
-    server: 91.150.189.122
-    port: 60647
+  - name: "178.216.202.97:1080"
+    type: socks5
+    server: 178.216.202.97
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PL"
     type: url-test
     proxies:
-      - "vless-2186995229"
       - "🇵🇱139902"
       - "@v2rayng3"
       - "@OutlineReleasedKey"
@@ -105,16 +57,8 @@ proxy-groups:
       - "🇵🇱"
       - "[19600]"
       - "78.9.232.205:8080"
-      - "185.32.4.210:8090"
-      - "185.238.238.137:58080"
-      - "185.238.238.113:58080"
-      - "185.238.238.169:58080"
-      - "91.150.189.122:30389"
-      - "148.253.212.68:8080"
-      - "185.238.238.49:58080"
-      - "185.32.4.210:8070"
-      - "31.128.14.126:1080"
-      - "91.150.189.122:60647"
+      - "89.230.243.11:1080"
+      - "178.216.202.97:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
