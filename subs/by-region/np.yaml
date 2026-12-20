@@ -1,6 +1,17 @@
-# 地区-NP | 22 nodes
+# 地区-NP | 11 nodes
 proxies:
-  - name: "vmess-2169869117"
+  - name: "vless-2192590893"
+    type: vless
+    server: 147.136.86.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "vmess-2170435573"
     type: vmess
     server: 147.136.86.6
     port: 11371
@@ -24,49 +35,29 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "202.166.220.107:1080"
-    type: socks5
-    server: 202.166.220.107
-    port: 1080
-    # full params preserved via source subscription
-  - name: "202.79.35.12:1080"
-    type: socks5
-    server: 202.79.35.12
-    port: 1080
-    # full params preserved via source subscription
   - name: "43.245.95.178:53805"
     type: http
     server: 43.245.95.178
     port: 53805
-    # full params preserved via source subscription
-  - name: "110.34.13.4:8080"
-    type: http
-    server: 110.34.13.4
-    port: 8080
     # full params preserved via source subscription
   - name: "43.245.93.193:53805"
     type: http
     server: 43.245.93.193
     port: 53805
     # full params preserved via source subscription
-  - name: "103.114.25.33:8088"
+  - name: "110.34.1.178:7777"
     type: http
-    server: 103.114.25.33
-    port: 8088
+    server: 110.34.1.178
+    port: 7777
     # full params preserved via source subscription
-  - name: "36.253.25.11:8181"
+  - name: "36.253.25.10:8181"
     type: http
-    server: 36.253.25.11
+    server: 36.253.25.10
     port: 8181
     # full params preserved via source subscription
-  - name: "124.41.231.181:1080"
-    type: socks5
-    server: 124.41.231.181
-    port: 1080
-    # full params preserved via source subscription
-  - name: "124.41.206.207:1080"
-    type: socks5
-    server: 124.41.206.207
+  - name: "202.166.217.89:1080"
+    type: http
+    server: 202.166.217.89
     port: 1080
     # full params preserved via source subscription
   - name: "124.41.240.171:1080"
@@ -74,83 +65,32 @@ proxies:
     server: 124.41.240.171
     port: 1080
     # full params preserved via source subscription
-  - name: "124.41.215.221:1080"
+  - name: "202.166.211.163:1080"
     type: http
-    server: 124.41.215.221
+    server: 202.166.211.163
     port: 1080
     # full params preserved via source subscription
-  - name: "124.41.203.53:1080"
-    type: socks5
-    server: 124.41.203.53
-    port: 1080
-    # full params preserved via source subscription
-  - name: "124.41.240.190:1080"
-    type: socks5
-    server: 124.41.240.190
-    port: 1080
-    # full params preserved via source subscription
-  - name: "103.180.241.252:1080"
-    type: socks5
-    server: 103.180.241.252
-    port: 1080
-    # full params preserved via source subscription
-  - name: "124.41.228.156:1080"
-    type: socks5
-    server: 124.41.228.156
-    port: 1080
-    # full params preserved via source subscription
-  - name: "110.34.8.110:8080"
+  - name: "43.245.95.178:3306"
     type: http
-    server: 110.34.8.110
-    port: 8080
-    # full params preserved via source subscription
-  - name: "202.166.217.89:1080"
-    type: http
-    server: 202.166.217.89
-    port: 1080
-    # full params preserved via source subscription
-  - name: "103.124.97.12:8080"
-    type: http
-    server: 103.124.97.12
-    port: 8080
-    # full params preserved via source subscription
-  - name: "103.153.232.241:8080"
-    type: http
-    server: 103.153.232.241
-    port: 8080
-    # full params preserved via source subscription
-  - name: "103.153.233.12:8080"
-    type: http
-    server: 103.153.233.12
-    port: 8080
+    server: 43.245.95.178
+    port: 3306
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
-      - "vmess-2169869117"
+      - "vless-2192590893"
+      - "vmess-2170435573"
       - "vmess-2181617109"
-      - "202.166.220.107:1080"
-      - "202.79.35.12:1080"
       - "43.245.95.178:53805"
-      - "110.34.13.4:8080"
       - "43.245.93.193:53805"
-      - "103.114.25.33:8088"
-      - "36.253.25.11:8181"
-      - "124.41.231.181:1080"
-      - "124.41.206.207:1080"
-      - "124.41.240.171:1080"
-      - "124.41.215.221:1080"
-      - "124.41.203.53:1080"
-      - "124.41.240.190:1080"
-      - "103.180.241.252:1080"
-      - "124.41.228.156:1080"
-      - "110.34.8.110:8080"
+      - "110.34.1.178:7777"
+      - "36.253.25.10:8181"
       - "202.166.217.89:1080"
-      - "103.124.97.12:8080"
-      - "103.153.232.241:8080"
-      - "103.153.233.12:8080"
+      - "124.41.240.171:1080"
+      - "202.166.211.163:1080"
+      - "43.245.95.178:3306"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
