@@ -1,31 +1,13 @@
-# 地区-AL | 9 nodes
+# 地区-AL | 6 nodes
 proxies:
   - name: "@V2rayng_Fast"
     type: ss
     server: 130.49.189.158
     port: 43558
     # full params preserved via source subscription
-  - name: "保加利亚 001"
-    type: trojan
-    server: 78.159.131.12
-    port: 28259
-    password: "MeaDiUmPlkWbZJ2BON8tz"
-    network: "tcp"
-    sni: "🔒"
-    skip-cert-verify: true
-  - name: "79.106.229.208:8989"
+  - name: "84.22.42.41:8080"
     type: http
-    server: 79.106.229.208
-    port: 8989
-    # full params preserved via source subscription
-  - name: "66.186.199.33:8080"
-    type: http
-    server: 66.186.199.33
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.196.182.29:8080"
-    type: http
-    server: 185.196.182.29
+    server: 84.22.42.41
     port: 8080
     # full params preserved via source subscription
   - name: "188.164.218.209:8080"
@@ -33,20 +15,20 @@ proxies:
     server: 188.164.218.209
     port: 8080
     # full params preserved via source subscription
-  - name: "79.106.44.66:2095"
+  - name: "84.22.48.150:8080"
     type: http
-    server: 79.106.44.66
-    port: 2095
+    server: 84.22.48.150
+    port: 8080
     # full params preserved via source subscription
   - name: "185.89.156.2:44224"
     type: http
     server: 185.89.156.2
     port: 44224
     # full params preserved via source subscription
-  - name: "192.109.219.92:1080"
-    type: socks5
-    server: 192.109.219.92
-    port: 1080
+  - name: "37.35.65.190:8080"
+    type: http
+    server: 37.35.65.190
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -54,14 +36,11 @@ proxy-groups:
     type: url-test
     proxies:
       - "@V2rayng_Fast"
-      - "保加利亚 001"
-      - "79.106.229.208:8989"
-      - "66.186.199.33:8080"
-      - "185.196.182.29:8080"
+      - "84.22.42.41:8080"
       - "188.164.218.209:8080"
-      - "79.106.44.66:2095"
+      - "84.22.48.150:8080"
       - "185.89.156.2:44224"
-      - "192.109.219.92:1080"
+      - "37.35.65.190:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-KZ | 13 nodes
+# 地区-KZ | 5 nodes
 proxies:
   - name: "罗马尼亚 006"
     type: vmess
@@ -9,73 +9,24 @@ proxies:
     alterId: "0"
     network: "http"
     tls: false
-  - name: "哈萨克斯坦 002"
-    type: vmess
-    server: 217.76.64.195
-    port: 443
-    cipher: "auto"
-    uuid: "4abdf58e-0516-468d-9571-fe25cb4897ef"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "哈萨克斯坦 003"
-    type: vmess
-    server: 92.46.108.106
-    port: 80
-    cipher: "auto"
-    uuid: "ecba5b33-f768-4d8a-b004-b29e8e5c676f"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "92.240.243.117:81"
+  - name: "91.229.151.118:8080"
     type: http
-    server: 92.240.243.117
-    port: 81
-    # full params preserved via source subscription
-  - name: "91.185.20.162:8080"
-    type: http
-    server: 91.185.20.162
+    server: 91.229.151.118
     port: 8080
     # full params preserved via source subscription
-  - name: "91.224.74.107:3128"
+  - name: "93.185.68.82:8080"
     type: http
-    server: 91.224.74.107
-    port: 3128
-    # full params preserved via source subscription
-  - name: "82.115.62.140:81"
-    type: http
-    server: 82.115.62.140
-    port: 81
-    # full params preserved via source subscription
-  - name: "31.169.30.214:1080"
-    type: socks5
-    server: 31.169.30.214
-    port: 1080
-    # full params preserved via source subscription
-  - name: "92.46.70.174:1080"
-    type: http
-    server: 92.46.70.174
-    port: 1080
-    # full params preserved via source subscription
-  - name: "87.255.200.108:60080"
-    type: http
-    server: 87.255.200.108
-    port: 60080
-    # full params preserved via source subscription
-  - name: "77.245.102.106:3128"
-    type: http
-    server: 77.245.102.106
-    port: 3128
+    server: 93.185.68.82
+    port: 8080
     # full params preserved via source subscription
   - name: "37.208.45.30:1080"
     type: socks5
     server: 37.208.45.30
     port: 1080
     # full params preserved via source subscription
-  - name: "37.151.124.210:3128"
+  - name: "77.245.102.106:3128"
     type: http
-    server: 37.151.124.210
+    server: 77.245.102.106
     port: 3128
     # full params preserved via source subscription
 
@@ -84,18 +35,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "罗马尼亚 006"
-      - "哈萨克斯坦 002"
-      - "哈萨克斯坦 003"
-      - "92.240.243.117:81"
-      - "91.185.20.162:8080"
-      - "91.224.74.107:3128"
-      - "82.115.62.140:81"
-      - "31.169.30.214:1080"
-      - "92.46.70.174:1080"
-      - "87.255.200.108:60080"
-      - "77.245.102.106:3128"
+      - "91.229.151.118:8080"
+      - "93.185.68.82:8080"
       - "37.208.45.30:1080"
-      - "37.151.124.210:3128"
+      - "77.245.102.106:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

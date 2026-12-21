@@ -1,13 +1,6 @@
-# 地区-NP | 19 nodes
+# 地区-NP | 7 nodes
 proxies:
-  - name: "shadowsocks-2201562370"
-    type: ss
-    server: 147.136.86.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "vless-2199895259"
+  - name: "vless-2199092793"
     type: vless
     server: 147.136.86.16
     port: 52014
@@ -17,8 +10,8 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
-  - name: "vmess-2181617109"
+    client-fingerprint: "random"
+  - name: "vmess-2185585339"
     type: vmess
     server: 147.136.86.8
     port: 1270
@@ -28,9 +21,16 @@ proxies:
     network: "tcp"
     tls: true
     servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    skip-cert-verify: true
     udp: true
-  - name: "vmess-2171045233"
+  - name: "shadowsocks-2201562370"
+    type: ss
+    server: 147.136.86.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "vmess-2189384814"
     type: vmess
     server: 147.136.86.6
     port: 11371
@@ -49,100 +49,28 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "103.180.240.54:1080"
-    type: socks5
-    server: 103.180.240.54
-    port: 1080
-    # full params preserved via source subscription
-  - name: "103.180.240.43:1080"
-    type: socks5
-    server: 103.180.240.43
-    port: 1080
-    # full params preserved via source subscription
-  - name: "202.166.220.107:1080"
-    type: socks5
-    server: 202.166.220.107
-    port: 1080
-    # full params preserved via source subscription
-  - name: "110.34.1.156:1080"
-    type: socks5
-    server: 110.34.1.156
-    port: 1080
-    # full params preserved via source subscription
-  - name: "103.114.25.25:8088"
-    type: http
-    server: 103.114.25.25
-    port: 8088
-    # full params preserved via source subscription
-  - name: "110.34.13.4:8080"
-    type: http
-    server: 110.34.13.4
-    port: 8080
-    # full params preserved via source subscription
-  - name: "103.124.97.12:8080"
-    type: http
-    server: 103.124.97.12
-    port: 8080
-    # full params preserved via source subscription
   - name: "202.166.220.40:8080"
     type: http
     server: 202.166.220.40
     port: 8080
     # full params preserved via source subscription
-  - name: "36.253.25.10:8181"
+  - name: "103.114.25.8:8088"
     type: http
-    server: 36.253.25.10
-    port: 8181
-    # full params preserved via source subscription
-  - name: "110.34.8.110:8080"
-    type: http
-    server: 110.34.8.110
-    port: 8080
-    # full params preserved via source subscription
-  - name: "124.41.196.3:1080"
-    type: socks5
-    server: 124.41.196.3
-    port: 1080
-    # full params preserved via source subscription
-  - name: "124.41.213.174:5678"
-    type: socks5
-    server: 124.41.213.174
-    port: 5678
-    # full params preserved via source subscription
-  - name: "124.41.224.36:1080"
-    type: socks5
-    server: 124.41.224.36
-    port: 1080
-    # full params preserved via source subscription
-  - name: "124.41.225.6:1080"
-    type: socks5
-    server: 124.41.225.6
-    port: 1080
+    server: 103.114.25.8
+    port: 8088
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
+      - "vless-2199092793"
+      - "vmess-2185585339"
       - "shadowsocks-2201562370"
-      - "vless-2199895259"
-      - "vmess-2181617109"
-      - "vmess-2171045233"
+      - "vmess-2189384814"
       - "shadowsocks-2202376708"
-      - "103.180.240.54:1080"
-      - "103.180.240.43:1080"
-      - "202.166.220.107:1080"
-      - "110.34.1.156:1080"
-      - "103.114.25.25:8088"
-      - "110.34.13.4:8080"
-      - "103.124.97.12:8080"
       - "202.166.220.40:8080"
-      - "36.253.25.10:8181"
-      - "110.34.8.110:8080"
-      - "124.41.196.3:1080"
-      - "124.41.213.174:5678"
-      - "124.41.224.36:1080"
-      - "124.41.225.6:1080"
+      - "103.114.25.8:8088"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
