@@ -5,11 +5,6 @@ proxies:
     server: 195.238.126.20
     port: 9078
     # full params preserved via source subscription
-  - name: "⚡01"
-    type: ss
-    server: 195.238.126.20
-    port: 9001
-    # full params preserved via source subscription
   - name: "立陶宛 004"
     type: vless
     server: 84.32.209.103
@@ -36,10 +31,10 @@ proxies:
     server: 84.55.46.85
     port: 8080
     # full params preserved via source subscription
-  - name: "88.119.139.237:53281"
+  - name: "88.222.65.45:3128"
     type: http
-    server: 88.119.139.237
-    port: 53281
+    server: 88.222.65.45
+    port: 3128
     # full params preserved via source subscription
   - name: "78.63.115.20:8899"
     type: socks5
@@ -51,19 +46,24 @@ proxies:
     server: 193.216.224.108
     port: 8192
     # full params preserved via source subscription
+  - name: "84.55.46.85:8000"
+    type: http
+    server: 84.55.46.85
+    port: 8000
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
       - "⚡01"
-      - "⚡01"
       - "立陶宛 004"
       - "立陶宛 008"
       - "84.55.46.85:8080"
-      - "88.119.139.237:53281"
+      - "88.222.65.45:3128"
       - "78.63.115.20:8899"
       - "193.216.224.108:8192"
+      - "84.55.46.85:8000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

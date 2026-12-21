@@ -1,4 +1,4 @@
-# 地区-RO | 21 nodes
+# 地区-RO | 19 nodes
 proxies:
   - name: "@Selinc"
     type: ss
@@ -35,6 +35,27 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
+  - name: "🇷🇴RO_1|1.1MB/s"
+    type: http
+    server: 193.176.84.26
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "🇷🇴RO_2|1.7MB/s"
+    type: http
+    server: 193.176.84.22
+    port: 9002
+    tls: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇷🇴RO_3|3.2MB/s"
+    type: http
+    server: 193.176.84.40
+    port: 9002
+    tls: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
   - name: "RO_speednode_0024"
     type: http
     server: 193.176.84.24
@@ -48,59 +69,19 @@ proxies:
     server: 185.128.240.2
     port: 3128
     # full params preserved via source subscription
-  - name: "86.125.19.21:8080"
-    type: http
-    server: 86.125.19.21
-    port: 8080
-    # full params preserved via source subscription
-  - name: "89.121.205.186:1080"
-    type: socks5
-    server: 89.121.205.186
-    port: 1080
-    # full params preserved via source subscription
-  - name: "89.33.93.134:20000"
-    type: http
-    server: 89.33.93.134
-    port: 20000
-    # full params preserved via source subscription
-  - name: "185.247.224.57:9050"
-    type: http
-    server: 185.247.224.57
-    port: 9050
-    # full params preserved via source subscription
-  - name: "89.33.93.134:30000"
-    type: socks5
-    server: 89.33.93.134
-    port: 30000
-    # full params preserved via source subscription
-  - name: "81.196.21.238:1080"
-    type: socks5
-    server: 81.196.21.238
-    port: 1080
-    # full params preserved via source subscription
-  - name: "185.128.240.2:3129"
-    type: http
-    server: 185.128.240.2
-    port: 3129
-    # full params preserved via source subscription
-  - name: "46.97.201.138:1080"
-    type: socks5
-    server: 46.97.201.138
-    port: 1080
-    # full params preserved via source subscription
   - name: "5.180.33.153:1080"
     type: socks5
     server: 5.180.33.153
     port: 1080
     # full params preserved via source subscription
+  - name: "185.247.224.99:39997"
+    type: socks5
+    server: 185.247.224.99
+    port: 39997
+    # full params preserved via source subscription
   - name: "103.102.229.74:1080"
     type: http
     server: 103.102.229.74
-    port: 1080
-    # full params preserved via source subscription
-  - name: "46.97.43.162:1080"
-    type: socks5
-    server: 46.97.43.162
     port: 1080
     # full params preserved via source subscription
   - name: "5.180.33.155:1080"
@@ -108,15 +89,30 @@ proxies:
     server: 5.180.33.155
     port: 1080
     # full params preserved via source subscription
-  - name: "92.80.1.202:8082"
+  - name: "92.86.207.198:8080"
     type: http
-    server: 92.80.1.202
-    port: 8082
+    server: 92.86.207.198
+    port: 8080
     # full params preserved via source subscription
-  - name: "82.79.29.12:8182"
-    type: http
-    server: 82.79.29.12
-    port: 8182
+  - name: "89.33.93.134:30000"
+    type: socks5
+    server: 89.33.93.134
+    port: 30000
+    # full params preserved via source subscription
+  - name: "81.196.198.208:1080"
+    type: socks5
+    server: 81.196.198.208
+    port: 1080
+    # full params preserved via source subscription
+  - name: "31.14.20.246:1080"
+    type: socks5
+    server: 31.14.20.246
+    port: 1080
+    # full params preserved via source subscription
+  - name: "85.122.120.119:30016"
+    type: socks5
+    server: 85.122.120.119
+    port: 30016
     # full params preserved via source subscription
 
 proxy-groups:
@@ -128,22 +124,20 @@ proxy-groups:
       - "✧𝗝𝗼𝗶𝗻"
       - "罗马尼亚 012"
       - "罗马尼亚 013"
+      - "🇷🇴RO_1|1.1MB/s"
+      - "🇷🇴RO_2|1.7MB/s"
+      - "🇷🇴RO_3|3.2MB/s"
       - "RO_speednode_0024"
       - "185.128.240.2:3128"
-      - "86.125.19.21:8080"
-      - "89.121.205.186:1080"
-      - "89.33.93.134:20000"
-      - "185.247.224.57:9050"
-      - "89.33.93.134:30000"
-      - "81.196.21.238:1080"
-      - "185.128.240.2:3129"
-      - "46.97.201.138:1080"
       - "5.180.33.153:1080"
+      - "185.247.224.99:39997"
       - "103.102.229.74:1080"
-      - "46.97.43.162:1080"
       - "5.180.33.155:1080"
-      - "92.80.1.202:8082"
-      - "82.79.29.12:8182"
+      - "92.86.207.198:8080"
+      - "89.33.93.134:30000"
+      - "81.196.198.208:1080"
+      - "31.14.20.246:1080"
+      - "85.122.120.119:30016"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

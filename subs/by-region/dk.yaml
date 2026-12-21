@@ -1,4 +1,4 @@
-# 地区-DK | 5 nodes
+# 地区-DK | 6 nodes
 proxies:
   - name: "以色列 004"
     type: vmess
@@ -29,15 +29,20 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "194.150.110.134:80"
+    type: http
+    server: 194.150.110.134
+    port: 80
+    # full params preserved via source subscription
   - name: "91.132.92.231:80"
     type: http
     server: 91.132.92.231
     port: 80
     # full params preserved via source subscription
-  - name: "92.113.147.54:1080"
-    type: socks5
-    server: 92.113.147.54
-    port: 1080
+  - name: "93.167.245.6:4145"
+    type: http
+    server: 93.167.245.6
+    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
@@ -47,8 +52,9 @@ proxy-groups:
       - "以色列 004"
       - "丹麦 010"
       - "罗马尼亚 019"
+      - "194.150.110.134:80"
       - "91.132.92.231:80"
-      - "92.113.147.54:1080"
+      - "93.167.245.6:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -7,12 +7,7 @@ proxies:
     # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
-    server: 151.247.88.27
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@proxy_online_net"
-    type: ss
-    server: 151.247.88.81
+    server: 151.247.88.9
     port: 19999
     # full params preserved via source subscription
   - name: "@OutlineReleasedKey"
@@ -20,7 +15,7 @@ proxies:
     server: 45.159.13.18
     port: 19999
     # full params preserved via source subscription
-  - name: "🇸🇪"
+  - name: "@ConfigV2RayNG"
     type: ss
     server: 45.159.13.9
     port: 19999
@@ -244,32 +239,60 @@ proxies:
     password: "aa1277571258a76e3274aa6bb30e38aa"
     tls: false
     skip-cert-verify: false
-  - name: "🇸🇪 瑞典 | SWE #1"
+  - name: "🇸🇪[www.v2nodes.com] ss-SE-1626... #1"
     type: ss
-    server: 151.247.88.9
+    server: 151.247.88.27
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇸🇪SE_3|1.9MB/s"
+    type: ss
+    server: 151.247.88.54
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "188.150.229.60:5678"
-    type: socks5
-    server: 188.150.229.60
-    port: 5678
-    # full params preserved via source subscription
-  - name: "147.45.72.17:3128"
+  - name: "🇸🇪SE_4|1.2MB/s"
+    type: ss
+    server: 151.247.88.45
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇸🇪 瑞典 | SWE"
+    type: vless
+    server: 151.247.88.70
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
+  - name: "🇸🇪 瑞典 | SWE 2"
+    type: vmess
+    server: 151.247.88.51
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "ProxyPool | 🇸🇪 瑞典 | SWE 3"
+    type: vless
+    server: 151.247.88.43
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
+  - name: "193.181.35.139:8118"
     type: http
-    server: 147.45.72.17
-    port: 3128
-    # full params preserved via source subscription
-  - name: "147.45.77.182:1080"
-    type: socks5
-    server: 147.45.77.182
-    port: 1080
-    # full params preserved via source subscription
-  - name: "46.246.92.224:1080"
-    type: http
-    server: 46.246.92.224
-    port: 1080
+    server: 193.181.35.139
+    port: 8118
     # full params preserved via source subscription
   - name: "89.22.229.181:3128"
     type: http
@@ -281,15 +304,10 @@ proxies:
     server: 176.74.192.44
     port: 24822
     # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
+  - name: "138.124.110.211:3128"
     type: http
-    server: 176.74.197.163
-    port: 36918
-    # full params preserved via source subscription
-  - name: "185.6.9.176:8072"
-    type: http
-    server: 185.6.9.176
-    port: 8072
+    server: 138.124.110.211
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -298,9 +316,8 @@ proxy-groups:
     proxies:
       - "@proxy_online_net"
       - "🇸🇪"
-      - "@proxy_online_net"
       - "@OutlineReleasedKey"
-      - "🇸🇪"
+      - "@ConfigV2RayNG"
       - "@daredevill_404"
       - "瑞士 001"
       - "伊朗 006"
@@ -324,15 +341,16 @@ proxy-groups:
       - "瑞典 015"
       - "瑞典 016"
       - "@VPsave #2"
-      - "🇸🇪 瑞典 | SWE #1"
-      - "188.150.229.60:5678"
-      - "147.45.72.17:3128"
-      - "147.45.77.182:1080"
-      - "46.246.92.224:1080"
+      - "🇸🇪[www.v2nodes.com] ss-SE-1626... #1"
+      - "🇸🇪SE_3|1.9MB/s"
+      - "🇸🇪SE_4|1.2MB/s"
+      - "🇸🇪 瑞典 | SWE"
+      - "🇸🇪 瑞典 | SWE 2"
+      - "ProxyPool | 🇸🇪 瑞典 | SWE 3"
+      - "193.181.35.139:8118"
       - "89.22.229.181:3128"
       - "176.74.192.44:24822"
-      - "176.74.197.163:36918"
-      - "185.6.9.176:8072"
+      - "138.124.110.211:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
