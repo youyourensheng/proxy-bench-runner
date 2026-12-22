@@ -1,4 +1,4 @@
-# 地区-IS | 5 nodes
+# 地区-IS | 6 nodes
 proxies:
   - name: "@proxy_online_net"
     type: ss
@@ -22,10 +22,20 @@ proxies:
     password: "p=Xuu4jK_lJ9rOKw5+7BsW798DZ-01cv4S"
     network: "tcp"
     skip-cert-verify: false
-  - name: "丹麦 003"
+  - name: "丹麦 001"
     type: vmess
     server: 158.173.199.17
     port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "丹麦 004"
+    type: vmess
+    server: 158.173.199.15
+    port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
@@ -41,7 +51,8 @@ proxy-groups:
       - "🇮🇸"
       - "@ICV2RAY"
       - "冰岛 001"
-      - "丹麦 003"
+      - "丹麦 001"
+      - "丹麦 004"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

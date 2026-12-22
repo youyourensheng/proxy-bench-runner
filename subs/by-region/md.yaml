@@ -1,16 +1,25 @@
 # 地区-MD | 14 nodes
 proxies:
-  - name: "@OutlineReleasedKey"
+  - name: "🇲🇩"
     type: ss
     server: 158.173.196.73
     port: 19999
     # full params preserved via source subscription
-  - name: "@hex_proxy"
+  - name: "🇲🇩"
     type: ss
     server: 158.173.196.82
     port: 19999
     # full params preserved via source subscription
-  - name: "丹麦 004"
+  - name: "乌克兰 023"
+    type: vmess
+    server: 94.131.9.155
+    port: 38854
+    cipher: "auto"
+    uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "丹麦 007"
     type: vmess
     server: 158.173.196.72
     port: 1270
@@ -19,15 +28,6 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: true
-    skip-cert-verify: true
-  - name: "乌克兰 020"
-    type: vmess
-    server: 94.131.9.155
-    port: 38854
-    cipher: "auto"
-    uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
-    alterId: "0"
-    network: "tcp"
     skip-cert-verify: true
   - name: "伊朗 148"
     type: vless
@@ -38,7 +38,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "乌克兰 032"
+  - name: "乌克兰 041"
     type: vmess
     server: 94.131.14.177
     port: 2082
@@ -57,15 +57,15 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "89.28.81.217:8443"
-    type: http
-    server: 89.28.81.217
-    port: 8443
-    # full params preserved via source subscription
-  - name: "81.181.194.200:1080"
+  - name: "46.55.3.113:1080"
     type: socks5
-    server: 81.181.194.200
+    server: 46.55.3.113
     port: 1080
+    # full params preserved via source subscription
+  - name: "45.86.86.179:3128"
+    type: http
+    server: 45.86.86.179
+    port: 3128
     # full params preserved via source subscription
   - name: "217.156.65.66:11080"
     type: socks5
@@ -77,15 +77,15 @@ proxies:
     server: 89.28.16.242
     port: 1080
     # full params preserved via source subscription
-  - name: "45.86.86.179:3128"
+  - name: "5.56.92.25:8090"
     type: http
-    server: 45.86.86.179
-    port: 3128
+    server: 5.56.92.25
+    port: 8090
     # full params preserved via source subscription
-  - name: "46.55.3.113:1080"
+  - name: "87.248.171.0:49650"
     type: http
-    server: 46.55.3.113
-    port: 1080
+    server: 87.248.171.0
+    port: 49650
     # full params preserved via source subscription
   - name: "217.156.65.66:1080"
     type: socks5
@@ -97,19 +97,19 @@ proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "@OutlineReleasedKey"
-      - "@hex_proxy"
-      - "丹麦 004"
-      - "乌克兰 020"
+      - "🇲🇩"
+      - "🇲🇩"
+      - "乌克兰 023"
+      - "丹麦 007"
       - "伊朗 148"
-      - "乌克兰 032"
+      - "乌克兰 041"
       - "摩尔多瓦 001"
-      - "89.28.81.217:8443"
-      - "81.181.194.200:1080"
+      - "46.55.3.113:1080"
+      - "45.86.86.179:3128"
       - "217.156.65.66:11080"
       - "89.28.16.242:1080"
-      - "45.86.86.179:3128"
-      - "46.55.3.113:1080"
+      - "5.56.92.25:8090"
+      - "87.248.171.0:49650"
       - "217.156.65.66:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

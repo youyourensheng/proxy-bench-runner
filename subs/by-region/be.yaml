@@ -1,4 +1,4 @@
-# 地区-BE | 8 nodes
+# 地区-BE | 10 nodes
 proxies:
   - name: "@proxy_online_net"
     type: ss
@@ -20,7 +20,7 @@ proxies:
     server: 82.152.192.9
     port: 19999
     # full params preserved via source subscription
-  - name: "荷兰 018"
+  - name: "荷兰 014"
     type: vmess
     server: 195.86.42.144
     port: 1270
@@ -30,7 +30,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "罗马尼亚 018"
+  - name: "罗马尼亚 015"
     type: vmess
     server: 37.120.236.251
     port: 443
@@ -40,7 +40,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "罗马尼亚 020"
+  - name: "罗马尼亚 017"
     type: vmess
     server: 37.120.236.252
     port: 443
@@ -57,6 +57,21 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
+  - name: "🇧🇪 比利时 | BEL 2"
+    type: vmess
+    server: 82.152.192.225
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "34.140.137.151:80"
+    type: http
+    server: 34.140.137.151
+    port: 80
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
@@ -66,10 +81,12 @@ proxy-groups:
       - "@ICV2RAY"
       - "@hex_proxy"
       - "@ICV2RAY"
-      - "荷兰 018"
-      - "罗马尼亚 018"
-      - "罗马尼亚 020"
+      - "荷兰 014"
+      - "罗马尼亚 015"
+      - "罗马尼亚 017"
       - "BE_speednode_0001"
+      - "🇧🇪 比利时 | BEL 2"
+      - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

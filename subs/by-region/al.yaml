@@ -1,34 +1,67 @@
-# 地区-AL | 6 nodes
+# 地区-AL | 11 nodes
 proxies:
   - name: "@V2rayng_Fast"
     type: ss
     server: 130.49.189.158
     port: 43558
     # full params preserved via source subscription
-  - name: "84.22.42.41:8080"
-    type: http
-    server: 84.22.42.41
-    port: 8080
-    # full params preserved via source subscription
+  - name: "巴西 002"
+    type: vless
+    server: 177.202.118.135
+    port: 3388
+    uuid: "3736a333-65ab-4d59-a7c8-6f2023b4c930"
+    network: "grpc"
+    tls: true
+    servername: "al3-gi6kb.vpvr4ib84nuv6hdkt.ru"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "保加利亚 001"
+    type: trojan
+    server: 78.159.131.12
+    port: 28259
+    password: "MeaDiUmPlkWbZJ2BON8tz"
+    network: "tcp"
+    sni: "🔒"
+    skip-cert-verify: true
   - name: "188.164.218.209:8080"
     type: http
     server: 188.164.218.209
     port: 8080
     # full params preserved via source subscription
-  - name: "84.22.48.150:8080"
+  - name: "79.106.79.154:8989"
     type: http
-    server: 84.22.48.150
+    server: 79.106.79.154
+    port: 8989
+    # full params preserved via source subscription
+  - name: "66.186.199.33:8080"
+    type: http
+    server: 66.186.199.33
     port: 8080
     # full params preserved via source subscription
-  - name: "185.89.156.2:44224"
-    type: http
-    server: 185.89.156.2
-    port: 44224
+  - name: "192.109.217.149:1080"
+    type: socks5
+    server: 192.109.217.149
+    port: 1080
     # full params preserved via source subscription
-  - name: "37.35.65.190:8080"
+  - name: "185.196.182.22:8080"
     type: http
-    server: 37.35.65.190
+    server: 185.196.182.22
     port: 8080
+    # full params preserved via source subscription
+  - name: "79.106.165.246:8989"
+    type: http
+    server: 79.106.165.246
+    port: 8989
+    # full params preserved via source subscription
+  - name: "80.91.116.129:8081"
+    type: http
+    server: 80.91.116.129
+    port: 8081
+    # full params preserved via source subscription
+  - name: "80.91.125.115:8088"
+    type: http
+    server: 80.91.125.115
+    port: 8088
     # full params preserved via source subscription
 
 proxy-groups:
@@ -36,11 +69,16 @@ proxy-groups:
     type: url-test
     proxies:
       - "@V2rayng_Fast"
-      - "84.22.42.41:8080"
+      - "巴西 002"
+      - "保加利亚 001"
       - "188.164.218.209:8080"
-      - "84.22.48.150:8080"
-      - "185.89.156.2:44224"
-      - "37.35.65.190:8080"
+      - "79.106.79.154:8989"
+      - "66.186.199.33:8080"
+      - "192.109.217.149:1080"
+      - "185.196.182.22:8080"
+      - "79.106.165.246:8989"
+      - "80.91.116.129:8081"
+      - "80.91.125.115:8088"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

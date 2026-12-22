@@ -1,4 +1,4 @@
-# 地区-RO | 5 nodes
+# 地区-RO | 18 nodes
 proxies:
   - name: "@Selinc"
     type: ss
@@ -15,15 +15,99 @@ proxies:
     server: 149.102.239.195
     port: 19999
     # full params preserved via source subscription
-  - name: "86.125.19.21:8080"
+  - name: "罗马尼亚 002"
+    type: vmess
+    server: 172.111.130.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+  - name: "罗马尼亚 008"
+    type: vmess
+    server: 172.111.130.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "罗马尼亚 009"
+    type: vmess
+    server: 172.111.130.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "🇷🇴RO_1|1.2MB/s"
     type: http
-    server: 86.125.19.21
-    port: 8080
+    server: 193.176.84.26
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "RO_speednode_0024"
+    type: http
+    server: 193.176.84.24
+    port: 9002
+    password: "None"
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "185.128.240.2:3128"
+    type: http
+    server: 185.128.240.2
+    port: 3128
     # full params preserved via source subscription
   - name: "92.86.207.198:8080"
     type: http
     server: 92.86.207.198
     port: 8080
+    # full params preserved via source subscription
+  - name: "31.14.20.246:1080"
+    type: socks5
+    server: 31.14.20.246
+    port: 1080
+    # full params preserved via source subscription
+  - name: "85.122.120.119:30016"
+    type: socks5
+    server: 85.122.120.119
+    port: 30016
+    # full params preserved via source subscription
+  - name: "46.97.43.162:1080"
+    type: socks5
+    server: 46.97.43.162
+    port: 1080
+    # full params preserved via source subscription
+  - name: "81.18.90.43:4153"
+    type: socks5
+    server: 81.18.90.43
+    port: 4153
+    # full params preserved via source subscription
+  - name: "89.121.205.186:1080"
+    type: socks5
+    server: 89.121.205.186
+    port: 1080
+    # full params preserved via source subscription
+  - name: "92.80.1.202:8082"
+    type: http
+    server: 92.80.1.202
+    port: 8082
+    # full params preserved via source subscription
+  - name: "82.79.29.12:8182"
+    type: http
+    server: 82.79.29.12
+    port: 8182
+    # full params preserved via source subscription
+  - name: "82.79.213.118:9812"
+    type: http
+    server: 82.79.213.118
+    port: 9812
     # full params preserved via source subscription
 
 proxy-groups:
@@ -33,8 +117,21 @@ proxy-groups:
       - "@Selinc"
       - "🇷🇴139787"
       - "✧𝗝𝗼𝗶𝗻"
-      - "86.125.19.21:8080"
+      - "罗马尼亚 002"
+      - "罗马尼亚 008"
+      - "罗马尼亚 009"
+      - "🇷🇴RO_1|1.2MB/s"
+      - "RO_speednode_0024"
+      - "185.128.240.2:3128"
       - "92.86.207.198:8080"
+      - "31.14.20.246:1080"
+      - "85.122.120.119:30016"
+      - "46.97.43.162:1080"
+      - "81.18.90.43:4153"
+      - "89.121.205.186:1080"
+      - "92.80.1.202:8082"
+      - "82.79.29.12:8182"
+      - "82.79.213.118:9812"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

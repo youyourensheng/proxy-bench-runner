@@ -1,4 +1,4 @@
-# 地区-NP | 7 nodes
+# 地区-NP | 21 nodes
 proxies:
   - name: "vless-2199092793"
     type: vless
@@ -11,26 +11,18 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
-  - name: "vmess-2185585339"
-    type: vmess
-    server: 147.136.86.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "vless-2192590893"
+    type: vless
+    server: 147.136.86.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
-  - name: "shadowsocks-2201562370"
-    type: ss
-    server: 147.136.86.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "vmess-2189384814"
+    client-fingerprint: "random"
+  - name: "vmess-2170435573"
     type: vmess
     server: 147.136.86.6
     port: 11371
@@ -42,6 +34,25 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
+  - name: "vmess-2179497651"
+    type: vmess
+    server: 147.136.86.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "shadowsocks-2201562370"
+    type: ss
+    server: 147.136.86.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "shadowsocks-2202376708"
     type: ss
     server: 147.136.86.9
@@ -49,15 +60,80 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "202.166.220.40:8080"
+  - name: "103.180.241.196:1080"
+    type: socks5
+    server: 103.180.241.196
+    port: 1080
+    # full params preserved via source subscription
+  - name: "110.34.8.100:1080"
+    type: socks5
+    server: 110.34.8.100
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.180.240.43:1080"
+    type: socks5
+    server: 103.180.240.43
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.167.187.4:1080"
+    type: socks5
+    server: 103.167.187.4
+    port: 1080
+    # full params preserved via source subscription
+  - name: "110.34.10.226:1080"
+    type: socks5
+    server: 110.34.10.226
+    port: 1080
+    # full params preserved via source subscription
+  - name: "110.34.8.110:8080"
     type: http
-    server: 202.166.220.40
+    server: 110.34.8.110
     port: 8080
     # full params preserved via source subscription
-  - name: "103.114.25.8:8088"
+  - name: "124.41.225.6:1080"
+    type: socks5
+    server: 124.41.225.6
+    port: 1080
+    # full params preserved via source subscription
+  - name: "124.41.196.3:1080"
+    type: socks5
+    server: 124.41.196.3
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.114.25.33:8088"
     type: http
-    server: 103.114.25.8
+    server: 103.114.25.33
     port: 8088
+    # full params preserved via source subscription
+  - name: "110.44.115.83:8080"
+    type: http
+    server: 110.44.115.83
+    port: 8080
+    # full params preserved via source subscription
+  - name: "202.79.35.143:4153"
+    type: socks5
+    server: 202.79.35.143
+    port: 4153
+    # full params preserved via source subscription
+  - name: "202.79.35.12:1080"
+    type: socks5
+    server: 202.79.35.12
+    port: 1080
+    # full params preserved via source subscription
+  - name: "124.41.206.207:1080"
+    type: socks5
+    server: 124.41.206.207
+    port: 1080
+    # full params preserved via source subscription
+  - name: "110.34.3.194:1080"
+    type: socks5
+    server: 110.34.3.194
+    port: 1080
+    # full params preserved via source subscription
+  - name: "103.1.93.184:55443"
+    type: http
+    server: 103.1.93.184
+    port: 55443
     # full params preserved via source subscription
 
 proxy-groups:
@@ -65,12 +141,26 @@ proxy-groups:
     type: url-test
     proxies:
       - "vless-2199092793"
-      - "vmess-2185585339"
+      - "vless-2192590893"
+      - "vmess-2170435573"
+      - "vmess-2179497651"
       - "shadowsocks-2201562370"
-      - "vmess-2189384814"
       - "shadowsocks-2202376708"
-      - "202.166.220.40:8080"
-      - "103.114.25.8:8088"
+      - "103.180.241.196:1080"
+      - "110.34.8.100:1080"
+      - "103.180.240.43:1080"
+      - "103.167.187.4:1080"
+      - "110.34.10.226:1080"
+      - "110.34.8.110:8080"
+      - "124.41.225.6:1080"
+      - "124.41.196.3:1080"
+      - "103.114.25.33:8088"
+      - "110.44.115.83:8080"
+      - "202.79.35.143:4153"
+      - "202.79.35.12:1080"
+      - "124.41.206.207:1080"
+      - "110.34.3.194:1080"
+      - "103.1.93.184:55443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
