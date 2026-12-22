@@ -1,6 +1,6 @@
-# 地区-AL | 11 nodes
+# 地区-AL | 9 nodes
 proxies:
-  - name: "@V2rayng_Fast"
+  - name: "@cnetvpn"
     type: ss
     server: 130.49.189.158
     port: 43558
@@ -23,30 +23,20 @@ proxies:
     network: "tcp"
     sni: "🔒"
     skip-cert-verify: true
-  - name: "188.164.218.209:8080"
-    type: http
-    server: 188.164.218.209
-    port: 8080
-    # full params preserved via source subscription
-  - name: "79.106.79.154:8989"
-    type: http
-    server: 79.106.79.154
-    port: 8989
+  - name: "80.78.74.66:65530"
+    type: socks5
+    server: 80.78.74.66
+    port: 65530
     # full params preserved via source subscription
   - name: "66.186.199.33:8080"
     type: http
     server: 66.186.199.33
     port: 8080
     # full params preserved via source subscription
-  - name: "192.109.217.149:1080"
-    type: socks5
-    server: 192.109.217.149
-    port: 1080
-    # full params preserved via source subscription
-  - name: "185.196.182.22:8080"
+  - name: "79.106.108.156:8079"
     type: http
-    server: 185.196.182.22
-    port: 8080
+    server: 79.106.108.156
+    port: 8079
     # full params preserved via source subscription
   - name: "79.106.165.246:8989"
     type: http
@@ -68,14 +58,12 @@ proxy-groups:
   - name: "地区-AL"
     type: url-test
     proxies:
-      - "@V2rayng_Fast"
+      - "@cnetvpn"
       - "巴西 002"
       - "保加利亚 001"
-      - "188.164.218.209:8080"
-      - "79.106.79.154:8989"
+      - "80.78.74.66:65530"
       - "66.186.199.33:8080"
-      - "192.109.217.149:1080"
-      - "185.196.182.22:8080"
+      - "79.106.108.156:8079"
       - "79.106.165.246:8989"
       - "80.91.116.129:8081"
       - "80.91.125.115:8088"

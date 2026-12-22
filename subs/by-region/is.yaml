@@ -1,6 +1,6 @@
-# 地区-IS | 6 nodes
+# 地区-IS | 7 nodes
 proxies:
-  - name: "@proxy_online_net"
+  - name: "🇮🇸"
     type: ss
     server: 158.173.199.9
     port: 19999
@@ -42,17 +42,24 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
+  - name: "🇮🇸IS_1|1.5MB/s"
+    type: http
+    server: 185.165.170.1
+    port: 9443
+    tls: true
+    skip-cert-verify: true
 
 proxy-groups:
   - name: "地区-IS"
     type: url-test
     proxies:
-      - "@proxy_online_net"
+      - "🇮🇸"
       - "🇮🇸"
       - "@ICV2RAY"
       - "冰岛 001"
       - "丹麦 001"
       - "丹麦 004"
+      - "🇮🇸IS_1|1.5MB/s"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

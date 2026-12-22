@@ -1,10 +1,5 @@
-# 地区-BE | 10 nodes
+# 地区-BE | 8 nodes
 proxies:
-  - name: "@proxy_online_net"
-    type: ss
-    server: 82.152.192.103
-    port: 19999
-    # full params preserved via source subscription
   - name: "@ICV2RAY"
     type: ss
     server: 82.152.192.60
@@ -57,9 +52,9 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "🇧🇪 比利时 | BEL 2"
+  - name: "🇧🇪 比利时 | BEL"
     type: vmess
-    server: 82.152.192.225
+    server: 82.152.192.177
     port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -67,17 +62,11 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-  - name: "34.140.137.151:80"
-    type: http
-    server: 34.140.137.151
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "@proxy_online_net"
       - "@ICV2RAY"
       - "@hex_proxy"
       - "@ICV2RAY"
@@ -85,8 +74,7 @@ proxy-groups:
       - "罗马尼亚 015"
       - "罗马尼亚 017"
       - "BE_speednode_0001"
-      - "🇧🇪 比利时 | BEL 2"
-      - "34.140.137.151:80"
+      - "🇧🇪 比利时 | BEL"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

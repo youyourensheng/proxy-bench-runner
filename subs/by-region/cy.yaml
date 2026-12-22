@@ -1,6 +1,6 @@
-# 地区-CY | 5 nodes
+# 地区-CY | 6 nodes
 proxies:
-  - name: "澳大利亚 020"
+  - name: "澳大利亚 022"
     type: vmess
     server: 203.24.108.10
     port: 443
@@ -10,41 +10,47 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "澳大利亚 024"
+  - name: "澳大利亚 026"
     type: vmess
     server: 203.24.108.8
     port: 443
     cipher: "auto"
-    uuid: "40d496a6-ceeb-4096-baeb-4cc52b205621"
+    uuid: "c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7"
     alterId: "0"
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "213.7.200.177:1080"
+  - name: "212.31.100.138:4153"
     type: socks5
-    server: 213.7.200.177
-    port: 1080
+    server: 212.31.100.138
+    port: 4153
+    # full params preserved via source subscription
+  - name: "87.228.228.101:4145"
+    type: socks5
+    server: 87.228.228.101
+    port: 4145
     # full params preserved via source subscription
   - name: "82.114.56.99:1080"
     type: socks5
     server: 82.114.56.99
     port: 1080
     # full params preserved via source subscription
-  - name: "185.37.186.159:4145"
-    type: http
-    server: 185.37.186.159
-    port: 4145
+  - name: "213.7.193.30:1080"
+    type: socks5
+    server: 213.7.193.30
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CY"
     type: url-test
     proxies:
-      - "澳大利亚 020"
-      - "澳大利亚 024"
-      - "213.7.200.177:1080"
+      - "澳大利亚 022"
+      - "澳大利亚 026"
+      - "212.31.100.138:4153"
+      - "87.228.228.101:4145"
       - "82.114.56.99:1080"
-      - "185.37.186.159:4145"
+      - "213.7.193.30:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
