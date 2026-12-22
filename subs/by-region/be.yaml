@@ -1,13 +1,8 @@
-# 地区-BE | 8 nodes
+# 地区-BE | 9 nodes
 proxies:
   - name: "@ICV2RAY"
     type: ss
     server: 82.152.192.60
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@hex_proxy"
-    type: ss
-    server: 82.152.192.95
     port: 19999
     # full params preserved via source subscription
   - name: "@ICV2RAY"
@@ -15,17 +10,7 @@ proxies:
     server: 82.152.192.9
     port: 19999
     # full params preserved via source subscription
-  - name: "荷兰 014"
-    type: vmess
-    server: 195.86.42.144
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "罗马尼亚 015"
+  - name: "罗马尼亚 004"
     type: vmess
     server: 37.120.236.251
     port: 443
@@ -35,7 +20,25 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "罗马尼亚 017"
+  - name: "法国 052"
+    type: vless
+    server: 141.227.136.11
+    port: 11716
+    uuid: "98b988ba-fe55-402e-824a-6f7bb3436f22"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 064"
+    type: vless
+    server: 141.227.136.29
+    port: 13833
+    uuid: "b33105c5-e37d-4ad1-a3b9-102390b3e1b8"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "罗马尼亚 007"
     type: vmess
     server: 37.120.236.252
     port: 443
@@ -62,19 +65,25 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
+  - name: "34.140.137.151:80"
+    type: http
+    server: 34.140.137.151
+    port: 80
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
       - "@ICV2RAY"
-      - "@hex_proxy"
       - "@ICV2RAY"
-      - "荷兰 014"
-      - "罗马尼亚 015"
-      - "罗马尼亚 017"
+      - "罗马尼亚 004"
+      - "法国 052"
+      - "法国 064"
+      - "罗马尼亚 007"
       - "BE_speednode_0001"
       - "🇧🇪 比利时 | BEL"
+      - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

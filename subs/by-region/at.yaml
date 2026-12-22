@@ -1,4 +1,4 @@
-# 地区-AT | 19 nodes
+# 地区-AT | 20 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -20,15 +20,10 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
-  - name: "@Selinc"
+  - name: "🇦🇹"
     type: ss
     server: 152.53.1.57
     port: 8388
-    # full params preserved via source subscription
-  - name: "@meliproxyy"
-    type: ss
-    server: 31.77.117.18
-    port: 19999
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
     type: ss
@@ -52,6 +47,11 @@ proxies:
     # full params preserved via source subscription
   - name: "@ICV2RAY"
     type: ss
+    server: 31.77.117.18
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@ICV2RAY"
+    type: ss
     server: 31.77.117.9
     port: 19999
     # full params preserved via source subscription
@@ -60,7 +60,7 @@ proxies:
     server: 95.177.87.58
     port: 19999
     # full params preserved via source subscription
-  - name: "罗马尼亚 004"
+  - name: "罗马尼亚 002"
     type: trojan
     server: 185.126.236.44
     port: 443
@@ -69,40 +69,52 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "欧洲 004"
-    type: vmess
-    server: 154.47.19.225
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "荷兰 012"
+    type: vless
+    server: 45.88.183.156
+    port: 12794
+    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
     network: "tcp"
     tls: true
-    skip-cert-verify: true
-  - name: "178.189.56.158:4153"
-    type: socks5
-    server: 178.189.56.158
-    port: 4153
-    # full params preserved via source subscription
-  - name: "62.99.138.162:80"
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 019"
+    type: vless
+    server: 141.227.164.187
+    port: 57923
+    uuid: "1ede815e-b941-4232-9a43-57821d473ec4"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "荷兰 036"
+    type: vless
+    server: 45.88.183.164
+    port: 49355
+    uuid: "ef246c6f-6e7d-4286-af33-5485544b0ba8"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "178.115.230.100:8080"
     type: http
-    server: 62.99.138.162
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
+    server: 178.115.230.100
+    port: 8080
     # full params preserved via source subscription
   - name: "194.182.187.78:1080"
     type: socks5
     server: 194.182.187.78
     port: 1080
+    # full params preserved via source subscription
+  - name: "46.207.89.174:1080"
+    type: http
+    server: 46.207.89.174
+    port: 1080
+    # full params preserved via source subscription
+  - name: "178.189.56.158:4153"
+    type: socks5
+    server: 178.189.56.158
+    port: 4153
     # full params preserved via source subscription
 
 proxy-groups:
@@ -113,21 +125,22 @@ proxy-groups:
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "@Selinc"
-      - "@meliproxyy"
+      - "🇦🇹"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ICV2RAY"
       - "@ICV2RAY"
-      - "罗马尼亚 004"
-      - "欧洲 004"
-      - "178.189.56.158:4153"
-      - "62.99.138.162:80"
-      - "213.33.126.130:80"
-      - "213.143.113.82:80"
+      - "@ICV2RAY"
+      - "罗马尼亚 002"
+      - "荷兰 012"
+      - "法国 019"
+      - "荷兰 036"
+      - "178.115.230.100:8080"
       - "194.182.187.78:1080"
+      - "46.207.89.174:1080"
+      - "178.189.56.158:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

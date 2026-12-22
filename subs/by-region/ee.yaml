@@ -1,4 +1,4 @@
-# 地区-EE | 6 nodes
+# 地区-EE | 8 nodes
 proxies:
   - name: "@ConfigV2RayNG"
     type: ss
@@ -15,13 +15,14 @@ proxies:
     server: 5.253.176.70
     port: 19999
     # full params preserved via source subscription
-  - name: "捷克 006"
+  - name: "法国 015"
     type: vless
-    server: 95.85.224.3
-    port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    network: "grpc"
+    server: 45.80.108.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
     tls: true
+    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
   - name: "🇪🇪 爱沙尼亚 | EST"
@@ -35,6 +36,16 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
+  - name: "72.10.173.106:8118"
+    type: http
+    server: 72.10.173.106
+    port: 8118
+    # full params preserved via source subscription
+  - name: "185.157.111.3:5678"
+    type: socks5
+    server: 185.157.111.3
+    port: 5678
+    # full params preserved via source subscription
   - name: "45.67.128.75:1080"
     type: http
     server: 45.67.128.75
@@ -48,8 +59,10 @@ proxy-groups:
       - "@ConfigV2RayNG"
       - "@hex_proxy"
       - "@VConfing"
-      - "捷克 006"
+      - "法国 015"
       - "🇪🇪 爱沙尼亚 | EST"
+      - "72.10.173.106:8118"
+      - "185.157.111.3:5678"
       - "45.67.128.75:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300

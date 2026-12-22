@@ -1,4 +1,4 @@
-# 地区-NE | 5 nodes
+# 地区-NE | 6 nodes
 proxies:
   - name: "🇸🇪 瑞典 | SWE 3"
     type: vless
@@ -10,24 +10,29 @@ proxies:
     servername: "6d0d3ct.se5.h1clayd.shop"
     udp: true
     client-fingerprint: "firefox"
+  - name: "129.222.104.120:1080"
+    type: socks5
+    server: 129.222.104.120
+    port: 1080
+    # full params preserved via source subscription
   - name: "129.222.104.137:1080"
     type: socks5
     server: 129.222.104.137
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.149:1080"
+  - name: "129.222.104.76:1080"
     type: socks5
-    server: 129.222.104.149
+    server: 129.222.104.76
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.24:1080"
+  - name: "129.222.104.48:1080"
     type: socks5
-    server: 129.222.104.24
+    server: 129.222.104.48
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.120:1080"
+  - name: "129.222.104.140:1080"
     type: socks5
-    server: 129.222.104.120
+    server: 129.222.104.140
     port: 1080
     # full params preserved via source subscription
 
@@ -36,10 +41,11 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇸🇪 瑞典 | SWE 3"
-      - "129.222.104.137:1080"
-      - "129.222.104.149:1080"
-      - "129.222.104.24:1080"
       - "129.222.104.120:1080"
+      - "129.222.104.137:1080"
+      - "129.222.104.76:1080"
+      - "129.222.104.48:1080"
+      - "129.222.104.140:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
