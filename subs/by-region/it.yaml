@@ -1,4 +1,4 @@
-# 地区-IT | 46 nodes
+# 地区-IT | 37 nodes
 proxies:
   - name: "未知 SS-01 | free-nodes"
     type: ss
@@ -25,20 +25,17 @@ proxies:
     server: 202.50.253.90
     port: 19999
     # full params preserved via source subscription
-  - name: "shadowsocks-2184104669"
-    type: ss
-    server: 202.50.253.18
-    port: 2999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "vless-2192590719"
+    type: vless
+    server: 202.50.253.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
-  - name: "shadowsocks-2176747081"
-    type: ss
-    server: 202.50.253.36
-    port: 2999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
+    client-fingerprint: "random"
   - name: "@EXPRESSVPN_420-New⁵"
     type: ss
     server: 57.131.21.102
@@ -51,7 +48,7 @@ proxies:
     # full params preserved via source subscription
   - name: "🇮🇹"
     type: ss
-    server: 202.50.253.38
+    server: 202.50.253.101
     port: 19999
     # full params preserved via source subscription
   - name: "@proxy_online_net"
@@ -73,6 +70,11 @@ proxies:
     type: ss
     server: 202.50.253.20
     port: 19999
+    # full params preserved via source subscription
+  - name: "🇮🇹"
+    type: ss
+    server: 57.131.27.21
+    port: 8388
     # full params preserved via source subscription
   - name: "法国 007"
     type: vless
@@ -158,27 +160,15 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1625..."
-    type: ss
-    server: 202.50.253.101
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇮🇹[www.v2nodes.com] ss-IT-1625... #1"
     type: ss
     server: 202.50.253.119
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1623..."
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #1"
     type: ss
-    server: 57.131.27.21
-    port: 8388
-    cipher: "aes-256-gcm"
-    password: "itzvpn@321"
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #6"
-    type: ss
-    server: 202.50.253.54
+    server: 202.50.253.36
     port: 2999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -203,91 +193,61 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "🇮🇹 意大利 | ITA #2"
-    type: ss
-    server: 202.50.253.135
-    port: 2999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "78.134.20.48:8080"
+  - name: "🇮🇹 意大利 | ITA"
+    type: vmess
+    server: 185.164.175.114
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "77.242.177.57:3128"
     type: http
-    server: 78.134.20.48
-    port: 8080
-    # full params preserved via source subscription
-  - name: "188.215.44.164:1080"
-    type: socks5
-    server: 188.215.44.164
-    port: 1080
+    server: 77.242.177.57
+    port: 3128
     # full params preserved via source subscription
   - name: "93.55.126.190:8080"
     type: http
     server: 93.55.126.190
     port: 8080
     # full params preserved via source subscription
-  - name: "77.89.35.50:8080"
+  - name: "85.208.200.185:8081"
     type: http
-    server: 77.89.35.50
+    server: 85.208.200.185
+    port: 8081
+    # full params preserved via source subscription
+  - name: "93.55.126.184:8080"
+    type: http
+    server: 93.55.126.184
     port: 8080
-    # full params preserved via source subscription
-  - name: "45.142.134.5:8080"
-    type: http
-    server: 45.142.134.5
-    port: 8080
-    # full params preserved via source subscription
-  - name: "79.59.124.55:8080"
-    type: http
-    server: 79.59.124.55
-    port: 8080
-    # full params preserved via source subscription
-  - name: "213.82.87.21:443"
-    type: http
-    server: 213.82.87.21
-    port: 443
-    # full params preserved via source subscription
-  - name: "84.8.248.36:3128"
-    type: http
-    server: 84.8.248.36
-    port: 3128
-    # full params preserved via source subscription
-  - name: "80.68.183.166:1080"
-    type: socks5
-    server: 80.68.183.166
-    port: 1080
-    # full params preserved via source subscription
-  - name: "84.8.248.36:8686"
-    type: http
-    server: 84.8.248.36
-    port: 8686
     # full params preserved via source subscription
   - name: "5.172.72.52:1080"
     type: socks5
     server: 5.172.72.52
     port: 1080
     # full params preserved via source subscription
-  - name: "178.237.2.123:1080"
+  - name: "213.82.87.21:443"
+    type: http
+    server: 213.82.87.21
+    port: 443
+    # full params preserved via source subscription
+  - name: "77.89.35.50:8080"
+    type: http
+    server: 77.89.35.50
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.242.177.57:3129"
+    type: http
+    server: 77.242.177.57
+    port: 3129
+    # full params preserved via source subscription
+  - name: "178.237.2.126:1080"
     type: socks5
-    server: 178.237.2.123
+    server: 178.237.2.126
     port: 1080
-    # full params preserved via source subscription
-  - name: "81.174.11.159:61743"
-    type: http
-    server: 81.174.11.159
-    port: 61743
-    # full params preserved via source subscription
-  - name: "93.41.142.213:8080"
-    type: http
-    server: 93.41.142.213
-    port: 8080
-    # full params preserved via source subscription
-  - name: "94.198.215.22:8080"
-    type: http
-    server: 94.198.215.22
-    port: 8080
-    # full params preserved via source subscription
-  - name: "81.174.11.159:43516"
-    type: http
-    server: 81.174.11.159
-    port: 43516
     # full params preserved via source subscription
 
 proxy-groups:
@@ -299,8 +259,7 @@ proxy-groups:
       - "未知 SS-05 | free-nodes"
       - "未知 SS-06 | free-nodes"
       - "未知 SS-07 | free-nodes"
-      - "shadowsocks-2184104669"
-      - "shadowsocks-2176747081"
+      - "vless-2192590719"
       - "@EXPRESSVPN_420-New⁵"
       - "ss-185.164.175.81"
       - "🇮🇹"
@@ -308,6 +267,7 @@ proxy-groups:
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
+      - "🇮🇹"
       - "法国 007"
       - "以色列 003"
       - "意大利 001"
@@ -317,29 +277,20 @@ proxy-groups:
       - "法国 048"
       - "瑞典 006"
       - "法国 062"
-      - "🇮🇹[www.v2nodes.com] ss-IT-1625..."
       - "🇮🇹[www.v2nodes.com] ss-IT-1625... #1"
-      - "🇮🇹[www.v2nodes.com] ss-IT-1623..."
-      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #6"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #1"
       - "🇮🇹IT_1|1.6MB/s"
       - "🇮🇹IT_3|2.2MB/s"
-      - "🇮🇹 意大利 | ITA #2"
-      - "78.134.20.48:8080"
-      - "188.215.44.164:1080"
+      - "🇮🇹 意大利 | ITA"
+      - "77.242.177.57:3128"
       - "93.55.126.190:8080"
-      - "77.89.35.50:8080"
-      - "45.142.134.5:8080"
-      - "79.59.124.55:8080"
-      - "213.82.87.21:443"
-      - "84.8.248.36:3128"
-      - "80.68.183.166:1080"
-      - "84.8.248.36:8686"
+      - "85.208.200.185:8081"
+      - "93.55.126.184:8080"
       - "5.172.72.52:1080"
-      - "178.237.2.123:1080"
-      - "81.174.11.159:61743"
-      - "93.41.142.213:8080"
-      - "94.198.215.22:8080"
-      - "81.174.11.159:43516"
+      - "213.82.87.21:443"
+      - "77.89.35.50:8080"
+      - "77.242.177.57:3129"
+      - "178.237.2.126:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

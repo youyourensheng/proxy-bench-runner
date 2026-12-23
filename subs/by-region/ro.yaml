@@ -1,4 +1,4 @@
-# 地区-RO | 34 nodes
+# 地区-RO | 33 nodes
 proxies:
   - name: "🇷🇴139787"
     type: ss
@@ -179,39 +179,44 @@ proxies:
     tls: true
     sni: "www.bing.com"
     skip-cert-verify: true
+  - name: "92.86.207.198:8080"
+    type: http
+    server: 92.86.207.198
+    port: 8080
+    # full params preserved via source subscription
   - name: "86.125.19.21:8080"
     type: http
     server: 86.125.19.21
     port: 8080
-    # full params preserved via source subscription
-  - name: "198.51.100.89:3129"
-    type: http
-    server: 198.51.100.89
-    port: 3129
-    # full params preserved via source subscription
-  - name: "198.51.100.89:1080"
-    type: http
-    server: 198.51.100.89
-    port: 1080
-    # full params preserved via source subscription
-  - name: "198.51.100.24:1080"
-    type: http
-    server: 198.51.100.24
-    port: 1080
     # full params preserved via source subscription
   - name: "198.51.100.24:3128"
     type: http
     server: 198.51.100.24
     port: 3128
     # full params preserved via source subscription
-  - name: "31.14.20.246:1080"
-    type: socks5
-    server: 31.14.20.246
+  - name: "198.51.100.89:1080"
+    type: http
+    server: 198.51.100.89
     port: 1080
     # full params preserved via source subscription
-  - name: "81.196.198.208:1080"
+  - name: "198.51.100.89:3129"
+    type: http
+    server: 198.51.100.89
+    port: 3129
+    # full params preserved via source subscription
+  - name: "198.51.100.24:1080"
+    type: http
+    server: 198.51.100.24
+    port: 1080
+    # full params preserved via source subscription
+  - name: "188.211.30.65:8787"
+    type: http
+    server: 188.211.30.65
+    port: 8787
+    # full params preserved via source subscription
+  - name: "46.97.201.138:1080"
     type: socks5
-    server: 81.196.198.208
+    server: 46.97.201.138
     port: 1080
     # full params preserved via source subscription
   - name: "46.97.43.162:1080"
@@ -219,20 +224,10 @@ proxies:
     server: 46.97.43.162
     port: 1080
     # full params preserved via source subscription
-  - name: "92.80.1.202:8082"
-    type: http
-    server: 92.80.1.202
-    port: 8082
-    # full params preserved via source subscription
-  - name: "82.79.29.12:8182"
-    type: http
-    server: 82.79.29.12
-    port: 8182
-    # full params preserved via source subscription
-  - name: "82.79.213.118:9812"
-    type: http
-    server: 82.79.213.118
-    port: 9812
+  - name: "46.214.152.30:1080"
+    type: socks5
+    server: 46.214.152.30
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -262,17 +257,16 @@ proxy-groups:
       - "🇷🇴RO_10|4.1MB/s"
       - "🇷🇴RO_8|2.3MB/s"
       - "🇷🇴RO_9|1.3MB/s"
+      - "92.86.207.198:8080"
       - "86.125.19.21:8080"
-      - "198.51.100.89:3129"
-      - "198.51.100.89:1080"
-      - "198.51.100.24:1080"
       - "198.51.100.24:3128"
-      - "31.14.20.246:1080"
-      - "81.196.198.208:1080"
+      - "198.51.100.89:1080"
+      - "198.51.100.89:3129"
+      - "198.51.100.24:1080"
+      - "188.211.30.65:8787"
+      - "46.97.201.138:1080"
       - "46.97.43.162:1080"
-      - "92.80.1.202:8082"
-      - "82.79.29.12:8182"
-      - "82.79.213.118:9812"
+      - "46.214.152.30:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

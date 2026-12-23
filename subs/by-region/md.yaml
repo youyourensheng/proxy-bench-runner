@@ -1,13 +1,13 @@
-# 地区-MD | 24 nodes
+# 地区-MD | 20 nodes
 proxies:
-  - name: "🇲🇩"
-    type: ss
-    server: 158.173.196.73
-    port: 19999
-    # full params preserved via source subscription
   - name: "@proxy_online_net"
     type: ss
     server: 158.173.196.82
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@OutlineReleasedKey"
+    type: ss
+    server: 158.173.196.73
     port: 19999
     # full params preserved via source subscription
   - name: "乌克兰 005"
@@ -166,38 +166,18 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "89.28.81.217:8443"
-    type: http
-    server: 89.28.81.217
-    port: 8443
-    # full params preserved via source subscription
-  - name: "85.120.217.53:1080"
-    type: http
-    server: 85.120.217.53
-    port: 1080
-    # full params preserved via source subscription
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
     port: 3128
-    # full params preserved via source subscription
-  - name: "5.56.92.25:8090"
-    type: http
-    server: 5.56.92.25
-    port: 8090
-    # full params preserved via source subscription
-  - name: "87.248.171.0:49650"
-    type: http
-    server: 87.248.171.0
-    port: 49650
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "🇲🇩"
       - "@proxy_online_net"
+      - "@OutlineReleasedKey"
       - "乌克兰 005"
       - "荷兰 024"
       - "荷兰 025"
@@ -215,11 +195,7 @@ proxy-groups:
       - "乌克兰 021"
       - "乌克兰 022"
       - "摩尔多瓦 001"
-      - "89.28.81.217:8443"
-      - "85.120.217.53:1080"
       - "45.86.86.179:3128"
-      - "5.56.92.25:8090"
-      - "87.248.171.0:49650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

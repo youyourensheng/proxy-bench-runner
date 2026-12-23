@@ -1,8 +1,15 @@
-# 地区-CH | 44 nodes
+# 地区-CH | 45 nodes
 proxies:
-  - name: "shadowsocks-2175252726"
+  - name: "shadowsocks-2175252788"
     type: ss
-    server: 79.127.184.78
+    server: 79.127.184.90
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "shadowsocks-2175252743"
+    type: ss
+    server: 149.50.214.4
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -44,12 +51,22 @@ proxies:
     # full params preserved via source subscription
   - name: "🇨🇭"
     type: ss
-    server: 178.94.213.18
+    server: 186.190.215.171
     port: 19999
     # full params preserved via source subscription
   - name: "🇨🇭"
     type: ss
-    server: 186.190.215.207
+    server: 186.190.215.177
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇨🇭"
+    type: ss
+    server: 186.190.215.25
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇨🇭"
+    type: ss
+    server: 186.190.215.60
     port: 19999
     # full params preserved via source subscription
   - name: "🇨🇭"
@@ -65,11 +82,6 @@ proxies:
   - name: "🇨🇭"
     type: ss
     server: 23.166.88.65
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@proxy_online_net"
-    type: ss
-    server: 23.166.88.74
     port: 19999
     # full params preserved via source subscription
   - name: "🇨🇭"
@@ -92,22 +104,17 @@ proxies:
     server: 149.50.214.2
     port: 19999
     # full params preserved via source subscription
-  - name: "@ConfigV2RayNG"
+  - name: "@hex_proxy"
     type: ss
-    server: 149.50.214.4
+    server: 178.94.213.18
     port: 19999
     # full params preserved via source subscription
-  - name: "@filembad"
-    type: ss
-    server: 186.190.215.171
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@filembad"
+  - name: "@hex_proxy"
     type: ss
     server: 23.166.88.113
     port: 19999
     # full params preserved via source subscription
-  - name: "@filembad"
+  - name: "@monix_shop8"
     type: ss
     server: 23.166.88.189
     port: 19999
@@ -115,6 +122,11 @@ proxies:
   - name: "@meliproxyy"
     type: ss
     server: 23.166.88.3
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@monix_shop8"
+    type: ss
+    server: 23.166.88.74
     port: 19999
     # full params preserved via source subscription
   - name: "@hex_proxy"
@@ -132,7 +144,7 @@ proxies:
     server: 79.127.184.104
     port: 19999
     # full params preserved via source subscription
-  - name: "@filembad"
+  - name: "@monix_shop8"
     type: ss
     server: 79.127.184.110
     port: 19999
@@ -147,7 +159,7 @@ proxies:
     server: 79.127.184.116
     port: 19999
     # full params preserved via source subscription
-  - name: "@filembad"
+  - name: "@hex_proxy"
     type: ss
     server: 79.127.184.117
     port: 19999
@@ -157,14 +169,14 @@ proxies:
     server: 79.127.184.76
     port: 19999
     # full params preserved via source subscription
+  - name: "@hex_proxy"
+    type: ss
+    server: 79.127.184.78
+    port: 19999
+    # full params preserved via source subscription
   - name: "@ICV2RAY"
     type: ss
     server: 79.127.184.82
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@Nexus_Panell"
-    type: ss
-    server: 79.127.184.90
     port: 19999
     # full params preserved via source subscription
   - name: "瑞士 002"
@@ -203,37 +215,35 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇨🇭[www.v2nodes.com] ss-CH-1626... #2"
+  - name: "🏳[www.v2nodes.com] ss- #2"
     type: ss
-    server: 186.190.215.25
+    server: 186.190.215.207
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇨🇭[www.v2nodes.com] ss-CH-1625..."
-    type: ss
-    server: 186.190.215.60
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇨🇭[www.v2nodes.com] ss-CH-1625... #1"
-    type: ss
-    server: 186.190.215.177
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "51.103.137.65:80"
+  - name: "🇨🇭 瑞士 | CHE"
+    type: vless
+    server: 178.83.209.61
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
+  - name: "165.225.66.41:11588"
     type: http
-    server: 51.103.137.65
-    port: 80
-    # full params preserved via source subscription
-  - name: "91.92.155.207:1080"
-    type: socks5
-    server: 91.92.155.207
-    port: 1080
+    server: 165.225.66.41
+    port: 11588
     # full params preserved via source subscription
   - name: "185.85.111.18:80"
     type: http
     server: 185.85.111.18
+    port: 80
+    # full params preserved via source subscription
+  - name: "51.103.137.65:80"
+    type: http
+    server: 51.103.137.65
     port: 80
     # full params preserved via source subscription
   - name: "178.83.75.60:9050"
@@ -246,7 +256,8 @@ proxy-groups:
   - name: "地区-CH"
     type: url-test
     proxies:
-      - "shadowsocks-2175252726"
+      - "shadowsocks-2175252788"
+      - "shadowsocks-2175252743"
       - "[🇨🇭]t.me/v2ray_configs_pools]"
       - "🩵+@Azarakhsh_Proxy+🩷"
       - "@V2rayng_Fast"
@@ -259,36 +270,36 @@ proxy-groups:
       - "🇨🇭"
       - "🇨🇭"
       - "🇨🇭"
-      - "@proxy_online_net"
+      - "🇨🇭"
+      - "🇨🇭"
       - "🇨🇭"
       - "ss-79.127.184.75"
       - "@OutlineReleasedKey"
       - "@ConfigV2RayNG"
-      - "@ConfigV2RayNG"
-      - "@filembad"
-      - "@filembad"
-      - "@filembad"
+      - "@hex_proxy"
+      - "@hex_proxy"
+      - "@monix_shop8"
       - "@meliproxyy"
+      - "@monix_shop8"
       - "@hex_proxy"
       - "@ghand_sheken"
       - "@EXPRESSVPN_420-New²"
-      - "@filembad"
+      - "@monix_shop8"
       - "@ICV2RAY"
       - "@ICV2RAY"
-      - "@filembad"
+      - "@hex_proxy"
       - "@ICV2RAY"
+      - "@hex_proxy"
       - "@ICV2RAY"
-      - "@Nexus_Panell"
       - "瑞士 002"
       - "法国 029"
       - "法国 058"
       - "法国 085"
-      - "🇨🇭[www.v2nodes.com] ss-CH-1626... #2"
-      - "🇨🇭[www.v2nodes.com] ss-CH-1625..."
-      - "🇨🇭[www.v2nodes.com] ss-CH-1625... #1"
-      - "51.103.137.65:80"
-      - "91.92.155.207:1080"
+      - "🏳[www.v2nodes.com] ss- #2"
+      - "🇨🇭 瑞士 | CHE"
+      - "165.225.66.41:11588"
       - "185.85.111.18:80"
+      - "51.103.137.65:80"
       - "178.83.75.60:9050"
     url: http://www.gstatic.com/generate_204
     interval: 300

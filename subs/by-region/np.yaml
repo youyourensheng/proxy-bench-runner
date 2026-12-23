@@ -1,24 +1,23 @@
-# 地区-NP | 22 nodes
+# 地区-NP | 20 nodes
 proxies:
-  - name: "shadowsocks-2202376708"
+  - name: "shadowsocks-2201562370"
     type: ss
-    server: 147.136.86.9
+    server: 147.136.86.18
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vmess-2170368082"
-    type: vmess
-    server: 147.136.86.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "raw"
+  - name: "vless-2201148447"
+    type: vless
+    server: 147.136.86.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
+    client-fingerprint: "chrome"
   - name: "vmess-2185585339"
     type: vmess
     server: 147.136.86.8
@@ -31,17 +30,13 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "vless-2199895259"
-    type: vless
-    server: 147.136.86.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
+  - name: "shadowsocks-2202376708"
+    type: ss
+    server: 147.136.86.9
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-    client-fingerprint: "firefox"
   - name: "vless-2192590893"
     type: vless
     server: 147.136.86.7
@@ -53,54 +48,56 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
+  - name: "vmess-2171045233"
+    type: vmess
+    server: 147.136.86.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
   - name: "202.166.196.105:48293"
     type: socks5
     server: 202.166.196.105
     port: 48293
     # full params preserved via source subscription
-  - name: "202.166.220.40:8080"
+  - name: "182.93.75.162:1080"
+    type: socks5
+    server: 182.93.75.162
+    port: 1080
+    # full params preserved via source subscription
+  - name: "43.245.93.193:53805"
     type: http
-    server: 202.166.220.40
-    port: 8080
+    server: 43.245.93.193
+    port: 53805
     # full params preserved via source subscription
-  - name: "103.232.228.138:8080"
+  - name: "110.34.1.178:7777"
     type: http
-    server: 103.232.228.138
+    server: 110.34.1.178
+    port: 7777
+    # full params preserved via source subscription
+  - name: "103.167.229.147:8080"
+    type: http
+    server: 103.167.229.147
     port: 8080
-    # full params preserved via source subscription
-  - name: "103.180.240.43:1080"
-    type: socks5
-    server: 103.180.240.43
-    port: 1080
-    # full params preserved via source subscription
-  - name: "202.166.205.232:1080"
-    type: socks5
-    server: 202.166.205.232
-    port: 1080
-    # full params preserved via source subscription
-  - name: "202.166.217.14:1080"
-    type: socks5
-    server: 202.166.217.14
-    port: 1080
     # full params preserved via source subscription
   - name: "202.166.211.163:1080"
     type: http
     server: 202.166.211.163
     port: 1080
     # full params preserved via source subscription
-  - name: "124.41.225.6:1080"
-    type: socks5
-    server: 124.41.225.6
+  - name: "110.34.2.197:1080"
+    type: http
+    server: 110.34.2.197
     port: 1080
     # full params preserved via source subscription
   - name: "116.90.234.106:1080"
     type: http
     server: 116.90.234.106
-    port: 1080
-    # full params preserved via source subscription
-  - name: "110.34.2.197:1080"
-    type: http
-    server: 110.34.2.197
     port: 1080
     # full params preserved via source subscription
   - name: "202.166.219.182:1080"
@@ -109,13 +106,8 @@ proxies:
     port: 1080
     # full params preserved via source subscription
   - name: "124.41.196.3:1080"
-    type: http
-    server: 124.41.196.3
-    port: 1080
-    # full params preserved via source subscription
-  - name: "124.41.204.50:1080"
     type: socks5
-    server: 124.41.204.50
+    server: 124.41.196.3
     port: 1080
     # full params preserved via source subscription
   - name: "124.41.226.10:1080"
@@ -123,48 +115,46 @@ proxies:
     server: 124.41.226.10
     port: 1080
     # full params preserved via source subscription
-  - name: "124.41.240.190:1080"
+  - name: "110.34.8.100:1080"
     type: socks5
-    server: 124.41.240.190
+    server: 110.34.8.100
     port: 1080
     # full params preserved via source subscription
-  - name: "103.1.93.184:55443"
+  - name: "110.44.115.83:8080"
     type: http
-    server: 103.1.93.184
-    port: 55443
+    server: 110.44.115.83
+    port: 8080
     # full params preserved via source subscription
-  - name: "103.1.93.46:80"
-    type: http
-    server: 103.1.93.46
-    port: 80
+  - name: "110.34.3.194:1080"
+    type: socks5
+    server: 110.34.3.194
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NP"
     type: url-test
     proxies:
-      - "shadowsocks-2202376708"
-      - "vmess-2170368082"
+      - "shadowsocks-2201562370"
+      - "vless-2201148447"
       - "vmess-2185585339"
-      - "vless-2199895259"
+      - "shadowsocks-2202376708"
       - "vless-2192590893"
+      - "vmess-2171045233"
       - "202.166.196.105:48293"
-      - "202.166.220.40:8080"
-      - "103.232.228.138:8080"
-      - "103.180.240.43:1080"
-      - "202.166.205.232:1080"
-      - "202.166.217.14:1080"
+      - "182.93.75.162:1080"
+      - "43.245.93.193:53805"
+      - "110.34.1.178:7777"
+      - "103.167.229.147:8080"
       - "202.166.211.163:1080"
-      - "124.41.225.6:1080"
-      - "116.90.234.106:1080"
       - "110.34.2.197:1080"
+      - "116.90.234.106:1080"
       - "202.166.219.182:1080"
       - "124.41.196.3:1080"
-      - "124.41.204.50:1080"
       - "124.41.226.10:1080"
-      - "124.41.240.190:1080"
-      - "103.1.93.184:55443"
-      - "103.1.93.46:80"
+      - "110.34.8.100:1080"
+      - "110.44.115.83:8080"
+      - "110.34.3.194:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

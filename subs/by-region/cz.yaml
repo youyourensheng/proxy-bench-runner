@@ -1,5 +1,10 @@
-# 地区-CZ | 17 nodes
+# 地区-CZ | 14 nodes
 proxies:
+  - name: "🏳️"
+    type: ss
+    server: 152.233.16.130
+    port: 19999
+    # full params preserved via source subscription
   - name: "@Tarkshodeh"
     type: ss
     server: 141.227.134.63
@@ -50,12 +55,6 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇨🇿[www.v2nodes.com] ss-CZ-1625..."
-    type: ss
-    server: 152.233.16.130
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇨🇿CZ_1|3.2MB/s"
     type: http
     server: 185.216.35.66
@@ -71,15 +70,20 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "217.75.208.178:8080"
-    type: http
-    server: 217.75.208.178
-    port: 8080
-    # full params preserved via source subscription
-  - name: "91.237.237.201:1080"
+  - name: "90.178.216.215:4153"
     type: socks5
-    server: 91.237.237.201
-    port: 1080
+    server: 90.178.216.215
+    port: 4153
+    # full params preserved via source subscription
+  - name: "77.240.102.149:800"
+    type: http
+    server: 77.240.102.149
+    port: 800
+    # full params preserved via source subscription
+  - name: "85.207.11.133:3128"
+    type: http
+    server: 85.207.11.133
+    port: 3128
     # full params preserved via source subscription
   - name: "185.71.233.113:8080"
     type: http
@@ -91,48 +95,25 @@ proxies:
     server: 213.151.79.84
     port: 8080
     # full params preserved via source subscription
-  - name: "176.62.229.17:1080"
-    type: socks5
-    server: 176.62.229.17
-    port: 1080
-    # full params preserved via source subscription
-  - name: "46.174.37.21:8118"
-    type: http
-    server: 46.174.37.21
-    port: 8118
-    # full params preserved via source subscription
-  - name: "89.203.235.110:9999"
-    type: http
-    server: 89.203.235.110
-    port: 9999
-    # full params preserved via source subscription
-  - name: "94.112.220.52:8118"
-    type: http
-    server: 94.112.220.52
-    port: 8118
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CZ"
     type: url-test
     proxies:
+      - "🏳️"
       - "@Tarkshodeh"
       - "法国 012"
       - "法国 039"
       - "法国 056"
       - "法国 065"
       - "法国 073"
-      - "🇨🇿[www.v2nodes.com] ss-CZ-1625..."
       - "🇨🇿CZ_1|3.2MB/s"
       - "BR_speednode_0002"
-      - "217.75.208.178:8080"
-      - "91.237.237.201:1080"
+      - "90.178.216.215:4153"
+      - "77.240.102.149:800"
+      - "85.207.11.133:3128"
       - "185.71.233.113:8080"
       - "213.151.79.84:8080"
-      - "176.62.229.17:1080"
-      - "46.174.37.21:8118"
-      - "89.203.235.110:9999"
-      - "94.112.220.52:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

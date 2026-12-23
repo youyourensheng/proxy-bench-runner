@@ -1,4 +1,4 @@
-# 地区-BE | 9 nodes
+# 地区-BE | 8 nodes
 proxies:
   - name: "@ICV2RAY"
     type: ss
@@ -48,16 +48,9 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "BE_speednode_0001"
-    type: http
-    server: 146.70.123.98
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
   - name: "🇧🇪 比利时 | BEL"
     type: vmess
-    server: 82.152.192.177
+    server: 82.152.192.217
     port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -65,11 +58,14 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-  - name: "34.140.137.151:80"
+    udp: true
+  - name: "BE_speednode_0001"
     type: http
-    server: 34.140.137.151
-    port: 80
-    # full params preserved via source subscription
+    server: 146.70.123.98
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: true
 
 proxy-groups:
   - name: "地区-BE"
@@ -81,9 +77,8 @@ proxy-groups:
       - "法国 052"
       - "法国 064"
       - "罗马尼亚 007"
-      - "BE_speednode_0001"
       - "🇧🇪 比利时 | BEL"
-      - "34.140.137.151:80"
+      - "BE_speednode_0001"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
