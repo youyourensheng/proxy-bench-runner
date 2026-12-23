@@ -1,4 +1,4 @@
-# 地区-BE | 8 nodes
+# 地区-BE | 10 nodes
 proxies:
   - name: "@ICV2RAY"
     type: ss
@@ -48,17 +48,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇧🇪 比利时 | BEL"
-    type: vmess
-    server: 82.152.192.217
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
   - name: "BE_speednode_0001"
     type: http
     server: 146.70.123.98
@@ -66,6 +55,32 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
+  - name: "🇧🇪 比利时 | BEL 2"
+    type: vless
+    server: 82.152.192.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    client-fingerprint: "random"
+  - name: "🇧🇪 比利时 | BEL 3"
+    type: vless
+    server: 82.152.192.37
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
+  - name: "34.140.137.151:80"
+    type: http
+    server: 34.140.137.151
+    port: 80
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
@@ -77,8 +92,10 @@ proxy-groups:
       - "法国 052"
       - "法国 064"
       - "罗马尼亚 007"
-      - "🇧🇪 比利时 | BEL"
       - "BE_speednode_0001"
+      - "🇧🇪 比利时 | BEL 2"
+      - "🇧🇪 比利时 | BEL 3"
+      - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-LT | 6 nodes
+# 地区-LT | 5 nodes
 proxies:
   - name: "立陶宛 004"
     type: vless
@@ -38,11 +38,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "81.7.112.174:4145"
-    type: http
-    server: 81.7.112.174
-    port: 4145
-    # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
@@ -57,7 +52,6 @@ proxy-groups:
       - "立陶宛 005"
       - "立陶宛 008"
       - "立陶宛 009"
-      - "81.7.112.174:4145"
       - "193.216.224.108:8192"
     url: http://www.gstatic.com/generate_204
     interval: 300

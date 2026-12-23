@@ -1,4 +1,4 @@
-# 地区-LV | 6 nodes
+# 地区-LV | 5 nodes
 proxies:
   - name: "ss-109.248.148.141"
     type: ss
@@ -14,25 +14,22 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "109.248.161.54:3128"
+  - name: "🇱🇻249346 | ⚡️Telegram = t.me/S..."
+    type: hysteria2
+    server: 104.165.205.42
+    port: 8443
+    password: "54d2f622-fd71-4f5f-8813-832b68f4ca3b"
+    tls: false
+    sni: "speedtestmark.com"
+  - name: "87.226.22.225:80"
     type: http
-    server: 109.248.161.54
-    port: 3128
-    # full params preserved via source subscription
-  - name: "109.248.161.54:8081"
-    type: http
-    server: 109.248.161.54
-    port: 8081
+    server: 87.226.22.225
+    port: 80
     # full params preserved via source subscription
   - name: "31.170.17.141:4153"
     type: http
     server: 31.170.17.141
     port: 4153
-    # full params preserved via source subscription
-  - name: "159.148.146.65:5678"
-    type: socks5
-    server: 159.148.146.65
-    port: 5678
     # full params preserved via source subscription
 
 proxy-groups:
@@ -41,10 +38,9 @@ proxy-groups:
     proxies:
       - "ss-109.248.148.141"
       - "拉脱维亚 001"
-      - "109.248.161.54:3128"
-      - "109.248.161.54:8081"
+      - "🇱🇻249346 | ⚡️Telegram = t.me/S..."
+      - "87.226.22.225:80"
       - "31.170.17.141:4153"
-      - "159.148.146.65:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

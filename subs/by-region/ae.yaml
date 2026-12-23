@@ -1,4 +1,4 @@
-# 地区-AE | 5 nodes
+# 地区-AE | 10 nodes
 proxies:
   - name: "法国 001"
     type: vmess
@@ -9,7 +9,7 @@ proxies:
     alterId: "0"
     network: "ws"
     tls: false
-  - name: "🇦🇪[www.v2nodes.com] vless-AE-1..."
+  - name: "🏳[www.v2nodes.com] vless-"
     type: vless
     server: 95.174.68.188
     port: 14430
@@ -17,20 +17,48 @@ proxies:
     network: "ws"
     tls: false
     servername: "95.174.68.188"
-  - name: "47.91.109.17:8118"
-    type: http
-    server: 47.91.109.17
-    port: 8118
+  - name: "🇦🇪[www.v2nodes.com] vless-AE-1..."
+    type: vless
+    server: 84.235.244.108
+    port: 22573
+    uuid: "39947382-3212-41c9-bc3a-589574ac8b23"
+    network: "ws"
+    tls: false
+    servername: "uae.unixzone.us"
+  - name: "47.91.110.148:8888"
+    type: socks5
+    server: 47.91.110.148
+    port: 8888
     # full params preserved via source subscription
-  - name: "47.91.121.127:1234"
+  - name: "47.91.121.127:8443"
     type: http
     server: 47.91.121.127
-    port: 1234
+    port: 8443
     # full params preserved via source subscription
-  - name: "47.91.115.179:80"
+  - name: "47.91.120.190:80"
+    type: http
+    server: 47.91.120.190
+    port: 80
+    # full params preserved via source subscription
+  - name: "47.91.109.17:8108"
+    type: http
+    server: 47.91.109.17
+    port: 8108
+    # full params preserved via source subscription
+  - name: "47.91.120.190:8888"
+    type: http
+    server: 47.91.120.190
+    port: 8888
+    # full params preserved via source subscription
+  - name: "47.91.115.179:9098"
     type: http
     server: 47.91.115.179
-    port: 80
+    port: 9098
+    # full params preserved via source subscription
+  - name: "47.91.115.179:8081"
+    type: http
+    server: 47.91.115.179
+    port: 8081
     # full params preserved via source subscription
 
 proxy-groups:
@@ -38,10 +66,15 @@ proxy-groups:
     type: url-test
     proxies:
       - "法国 001"
+      - "🏳[www.v2nodes.com] vless-"
       - "🇦🇪[www.v2nodes.com] vless-AE-1..."
-      - "47.91.109.17:8118"
-      - "47.91.121.127:1234"
-      - "47.91.115.179:80"
+      - "47.91.110.148:8888"
+      - "47.91.121.127:8443"
+      - "47.91.120.190:80"
+      - "47.91.109.17:8108"
+      - "47.91.120.190:8888"
+      - "47.91.115.179:9098"
+      - "47.91.115.179:8081"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

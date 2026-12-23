@@ -1,4 +1,4 @@
-# 地区-HU | 8 nodes
+# 地区-HU | 12 nodes
 proxies:
   - name: "法国 026"
     type: vless
@@ -25,29 +25,49 @@ proxies:
     server: 46.107.230.122
     port: 1080
     # full params preserved via source subscription
-  - name: "89.135.59.65:8090"
+  - name: "89.135.59.71:8090"
     type: http
-    server: 89.135.59.65
+    server: 89.135.59.71
     port: 8090
-    # full params preserved via source subscription
-  - name: "94.21.216.125:9999"
-    type: http
-    server: 94.21.216.125
-    port: 9999
     # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
     server: 85.238.74.91
     port: 8080
     # full params preserved via source subscription
+  - name: "94.21.216.125:9999"
+    type: http
+    server: 94.21.216.125
+    port: 9999
+    # full params preserved via source subscription
+  - name: "94.21.136.152:1080"
+    type: socks5
+    server: 94.21.136.152
+    port: 1080
+    # full params preserved via source subscription
+  - name: "84.2.239.42:4153"
+    type: http
+    server: 84.2.239.42
+    port: 4153
+    # full params preserved via source subscription
   - name: "91.82.46.156:56665"
     type: socks5
     server: 91.82.46.156
     port: 56665
     # full params preserved via source subscription
-  - name: "94.21.136.152:1080"
+  - name: "86.101.56.237:1080"
     type: socks5
-    server: 94.21.136.152
+    server: 86.101.56.237
+    port: 1080
+    # full params preserved via source subscription
+  - name: "81.0.101.130:4153"
+    type: http
+    server: 81.0.101.130
+    port: 4153
+    # full params preserved via source subscription
+  - name: "185.47.162.118:1080"
+    type: socks5
+    server: 185.47.162.118
     port: 1080
     # full params preserved via source subscription
 
@@ -58,11 +78,15 @@ proxy-groups:
       - "法国 026"
       - "匈牙利 001"
       - "46.107.230.122:1080"
-      - "89.135.59.65:8090"
-      - "94.21.216.125:9999"
+      - "89.135.59.71:8090"
       - "85.238.74.91:8080"
-      - "91.82.46.156:56665"
+      - "94.21.216.125:9999"
       - "94.21.136.152:1080"
+      - "84.2.239.42:4153"
+      - "91.82.46.156:56665"
+      - "86.101.56.237:1080"
+      - "81.0.101.130:4153"
+      - "185.47.162.118:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

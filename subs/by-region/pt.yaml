@@ -1,6 +1,6 @@
 # 地区-PT | 5 nodes
 proxies:
-  - name: "🇵🇹"
+  - name: "@filembad"
     type: ss
     server: 185.231.233.146
     port: 19999
@@ -20,16 +20,11 @@ proxies:
     port: 443
     tls: true
     skip-cert-verify: true
-  - name: "🇵🇹 葡萄牙 | PRT"
-    type: vmess
-    server: 185.222.203.17
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
+  - name: "176.61.151.123:80"
+    type: http
+    server: 176.61.151.123
+    port: 80
+    # full params preserved via source subscription
   - name: "94.60.14.97:3128"
     type: http
     server: 94.60.14.97
@@ -40,10 +35,10 @@ proxy-groups:
   - name: "地区-PT"
     type: url-test
     proxies:
-      - "🇵🇹"
+      - "@filembad"
       - "法国 050"
       - "🇵🇹PT_1|2.1MB/s"
-      - "🇵🇹 葡萄牙 | PRT"
+      - "176.61.151.123:80"
       - "94.60.14.97:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
