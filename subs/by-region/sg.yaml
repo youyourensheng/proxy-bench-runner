@@ -1,8 +1,13 @@
-# 地区-SG | 25 nodes
+# 地区-SG | 26 nodes
 proxies:
   - name: "SG VLESS-61 | free-nodes"
     type: vless
     server: 0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇸🇬SG-🚀@VPNine1"
+    type: vless
+    server: e75a9a41-8a5b-4856-b374-cba1b4e31c38@203.27.106.51
     port: 443
     # full params preserved via source subscription
   - name: "新加坡 001"
@@ -209,18 +214,17 @@ proxies:
     password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
     udp: true
   - name: "SG - zhuhai.uk"
-    type: http
-    server: 213.35.107.110
-    port: 443
-    tls: true
-    sni: "213.35.107.110"
-    skip-cert-verify: true
+    type: socks5
+    server: 66.80.2.252
+    port: 62000
+    password: "c0a34a"
 
 proxy-groups:
   - name: "地区-SG"
     type: url-test
     proxies:
       - "SG VLESS-61 | free-nodes"
+      - "🇸🇬SG-🚀@VPNine1"
       - "新加坡 001"
       - "新加坡 002"
       - "新加坡 003"

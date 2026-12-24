@@ -1,4 +1,4 @@
-# 地区-RU | 39 nodes
+# 地区-RU | 43 nodes
 proxies:
   - name: "RU VLESS-26 | free-nodes"
     type: vless
@@ -17,15 +17,6 @@ proxies:
     # full params preserved via source subscription
   - name: "俄罗斯 001"
     type: vmess
-    server: 185.164.175.114
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-  - name: "俄罗斯 002"
-    type: vmess
     server: socks5tobefree.ydns.eu
     port: 33026
     cipher: "auto"
@@ -34,7 +25,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "俄罗斯 003"
+  - name: "俄罗斯 002"
     type: vless
     server: 85.234.114.53
     port: 22231
@@ -46,7 +37,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "edge"
-  - name: "俄罗斯 004"
+  - name: "俄罗斯 003"
     type: vless
     server: 85.234.114.53
     port: 443
@@ -58,7 +49,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "edge"
-  - name: "俄罗斯 005"
+  - name: "俄罗斯 004"
     type: vmess
     server: 5.188.190.252
     port: 22324
@@ -68,7 +59,7 @@ proxies:
     network: "tcp"
     tls: false
     client-fingerprint: "chrome"
-  - name: "俄罗斯 006"
+  - name: "俄罗斯 005"
     type: vless
     server: 45.13.119.219
     port: 8888
@@ -76,7 +67,7 @@ proxies:
     network: "tcp"
     skip-cert-verify: false
     udp: true
-  - name: "俄罗斯 007"
+  - name: "俄罗斯 006"
     type: vless
     server: 193.233.199.59
     port: 443
@@ -86,7 +77,38 @@ proxies:
     servername: "wstg.datasynctrue.online"
     skip-cert-verify: false
     udp: true
+  - name: "俄罗斯 007"
+    type: vless
+    server: cdn.dobrotogether.fun
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    network: "ws"
+    tls: true
+    servername: "cdn.dobrotogether.fun"
+    skip-cert-verify: false
+    udp: true
   - name: "俄罗斯 008"
+    type: vless
+    server: 37.252.21.44
+    port: 2090
+    uuid: "a69b4ea1-0f62-432d-865f-71c39784a122"
+    network: "grpc"
+    tls: true
+    servername: "ads.x5.ru"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "俄罗斯 009"
+    type: vmess
+    server: 185.164.175.114
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "俄罗斯 010"
     type: vmess
     server: 185.164.175.133
     port: 11371
@@ -96,35 +118,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "俄罗斯 009"
-    type: vmess
-    server: ssl.zorfel.ir
-    port: 2053
-    cipher: "auto"
-    uuid: "2dcd1d10-30f0-48a0-b618-534ccfb7d3ed"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "俄罗斯 010"
-    type: vmess
-    server: 185.164.175.144
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
   - name: "俄罗斯 011"
-    type: vmess
-    server: 89.223.95.77
-    port: 22324
-    cipher: "auto"
-    uuid: "04621bae-ab36-11ec-b909-0242ac120002"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "俄罗斯 012"
     type: vmess
     server: 185.164.175.69
     port: 11371
@@ -133,6 +127,15 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: true
+    skip-cert-verify: true
+  - name: "俄罗斯 012"
+    type: vmess
+    server: 89.223.95.77
+    port: 22324
+    cipher: "auto"
+    uuid: "04621bae-ab36-11ec-b909-0242ac120002"
+    alterId: "0"
+    network: "tcp"
     skip-cert-verify: true
   - name: "俄罗斯 013"
     type: vmess
@@ -146,12 +149,12 @@ proxies:
     skip-cert-verify: true
   - name: "俄罗斯 014"
     type: vless
-    server: api.14887277.xyz
+    server: pl1.efv.me
     port: 443
-    uuid: "00000000-0000-0001-0000-000000000000"
-    network: "ws"
+    uuid: "2a30e0a3-ec32-4524-b928-5a0d44da3b1e"
+    network: "xhttp"
     tls: true
-    servername: "fade.api.14887277.xyz"
+    servername: "pl1.efv.me"
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
@@ -177,6 +180,16 @@ proxies:
     udp: true
   - name: "俄罗斯 017"
     type: vless
+    server: 77.232.140.7
+    port: 443
+    uuid: "50414e45-4c5f-5a45-5553-5a447647929f"
+    network: "ws"
+    tls: true
+    servername: "bbz1x6eau6gs.88bahpu62r.workers.dev"
+    skip-cert-verify: false
+    udp: true
+  - name: "俄罗斯 018"
+    type: vless
     server: 87.242.127.127
     port: 15297
     uuid: "5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84"
@@ -186,7 +199,16 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "俄罗斯 018"
+  - name: "白俄罗斯 001"
+    type: vless
+    server: 185.66.68.201
+    port: 8080
+    uuid: "669b15b9-a618-47a6-ab0b-6210767ba6fd"
+    network: "xhttp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "俄罗斯 019"
     type: vless
     server: nd2.efv.me
     port: 443
@@ -197,15 +219,6 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "俄罗斯 019"
-    type: vless
-    server: Fast.jexmuk.ir
-    port: 30224
-    uuid: "6ba9547a-855b-4f37-932a-91b965ddb224"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
   - name: "俄罗斯 020"
     type: vless
     server: Fast.jexmuk.ir
@@ -245,7 +258,7 @@ proxies:
     uuid: "88281d02-b387-4fe3-918e-26ed331e6d08"
     network: "xhttp"
     tls: true
-    servername: "tansy-wharf.cdn.cachefleet.com"
+    servername: "sorrel-gate.cdn.cachefleet.com"
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
@@ -290,6 +303,17 @@ proxies:
     udp: true
   - name: "俄罗斯 028"
     type: vless
+    server: 91.215.41.126
+    port: 443
+    uuid: "cdc39d47-9db9-46ec-9099-1a73f0112364"
+    network: "ws"
+    tls: true
+    servername: "bluecanyongear.com"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "俄罗斯 029"
+    type: vless
     server: 95.182.114.74
     port: 443
     uuid: "d5948eae-ef1b-45e4-81aa-d27076b56530"
@@ -297,7 +321,18 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "俄罗斯 029"
+  - name: "俄罗斯 030"
+    type: vless
+    server: ntc.ydns.eu
+    port: 3389
+    uuid: "e708492a-328c-422d-b925-cc8a75c07a4f"
+    network: "tcp"
+    tls: true
+    servername: "ntc.ydns.eu"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "俄罗斯 031"
     type: vless
     server: 94.26.249.216
     port: 52006
@@ -309,7 +344,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "俄罗斯 030"
+  - name: "俄罗斯 032"
     type: vless
     server: 91.210.169.181
     port: 443
@@ -319,7 +354,7 @@ proxies:
     servername: "wstg.datasynctrue.online"
     skip-cert-verify: false
     udp: true
-  - name: "俄罗斯 031"
+  - name: "俄罗斯 033"
     type: vless
     server: 194.76.18.126
     port: 2087
@@ -330,7 +365,16 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "俄罗斯 032"
+  - name: "俄罗斯 034"
+    type: vmess
+    server: ssl.zorfel.ir
+    port: 2053
+    cipher: "auto"
+    uuid: "2dcd1d10-30f0-48a0-b618-534ccfb7d3ed"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "俄罗斯 035"
     type: vmess
     server: 185.173.94.1
     port: 30002
@@ -340,7 +384,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "俄罗斯 033"
+  - name: "俄罗斯 036"
     type: vmess
     server: 195.54.174.18
     port: 80
@@ -349,7 +393,7 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "俄罗斯 034"
+  - name: "俄罗斯 037"
     type: vmess
     server: 194.87.248.27
     port: 26743
@@ -358,7 +402,7 @@ proxies:
     alterId: "0"
     network: "http"
     skip-cert-verify: true
-  - name: "俄罗斯 035"
+  - name: "俄罗斯 038"
     type: vmess
     server: 176.119.159.245
     port: 37672
@@ -403,6 +447,7 @@ proxy-groups:
       - "俄罗斯 016"
       - "俄罗斯 017"
       - "俄罗斯 018"
+      - "白俄罗斯 001"
       - "俄罗斯 019"
       - "俄罗斯 020"
       - "俄罗斯 021"
@@ -420,6 +465,9 @@ proxy-groups:
       - "俄罗斯 033"
       - "俄罗斯 034"
       - "俄罗斯 035"
+      - "俄罗斯 036"
+      - "俄罗斯 037"
+      - "俄罗斯 038"
       - "🇷🇺 俄罗斯 | RUS"
     url: http://www.gstatic.com/generate_204
     interval: 300
