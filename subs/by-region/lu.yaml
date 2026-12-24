@@ -1,4 +1,4 @@
-# 地区-LU | 5 nodes
+# 地区-LU | 6 nodes
 proxies:
   - name: "@bored_vpn"
     type: ss
@@ -14,33 +14,41 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "法国 021"
-    type: vless
-    server: 141.227.168.52
-    port: 33288
-    uuid: "2d0c13f6-5b99-4ed8-9f88-3a6972f85e9f"
-    network: "grpc"
+  - name: "丹麦 011"
+    type: vmess
+    server: 158.173.198.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
     tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 031"
-    type: vless
-    server: 141.227.168.93
-    port: 40114
-    uuid: "4e3c4cb5-325b-495d-aa6b-b1ad09ed72d0"
-    network: "grpc"
+    skip-cert-verify: true
+  - name: "丹麦 012"
+    type: vmess
+    server: 158.173.198.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
     tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 084"
-    type: vless
-    server: 141.227.168.52
-    port: 33287
-    uuid: "e2e4de5e-bd0a-4f68-a63e-93efb5b933ad"
-    network: "grpc"
+    skip-cert-verify: true
+  - name: "丹麦 013"
+    type: vmess
+    server: 158.173.198.17
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
     tls: true
-    skip-cert-verify: false
-    udp: true
+    skip-cert-verify: true
+  - name: "107.189.11.149:1080"
+    type: http
+    server: 107.189.11.149
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LU"
@@ -48,9 +56,10 @@ proxy-groups:
     proxies:
       - "@bored_vpn"
       - "卢森堡 001"
-      - "法国 021"
-      - "法国 031"
-      - "法国 084"
+      - "丹麦 011"
+      - "丹麦 012"
+      - "丹麦 013"
+      - "107.189.11.149:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

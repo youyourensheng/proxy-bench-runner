@@ -1,16 +1,13 @@
-# 地区-BE | 10 nodes
+# 地区-BE | 5 nodes
 proxies:
-  - name: "@ICV2RAY"
+  - name: "shadowsocks-2178649263"
     type: ss
-    server: 82.152.192.60
+    server: 82.152.192.39
     port: 19999
-    # full params preserved via source subscription
-  - name: "@ICV2RAY"
-    type: ss
-    server: 82.152.192.9
-    port: 19999
-    # full params preserved via source subscription
-  - name: "罗马尼亚 004"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "罗马尼亚 021"
     type: vmess
     server: 37.120.236.251
     port: 443
@@ -20,25 +17,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "法国 052"
-    type: vless
-    server: 141.227.136.11
-    port: 11716
-    uuid: "98b988ba-fe55-402e-824a-6f7bb3436f22"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 064"
-    type: vless
-    server: 141.227.136.29
-    port: 13833
-    uuid: "b33105c5-e37d-4ad1-a3b9-102390b3e1b8"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "罗马尼亚 007"
+  - name: "罗马尼亚 023"
     type: vmess
     server: 37.120.236.252
     port: 443
@@ -55,27 +34,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "🇧🇪 比利时 | BEL 2"
-    type: vless
-    server: 82.152.192.16
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    client-fingerprint: "random"
-  - name: "🇧🇪 比利时 | BEL 3"
-    type: vless
-    server: 82.152.192.37
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
   - name: "34.140.137.151:80"
     type: http
     server: 34.140.137.151
@@ -86,15 +44,10 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "@ICV2RAY"
-      - "@ICV2RAY"
-      - "罗马尼亚 004"
-      - "法国 052"
-      - "法国 064"
-      - "罗马尼亚 007"
+      - "shadowsocks-2178649263"
+      - "罗马尼亚 021"
+      - "罗马尼亚 023"
       - "BE_speednode_0001"
-      - "🇧🇪 比利时 | BEL 2"
-      - "🇧🇪 比利时 | BEL 3"
       - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

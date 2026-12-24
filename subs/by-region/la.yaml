@@ -1,0 +1,42 @@
+# 地区-LA | 5 nodes
+proxies:
+  - name: "103.137.91.250:8080"
+    type: http
+    server: 103.137.91.250
+    port: 8080
+    # full params preserved via source subscription
+  - name: "202.137.144.228:8080"
+    type: http
+    server: 202.137.144.228
+    port: 8080
+    # full params preserved via source subscription
+  - name: "202.137.134.160:8088"
+    type: http
+    server: 202.137.134.160
+    port: 8088
+    # full params preserved via source subscription
+  - name: "202.137.141.212:5678"
+    type: http
+    server: 202.137.141.212
+    port: 5678
+    # full params preserved via source subscription
+  - name: "202.137.141.26:5678"
+    type: http
+    server: 202.137.141.26
+    port: 5678
+    # full params preserved via source subscription
+
+proxy-groups:
+  - name: "地区-LA"
+    type: url-test
+    proxies:
+      - "103.137.91.250:8080"
+      - "202.137.144.228:8080"
+      - "202.137.134.160:8088"
+      - "202.137.141.212:5678"
+      - "202.137.141.26:5678"
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+
+rules:
+  - MATCH,地区-LA

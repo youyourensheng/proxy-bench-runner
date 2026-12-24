@@ -10,24 +10,24 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "212.112.106.210:1080"
-    type: socks5
-    server: 212.112.106.210
-    port: 1080
-    # full params preserved via source subscription
   - name: "212.112.127.20:8080"
     type: http
     server: 212.112.127.20
     port: 8080
     # full params preserved via source subscription
-  - name: "213.109.69.84:1080"
+  - name: "212.112.115.242:1080"
     type: socks5
-    server: 213.109.69.84
+    server: 212.112.115.242
     port: 1080
     # full params preserved via source subscription
-  - name: "85.113.29.186:1080"
+  - name: "80.72.176.101:1080"
     type: socks5
-    server: 85.113.29.186
+    server: 80.72.176.101
+    port: 1080
+    # full params preserved via source subscription
+  - name: "212.112.113.67:1080"
+    type: socks5
+    server: 212.112.113.67
     port: 1080
     # full params preserved via source subscription
 
@@ -36,10 +36,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "吉尔吉斯斯坦 001"
-      - "212.112.106.210:1080"
       - "212.112.127.20:8080"
-      - "213.109.69.84:1080"
-      - "85.113.29.186:1080"
+      - "212.112.115.242:1080"
+      - "80.72.176.101:1080"
+      - "212.112.113.67:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

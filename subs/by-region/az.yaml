@@ -1,14 +1,14 @@
 # 地区-AZ | 5 nodes
 proxies:
-  - name: "185.129.0.78:8080"
-    type: http
-    server: 185.129.0.78
-    port: 8080
-    # full params preserved via source subscription
   - name: "85.132.42.228:1080"
     type: socks5
     server: 85.132.42.228
     port: 1080
+    # full params preserved via source subscription
+  - name: "217.25.24.7:3629"
+    type: http
+    server: 217.25.24.7
+    port: 3629
     # full params preserved via source subscription
   - name: "185.43.189.253:3629"
     type: socks5
@@ -30,8 +30,8 @@ proxy-groups:
   - name: "地区-AZ"
     type: url-test
     proxies:
-      - "185.129.0.78:8080"
       - "85.132.42.228:1080"
+      - "217.25.24.7:3629"
       - "185.43.189.253:3629"
       - "31.171.104.39:8080"
       - "85.132.29.134:8080"

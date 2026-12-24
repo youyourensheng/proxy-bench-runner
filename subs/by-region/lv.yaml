@@ -1,10 +1,5 @@
-# 地区-LV | 5 nodes
+# 地区-LV | 7 nodes
 proxies:
-  - name: "ss-109.248.148.141"
-    type: ss
-    server: 109.248.148.141
-    port: 11471
-    # full params preserved via source subscription
   - name: "拉脱维亚 001"
     type: vless
     server: 217.28.48.29
@@ -14,33 +9,48 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "🇱🇻249346 | ⚡️Telegram = t.me/S..."
-    type: hysteria2
-    server: 104.165.205.42
-    port: 8443
-    password: "54d2f622-fd71-4f5f-8813-832b68f4ca3b"
-    tls: false
-    sni: "speedtestmark.com"
-  - name: "87.226.22.225:80"
+  - name: "195.13.182.210:20612"
     type: http
-    server: 87.226.22.225
-    port: 80
+    server: 195.13.182.210
+    port: 20612
     # full params preserved via source subscription
-  - name: "31.170.17.141:4153"
+  - name: "195.13.182.211:20612"
     type: http
-    server: 31.170.17.141
-    port: 4153
+    server: 195.13.182.211
+    port: 20612
+    # full params preserved via source subscription
+  - name: "159.148.146.65:5678"
+    type: socks5
+    server: 159.148.146.65
+    port: 5678
+    # full params preserved via source subscription
+  - name: "195.13.182.210:8080"
+    type: socks5
+    server: 195.13.182.210
+    port: 8080
+    # full params preserved via source subscription
+  - name: "195.13.182.211:8080"
+    type: socks5
+    server: 195.13.182.211
+    port: 8080
+    # full params preserved via source subscription
+  - name: "195.13.182.210:443"
+    type: socks5
+    server: 195.13.182.210
+    port: 443
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LV"
     type: url-test
     proxies:
-      - "ss-109.248.148.141"
       - "拉脱维亚 001"
-      - "🇱🇻249346 | ⚡️Telegram = t.me/S..."
-      - "87.226.22.225:80"
-      - "31.170.17.141:4153"
+      - "195.13.182.210:20612"
+      - "195.13.182.211:20612"
+      - "159.148.146.65:5678"
+      - "195.13.182.210:8080"
+      - "195.13.182.211:8080"
+      - "195.13.182.210:443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

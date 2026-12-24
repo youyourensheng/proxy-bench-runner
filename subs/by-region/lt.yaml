@@ -1,34 +1,17 @@
-# 地区-LT | 5 nodes
+# 地区-LT | 7 nodes
 proxies:
   - name: "立陶宛 004"
     type: vless
-    server: 88.216.69.54
-    port: 2096
-    uuid: "12345678-1234-1234-1234-123456789123"
-    network: "ws"
-    tls: true
-    servername: "sni.aizrf.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 005"
-    type: vless
-    server: 185.8.105.254
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
+    server: 84.32.209.103
+    port: 443
+    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
     network: "grpc"
     tls: true
+    servername: "edge-lt.lindenpixel.com"
     skip-cert-verify: false
     udp: true
-  - name: "立陶宛 008"
-    type: vless
-    server: 84.32.9.86
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "立陶宛 009"
+    client-fingerprint: "chrome"
+  - name: "立陶宛 006"
     type: vmess
     server: 85.206.168.71
     port: 30000
@@ -38,6 +21,26 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "84.55.46.85:8000"
+    type: http
+    server: 84.55.46.85
+    port: 8000
+    # full params preserved via source subscription
+  - name: "84.55.46.85:8080"
+    type: http
+    server: 84.55.46.85
+    port: 8080
+    # full params preserved via source subscription
+  - name: "82.135.236.143:1080"
+    type: http
+    server: 82.135.236.143
+    port: 1080
+    # full params preserved via source subscription
+  - name: "88.119.139.237:53281"
+    type: http
+    server: 88.119.139.237
+    port: 53281
+    # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
@@ -49,9 +52,11 @@ proxy-groups:
     type: url-test
     proxies:
       - "立陶宛 004"
-      - "立陶宛 005"
-      - "立陶宛 008"
-      - "立陶宛 009"
+      - "立陶宛 006"
+      - "84.55.46.85:8000"
+      - "84.55.46.85:8080"
+      - "82.135.236.143:1080"
+      - "88.119.139.237:53281"
       - "193.216.224.108:8192"
     url: http://www.gstatic.com/generate_204
     interval: 300

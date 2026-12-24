@@ -1,6 +1,6 @@
-# 地区-DK | 6 nodes
+# 地区-DK | 5 nodes
 proxies:
-  - name: "以色列 004"
+  - name: "以色列 007"
     type: vmess
     server: 149.88.109.2
     port: 1270
@@ -10,7 +10,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "丹麦 011"
+  - name: "丹麦 015"
     type: vless
     server: 87.58.159.20
     port: 443
@@ -19,7 +19,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "罗马尼亚 016"
+  - name: "罗马尼亚 022"
     type: vmess
     server: 193.29.107.237
     port: 30000
@@ -39,22 +39,16 @@ proxies:
     server: 91.132.92.231
     port: 80
     # full params preserved via source subscription
-  - name: "146.70.80.76:80"
-    type: http
-    server: 146.70.80.76
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-DK"
     type: url-test
     proxies:
-      - "以色列 004"
-      - "丹麦 011"
-      - "罗马尼亚 016"
+      - "以色列 007"
+      - "丹麦 015"
+      - "罗马尼亚 022"
       - "194.150.110.134:80"
       - "91.132.92.231:80"
-      - "146.70.80.76:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
