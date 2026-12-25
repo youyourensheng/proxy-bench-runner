@@ -1,6 +1,6 @@
-# 地区-MD | 12 nodes
+# 地区-MD | 10 nodes
 proxies:
-  - name: "@filembad"
+  - name: "🇲🇩"
     type: ss
     server: 158.173.196.73
     port: 19999
@@ -10,7 +10,7 @@ proxies:
     server: 158.173.196.82
     port: 19999
     # full params preserved via source subscription
-  - name: "乌克兰 019"
+  - name: "乌克兰 018"
     type: vmess
     server: 94.131.9.155
     port: 38854
@@ -19,7 +19,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
-  - name: "伊朗 135"
+  - name: "伊朗 149"
     type: vless
     server: 85.133.228.198
     port: 41546
@@ -28,7 +28,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "乌克兰 031"
+  - name: "乌克兰 028"
     type: vmess
     server: 94.131.14.177
     port: 2082
@@ -57,43 +57,31 @@ proxies:
     server: 45.86.86.179
     port: 3128
     # full params preserved via source subscription
-  - name: "93.116.57.4:4153"
-    type: http
-    server: 93.116.57.4
-    port: 4153
-    # full params preserved via source subscription
   - name: "109.185.124.55:1080"
     type: socks5
     server: 109.185.124.55
     port: 1080
     # full params preserved via source subscription
-  - name: "5.56.92.25:8090"
-    type: http
-    server: 5.56.92.25
-    port: 8090
-    # full params preserved via source subscription
-  - name: "87.248.171.0:49650"
-    type: http
-    server: 87.248.171.0
-    port: 49650
+  - name: "89.28.16.242:1080"
+    type: socks5
+    server: 89.28.16.242
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "@filembad"
       - "🇲🇩"
-      - "乌克兰 019"
-      - "伊朗 135"
-      - "乌克兰 031"
+      - "🇲🇩"
+      - "乌克兰 018"
+      - "伊朗 149"
+      - "乌克兰 028"
       - "摩尔多瓦 001"
       - "89.28.81.217:8443"
       - "45.86.86.179:3128"
-      - "93.116.57.4:4153"
       - "109.185.124.55:1080"
-      - "5.56.92.25:8090"
-      - "87.248.171.0:49650"
+      - "89.28.16.242:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

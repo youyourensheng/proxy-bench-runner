@@ -1,45 +1,19 @@
-# 协议-Hysteria | 4 nodes
+# 协议-Hysteria | 1 nodes
 proxies:
-  - name: "🇫🇷 法国 | FRA 2"
+  - name: "🇺🇸 美国 | USA 12"
     type: hysteria
-    server: 195.154.44.227
-    port: 55668
+    server: 137.175.82.43
+    port: 20022
+    sni: "137.175.82.43"
     skip-cert-verify: true
     up: "20"
     down: "20"
-  - name: "🇺🇸 美国 | USA 5"
-    type: hysteria
-    server: 137.175.82.41
-    port: 20022
-    sni: "bing.com"
-    skip-cert-verify: true
-    up: "11"
-    down: "55"
-  - name: "🇺🇸 美国 | USA 8"
-    type: hysteria
-    server: 137.175.82.44
-    port: 20022
-    sni: "bing.com"
-    skip-cert-verify: true
-    up: "11"
-    down: "55"
-  - name: "🇺🇸 美国 | USA 14"
-    type: hysteria
-    server: 198.200.57.142
-    port: 22335
-    sni: "bing.com"
-    skip-cert-verify: true
-    up: "11"
-    down: "55"
 
 proxy-groups:
   - name: "协议-Hysteria"
     type: url-test
     proxies:
-      - "🇫🇷 法国 | FRA 2"
-      - "🇺🇸 美国 | USA 5"
-      - "🇺🇸 美国 | USA 8"
-      - "🇺🇸 美国 | USA 14"
+      - "🇺🇸 美国 | USA 12"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

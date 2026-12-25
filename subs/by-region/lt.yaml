@@ -1,4 +1,4 @@
-# 地区-LT | 7 nodes
+# 地区-LT | 5 nodes
 proxies:
   - name: "立陶宛 004"
     type: vless
@@ -21,30 +21,26 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "84.55.46.85:8000"
-    type: http
-    server: 84.55.46.85
-    port: 8000
-    # full params preserved via source subscription
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
-    # full params preserved via source subscription
-  - name: "82.135.236.143:1080"
-    type: http
-    server: 82.135.236.143
+  - name: "🇱🇹 立陶宛 | LTU"
+    type: vless
+    server: 84.32.215.27
+    port: 443
+    uuid: "a5d47cbf-5cc7-4054-a4af-9db90eb080f1"
+    network: "tcp"
+    tls: true
+    servername: "lt.bvps.cloud"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "93.93.61.153:1080"
+    type: socks5
+    server: 93.93.61.153
     port: 1080
     # full params preserved via source subscription
-  - name: "88.119.139.237:53281"
+  - name: "89.116.173.233:2224"
     type: http
-    server: 88.119.139.237
-    port: 53281
-    # full params preserved via source subscription
-  - name: "193.216.224.108:8192"
-    type: http
-    server: 193.216.224.108
-    port: 8192
+    server: 89.116.173.233
+    port: 2224
     # full params preserved via source subscription
 
 proxy-groups:
@@ -53,11 +49,9 @@ proxy-groups:
     proxies:
       - "立陶宛 004"
       - "立陶宛 006"
-      - "84.55.46.85:8000"
-      - "84.55.46.85:8080"
-      - "82.135.236.143:1080"
-      - "88.119.139.237:53281"
-      - "193.216.224.108:8192"
+      - "🇱🇹 立陶宛 | LTU"
+      - "93.93.61.153:1080"
+      - "89.116.173.233:2224"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,11 +1,11 @@
-# 地区-EE | 7 nodes
+# 地区-EE | 6 nodes
 proxies:
-  - name: "@V2ray_confiig"
+  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
     type: ss
     server: 158.173.197.18
     port: 19999
     # full params preserved via source subscription
-  - name: "@hex_proxy"
+  - name: "@proxy_online_net"
     type: ss
     server: 158.173.197.9
     port: 19999
@@ -15,7 +15,7 @@ proxies:
     server: 5.253.176.70
     port: 19999
     # full params preserved via source subscription
-  - name: "丹麦 001"
+  - name: "丹麦 002"
     type: vmess
     server: 158.173.197.8
     port: 1270
@@ -25,27 +25,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "丹麦 009"
-    type: vmess
-    server: 158.173.197.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "丹麦 010"
-    type: vmess
-    server: 158.173.197.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "捷克 009"
+  - name: "捷克 006"
     type: vless
     server: 95.85.224.3
     port: 8443
@@ -54,18 +34,27 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "🇨🇭 瑞士 | CHE"
+    type: vless
+    server: 79.182.72.14
+    port: 443
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    network: "tcp"
+    tls: true
+    servername: "db55a1t.ch3.dunmore.icu"
+    udp: true
+    client-fingerprint: "firefox"
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "@V2ray_confiig"
-      - "@hex_proxy"
+      - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "@proxy_online_net"
       - "@VConfing"
-      - "丹麦 001"
-      - "丹麦 009"
-      - "丹麦 010"
-      - "捷克 009"
+      - "丹麦 002"
+      - "捷克 006"
+      - "🇨🇭 瑞士 | CHE"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

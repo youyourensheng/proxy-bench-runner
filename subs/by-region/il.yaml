@@ -1,5 +1,17 @@
-# 地区-IL | 13 nodes
+# 地区-IL | 10 nodes
 proxies:
+  - name: "hysteria2-1828512872"
+    type: hysteria2
+    server: 129.159.156.109
+    port: 50160
+    password: "f25f19f29ce3fb53a35bf1b35b452a43"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇮🇱"
+    type: ss
+    server: 79.176.255.18
+    port: 19999
+    # full params preserved via source subscription
   - name: "@monix_shop8"
     type: ss
     server: 169.150.248.97
@@ -16,81 +28,52 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "firefox"
-  - name: "🇮🇱[www.v2nodes.com] ss-IL-1626..."
-    type: ss
-    server: 79.176.255.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇮🇱[www.v2nodes.com] ss-IL-1625..."
     type: ss
     server: 79.176.255.9
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "51.17.99.116:31244"
-    type: http
-    server: 51.17.99.116
-    port: 31244
-    # full params preserved via source subscription
-  - name: "51.17.99.116:28334"
-    type: http
-    server: 51.17.99.116
-    port: 28334
-    # full params preserved via source subscription
   - name: "51.17.99.116:9087"
     type: http
     server: 51.17.99.116
     port: 9087
     # full params preserved via source subscription
-  - name: "51.17.99.135:28246"
-    type: http
-    server: 51.17.99.135
-    port: 28246
-    # full params preserved via source subscription
-  - name: "51.17.99.135:17252"
-    type: http
-    server: 51.17.99.135
-    port: 17252
-    # full params preserved via source subscription
-  - name: "51.17.99.116:8001"
+  - name: "51.17.99.116:212"
     type: http
     server: 51.17.99.116
-    port: 8001
+    port: 212
     # full params preserved via source subscription
-  - name: "51.17.99.135:50313"
+  - name: "51.17.99.116:6102"
     type: http
-    server: 51.17.99.135
-    port: 50313
+    server: 51.17.99.116
+    port: 6102
+    # full params preserved via source subscription
+  - name: "83.229.73.225:13554"
+    type: http
+    server: 83.229.73.225
+    port: 13554
     # full params preserved via source subscription
   - name: "147.236.181.86:50009"
     type: http
     server: 147.236.181.86
     port: 50009
     # full params preserved via source subscription
-  - name: "45.130.99.42:8080"
-    type: http
-    server: 45.130.99.42
-    port: 8080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IL"
     type: url-test
     proxies:
+      - "hysteria2-1828512872"
+      - "🇮🇱"
       - "@monix_shop8"
       - "以色列 003"
-      - "🇮🇱[www.v2nodes.com] ss-IL-1626..."
       - "🇮🇱[www.v2nodes.com] ss-IL-1625..."
-      - "51.17.99.116:31244"
-      - "51.17.99.116:28334"
       - "51.17.99.116:9087"
-      - "51.17.99.135:28246"
-      - "51.17.99.135:17252"
-      - "51.17.99.116:8001"
-      - "51.17.99.135:50313"
+      - "51.17.99.116:212"
+      - "51.17.99.116:6102"
+      - "83.229.73.225:13554"
       - "147.236.181.86:50009"
-      - "45.130.99.42:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
