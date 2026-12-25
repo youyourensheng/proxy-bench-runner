@@ -1,5 +1,10 @@
-# 地区-IL | 8 nodes
+# 地区-IL | 9 nodes
 proxies:
+  - name: "🇮🇱"
+    type: ss
+    server: 79.176.255.18
+    port: 19999
+    # full params preserved via source subscription
   - name: "🇮🇱"
     type: ss
     server: 79.176.255.9
@@ -10,37 +15,30 @@ proxies:
     server: 169.150.248.97
     port: 19999
     # full params preserved via source subscription
-  - name: "以色列 003"
-    type: vless
-    server: 109.66.98.46
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
-    tls: true
-    servername: "15b171g.nl7.h1clayd.click"
-    skip-cert-verify: false
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "🇮🇱[www.v2nodes.com] ss-IL-1626..."
-    type: ss
-    server: 79.176.255.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "51.16.4.39:28759"
+  - name: "51.17.99.116:54253"
     type: http
-    server: 51.16.4.39
-    port: 28759
+    server: 51.17.99.116
+    port: 54253
     # full params preserved via source subscription
-  - name: "51.16.4.39:10222"
+  - name: "51.17.99.116:212"
     type: http
-    server: 51.16.4.39
-    port: 10222
+    server: 51.17.99.116
+    port: 212
     # full params preserved via source subscription
-  - name: "45.130.99.42:8080"
+  - name: "51.17.99.116:45257"
     type: http
-    server: 45.130.99.42
-    port: 8080
+    server: 51.17.99.116
+    port: 45257
+    # full params preserved via source subscription
+  - name: "51.17.99.116:40253"
+    type: http
+    server: 51.17.99.116
+    port: 40253
+    # full params preserved via source subscription
+  - name: "93.184.7.73:1080"
+    type: http
+    server: 93.184.7.73
+    port: 1080
     # full params preserved via source subscription
   - name: "62.219.20.3:8111"
     type: http
@@ -53,12 +51,13 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇮🇱"
+      - "🇮🇱"
       - "@monix_shop8"
-      - "以色列 003"
-      - "🇮🇱[www.v2nodes.com] ss-IL-1626..."
-      - "51.16.4.39:28759"
-      - "51.16.4.39:10222"
-      - "45.130.99.42:8080"
+      - "51.17.99.116:54253"
+      - "51.17.99.116:212"
+      - "51.17.99.116:45257"
+      - "51.17.99.116:40253"
+      - "93.184.7.73:1080"
       - "62.219.20.3:8111"
     url: http://www.gstatic.com/generate_204
     interval: 300

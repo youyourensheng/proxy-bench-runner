@@ -1,4 +1,4 @@
-# 地区-EE | 5 nodes
+# 地区-EE | 6 nodes
 proxies:
   - name: "🇪🇪"
     type: ss
@@ -15,7 +15,7 @@ proxies:
     server: 5.253.176.70
     port: 19999
     # full params preserved via source subscription
-  - name: "丹麦 002"
+  - name: "丹麦 003"
     type: vmess
     server: 158.173.197.8
     port: 1270
@@ -25,7 +25,17 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "捷克 006"
+  - name: "丹麦 005"
+    type: vmess
+    server: 158.173.197.17
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "捷克 018"
     type: vless
     server: 95.85.224.3
     port: 8443
@@ -42,8 +52,9 @@ proxy-groups:
       - "🇪🇪"
       - "@proxy_online_net"
       - "@VConfing"
-      - "丹麦 002"
-      - "捷克 006"
+      - "丹麦 003"
+      - "丹麦 005"
+      - "捷克 018"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

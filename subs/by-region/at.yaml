@@ -1,15 +1,8 @@
-# 地区-AT | 14 nodes
+# 地区-AT | 21 nodes
 proxies:
-  - name: "shadowsocks-2179486812"
+  - name: "shadowsocks-2182187233"
     type: ss
-    server: 95.177.87.58
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "shadowsocks-2179486676"
-    type: ss
-    server: 154.47.19.38
+    server: 31.77.117.9
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -46,6 +39,11 @@ proxies:
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
     type: ss
+    server: 154.47.19.38
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@ConfigV2RayNG"
+    type: ss
     server: 154.47.19.43
     port: 19999
     # full params preserved via source subscription
@@ -54,12 +52,17 @@ proxies:
     server: 154.47.19.45
     port: 19999
     # full params preserved via source subscription
-  - name: "@ICV2RAY"
+  - name: "@B2Hub"
+    type: ss
+    server: 154.47.19.45
+    port: 199992222222222
+    # full params preserved via source subscription
+  - name: "@VConfing"
     type: ss
     server: 31.77.117.18
     port: 19999
     # full params preserved via source subscription
-  - name: "罗马尼亚 003"
+  - name: "罗马尼亚 002"
     type: trojan
     server: 185.126.236.44
     port: 443
@@ -68,7 +71,17 @@ proxies:
     sni: "www.mesaly.click"
     skip-cert-verify: true
     client-fingerprint: "chrome"
-  - name: "欧洲 004"
+  - name: "欧洲 003"
+    type: vmess
+    server: 154.47.19.45
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "欧洲 008"
     type: vmess
     server: 154.47.19.225
     port: 1270
@@ -78,18 +91,42 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "194.182.187.78:1080"
+  - name: "62.99.138.162:80"
+    type: http
+    server: 62.99.138.162
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.33.126.130:80"
+    type: http
+    server: 213.33.126.130
+    port: 80
+    # full params preserved via source subscription
+  - name: "178.115.236.219:8080"
+    type: http
+    server: 178.115.236.219
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.199.81.66:1080"
     type: socks5
-    server: 194.182.187.78
+    server: 185.199.81.66
     port: 1080
+    # full params preserved via source subscription
+  - name: "178.115.242.199:8080"
+    type: http
+    server: 178.115.242.199
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "shadowsocks-2179486812"
-      - "shadowsocks-2179486676"
+      - "shadowsocks-2182187233"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
@@ -98,10 +135,18 @@ proxy-groups:
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
-      - "@ICV2RAY"
-      - "罗马尼亚 003"
-      - "欧洲 004"
-      - "194.182.187.78:1080"
+      - "@ConfigV2RayNG"
+      - "@B2Hub"
+      - "@VConfing"
+      - "罗马尼亚 002"
+      - "欧洲 003"
+      - "欧洲 008"
+      - "62.99.138.162:80"
+      - "213.143.113.82:80"
+      - "213.33.126.130:80"
+      - "178.115.236.219:8080"
+      - "185.199.81.66:1080"
+      - "178.115.242.199:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-AE | 7 nodes
+# 地区-AE | 5 nodes
 proxies:
   - name: "荷兰 001"
     type: vless
@@ -17,7 +17,7 @@ proxies:
     alterId: "0"
     network: "ws"
     tls: false
-  - name: "匈牙利 001"
+  - name: "匈牙利 003"
     type: vmess
     server: 109.61.18.188
     port: 80
@@ -26,25 +26,15 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
-  - name: "47.91.110.148:8080"
+  - name: "47.91.120.190:3128"
     type: http
-    server: 47.91.110.148
-    port: 8080
+    server: 47.91.120.190
+    port: 3128
     # full params preserved via source subscription
-  - name: "47.91.109.17:8118"
+  - name: "47.91.120.190:3129"
     type: http
-    server: 47.91.109.17
-    port: 8118
-    # full params preserved via source subscription
-  - name: "47.91.121.127:10000"
-    type: http
-    server: 47.91.121.127
-    port: 10000
-    # full params preserved via source subscription
-  - name: "47.91.121.127:9080"
-    type: http
-    server: 47.91.121.127
-    port: 9080
+    server: 47.91.120.190
+    port: 3129
     # full params preserved via source subscription
 
 proxy-groups:
@@ -53,11 +43,9 @@ proxy-groups:
     proxies:
       - "荷兰 001"
       - "法国 001"
-      - "匈牙利 001"
-      - "47.91.110.148:8080"
-      - "47.91.109.17:8118"
-      - "47.91.121.127:10000"
-      - "47.91.121.127:9080"
+      - "匈牙利 003"
+      - "47.91.120.190:3128"
+      - "47.91.120.190:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

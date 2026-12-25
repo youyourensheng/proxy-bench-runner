@@ -2,16 +2,6 @@
 proxies:
   - name: "匈牙利 002"
     type: vmess
-    server: 87.229.35.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "匈牙利 003"
-    type: vmess
     server: 185.128.26.70
     port: 443
     cipher: "auto"
@@ -20,10 +10,20 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "87.97.94.229:18080"
+  - name: "匈牙利 004"
+    type: vmess
+    server: 87.229.35.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "89.135.59.71:8090"
     type: http
-    server: 87.97.94.229
-    port: 18080
+    server: 89.135.59.71
+    port: 8090
     # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
@@ -35,19 +35,19 @@ proxies:
     server: 94.21.216.125
     port: 9999
     # full params preserved via source subscription
+  - name: "91.82.46.156:56665"
+    type: socks5
+    server: 91.82.46.156
+    port: 56665
+    # full params preserved via source subscription
+  - name: "92.249.221.68:8080"
+    type: http
+    server: 92.249.221.68
+    port: 8080
+    # full params preserved via source subscription
   - name: "80.98.239.126:1080"
     type: socks5
     server: 80.98.239.126
-    port: 1080
-    # full params preserved via source subscription
-  - name: "89.135.23.198:1080"
-    type: socks5
-    server: 89.135.23.198
-    port: 1080
-    # full params preserved via source subscription
-  - name: "185.47.162.118:1080"
-    type: socks5
-    server: 185.47.162.118
     port: 1080
     # full params preserved via source subscription
 
@@ -56,13 +56,13 @@ proxy-groups:
     type: url-test
     proxies:
       - "匈牙利 002"
-      - "匈牙利 003"
-      - "87.97.94.229:18080"
+      - "匈牙利 004"
+      - "89.135.59.71:8090"
       - "85.238.74.91:8080"
       - "94.21.216.125:9999"
+      - "91.82.46.156:56665"
+      - "92.249.221.68:8080"
       - "80.98.239.126:1080"
-      - "89.135.23.198:1080"
-      - "185.47.162.118:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

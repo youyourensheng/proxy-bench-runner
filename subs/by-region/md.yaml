@@ -1,34 +1,11 @@
-# 地区-MD | 10 nodes
+# 地区-MD | 9 nodes
 proxies:
-  - name: "🇲🇩"
-    type: ss
-    server: 158.173.196.82
-    port: 19999
-    # full params preserved via source subscription
   - name: "@ghand_sheken"
     type: ss
     server: 158.173.196.73
     port: 19999
     # full params preserved via source subscription
-  - name: "乌克兰 018"
-    type: vmess
-    server: 94.131.9.155
-    port: 38854
-    cipher: "auto"
-    uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
-    alterId: "0"
-    network: "tcp"
-    skip-cert-verify: true
-  - name: "伊朗 149"
-    type: vless
-    server: 85.133.228.198
-    port: 41546
-    uuid: "@narcod_ping"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 028"
+  - name: "乌克兰 009"
     type: vmess
     server: 94.131.14.177
     port: 2082
@@ -47,41 +24,59 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "89.28.81.217:8443"
-    type: http
-    server: 89.28.81.217
-    port: 8443
+  - name: "乌克兰 016"
+    type: vmess
+    server: 94.131.9.155
+    port: 38854
+    cipher: "auto"
+    uuid: "00abfc28-d7d2-4787-f2a3-da1c2f38d7b8"
+    alterId: "0"
+    network: "tcp"
+    skip-cert-verify: true
+  - name: "伊朗 131"
+    type: vless
+    server: 85.133.228.198
+    port: 41546
+    uuid: "@narcod_ping"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "🇲🇩[www.v2nodes.com] ss-MD-1626..."
+    type: ss
+    server: 158.173.196.82
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "46.55.3.113:1080"
+    type: socks5
+    server: 46.55.3.113
+    port: 1080
     # full params preserved via source subscription
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
     port: 3128
     # full params preserved via source subscription
-  - name: "109.185.124.55:1080"
+  - name: "89.28.16.242:1080"
     type: socks5
-    server: 109.185.124.55
+    server: 89.28.16.242
     port: 1080
-    # full params preserved via source subscription
-  - name: "87.248.171.0:49650"
-    type: http
-    server: 87.248.171.0
-    port: 49650
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "🇲🇩"
       - "@ghand_sheken"
-      - "乌克兰 018"
-      - "伊朗 149"
-      - "乌克兰 028"
+      - "乌克兰 009"
       - "摩尔多瓦 001"
-      - "89.28.81.217:8443"
+      - "乌克兰 016"
+      - "伊朗 131"
+      - "🇲🇩[www.v2nodes.com] ss-MD-1626..."
+      - "46.55.3.113:1080"
       - "45.86.86.179:3128"
-      - "109.185.124.55:1080"
-      - "87.248.171.0:49650"
+      - "89.28.16.242:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

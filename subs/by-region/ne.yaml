@@ -1,33 +1,13 @@
-# 地区-NE | 7 nodes
+# 地区-NE | 6 nodes
 proxies:
-  - name: "129.222.104.125:1080"
-    type: http
-    server: 129.222.104.125
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.137:1080"
+  - name: "129.222.104.149:1080"
     type: socks5
-    server: 129.222.104.137
+    server: 129.222.104.149
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.48:1080"
+  - name: "129.222.104.120:1080"
     type: socks5
-    server: 129.222.104.48
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.140:1080"
-    type: socks5
-    server: 129.222.104.140
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.151:1080"
-    type: http
-    server: 129.222.104.151
-    port: 1080
-    # full params preserved via source subscription
-  - name: "129.222.104.186:1080"
-    type: socks5
-    server: 129.222.104.186
+    server: 129.222.104.120
     port: 1080
     # full params preserved via source subscription
   - name: "129.222.104.91:1080"
@@ -35,18 +15,32 @@ proxies:
     server: 129.222.104.91
     port: 1080
     # full params preserved via source subscription
+  - name: "129.222.104.124:1080"
+    type: http
+    server: 129.222.104.124
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.24:1080"
+    type: socks5
+    server: 129.222.104.24
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.140:1080"
+    type: socks5
+    server: 129.222.104.140
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NE"
     type: url-test
     proxies:
-      - "129.222.104.125:1080"
-      - "129.222.104.137:1080"
-      - "129.222.104.48:1080"
-      - "129.222.104.140:1080"
-      - "129.222.104.151:1080"
-      - "129.222.104.186:1080"
+      - "129.222.104.149:1080"
+      - "129.222.104.120:1080"
       - "129.222.104.91:1080"
+      - "129.222.104.124:1080"
+      - "129.222.104.24:1080"
+      - "129.222.104.140:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
