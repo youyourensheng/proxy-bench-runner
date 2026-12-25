@@ -1,14 +1,9 @@
-# 地区-ME | 5 nodes
+# 地区-ME | 6 nodes
 proxies:
   - name: "@hex_proxy"
     type: ss
     server: 104.224.80.123
     port: 48048
-    # full params preserved via source subscription
-  - name: "109.72.107.227:48293"
-    type: http
-    server: 109.72.107.227
-    port: 48293
     # full params preserved via source subscription
   - name: "94.102.235.131:32650"
     type: http
@@ -25,16 +20,27 @@ proxies:
     server: 94.102.234.186
     port: 32650
     # full params preserved via source subscription
+  - name: "94.102.224.150:32650"
+    type: http
+    server: 94.102.224.150
+    port: 32650
+    # full params preserved via source subscription
+  - name: "94.102.235.118:32650"
+    type: http
+    server: 94.102.235.118
+    port: 32650
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-ME"
     type: url-test
     proxies:
       - "@hex_proxy"
-      - "109.72.107.227:48293"
       - "94.102.235.131:32650"
       - "94.102.228.97:32650"
       - "94.102.234.186:32650"
+      - "94.102.224.150:32650"
+      - "94.102.235.118:32650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

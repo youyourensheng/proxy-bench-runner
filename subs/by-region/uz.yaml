@@ -9,6 +9,11 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
+  - name: "195.158.8.123:3128"
+    type: http
+    server: 195.158.8.123
+    port: 3128
+    # full params preserved via source subscription
   - name: "83.222.7.47:3333"
     type: http
     server: 83.222.7.47
@@ -29,22 +34,17 @@ proxies:
     server: 94.158.53.145
     port: 3128
     # full params preserved via source subscription
-  - name: "195.158.8.123:3128"
-    type: http
-    server: 195.158.8.123
-    port: 3128
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-UZ"
     type: url-test
     proxies:
       - "乌兹别克斯坦 001"
+      - "195.158.8.123:3128"
       - "83.222.7.47:3333"
       - "31.135.214.17:8026"
       - "89.104.102.209:58080"
       - "94.158.53.145:3128"
-      - "195.158.8.123:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

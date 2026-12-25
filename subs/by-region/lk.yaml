@@ -1,28 +1,11 @@
 # 地区-LK | 8 nodes
 proxies:
-  - name: "vmess-2216614612"
-    type: vmess
-    server: 95.134.118.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "vmess-2206344456"
-    type: vmess
-    server: 95.134.118.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "raw"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+  - name: "shadowsocks-2206938448"
+    type: ss
+    server: 95.134.118.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "vless-2207670797"
     type: vless
@@ -35,10 +18,22 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
-  - name: "vmess-2214169385"
+  - name: "vmess-2195721792"
     type: vmess
-    server: 95.134.118.6
+    server: 95.134.118.15
     port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2214169384"
+    type: vmess
+    server: 95.134.118.8
+    port: 1270
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
@@ -58,6 +53,18 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
+  - name: "vmess-2208845706"
+    type: vmess
+    server: 95.134.118.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
   - name: "vmess-2170491527"
     type: vmess
     server: 158.173.246.98
@@ -70,12 +77,6 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "🏳[www.v2nodes.com] ss- #16"
-    type: ss
-    server: 95.134.118.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "203.143.19.137:5050"
     type: http
     server: 203.143.19.137
@@ -86,13 +87,13 @@ proxy-groups:
   - name: "地区-LK"
     type: url-test
     proxies:
-      - "vmess-2216614612"
-      - "vmess-2206344456"
+      - "shadowsocks-2206938448"
       - "vless-2207670797"
-      - "vmess-2214169385"
+      - "vmess-2195721792"
+      - "vmess-2214169384"
       - "vless-2207880595"
+      - "vmess-2208845706"
       - "vmess-2170491527"
-      - "🏳[www.v2nodes.com] ss- #16"
       - "203.143.19.137:5050"
     url: http://www.gstatic.com/generate_204
     interval: 300

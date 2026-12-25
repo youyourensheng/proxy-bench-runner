@@ -1,13 +1,18 @@
-# 地区-EG | 35 nodes
+# 地区-EG | 37 nodes
 proxies:
-  - name: "45.240.232.62:8080"
+  - name: "45.245.208.180:8080"
     type: http
-    server: 45.240.232.62
+    server: 45.245.208.180
     port: 8080
     # full params preserved via source subscription
-  - name: "197.164.101.10:1976"
+  - name: "41.196.16.228:1981"
     type: http
-    server: 197.164.101.10
+    server: 41.196.16.228
+    port: 1981
+    # full params preserved via source subscription
+  - name: "197.164.101.13:1976"
+    type: http
+    server: 197.164.101.13
     port: 1976
     # full params preserved via source subscription
   - name: "197.164.101.13:1981"
@@ -15,35 +20,35 @@ proxies:
     server: 197.164.101.13
     port: 1981
     # full params preserved via source subscription
-  - name: "217.52.247.69:1981"
+  - name: "196.204.80.107:1981"
     type: http
-    server: 217.52.247.69
+    server: 196.204.80.107
     port: 1981
     # full params preserved via source subscription
-  - name: "45.240.232.61:8080"
+  - name: "41.196.16.228:1976"
     type: http
-    server: 45.240.232.61
-    port: 8080
+    server: 41.196.16.228
+    port: 1976
     # full params preserved via source subscription
   - name: "62.193.118.51:1981"
     type: http
     server: 62.193.118.51
     port: 1981
     # full params preserved via source subscription
-  - name: "197.164.101.11:1981"
+  - name: "41.65.103.168:8080"
     type: http
-    server: 197.164.101.11
-    port: 1981
+    server: 41.65.103.168
+    port: 8080
     # full params preserved via source subscription
-  - name: "41.33.60.42:8081"
+  - name: "62.193.118.51:1976"
     type: http
-    server: 41.33.60.42
-    port: 8081
+    server: 62.193.118.51
+    port: 1976
     # full params preserved via source subscription
-  - name: "156.200.110.114:1981"
+  - name: "41.33.203.238:1975"
     type: http
-    server: 156.200.110.114
-    port: 1981
+    server: 41.33.203.238
+    port: 1975
     # full params preserved via source subscription
   - name: "41.65.236.37:1981"
     type: http
@@ -100,6 +105,16 @@ proxies:
     server: 41.65.160.171
     port: 1981
     # full params preserved via source subscription
+  - name: "197.164.101.14:1976"
+    type: http
+    server: 197.164.101.14
+    port: 1976
+    # full params preserved via source subscription
+  - name: "197.164.101.14:1981"
+    type: http
+    server: 197.164.101.14
+    port: 1981
+    # full params preserved via source subscription
   - name: "154.236.179.226:1975"
     type: http
     server: 154.236.179.226
@@ -123,6 +138,11 @@ proxies:
   - name: "217.52.247.83:1981"
     type: http
     server: 217.52.247.83
+    port: 1981
+    # full params preserved via source subscription
+  - name: "217.52.247.69:1981"
+    type: http
+    server: 217.52.247.69
     port: 1981
     # full params preserved via source subscription
   - name: "41.33.142.181:1976"
@@ -165,30 +185,21 @@ proxies:
     server: 41.65.227.103
     port: 1981
     # full params preserved via source subscription
-  - name: "156.200.110.114:1976"
-    type: http
-    server: 156.200.110.114
-    port: 1976
-    # full params preserved via source subscription
-  - name: "62.241.133.227:1981"
-    type: http
-    server: 62.241.133.227
-    port: 1981
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EG"
     type: url-test
     proxies:
-      - "45.240.232.62:8080"
-      - "197.164.101.10:1976"
+      - "45.245.208.180:8080"
+      - "41.196.16.228:1981"
+      - "197.164.101.13:1976"
       - "197.164.101.13:1981"
-      - "217.52.247.69:1981"
-      - "45.240.232.61:8080"
+      - "196.204.80.107:1981"
+      - "41.196.16.228:1976"
       - "62.193.118.51:1981"
-      - "197.164.101.11:1981"
-      - "41.33.60.42:8081"
-      - "156.200.110.114:1981"
+      - "41.65.103.168:8080"
+      - "62.193.118.51:1976"
+      - "41.33.203.238:1975"
       - "41.65.236.37:1981"
       - "217.52.247.83:1976"
       - "154.236.189.10:1974"
@@ -200,11 +211,14 @@ proxy-groups:
       - "156.200.116.71:1981"
       - "197.45.109.146:1976"
       - "41.65.160.171:1981"
+      - "197.164.101.14:1976"
+      - "197.164.101.14:1981"
       - "154.236.179.226:1975"
       - "196.204.83.232:1976"
       - "154.236.177.105:1976"
       - "41.65.55.10:1976"
       - "217.52.247.83:1981"
+      - "217.52.247.69:1981"
       - "41.33.142.181:1976"
       - "154.236.177.117:1981"
       - "62.193.108.138:1976"
@@ -213,8 +227,6 @@ proxy-groups:
       - "62.193.108.140:1981"
       - "41.33.66.228:1976"
       - "41.65.227.103:1981"
-      - "156.200.110.114:1976"
-      - "62.241.133.227:1981"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

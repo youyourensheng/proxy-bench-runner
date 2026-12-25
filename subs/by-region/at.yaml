@@ -1,5 +1,19 @@
-# 地区-AT | 17 nodes
+# 地区-AT | 14 nodes
 proxies:
+  - name: "shadowsocks-2179486812"
+    type: ss
+    server: 95.177.87.58
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "shadowsocks-2179486676"
+    type: ss
+    server: 154.47.19.38
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇦🇹139728"
     type: ss
     server: 138.124.90.40
@@ -28,11 +42,6 @@ proxies:
   - name: "@ConfigV2RayNG"
     type: ss
     server: 154.47.19.33
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@ConfigV2RayNG"
-    type: ss
-    server: 154.47.19.38
     port: 19999
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
@@ -69,41 +78,18 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "🇦🇹 奥地利 | AUT #2"
-    type: vless
-    server: 83.141.82.61
-    port: 8443
-    uuid: "0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7"
-    network: "xhttp"
-    tls: true
-    servername: "austria3.tofreedom.ru"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "178.115.242.199:8080"
-    type: http
-    server: 178.115.242.199
-    port: 8080
-    # full params preserved via source subscription
-  - name: "89.26.83.25:8080"
-    type: http
-    server: 89.26.83.25
-    port: 8080
-    # full params preserved via source subscription
-  - name: "90.146.196.18:8080"
-    type: http
-    server: 90.146.196.18
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.196.178.238:60606"
+  - name: "194.182.187.78:1080"
     type: socks5
-    server: 185.196.178.238
-    port: 60606
+    server: 194.182.187.78
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
+      - "shadowsocks-2179486812"
+      - "shadowsocks-2179486676"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
@@ -112,15 +98,10 @@ proxy-groups:
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
-      - "@ConfigV2RayNG"
       - "@ICV2RAY"
       - "罗马尼亚 003"
       - "欧洲 004"
-      - "🇦🇹 奥地利 | AUT #2"
-      - "178.115.242.199:8080"
-      - "89.26.83.25:8080"
-      - "90.146.196.18:8080"
-      - "185.196.178.238:60606"
+      - "194.182.187.78:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

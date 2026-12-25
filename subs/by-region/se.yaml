@@ -1,4 +1,4 @@
-# 地区-SE | 33 nodes
+# 地区-SE | 32 nodes
 proxies:
   - name: "@monix_shop8"
     type: ss
@@ -17,7 +17,12 @@ proxies:
     # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
-    server: 45.159.13.9
+    server: 151.247.88.63
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇸🇪"
+    type: ss
+    server: 151.247.88.9
     port: 19999
     # full params preserved via source subscription
   - name: "🇸🇪"
@@ -30,9 +35,9 @@ proxies:
     server: 151.247.88.18
     port: 19999
     # full params preserved via source subscription
-  - name: "🔰"
+  - name: "@Nexus_Panell"
     type: ss
-    server: 151.247.88.63
+    server: 45.159.13.9
     port: 19999
     # full params preserved via source subscription
   - name: "@daredevill_404"
@@ -244,26 +249,17 @@ proxies:
     password: "d4ca9415f0eac7897472e1e5b86d2e96"
     tls: false
     sni: "promo.betust.net"
-  - name: "🇸🇪[www.v2nodes.com] ss-SE-1626..."
-    type: ss
-    server: 151.247.88.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "185.6.9.176:8072"
+  - name: "SE_speednode_0124"
     type: http
-    server: 185.6.9.176
-    port: 8072
-    # full params preserved via source subscription
-  - name: "193.181.35.171:8118"
+    server: 77.221.136.60
+    port: 8443
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "147.45.72.17:3128"
     type: http
-    server: 193.181.35.171
-    port: 8118
-    # full params preserved via source subscription
-  - name: "46.59.120.87:81"
-    type: http
-    server: 46.59.120.87
-    port: 81
+    server: 147.45.72.17
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -275,8 +271,9 @@ proxy-groups:
       - "🇸🇪"
       - "🇸🇪"
       - "🇸🇪"
+      - "🇸🇪"
       - "@OutlineReleasedKey"
-      - "🔰"
+      - "@Nexus_Panell"
       - "@daredevill_404"
       - "瑞士 001"
       - "荷兰 012"
@@ -299,10 +296,8 @@ proxy-groups:
       - "瑞典 015"
       - "瑞典 016"
       - "@OutlineReleasedKey #2"
-      - "🇸🇪[www.v2nodes.com] ss-SE-1626..."
-      - "185.6.9.176:8072"
-      - "193.181.35.171:8118"
-      - "46.59.120.87:81"
+      - "SE_speednode_0124"
+      - "147.45.72.17:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

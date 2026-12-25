@@ -1,4 +1,4 @@
-# 地区-LV | 6 nodes
+# 地区-LV | 7 nodes
 proxies:
   - name: "拉脱维亚 001"
     type: vless
@@ -9,15 +9,15 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "195.13.182.211:20612"
-    type: http
-    server: 195.13.182.211
-    port: 20612
-    # full params preserved via source subscription
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
     port: 80
+    # full params preserved via source subscription
+  - name: "31.58.171.182:3128"
+    type: http
+    server: 31.58.171.182
+    port: 3128
     # full params preserved via source subscription
   - name: "195.13.182.210:20612"
     type: http
@@ -34,17 +34,23 @@ proxies:
     server: 195.13.182.210
     port: 8080
     # full params preserved via source subscription
+  - name: "195.13.182.210:443"
+    type: socks5
+    server: 195.13.182.210
+    port: 443
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LV"
     type: url-test
     proxies:
       - "拉脱维亚 001"
-      - "195.13.182.211:20612"
       - "77.38.244.214:80"
+      - "31.58.171.182:3128"
       - "195.13.182.210:20612"
       - "195.13.182.211:8080"
       - "195.13.182.210:8080"
+      - "195.13.182.210:443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

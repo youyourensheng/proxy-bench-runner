@@ -1,12 +1,5 @@
-# 地区-BE | 6 nodes
+# 地区-BE | 5 nodes
 proxies:
-  - name: "shadowsocks-2193744068"
-    type: ss
-    server: 195.86.42.144
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "荷兰 016"
     type: vmess
     server: 195.86.42.144
@@ -37,11 +30,15 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "BE_speednode_0001"
-    type: http
-    server: 146.70.123.98
-    port: 443
+  - name: "🇧🇪 比利时 | BEL 2"
+    type: vmess
+    server: 82.152.192.52
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
     tls: true
+    servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
   - name: "34.140.137.151:80"
@@ -54,11 +51,10 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "shadowsocks-2193744068"
       - "荷兰 016"
       - "罗马尼亚 012"
       - "罗马尼亚 014"
-      - "BE_speednode_0001"
+      - "🇧🇪 比利时 | BEL 2"
       - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

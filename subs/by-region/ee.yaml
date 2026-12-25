@@ -1,6 +1,6 @@
-# 地区-EE | 6 nodes
+# 地区-EE | 5 nodes
 proxies:
-  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
+  - name: "🇪🇪"
     type: ss
     server: 158.173.197.18
     port: 19999
@@ -34,27 +34,16 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇨🇭 瑞士 | CHE"
-    type: vless
-    server: 79.182.72.14
-    port: 443
-    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
-    network: "tcp"
-    tls: true
-    servername: "db55a1t.ch3.dunmore.icu"
-    udp: true
-    client-fingerprint: "firefox"
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "🇪🇪"
       - "@proxy_online_net"
       - "@VConfing"
       - "丹麦 002"
       - "捷克 006"
-      - "🇨🇭 瑞士 | CHE"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

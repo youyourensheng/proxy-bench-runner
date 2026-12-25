@@ -1,23 +1,13 @@
-# 地区-GE | 6 nodes
+# 地区-GE | 13 nodes
 proxies:
-  - name: "85.117.61.74:8080"
+  - name: "85.117.61.120:8080"
     type: http
-    server: 85.117.61.74
+    server: 85.117.61.120
     port: 8080
     # full params preserved via source subscription
-  - name: "85.117.56.117:8080"
+  - name: "2.57.218.130:8080"
     type: http
-    server: 85.117.56.117
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.117.56.85:8080"
-    type: http
-    server: 85.117.56.85
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.117.61.111:8080"
-    type: http
-    server: 85.117.61.111
+    server: 2.57.218.130
     port: 8080
     # full params preserved via source subscription
   - name: "85.117.61.108:8080"
@@ -25,22 +15,74 @@ proxies:
     server: 85.117.61.108
     port: 8080
     # full params preserved via source subscription
-  - name: "31.146.73.192:4153"
+  - name: "85.117.56.38:8080"
     type: http
-    server: 31.146.73.192
-    port: 4153
+    server: 85.117.56.38
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.117.61.74:8080"
+    type: http
+    server: 85.117.61.74
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.143.176.180:1080"
+    type: socks5
+    server: 185.143.176.180
+    port: 1080
+    # full params preserved via source subscription
+  - name: "85.117.61.111:8080"
+    type: http
+    server: 85.117.61.111
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.117.63.207:8080"
+    type: http
+    server: 85.117.63.207
+    port: 8080
+    # full params preserved via source subscription
+  - name: "62.3.30.26:8080"
+    type: http
+    server: 62.3.30.26
+    port: 8080
+    # full params preserved via source subscription
+  - name: "81.16.245.179:53281"
+    type: http
+    server: 81.16.245.179
+    port: 53281
+    # full params preserved via source subscription
+  - name: "85.117.56.147:8080"
+    type: http
+    server: 85.117.56.147
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.118.105.20:41128"
+    type: http
+    server: 85.118.105.20
+    port: 41128
+    # full params preserved via source subscription
+  - name: "85.118.105.20:45227"
+    type: http
+    server: 85.118.105.20
+    port: 45227
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-GE"
     type: url-test
     proxies:
-      - "85.117.61.74:8080"
-      - "85.117.56.117:8080"
-      - "85.117.56.85:8080"
-      - "85.117.61.111:8080"
+      - "85.117.61.120:8080"
+      - "2.57.218.130:8080"
       - "85.117.61.108:8080"
-      - "31.146.73.192:4153"
+      - "85.117.56.38:8080"
+      - "85.117.61.74:8080"
+      - "185.143.176.180:1080"
+      - "85.117.61.111:8080"
+      - "85.117.63.207:8080"
+      - "62.3.30.26:8080"
+      - "81.16.245.179:53281"
+      - "85.117.56.147:8080"
+      - "85.118.105.20:41128"
+      - "85.118.105.20:45227"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
