@@ -1,6 +1,6 @@
-# 地区-EE | 8 nodes
+# 地区-EE | 5 nodes
 proxies:
-  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
+  - name: "🇪🇪"
     type: ss
     server: 158.173.197.18
     port: 19999
@@ -10,35 +10,6 @@ proxies:
     server: 5.253.176.70
     port: 19999
     # full params preserved via source subscription
-  - name: "丹麦 003"
-    type: vmess
-    server: 158.173.197.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "丹麦 005"
-    type: vmess
-    server: 158.173.197.17
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "捷克 018"
-    type: vless
-    server: 95.85.224.3
-    port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
   - name: "🇪🇪 爱沙尼亚 | EST #2"
     type: vless
     server: 132.243.65.76
@@ -55,24 +26,21 @@ proxies:
     port: 8443
     uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     tls: true
-  - name: "45.12.28.164:1080"
-    type: http
-    server: 45.12.28.164
-    port: 1080
+  - name: "185.157.111.3:5678"
+    type: socks5
+    server: 185.157.111.3
+    port: 5678
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "🇪🇪"
       - "[19532]"
-      - "丹麦 003"
-      - "丹麦 005"
-      - "捷克 018"
       - "🇪🇪 爱沙尼亚 | EST #2"
       - "🇪🇪 爱沙尼亚 | EST"
-      - "45.12.28.164:1080"
+      - "185.157.111.3:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

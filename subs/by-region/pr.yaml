@@ -5,19 +5,24 @@ proxies:
     server: 192.203.0.198
     port: 999
     # full params preserved via source subscription
-  - name: "192.203.0.118:999"
+  - name: "192.203.0.142:999"
     type: http
-    server: 192.203.0.118
+    server: 192.203.0.142
     port: 999
-    # full params preserved via source subscription
-  - name: "67.206.213.202:55555"
-    type: socks5
-    server: 67.206.213.202
-    port: 55555
     # full params preserved via source subscription
   - name: "192.92.193.18:999"
     type: http
     server: 192.92.193.18
+    port: 999
+    # full params preserved via source subscription
+  - name: "200.5.26.3:8087"
+    type: http
+    server: 200.5.26.3
+    port: 8087
+    # full params preserved via source subscription
+  - name: "192.203.0.118:999"
+    type: http
+    server: 192.203.0.118
     port: 999
     # full params preserved via source subscription
   - name: "72.50.33.170:999"
@@ -25,22 +30,17 @@ proxies:
     server: 72.50.33.170
     port: 999
     # full params preserved via source subscription
-  - name: "67.206.213.202:3120"
-    type: http
-    server: 67.206.213.202
-    port: 3120
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PR"
     type: url-test
     proxies:
       - "192.203.0.198:999"
-      - "192.203.0.118:999"
-      - "67.206.213.202:55555"
+      - "192.203.0.142:999"
       - "192.92.193.18:999"
+      - "200.5.26.3:8087"
+      - "192.203.0.118:999"
       - "72.50.33.170:999"
-      - "67.206.213.202:3120"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
