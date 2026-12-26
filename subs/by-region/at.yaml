@@ -1,12 +1,5 @@
-# 地区-AT | 21 nodes
+# 地区-AT | 16 nodes
 proxies:
-  - name: "shadowsocks-2182187233"
-    type: ss
-    server: 31.77.117.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "🇦🇹139728"
     type: ss
     server: 138.124.90.40
@@ -91,42 +84,21 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "62.99.138.162:80"
+  - name: "89.26.83.25:8080"
     type: http
-    server: 62.99.138.162
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.143.113.82:80"
-    type: http
-    server: 213.143.113.82
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.33.126.130:80"
-    type: http
-    server: 213.33.126.130
-    port: 80
-    # full params preserved via source subscription
-  - name: "178.115.236.219:8080"
-    type: http
-    server: 178.115.236.219
+    server: 89.26.83.25
     port: 8080
     # full params preserved via source subscription
-  - name: "185.199.81.66:1080"
+  - name: "185.196.178.238:60606"
     type: socks5
-    server: 185.199.81.66
-    port: 1080
-    # full params preserved via source subscription
-  - name: "178.115.242.199:8080"
-    type: http
-    server: 178.115.242.199
-    port: 8080
+    server: 185.196.178.238
+    port: 60606
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
     type: url-test
     proxies:
-      - "shadowsocks-2182187233"
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
@@ -141,12 +113,8 @@ proxy-groups:
       - "罗马尼亚 002"
       - "欧洲 003"
       - "欧洲 008"
-      - "62.99.138.162:80"
-      - "213.143.113.82:80"
-      - "213.33.126.130:80"
-      - "178.115.236.219:8080"
-      - "185.199.81.66:1080"
-      - "178.115.242.199:8080"
+      - "89.26.83.25:8080"
+      - "185.196.178.238:60606"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

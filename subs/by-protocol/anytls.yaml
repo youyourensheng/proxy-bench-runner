@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 7 nodes
+# 协议-AnyTLS | 8 nodes
 proxies:
   - name: "🇹🇼 台湾2|@ripaojiedian"
     type: anytls
@@ -53,11 +53,18 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "TW - zhuhai.uk"
+  - name: "US - zhuhai.uk 09"
     type: http
-    server: 0324fbc29561@mfjh645drfj1dr6j5.df6h451rh.xin
+    server: 01a2471c-8430-7592-81d4-f7ae9bfa2a00@us014.fjolskylduoryggisverndar.com
     port: 443
     # full params preserved via source subscription
+  - name: "US - zhuhai.uk 09"
+    type: anytls
+    server: us014.fjolskylduoryggisverndar.com
+    port: 443
+    password: "01a2471c-8430-7592-81d4-f7ae9bfa2a00"
+    skip-cert-verify: true
+    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -69,7 +76,8 @@ proxy-groups:
       - "🇭🇰 香港3|@ripaojiedian"
       - "🇰🇷 韩国|@ripaojiedian"
       - "🇭🇰 香港2|@ripaojiedian"
-      - "TW - zhuhai.uk"
+      - "US - zhuhai.uk 09"
+      - "US - zhuhai.uk 09"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

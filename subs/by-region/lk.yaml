@@ -1,12 +1,5 @@
-# 地区-LK | 8 nodes
+# 地区-LK | 7 nodes
 proxies:
-  - name: "shadowsocks-2206938448"
-    type: ss
-    server: 95.134.118.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "vless-2207670797"
     type: vless
     server: 95.134.118.16
@@ -18,7 +11,31 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
-  - name: "vmess-2210624883"
+  - name: "vmess-2208845706"
+    type: vmess
+    server: 95.134.118.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2193746940"
+    type: vmess
+    server: 95.134.118.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
+    udp: true
+  - name: "vmess-2208845691"
     type: vmess
     server: 95.134.118.8
     port: 1270
@@ -30,17 +47,12 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "vmess-2214169385"
-    type: vmess
-    server: 95.134.118.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
+  - name: "shadowsocks-2206938448"
+    type: ss
+    server: 95.134.118.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "vless-2207880595"
     type: vless
@@ -53,19 +65,7 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "random"
-  - name: "vmess-2195721792"
-    type: vmess
-    server: 95.134.118.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "vmess-2170491527"
+  - name: "vmess-2170420168"
     type: vmess
     server: 158.173.246.98
     port: 11371
@@ -77,24 +77,18 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "203.143.19.137:5050"
-    type: http
-    server: 203.143.19.137
-    port: 5050
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LK"
     type: url-test
     proxies:
-      - "shadowsocks-2206938448"
       - "vless-2207670797"
-      - "vmess-2210624883"
-      - "vmess-2214169385"
+      - "vmess-2208845706"
+      - "vmess-2193746940"
+      - "vmess-2208845691"
+      - "shadowsocks-2206938448"
       - "vless-2207880595"
-      - "vmess-2195721792"
-      - "vmess-2170491527"
-      - "203.143.19.137:5050"
+      - "vmess-2170420168"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

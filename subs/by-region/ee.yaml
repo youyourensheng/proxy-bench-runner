@@ -1,16 +1,11 @@
-# 地区-EE | 6 nodes
+# 地区-EE | 8 nodes
 proxies:
-  - name: "🇪🇪"
+  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
     type: ss
     server: 158.173.197.18
     port: 19999
     # full params preserved via source subscription
-  - name: "@proxy_online_net"
-    type: ss
-    server: 158.173.197.9
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@VConfing"
+  - name: "[19532]"
     type: ss
     server: 5.253.176.70
     port: 19999
@@ -44,17 +39,40 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "🇪🇪 爱沙尼亚 | EST #2"
+    type: vless
+    server: 132.243.65.76
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    network: "xhttp"
+    tls: true
+    servername: "ee2.relaysurf.icu"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "🇪🇪 爱沙尼亚 | EST"
+    type: vless
+    server: 132.243.65.220
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    tls: true
+  - name: "45.12.28.164:1080"
+    type: http
+    server: 45.12.28.164
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "🇪🇪"
-      - "@proxy_online_net"
-      - "@VConfing"
+      - "ᴛᴇʟᴇɢʀᴀᴍ"
+      - "[19532]"
       - "丹麦 003"
       - "丹麦 005"
       - "捷克 018"
+      - "🇪🇪 爱沙尼亚 | EST #2"
+      - "🇪🇪 爱沙尼亚 | EST"
+      - "45.12.28.164:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

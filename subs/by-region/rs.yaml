@@ -1,4 +1,4 @@
-# 地区-RS | 19 nodes
+# 地区-RS | 21 nodes
 proxies:
   - name: "荷兰 003"
     type: trojan
@@ -109,25 +109,35 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "195.178.56.37:8080"
-    type: http
-    server: 195.178.56.37
-    port: 8080
-    # full params preserved via source subscription
-  - name: "87.250.63.90:8080"
-    type: http
-    server: 87.250.63.90
-    port: 8080
+  - name: "178.254.156.245:1080"
+    type: socks5
+    server: 178.254.156.245
+    port: 1080
     # full params preserved via source subscription
   - name: "82.117.211.42:8085"
     type: http
     server: 82.117.211.42
     port: 8085
     # full params preserved via source subscription
-  - name: "109.245.231.73:8192"
+  - name: "87.250.63.90:8080"
     type: http
-    server: 109.245.231.73
-    port: 8192
+    server: 87.250.63.90
+    port: 8080
+    # full params preserved via source subscription
+  - name: "82.117.212.234:5678"
+    type: http
+    server: 82.117.212.234
+    port: 5678
+    # full params preserved via source subscription
+  - name: "95.140.113.74:6666"
+    type: http
+    server: 95.140.113.74
+    port: 6666
+    # full params preserved via source subscription
+  - name: "109.111.242.134:6666"
+    type: http
+    server: 109.111.242.134
+    port: 6666
     # full params preserved via source subscription
   - name: "79.101.45.94:54037"
     type: http
@@ -165,10 +175,12 @@ proxy-groups:
       - "荷兰 048"
       - "荷兰 050"
       - "荷兰 052"
-      - "195.178.56.37:8080"
-      - "87.250.63.90:8080"
+      - "178.254.156.245:1080"
       - "82.117.211.42:8085"
-      - "109.245.231.73:8192"
+      - "87.250.63.90:8080"
+      - "82.117.212.234:5678"
+      - "95.140.113.74:6666"
+      - "109.111.242.134:6666"
       - "79.101.45.94:54037"
       - "87.250.63.90:80"
       - "92.42.248.130:8888"

@@ -9,9 +9,9 @@ proxies:
     tls: false
     skip-cert-verify: false
     udp: true
-  - name: "185.215.53.205:3629"
-    type: http
-    server: 185.215.53.205
+  - name: "37.186.66.36:3629"
+    type: socks5
+    server: 37.186.66.36
     port: 3629
     # full params preserved via source subscription
   - name: "195.250.92.58:8080"
@@ -19,9 +19,9 @@ proxies:
     server: 195.250.92.58
     port: 8080
     # full params preserved via source subscription
-  - name: "185.215.53.217:3629"
-    type: http
-    server: 185.215.53.217
+  - name: "81.16.9.222:3629"
+    type: socks5
+    server: 81.16.9.222
     port: 3629
     # full params preserved via source subscription
   - name: "81.89.220.11:3128"
@@ -35,9 +35,9 @@ proxy-groups:
     type: url-test
     proxies:
       - "乌克兰 008"
-      - "185.215.53.205:3629"
+      - "37.186.66.36:3629"
       - "195.250.92.58:8080"
-      - "185.215.53.217:3629"
+      - "81.16.9.222:3629"
       - "81.89.220.11:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300

@@ -1,5 +1,16 @@
-# 地区-LU | 5 nodes
+# 地区-LU | 8 nodes
 proxies:
+  - name: "vless-2171046756"
+    type: vless
+    server: 158.173.198.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "@bored_vpn"
     type: ss
     server: 158.173.198.9
@@ -44,16 +55,29 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
+  - name: "107.189.11.28:7443"
+    type: socks5
+    server: 107.189.11.28
+    port: 7443
+    # full params preserved via source subscription
+  - name: "107.189.11.28:8443"
+    type: socks5
+    server: 107.189.11.28
+    port: 8443
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LU"
     type: url-test
     proxies:
+      - "vless-2171046756"
       - "@bored_vpn"
       - "卢森堡 001"
       - "丹麦 002"
       - "丹麦 006"
       - "丹麦 007"
+      - "107.189.11.28:7443"
+      - "107.189.11.28:8443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

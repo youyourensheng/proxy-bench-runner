@@ -1,4 +1,4 @@
-# 地区-HU | 8 nodes
+# 地区-HU | 6 nodes
 proxies:
   - name: "匈牙利 002"
     type: vmess
@@ -20,10 +20,15 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "89.135.59.71:8090"
+  - name: "85.66.19.69:18080"
     type: http
-    server: 89.135.59.71
-    port: 8090
+    server: 85.66.19.69
+    port: 18080
+    # full params preserved via source subscription
+  - name: "91.82.46.156:56665"
+    type: socks5
+    server: 91.82.46.156
+    port: 56665
     # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
@@ -35,21 +40,6 @@ proxies:
     server: 94.21.216.125
     port: 9999
     # full params preserved via source subscription
-  - name: "91.82.46.156:56665"
-    type: socks5
-    server: 91.82.46.156
-    port: 56665
-    # full params preserved via source subscription
-  - name: "92.249.221.68:8080"
-    type: http
-    server: 92.249.221.68
-    port: 8080
-    # full params preserved via source subscription
-  - name: "80.98.239.126:1080"
-    type: socks5
-    server: 80.98.239.126
-    port: 1080
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-HU"
@@ -57,12 +47,10 @@ proxy-groups:
     proxies:
       - "匈牙利 002"
       - "匈牙利 004"
-      - "89.135.59.71:8090"
+      - "85.66.19.69:18080"
+      - "91.82.46.156:56665"
       - "85.238.74.91:8080"
       - "94.21.216.125:9999"
-      - "91.82.46.156:56665"
-      - "92.249.221.68:8080"
-      - "80.98.239.126:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

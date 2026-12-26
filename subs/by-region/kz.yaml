@@ -1,4 +1,4 @@
-# 地区-KZ | 14 nodes
+# 地区-KZ | 15 nodes
 proxies:
   - name: "罗马尼亚 001"
     type: vmess
@@ -28,35 +28,40 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "95.182.107.210:1080"
-    type: socks5
-    server: 95.182.107.210
-    port: 1080
+  - name: "82.115.62.140:81"
+    type: http
+    server: 82.115.62.140
+    port: 81
+    # full params preserved via source subscription
+  - name: "93.185.68.82:8080"
+    type: http
+    server: 93.185.68.82
+    port: 8080
     # full params preserved via source subscription
   - name: "46.8.252.17:8123"
     type: http
     server: 46.8.252.17
     port: 8123
     # full params preserved via source subscription
-  - name: "87.255.200.108:60080"
+  - name: "37.221.202.84:33333"
     type: http
-    server: 87.255.200.108
-    port: 60080
-    # full params preserved via source subscription
-  - name: "91.185.20.162:8080"
-    type: http
-    server: 91.185.20.162
-    port: 8080
+    server: 37.221.202.84
+    port: 33333
     # full params preserved via source subscription
   - name: "212.154.248.46:1080"
     type: socks5
     server: 212.154.248.46
     port: 1080
     # full params preserved via source subscription
-  - name: "109.248.213.98:1080"
+  - name: "31.169.30.214:1080"
     type: socks5
-    server: 109.248.213.98
+    server: 31.169.30.214
     port: 1080
+    # full params preserved via source subscription
+  - name: "87.255.200.108:60080"
+    type: http
+    server: 87.255.200.108
+    port: 60080
     # full params preserved via source subscription
   - name: "79.142.95.90:55443"
     type: http
@@ -91,12 +96,13 @@ proxy-groups:
       - "罗马尼亚 001"
       - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
-      - "95.182.107.210:1080"
+      - "82.115.62.140:81"
+      - "93.185.68.82:8080"
       - "46.8.252.17:8123"
-      - "87.255.200.108:60080"
-      - "91.185.20.162:8080"
+      - "37.221.202.84:33333"
       - "212.154.248.46:1080"
-      - "109.248.213.98:1080"
+      - "31.169.30.214:1080"
+      - "87.255.200.108:60080"
       - "79.142.95.90:55443"
       - "82.200.150.194:443"
       - "90.156.230.224:3128"
