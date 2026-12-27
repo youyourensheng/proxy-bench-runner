@@ -1,28 +1,38 @@
-# 地区-NE | 5 nodes
+# 地区-NE | 7 nodes
 proxies:
-  - name: "129.222.104.91:1080"
-    type: socks5
-    server: 129.222.104.91
-    port: 1080
+  - name: "154.127.83.187:3128"
+    type: http
+    server: 154.127.83.187
+    port: 3128
+    # full params preserved via source subscription
+  - name: "154.127.83.187:3129"
+    type: http
+    server: 154.127.83.187
+    port: 3129
     # full params preserved via source subscription
   - name: "129.222.104.124:1080"
-    type: http
+    type: socks5
     server: 129.222.104.124
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.28:1080"
-    type: socks5
-    server: 129.222.104.28
+  - name: "129.222.104.151:1080"
+    type: http
+    server: 129.222.104.151
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.120:1080"
+  - name: "129.222.104.137:1080"
     type: socks5
-    server: 129.222.104.120
+    server: 129.222.104.137
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.186:1080"
+  - name: "129.222.104.48:1080"
     type: socks5
-    server: 129.222.104.186
+    server: 129.222.104.48
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.24:1080"
+    type: socks5
+    server: 129.222.104.24
     port: 1080
     # full params preserved via source subscription
 
@@ -30,11 +40,13 @@ proxy-groups:
   - name: "地区-NE"
     type: url-test
     proxies:
-      - "129.222.104.91:1080"
+      - "154.127.83.187:3128"
+      - "154.127.83.187:3129"
       - "129.222.104.124:1080"
-      - "129.222.104.28:1080"
-      - "129.222.104.120:1080"
-      - "129.222.104.186:1080"
+      - "129.222.104.151:1080"
+      - "129.222.104.137:1080"
+      - "129.222.104.48:1080"
+      - "129.222.104.24:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

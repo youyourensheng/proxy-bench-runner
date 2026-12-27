@@ -1,13 +1,13 @@
-# 地区-MD | 8 nodes
+# 地区-MD | 7 nodes
 proxies:
   - name: "🇲🇩"
     type: ss
-    server: 158.173.196.82
+    server: 158.173.196.73
     port: 19999
     # full params preserved via source subscription
-  - name: "@ghand_sheken"
+  - name: "🇲🇩"
     type: ss
-    server: 158.173.196.73
+    server: 158.173.196.82
     port: 19999
     # full params preserved via source subscription
   - name: "乌克兰 001"
@@ -24,25 +24,20 @@ proxies:
     server: 89.28.81.217
     port: 8443
     # full params preserved via source subscription
-  - name: "46.55.3.113:1080"
-    type: socks5
-    server: 46.55.3.113
-    port: 1080
-    # full params preserved via source subscription
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
     port: 3128
     # full params preserved via source subscription
+  - name: "109.185.124.55:1080"
+    type: socks5
+    server: 109.185.124.55
+    port: 1080
+    # full params preserved via source subscription
   - name: "5.56.92.25:8090"
     type: http
     server: 5.56.92.25
     port: 8090
-    # full params preserved via source subscription
-  - name: "87.248.171.0:49650"
-    type: http
-    server: 87.248.171.0
-    port: 49650
     # full params preserved via source subscription
 
 proxy-groups:
@@ -50,13 +45,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇲🇩"
-      - "@ghand_sheken"
+      - "🇲🇩"
       - "乌克兰 001"
       - "89.28.81.217:8443"
-      - "46.55.3.113:1080"
       - "45.86.86.179:3128"
+      - "109.185.124.55:1080"
       - "5.56.92.25:8090"
-      - "87.248.171.0:49650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

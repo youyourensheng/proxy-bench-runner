@@ -1,13 +1,20 @@
-# 地区-AU | 21 nodes
+# 地区-AU | 18 nodes
 proxies:
-  - name: "shadowsocks-2182187236"
+  - name: "shadowsocks-2169848534"
     type: ss
-    server: 158.173.18.9
+    server: 158.173.18.209
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "vmess-2205849310"
+  - name: "vless-2232992295"
+    type: vless
+    server: 203.57.51.177
+    port: 8443
+    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
+    network: "ws"
+    udp: true
+  - name: "vmess-2201543865"
     type: vmess
     server: 158.173.18.8
     port: 1270
@@ -16,9 +23,10 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: true
-    skip-cert-verify: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: false
     udp: true
-  - name: "vmess-2199366404"
+  - name: "vmess-2200519378"
     type: vmess
     server: 158.173.18.208
     port: 1270
@@ -27,6 +35,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: true
+    servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
   - name: "🇦🇺139754"
@@ -38,6 +47,11 @@ proxies:
     type: ss
     server: 13.211.199.210
     port: 18173
+    # full params preserved via source subscription
+  - name: "@filembad"
+    type: ss
+    server: 158.173.18.9
+    port: 19999
     # full params preserved via source subscription
   - name: "澳大利亚 001"
     type: vmess
@@ -51,69 +65,30 @@ proxies:
     servername: "usbk.cfip.top"
     skip-cert-verify: true
     udp: true
-  - name: "🇦🇺[www.v2nodes.com] ss-AU-1625..."
-    type: ss
-    server: 158.173.18.209
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇦🇺 澳大利亚 | AUS"
-    type: vless
-    server: 203.57.51.177
-    port: 8443
-    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
-    network: "ws"
-    tls: false
-    udp: true
-  - name: "16.26.208.68:18962"
+  - name: "210.8.69.106:808"
     type: http
-    server: 16.26.208.68
-    port: 18962
+    server: 210.8.69.106
+    port: 808
     # full params preserved via source subscription
-  - name: "16.26.208.68:46798"
+  - name: "4.195.16.140:80"
     type: http
-    server: 16.26.208.68
-    port: 46798
+    server: 4.195.16.140
+    port: 80
     # full params preserved via source subscription
-  - name: "16.26.208.68:34604"
+  - name: "159.196.182.72:8080"
     type: http
-    server: 16.26.208.68
-    port: 34604
-    # full params preserved via source subscription
-  - name: "16.26.208.68:44758"
-    type: http
-    server: 16.26.208.68
-    port: 44758
-    # full params preserved via source subscription
-  - name: "16.26.208.68:10228"
-    type: http
-    server: 16.26.208.68
-    port: 10228
+    server: 159.196.182.72
+    port: 8080
     # full params preserved via source subscription
   - name: "114.111.151.41:80"
     type: http
     server: 114.111.151.41
     port: 80
     # full params preserved via source subscription
-  - name: "38.9.2.64:8080"
+  - name: "3.106.217.241:3128"
     type: http
-    server: 38.9.2.64
-    port: 8080
-    # full params preserved via source subscription
-  - name: "210.8.69.106:808"
-    type: http
-    server: 210.8.69.106
-    port: 808
-    # full params preserved via source subscription
-  - name: "13.239.253.213:30856"
-    type: http
-    server: 13.239.253.213
-    port: 30856
-    # full params preserved via source subscription
-  - name: "4.195.16.140:80"
-    type: http
-    server: 4.195.16.140
-    port: 80
+    server: 3.106.217.241
+    port: 3128
     # full params preserved via source subscription
   - name: "152.67.99.80:80"
     type: http
@@ -125,37 +100,44 @@ proxies:
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
-  - name: "103.83.19.126:80"
+  - name: "180.181.215.232:3129"
     type: http
-    server: 103.83.19.126
-    port: 80
+    server: 180.181.215.232
+    port: 3129
+    # full params preserved via source subscription
+  - name: "103.248.47.230:1080"
+    type: socks5
+    server: 103.248.47.230
+    port: 1080
+    # full params preserved via source subscription
+  - name: "154.26.154.47:1080"
+    type: http
+    server: 154.26.154.47
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
-      - "shadowsocks-2182187236"
-      - "vmess-2205849310"
-      - "vmess-2199366404"
+      - "shadowsocks-2169848534"
+      - "vless-2232992295"
+      - "vmess-2201543865"
+      - "vmess-2200519378"
       - "🇦🇺139754"
       - "🇦🇺"
+      - "@filembad"
       - "澳大利亚 001"
-      - "🇦🇺[www.v2nodes.com] ss-AU-1625..."
-      - "🇦🇺 澳大利亚 | AUS"
-      - "16.26.208.68:18962"
-      - "16.26.208.68:46798"
-      - "16.26.208.68:34604"
-      - "16.26.208.68:44758"
-      - "16.26.208.68:10228"
-      - "114.111.151.41:80"
-      - "38.9.2.64:8080"
       - "210.8.69.106:808"
-      - "13.239.253.213:30856"
       - "4.195.16.140:80"
+      - "159.196.182.72:8080"
+      - "114.111.151.41:80"
+      - "3.106.217.241:3128"
       - "152.67.99.80:80"
       - "172.105.166.114:31282"
-      - "103.83.19.126:80"
+      - "180.181.215.232:3129"
+      - "103.248.47.230:1080"
+      - "154.26.154.47:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
