@@ -1,4 +1,4 @@
-# 地区-KG | 6 nodes
+# 地区-KG | 8 nodes
 proxies:
   - name: "吉尔吉斯斯坦 001"
     type: vmess
@@ -10,9 +10,19 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "212.112.106.79:3128"
+  - name: "178.217.168.164:55443"
     type: http
-    server: 212.112.106.79
+    server: 178.217.168.164
+    port: 55443
+    # full params preserved via source subscription
+  - name: "212.112.106.210:3128"
+    type: http
+    server: 212.112.106.210
+    port: 3128
+    # full params preserved via source subscription
+  - name: "212.112.98.248:3128"
+    type: http
+    server: 212.112.98.248
     port: 3128
     # full params preserved via source subscription
   - name: "212.112.127.20:8080"
@@ -20,19 +30,19 @@ proxies:
     server: 212.112.127.20
     port: 8080
     # full params preserved via source subscription
-  - name: "212.112.106.210:1080"
+  - name: "212.112.113.99:1080"
     type: socks5
-    server: 212.112.106.210
+    server: 212.112.113.99
     port: 1080
     # full params preserved via source subscription
-  - name: "212.112.106.79:3129"
-    type: http
-    server: 212.112.106.79
-    port: 3129
-    # full params preserved via source subscription
-  - name: "212.112.106.79:1080"
+  - name: "212.112.115.211:1080"
     type: socks5
-    server: 212.112.106.79
+    server: 212.112.115.211
+    port: 1080
+    # full params preserved via source subscription
+  - name: "85.113.29.186:1080"
+    type: socks5
+    server: 85.113.29.186
     port: 1080
     # full params preserved via source subscription
 
@@ -41,11 +51,13 @@ proxy-groups:
     type: url-test
     proxies:
       - "吉尔吉斯斯坦 001"
-      - "212.112.106.79:3128"
+      - "178.217.168.164:55443"
+      - "212.112.106.210:3128"
+      - "212.112.98.248:3128"
       - "212.112.127.20:8080"
-      - "212.112.106.210:1080"
-      - "212.112.106.79:3129"
-      - "212.112.106.79:1080"
+      - "212.112.113.99:1080"
+      - "212.112.115.211:1080"
+      - "85.113.29.186:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

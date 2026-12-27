@@ -1,14 +1,14 @@
 # 地区-BO | 7 nodes
 proxies:
+  - name: "190.181.29.186:80"
+    type: http
+    server: 190.181.29.186
+    port: 80
+    # full params preserved via source subscription
   - name: "181.115.207.115:1080"
     type: socks5
     server: 181.115.207.115
     port: 1080
-    # full params preserved via source subscription
-  - name: "190.104.8.142:14888"
-    type: socks5
-    server: 190.104.8.142
-    port: 14888
     # full params preserved via source subscription
   - name: "190.181.28.186:999"
     type: http
@@ -25,28 +25,28 @@ proxies:
     server: 190.186.237.103
     port: 80
     # full params preserved via source subscription
-  - name: "181.115.207.114:1080"
-    type: socks5
-    server: 181.115.207.114
-    port: 1080
-    # full params preserved via source subscription
-  - name: "201.222.76.34:999"
+  - name: "186.121.214.210:32650"
     type: http
-    server: 201.222.76.34
-    port: 999
+    server: 186.121.214.210
+    port: 32650
+    # full params preserved via source subscription
+  - name: "190.104.20.82:8080"
+    type: http
+    server: 190.104.20.82
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BO"
     type: url-test
     proxies:
+      - "190.181.29.186:80"
       - "181.115.207.115:1080"
-      - "190.104.8.142:14888"
       - "190.181.28.186:999"
       - "190.186.18.161:999"
       - "190.186.237.103:80"
-      - "181.115.207.114:1080"
-      - "201.222.76.34:999"
+      - "186.121.214.210:32650"
+      - "190.104.20.82:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

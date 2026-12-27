@@ -1,5 +1,10 @@
-# 地区-SE | 15 nodes
+# 地区-SE | 17 nodes
 proxies:
+  - name: "🇸🇪"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
     server: 151.247.88.27
@@ -7,7 +12,12 @@ proxies:
     # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
-    server: 45.159.13.9
+    server: 151.247.88.63
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇸🇪"
+    type: ss
+    server: 151.247.88.9
     port: 19999
     # full params preserved via source subscription
   - name: "🇸🇪"
@@ -20,14 +30,9 @@ proxies:
     server: 151.247.88.18
     port: 19999
     # full params preserved via source subscription
-  - name: "🔰"
+  - name: "[19539]"
     type: ss
-    server: 151.247.88.63
-    port: 19999
-    # full params preserved via source subscription
-  - name: "[26339]"
-    type: ss
-    server: 45.159.13.18
+    server: 45.159.13.9
     port: 19999
     # full params preserved via source subscription
   - name: "@daredevill_404"
@@ -35,45 +40,61 @@ proxies:
     server: 172.238.244.13
     port: 17000
     # full params preserved via source subscription
-  - name: "147.45.72.17:3128"
+  - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #1"
+    type: vless
+    server: 138.124.86.230
+    port: 48115
+    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
+    network: "grpc"
+    tls: true
+    servername: "138-124-86-230.sslip.io"
+    client-fingerprint: "firefox"
+  - name: "SE_speednode_0124"
     type: http
-    server: 147.45.72.17
+    server: 77.221.136.60
+    port: 8443
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "🇵🇱 波兰 | POL 2"
+    type: vless
+    server: 82.41.162.158
+    port: 443
+    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
+    network: "xhttp"
+    tls: true
+    servername: "5852aax.pl7.fernpath.top"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "188.150.229.60:5678"
+    type: socks5
+    server: 188.150.229.60
+    port: 5678
+    # full params preserved via source subscription
+  - name: "176.74.192.44:24822"
+    type: http
+    server: 176.74.192.44
+    port: 24822
+    # full params preserved via source subscription
+  - name: "194.154.31.227:3128"
+    type: http
+    server: 194.154.31.227
     port: 3128
-    # full params preserved via source subscription
-  - name: "194.14.207.87:8001"
-    type: http
-    server: 194.14.207.87
-    port: 8001
-    # full params preserved via source subscription
-  - name: "46.59.120.87:81"
-    type: http
-    server: 46.59.120.87
-    port: 81
-    # full params preserved via source subscription
-  - name: "147.45.72.17:3129"
-    type: http
-    server: 147.45.72.17
-    port: 3129
-    # full params preserved via source subscription
-  - name: "194.14.207.87:80"
-    type: http
-    server: 194.14.207.87
-    port: 80
     # full params preserved via source subscription
   - name: "176.74.197.163:36918"
     type: http
     server: 176.74.197.163
     port: 36918
     # full params preserved via source subscription
+  - name: "213.165.46.180:1080"
+    type: socks5
+    server: 213.165.46.180
+    port: 1080
+    # full params preserved via source subscription
   - name: "185.6.9.176:8072"
     type: http
     server: 185.6.9.176
     port: 8072
-    # full params preserved via source subscription
-  - name: "176.74.192.44:24822"
-    type: http
-    server: 176.74.192.44
-    port: 24822
     # full params preserved via source subscription
 
 proxy-groups:
@@ -83,18 +104,20 @@ proxy-groups:
       - "🇸🇪"
       - "🇸🇪"
       - "🇸🇪"
+      - "🇸🇪"
+      - "🇸🇪"
       - "@OutlineReleasedKey"
-      - "🔰"
-      - "[26339]"
+      - "[19539]"
       - "@daredevill_404"
-      - "147.45.72.17:3128"
-      - "194.14.207.87:8001"
-      - "46.59.120.87:81"
-      - "147.45.72.17:3129"
-      - "194.14.207.87:80"
-      - "176.74.197.163:36918"
-      - "185.6.9.176:8072"
+      - "🇸🇪[www.v2nodes.com] vless-SE-1... #1"
+      - "SE_speednode_0124"
+      - "🇵🇱 波兰 | POL 2"
+      - "188.150.229.60:5678"
       - "176.74.192.44:24822"
+      - "194.154.31.227:3128"
+      - "176.74.197.163:36918"
+      - "213.165.46.180:1080"
+      - "185.6.9.176:8072"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

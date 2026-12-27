@@ -1,24 +1,16 @@
-# 地区-IE | 79 nodes
+# 地区-IE | 88 nodes
 proxies:
-  - name: "shadowsocks-2205942980"
-    type: ss
-    server: 185.204.92.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "vmess-2193957567"
-    type: vmess
-    server: 185.204.92.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
+  - name: "vless-2181350969"
+    type: vless
+    server: 185.204.92.16
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
     udp: true
+    client-fingerprint: "chrome"
   - name: "vless-2180369046"
     type: vless
     server: 185.204.92.7
@@ -42,7 +34,7 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "vmess-2176374869"
+  - name: "vmess-2178360074"
     type: vmess
     server: 185.204.92.17
     port: 1270
@@ -53,6 +45,18 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: false
+    udp: true
+  - name: "vmess-2193957567"
+    type: vmess
+    server: 185.204.92.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
     udp: true
   - name: "@vmesskhodam"
     type: ss
@@ -129,7 +133,7 @@ proxies:
     server: 54.247.42.13
     port: 443
     # full params preserved via source subscription
-  - name: "@ConfigV2RayNG"
+  - name: "@meliproxyy"
     type: ss
     server: 54.217.41.216
     port: 443
@@ -184,9 +188,19 @@ proxies:
     server: 52.214.195.7
     port: 443
     # full params preserved via source subscription
+  - name: "🇮🇪251803"
+    type: ss
+    server: 54.76.32.111
+    port: 443
+    # full params preserved via source subscription
   - name: "@V2rayNGVPN"
     type: ss
     server: 54.246.74.109
+    port: 443
+    # full params preserved via source subscription
+  - name: "@monix_shop8"
+    type: ss
+    server: 54.247.204.119
     port: 443
     # full params preserved via source subscription
   - name: "@VPsave"
@@ -197,6 +211,11 @@ proxies:
   - name: "@Nexus_Panell"
     type: ss
     server: 108.130.99.113
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇮🇪251809"
+    type: ss
+    server: 52.49.158.194
     port: 443
     # full params preserved via source subscription
   - name: "@monix_shop8"
@@ -234,6 +253,11 @@ proxies:
     server: 18.202.245.19
     port: 443
     # full params preserved via source subscription
+  - name: "🇮🇪251798"
+    type: ss
+    server: 3.250.129.76
+    port: 443
+    # full params preserved via source subscription
   - name: "@V2ray_Alpha🚑"
     type: ss
     server: 54.195.132.67
@@ -269,7 +293,7 @@ proxies:
     server: 3.250.33.239
     port: 443
     # full params preserved via source subscription
-  - name: "@filembad"
+  - name: "14149@proxy_online_net"
     type: ss
     server: 34.246.183.234
     port: 443
@@ -304,9 +328,19 @@ proxies:
     server: 34.241.244.177
     port: 443
     # full params preserved via source subscription
+  - name: "🇮🇪251812"
+    type: ss
+    server: 34.247.184.34
+    port: 443
+    # full params preserved via source subscription
   - name: "@monix_shop8"
     type: ss
     server: 34.251.124.161
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇮🇪251810"
+    type: ss
+    server: 34.245.145.19
     port: 443
     # full params preserved via source subscription
   - name: "@VPsave"
@@ -317,6 +351,11 @@ proxies:
   - name: "Telegram"
     type: ss
     server: 54.246.24.35
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇮🇪251800"
+    type: ss
+    server: 3.250.34.76
     port: 443
     # full params preserved via source subscription
   - name: "@ICV2RAY"
@@ -354,7 +393,7 @@ proxies:
     server: 34.244.181.74
     port: 443
     # full params preserved via source subscription
-  - name: "@vpnsal"
+  - name: "@monix_shop8"
     type: ss
     server: 108.130.109.144
     port: 443
@@ -367,6 +406,11 @@ proxies:
   - name: "🇩🇪25@shadowsockskeys"
     type: ss
     server: 108.132.9.181
+    port: 443
+    # full params preserved via source subscription
+  - name: "🇮🇪251806"
+    type: ss
+    server: 54.246.249.138
     port: 443
     # full params preserved via source subscription
   - name: "@V2rayLs"
@@ -414,26 +458,31 @@ proxies:
     server: 94.245.92.85
     port: 443
     # full params preserved via source subscription
-  - name: "63.32.199.205:3128"
-    type: http
-    server: 63.32.199.205
-    port: 3128
+  - name: "@V2ray_confiig"
+    type: ss
+    server: 185.204.92.9
+    port: 19999
     # full params preserved via source subscription
   - name: "45.94.73.133:8080"
     type: http
     server: 45.94.73.133
     port: 8080
     # full params preserved via source subscription
+  - name: "137.135.187.185:80"
+    type: http
+    server: 137.135.187.185
+    port: 80
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IE"
     type: url-test
     proxies:
-      - "shadowsocks-2205942980"
-      - "vmess-2193957567"
+      - "vless-2181350969"
       - "vless-2180369046"
       - "vmess-2182429448"
-      - "vmess-2176374869"
+      - "vmess-2178360074"
+      - "vmess-2193957567"
       - "@vmesskhodam"
       - "14146@proxy_online_net"
       - "@mehrosaboran"
@@ -449,7 +498,7 @@ proxy-groups:
       - "@ghand_sheken"
       - "@monix_shop8"
       - "@ghand_sheken"
-      - "@ConfigV2RayNG"
+      - "@meliproxyy"
       - "14140@proxy_online_net"
       - "@Selinc"
       - "@V2ray_Alpha🌫️"
@@ -460,9 +509,12 @@ proxy-groups:
       - "@monix_shop8"
       - "@V2ray_confiig"
       - "14137@proxy_online_net"
+      - "🇮🇪251803"
       - "@V2rayNGVPN"
+      - "@monix_shop8"
       - "@VPsave"
       - "@Nexus_Panell"
+      - "🇮🇪251809"
       - "@monix_shop8"
       - "14147@proxy_online_net"
       - "🇮🇪"
@@ -470,6 +522,7 @@ proxy-groups:
       - "@V2rayNGVPN"
       - "@meliproxyy"
       - "@monix_shop8"
+      - "🇮🇪251798"
       - "@V2ray_Alpha🚑"
       - "🇩🇪26@shadowsockskeys"
       - "@monix_shop8"
@@ -477,16 +530,19 @@ proxy-groups:
       - "@vmesskhodam"
       - "@hex_proxy"
       - "@ICV2RAY"
-      - "@filembad"
+      - "14149@proxy_online_net"
       - "@V2rayNPVTConfig"
       - "@meliproxyy"
       - "@V2ray_confiig"
       - "🇩🇪17"
       - "Telegram"
       - "@mehrosaboran"
+      - "🇮🇪251812"
       - "@monix_shop8"
+      - "🇮🇪251810"
       - "@VPsave"
       - "Telegram"
+      - "🇮🇪251800"
       - "@ICV2RAY"
       - "14138@proxy_online_net"
       - "@monix_shop8"
@@ -494,9 +550,10 @@ proxy-groups:
       - "14139@proxy_online_net"
       - "@ICV2RAY"
       - "@monix_shop8"
-      - "@vpnsal"
+      - "@monix_shop8"
       - "@monix_shop8"
       - "🇩🇪25@shadowsockskeys"
+      - "🇮🇪251806"
       - "@V2rayLs"
       - "@ghand_sheken"
       - "@V2ray_confiig"
@@ -506,8 +563,9 @@ proxy-groups:
       - "🔺@DemonVpn🔻"
       - "@V2rayLs"
       - "@confiig_hub"
-      - "63.32.199.205:3128"
+      - "@V2ray_confiig"
       - "45.94.73.133:8080"
+      - "137.135.187.185:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

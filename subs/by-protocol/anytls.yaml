@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 6 nodes
+# 协议-AnyTLS | 7 nodes
 proxies:
   - name: "🇹🇼 台湾2|@ripaojiedian"
     type: anytls
@@ -53,6 +53,14 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
+  - name: "🇫🇷 法国 | FRA 2"
+    type: anytls
+    server: jx-1.44661573.xyz
+    port: 64082
+    password: "9f2f602f-19f2-4ee9-bd5a-f9038594148d"
+    sni: "9527app.site"
+    skip-cert-verify: true
+    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -64,6 +72,7 @@ proxy-groups:
       - "🇭🇰 香港3|@ripaojiedian"
       - "🇰🇷 韩国|@ripaojiedian"
       - "🇭🇰 香港2|@ripaojiedian"
+      - "🇫🇷 法国 | FRA 2"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

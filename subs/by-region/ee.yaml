@@ -1,16 +1,21 @@
-# 地区-EE | 5 nodes
+# 地区-EE | 7 nodes
 proxies:
-  - name: "🇪🇪"
+  - name: "@proxy_online_net"
     type: ss
     server: 158.173.197.18
     port: 19999
     # full params preserved via source subscription
-  - name: "[19532]"
+  - name: "@proxy_online_net"
+    type: ss
+    server: 158.173.197.9
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@mehrosaboran"
     type: ss
     server: 5.253.176.70
     port: 19999
     # full params preserved via source subscription
-  - name: "🇪🇪 爱沙尼亚 | EST #2"
+  - name: "🇪🇪 爱沙尼亚 | EST"
     type: vless
     server: 132.243.65.76
     port: 8443
@@ -20,27 +25,39 @@ proxies:
     servername: "ee2.relaysurf.icu"
     udp: true
     client-fingerprint: "firefox"
-  - name: "🇪🇪 爱沙尼亚 | EST"
+  - name: "ProxyPool | 🇪🇪 爱沙尼亚 | EST"
     type: vless
     server: 132.243.65.220
     port: 8443
     uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
     tls: true
-  - name: "185.157.111.3:5678"
-    type: socks5
-    server: 185.157.111.3
-    port: 5678
+  - name: "🇵🇱 波兰 | POL 3"
+    type: vless
+    server: 79.182.72.100
+    port: 443
+    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
+    network: "xhttp"
+    tls: true
+    servername: "5852aax.pl7.fernpath.top"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "72.10.173.106:8118"
+    type: http
+    server: 72.10.173.106
+    port: 8118
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "🇪🇪"
-      - "[19532]"
-      - "🇪🇪 爱沙尼亚 | EST #2"
+      - "@proxy_online_net"
+      - "@proxy_online_net"
+      - "@mehrosaboran"
       - "🇪🇪 爱沙尼亚 | EST"
-      - "185.157.111.3:5678"
+      - "ProxyPool | 🇪🇪 爱沙尼亚 | EST"
+      - "🇵🇱 波兰 | POL 3"
+      - "72.10.173.106:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

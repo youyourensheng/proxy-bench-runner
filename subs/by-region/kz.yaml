@@ -1,4 +1,4 @@
-# 地区-KZ | 13 nodes
+# 地区-KZ | 9 nodes
 proxies:
   - name: "哈萨克斯坦 001"
     type: vmess
@@ -19,59 +19,48 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "194.58.42.182:3128"
+  - name: "🇰🇿 哈萨克斯坦 | KAZ"
+    type: vmess
+    server: 89.44.193.52
+    port: 443
+    cipher: "auto"
+    uuid: "34417210-fdd7-4168-f99f-9b68e8874a7d"
+    alterId: "0"
+    tls: true
+  - name: "🇰🇿 哈萨克斯坦 | KAZ 2"
+    type: vless
+    server: 2.27.130.64
+    port: 443
+    uuid: "2a33b816-991a-4a10-8dd4-d570758dc484"
+    network: "tcp"
+    tls: true
+    servername: "kz.pink-service.ru"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "82.115.62.140:81"
     type: http
-    server: 194.58.42.182
-    port: 3128
+    server: 82.115.62.140
+    port: 81
+    # full params preserved via source subscription
+  - name: "91.229.151.118:8080"
+    type: http
+    server: 91.229.151.118
+    port: 8080
     # full params preserved via source subscription
   - name: "87.255.200.108:60080"
     type: http
     server: 87.255.200.108
     port: 60080
     # full params preserved via source subscription
-  - name: "85.198.91.145:1081"
-    type: http
-    server: 85.198.91.145
-    port: 1081
-    # full params preserved via source subscription
-  - name: "89.40.233.13:1080"
-    type: http
-    server: 89.40.233.13
-    port: 1080
-    # full params preserved via source subscription
-  - name: "88.204.134.234:1080"
-    type: http
-    server: 88.204.134.234
-    port: 1080
-    # full params preserved via source subscription
-  - name: "188.0.153.235:1080"
+  - name: "37.208.45.30:1080"
     type: socks5
-    server: 188.0.153.235
+    server: 37.208.45.30
     port: 1080
     # full params preserved via source subscription
-  - name: "93.185.74.214:8088"
+  - name: "89.218.175.84:8080"
     type: http
-    server: 93.185.74.214
-    port: 8088
-    # full params preserved via source subscription
-  - name: "82.200.150.194:443"
-    type: http
-    server: 82.200.150.194
-    port: 443
-    # full params preserved via source subscription
-  - name: "90.156.230.224:3128"
-    type: http
-    server: 90.156.230.224
-    port: 3128
-    # full params preserved via source subscription
-  - name: "95.56.254.139:3128"
-    type: http
-    server: 95.56.254.139
-    port: 3128
-    # full params preserved via source subscription
-  - name: "95.57.216.118:8080"
-    type: http
-    server: 95.57.216.118
+    server: 89.218.175.84
     port: 8080
     # full params preserved via source subscription
 
@@ -81,17 +70,13 @@ proxy-groups:
     proxies:
       - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
-      - "194.58.42.182:3128"
+      - "🇰🇿 哈萨克斯坦 | KAZ"
+      - "🇰🇿 哈萨克斯坦 | KAZ 2"
+      - "82.115.62.140:81"
+      - "91.229.151.118:8080"
       - "87.255.200.108:60080"
-      - "85.198.91.145:1081"
-      - "89.40.233.13:1080"
-      - "88.204.134.234:1080"
-      - "188.0.153.235:1080"
-      - "93.185.74.214:8088"
-      - "82.200.150.194:443"
-      - "90.156.230.224:3128"
-      - "95.56.254.139:3128"
-      - "95.57.216.118:8080"
+      - "37.208.45.30:1080"
+      - "89.218.175.84:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

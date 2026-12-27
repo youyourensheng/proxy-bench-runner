@@ -1,50 +1,44 @@
-# 地区-IL | 9 nodes
+# 地区-IL | 7 nodes
 proxies:
+  - name: "🇮🇱"
+    type: ss
+    server: 79.176.255.18
+    port: 19999
+    # full params preserved via source subscription
   - name: "🇮🇱"
     type: ss
     server: 79.176.255.9
     port: 19999
     # full params preserved via source subscription
-  - name: "🇮🇱[www.v2nodes.com] ss-IL-1626..."
-    type: ss
-    server: 79.176.255.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "51.17.99.135:18643"
+  - name: "ProxyPool | 🇵🇱 波兰 | POL"
+    type: vless
+    server: 109.66.98.170
+    port: 443
+    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
+    network: "tcp"
+    tls: true
+    servername: "6bab49t.pl4.fernpath.top"
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "51.85.44.162:50324"
     type: http
-    server: 51.17.99.135
-    port: 18643
+    server: 51.85.44.162
+    port: 50324
     # full params preserved via source subscription
-  - name: "51.17.99.135:9191"
+  - name: "51.85.44.162:56868"
     type: http
-    server: 51.17.99.135
-    port: 9191
+    server: 51.85.44.162
+    port: 56868
     # full params preserved via source subscription
-  - name: "51.17.99.116:56998"
+  - name: "51.85.44.162:17561"
     type: http
-    server: 51.17.99.116
-    port: 56998
+    server: 51.85.44.162
+    port: 17561
     # full params preserved via source subscription
-  - name: "51.17.99.116:49127"
+  - name: "147.236.181.86:50009"
     type: http
-    server: 51.17.99.116
-    port: 49127
-    # full params preserved via source subscription
-  - name: "51.17.99.135:43512"
-    type: http
-    server: 51.17.99.135
-    port: 43512
-    # full params preserved via source subscription
-  - name: "45.130.99.42:8080"
-    type: http
-    server: 45.130.99.42
-    port: 8080
-    # full params preserved via source subscription
-  - name: "62.219.20.3:8111"
-    type: http
-    server: 62.219.20.3
-    port: 8111
+    server: 147.236.181.86
+    port: 50009
     # full params preserved via source subscription
 
 proxy-groups:
@@ -52,14 +46,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "🇮🇱"
-      - "🇮🇱[www.v2nodes.com] ss-IL-1626..."
-      - "51.17.99.135:18643"
-      - "51.17.99.135:9191"
-      - "51.17.99.116:56998"
-      - "51.17.99.116:49127"
-      - "51.17.99.135:43512"
-      - "45.130.99.42:8080"
-      - "62.219.20.3:8111"
+      - "🇮🇱"
+      - "ProxyPool | 🇵🇱 波兰 | POL"
+      - "51.85.44.162:50324"
+      - "51.85.44.162:56868"
+      - "51.85.44.162:17561"
+      - "147.236.181.86:50009"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

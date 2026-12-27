@@ -1,4 +1,4 @@
-# 地区-IT | 28 nodes
+# 地区-IT | 34 nodes
 proxies:
   - name: "未知 SS-01 | free-nodes"
     type: ss
@@ -25,6 +25,13 @@ proxies:
     server: 202.50.253.90
     port: 19999
     # full params preserved via source subscription
+  - name: "shadowsocks-2199003688"
+    type: ss
+    server: 202.50.253.101
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "@EXPRESSVPN_420-New⁵"
     type: ss
     server: 57.131.21.102
@@ -58,6 +65,11 @@ proxies:
   - name: "🇮🇹02"
     type: ss
     server: 91.201.65.122
+    port: 9074
+    # full params preserved via source subscription
+  - name: "🇮🇹01"
+    type: ss
+    server: 91.201.65.122
     port: 9039
     # full params preserved via source subscription
   - name: "ss-185.164.175.81"
@@ -75,6 +87,11 @@ proxies:
     server: 202.50.253.144
     port: 2999
     # full params preserved via source subscription
+  - name: "🇮🇹"
+    type: ss
+    server: 202.50.253.36
+    port: 2999
+    # full params preserved via source subscription
   - name: "@V2raySaman"
     type: ss
     server: 202.50.253.20
@@ -90,20 +107,56 @@ proxies:
     server: 81.22.36.18
     port: 19999
     # full params preserved via source subscription
+  - name: "🇮🇹"
+    type: ss
+    server: 57.131.27.21
+    port: 8388
+    # full params preserved via source subscription
+  - name: "🇮🇹IT_1|3.3MB/s"
+    type: vmess
+    server: 202.50.253.69
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "❓Other_1|1.0MB/s"
+    type: socks5
+    server: 69.16.157.244
+    port: 1080
+    password: "JdFlrZhqHP"
+  - name: "46.21.186.252:1080"
+    type: socks5
+    server: 46.21.186.252
+    port: 1080
+    # full params preserved via source subscription
   - name: "77.242.177.57:3128"
     type: http
     server: 77.242.177.57
     port: 3128
     # full params preserved via source subscription
-  - name: "84.8.248.36:3128"
+  - name: "93.55.126.190:8080"
     type: http
-    server: 84.8.248.36
-    port: 3128
+    server: 93.55.126.190
+    port: 8080
     # full params preserved via source subscription
-  - name: "185.191.106.0:8081"
+  - name: "149.86.206.27:8080"
     type: http
-    server: 185.191.106.0
-    port: 8081
+    server: 149.86.206.27
+    port: 8080
+    # full params preserved via source subscription
+  - name: "79.59.124.55:8080"
+    type: http
+    server: 79.59.124.55
+    port: 8080
+    # full params preserved via source subscription
+  - name: "149.86.203.217:8080"
+    type: http
+    server: 149.86.203.217
+    port: 8080
     # full params preserved via source subscription
   - name: "213.82.87.21:443"
     type: http
@@ -115,29 +168,14 @@ proxies:
     server: 77.89.35.50
     port: 8080
     # full params preserved via source subscription
-  - name: "185.8.148.81:8085"
-    type: http
-    server: 185.8.148.81
-    port: 8085
-    # full params preserved via source subscription
-  - name: "5.133.99.199:1080"
+  - name: "80.68.183.166:1080"
     type: socks5
-    server: 5.133.99.199
+    server: 80.68.183.166
     port: 1080
     # full params preserved via source subscription
-  - name: "45.87.184.55:8080"
+  - name: "151.22.181.229:8080"
     type: http
-    server: 45.87.184.55
-    port: 8080
-    # full params preserved via source subscription
-  - name: "93.41.142.213:8080"
-    type: http
-    server: 93.41.142.213
-    port: 8080
-    # full params preserved via source subscription
-  - name: "94.198.215.22:8080"
-    type: http
-    server: 94.198.215.22
+    server: 151.22.181.229
     port: 8080
     # full params preserved via source subscription
 
@@ -150,6 +188,7 @@ proxy-groups:
       - "未知 SS-05 | free-nodes"
       - "未知 SS-06 | free-nodes"
       - "未知 SS-07 | free-nodes"
+      - "shadowsocks-2199003688"
       - "@EXPRESSVPN_420-New⁵"
       - "🇮🇹02"
       - "🇮🇹02"
@@ -157,22 +196,27 @@ proxy-groups:
       - "🇮🇹03"
       - "🇮🇹02"
       - "🇮🇹02"
+      - "🇮🇹01"
       - "ss-185.164.175.81"
       - "🇮🇹"
       - "@proxy_online_net"
+      - "🇮🇹"
       - "@V2raySaman"
       - "@OutlineReleasedKey"
       - "@VConfing"
+      - "🇮🇹"
+      - "🇮🇹IT_1|3.3MB/s"
+      - "❓Other_1|1.0MB/s"
+      - "46.21.186.252:1080"
       - "77.242.177.57:3128"
-      - "84.8.248.36:3128"
-      - "185.191.106.0:8081"
+      - "93.55.126.190:8080"
+      - "149.86.206.27:8080"
+      - "79.59.124.55:8080"
+      - "149.86.203.217:8080"
       - "213.82.87.21:443"
       - "77.89.35.50:8080"
-      - "185.8.148.81:8085"
-      - "5.133.99.199:1080"
-      - "45.87.184.55:8080"
-      - "93.41.142.213:8080"
-      - "94.198.215.22:8080"
+      - "80.68.183.166:1080"
+      - "151.22.181.229:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

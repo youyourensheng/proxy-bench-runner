@@ -1,41 +1,40 @@
-# 地区-AE | 8 nodes
+# 地区-AE | 7 nodes
 proxies:
-  - name: "vless-1827153402"
+  - name: "🇦🇪[www.v2nodes.com] vless-AE-1..."
     type: vless
     server: 95.174.68.188
     port: 14430
     uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
     network: "ws"
-    udp: true
-  - name: "47.91.110.148:1266"
-    type: socks5
-    server: 47.91.110.148
-    port: 1266
-    # full params preserved via source subscription
-  - name: "47.91.110.148:9090"
-    type: socks5
-    server: 47.91.110.148
-    port: 9090
-    # full params preserved via source subscription
-  - name: "47.91.120.190:8080"
-    type: http
-    server: 47.91.120.190
-    port: 8080
-    # full params preserved via source subscription
+    tls: false
+    servername: "95.174.68.188"
+  - name: "🇦🇪[www.v2nodes.com] vless-AE-1... #1"
+    type: vless
+    server: 84.235.244.108
+    port: 22573
+    uuid: "39947382-3212-41c9-bc3a-589574ac8b23"
+    network: "ws"
+    tls: false
+    servername: "uae.unixzone.us"
   - name: "47.91.120.190:1080"
     type: http
     server: 47.91.120.190
     port: 1080
     # full params preserved via source subscription
-  - name: "47.91.120.190:1081"
-    type: http
-    server: 47.91.120.190
-    port: 1081
-    # full params preserved via source subscription
-  - name: "47.91.109.17:9080"
+  - name: "47.91.109.17:193"
     type: http
     server: 47.91.109.17
-    port: 9080
+    port: 193
+    # full params preserved via source subscription
+  - name: "47.91.115.179:18081"
+    type: http
+    server: 47.91.115.179
+    port: 18081
+    # full params preserved via source subscription
+  - name: "47.91.121.127:8443"
+    type: http
+    server: 47.91.121.127
+    port: 8443
     # full params preserved via source subscription
   - name: "20.74.169.104:8118"
     type: http
@@ -47,13 +46,12 @@ proxy-groups:
   - name: "地区-AE"
     type: url-test
     proxies:
-      - "vless-1827153402"
-      - "47.91.110.148:1266"
-      - "47.91.110.148:9090"
-      - "47.91.120.190:8080"
+      - "🇦🇪[www.v2nodes.com] vless-AE-1..."
+      - "🇦🇪[www.v2nodes.com] vless-AE-1... #1"
       - "47.91.120.190:1080"
-      - "47.91.120.190:1081"
-      - "47.91.109.17:9080"
+      - "47.91.109.17:193"
+      - "47.91.115.179:18081"
+      - "47.91.121.127:8443"
       - "20.74.169.104:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300
