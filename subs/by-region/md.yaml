@@ -1,8 +1,13 @@
-# 地区-MD | 6 nodes
+# 地区-MD | 7 nodes
 proxies:
-  - name: "@ghand_sheken"
+  - name: "🇲🇩"
     type: ss
     server: 158.173.196.73
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇲🇩"
+    type: ss
+    server: 158.173.196.82
     port: 19999
     # full params preserved via source subscription
   - name: "乌克兰 001"
@@ -14,38 +19,38 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "🇲🇩[www.v2nodes.com] ss-MD-1626..."
-    type: ss
-    server: 158.173.196.82
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "45.86.86.179:3128"
-    type: http
-    server: 45.86.86.179
-    port: 3128
-    # full params preserved via source subscription
   - name: "89.28.16.242:1080"
     type: socks5
     server: 89.28.16.242
     port: 1080
+    # full params preserved via source subscription
+  - name: "45.86.86.179:3128"
+    type: http
+    server: 45.86.86.179
+    port: 3128
     # full params preserved via source subscription
   - name: "5.56.92.25:8090"
     type: http
     server: 5.56.92.25
     port: 8090
     # full params preserved via source subscription
+  - name: "87.248.171.0:49650"
+    type: http
+    server: 87.248.171.0
+    port: 49650
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-MD"
     type: url-test
     proxies:
-      - "@ghand_sheken"
+      - "🇲🇩"
+      - "🇲🇩"
       - "乌克兰 001"
-      - "🇲🇩[www.v2nodes.com] ss-MD-1626..."
-      - "45.86.86.179:3128"
       - "89.28.16.242:1080"
+      - "45.86.86.179:3128"
       - "5.56.92.25:8090"
+      - "87.248.171.0:49650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

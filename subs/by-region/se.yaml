@@ -2,16 +2,6 @@
 proxies:
   - name: "🇸🇪"
     type: ss
-    server: 138.199.55.243
-    port: 19999
-    # full params preserved via source subscription
-  - name: "🇸🇪"
-    type: ss
-    server: 151.247.88.27
-    port: 19999
-    # full params preserved via source subscription
-  - name: "🇸🇪"
-    type: ss
     server: 151.247.88.63
     port: 19999
     # full params preserved via source subscription
@@ -22,16 +12,6 @@ proxies:
     # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
-    server: 138.199.55.226
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@OutlineReleasedKey"
-    type: ss
-    server: 151.247.88.18
-    port: 19999
-    # full params preserved via source subscription
-  - name: "[19539]"
-    type: ss
     server: 45.159.13.9
     port: 19999
     # full params preserved via source subscription
@@ -40,7 +20,7 @@ proxies:
     server: 172.238.244.13
     port: 17000
     # full params preserved via source subscription
-  - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #1"
+  - name: "瑞士 001"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -49,6 +29,18 @@ proxies:
     tls: true
     servername: "138-124-86-230.sslip.io"
     client-fingerprint: "firefox"
+  - name: "🇸🇪[www.v2nodes.com] ss-SE-1626... #2"
+    type: ss
+    server: 151.247.88.27
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇸🇪[www.v2nodes.com] ss-SE-1615..."
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "SE_speednode_0124"
     type: http
     server: 77.221.136.60
@@ -66,25 +58,20 @@ proxies:
     servername: "5852aax.pl7.fernpath.top"
     udp: true
     client-fingerprint: "firefox"
-  - name: "188.150.229.60:5678"
-    type: socks5
-    server: 188.150.229.60
-    port: 5678
-    # full params preserved via source subscription
-  - name: "176.74.192.44:24822"
+  - name: "193.181.35.144:8118"
     type: http
-    server: 176.74.192.44
-    port: 24822
+    server: 193.181.35.144
+    port: 8118
+    # full params preserved via source subscription
+  - name: "194.14.207.87:80"
+    type: http
+    server: 194.14.207.87
+    port: 80
     # full params preserved via source subscription
   - name: "194.154.31.227:3128"
     type: http
     server: 194.154.31.227
     port: 3128
-    # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
-    type: http
-    server: 176.74.197.163
-    port: 36918
     # full params preserved via source subscription
   - name: "213.165.46.180:1080"
     type: socks5
@@ -96,6 +83,21 @@ proxies:
     server: 185.6.9.176
     port: 8072
     # full params preserved via source subscription
+  - name: "176.74.192.44:24822"
+    type: http
+    server: 176.74.192.44
+    port: 24822
+    # full params preserved via source subscription
+  - name: "64.188.81.66:10001"
+    type: http
+    server: 64.188.81.66
+    port: 10001
+    # full params preserved via source subscription
+  - name: "176.74.197.163:36918"
+    type: http
+    server: 176.74.197.163
+    port: 36918
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
@@ -104,20 +106,20 @@ proxy-groups:
       - "🇸🇪"
       - "🇸🇪"
       - "🇸🇪"
-      - "🇸🇪"
-      - "🇸🇪"
-      - "@OutlineReleasedKey"
-      - "[19539]"
       - "@daredevill_404"
-      - "🇸🇪[www.v2nodes.com] vless-SE-1... #1"
+      - "瑞士 001"
+      - "🇸🇪[www.v2nodes.com] ss-SE-1626... #2"
+      - "🇸🇪[www.v2nodes.com] ss-SE-1615..."
       - "SE_speednode_0124"
       - "🇵🇱 波兰 | POL 2"
-      - "188.150.229.60:5678"
-      - "176.74.192.44:24822"
+      - "193.181.35.144:8118"
+      - "194.14.207.87:80"
       - "194.154.31.227:3128"
-      - "176.74.197.163:36918"
       - "213.165.46.180:1080"
       - "185.6.9.176:8072"
+      - "176.74.192.44:24822"
+      - "64.188.81.66:10001"
+      - "176.74.197.163:36918"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

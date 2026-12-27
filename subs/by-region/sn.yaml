@@ -1,13 +1,13 @@
 # 地区-SN | 5 nodes
 proxies:
-  - name: "196.1.93.10:80"
-    type: http
-    server: 196.1.93.10
-    port: 80
-    # full params preserved via source subscription
   - name: "196.1.97.198:80"
     type: http
     server: 196.1.97.198
+    port: 80
+    # full params preserved via source subscription
+  - name: "196.1.93.10:80"
+    type: http
+    server: 196.1.93.10
     port: 80
     # full params preserved via source subscription
   - name: "196.1.93.16:80"
@@ -30,8 +30,8 @@ proxy-groups:
   - name: "地区-SN"
     type: url-test
     proxies:
-      - "196.1.93.10:80"
       - "196.1.97.198:80"
+      - "196.1.93.10:80"
       - "196.1.93.16:80"
       - "154.65.39.8:80"
       - "196.1.95.124:80"

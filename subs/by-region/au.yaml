@@ -1,25 +1,6 @@
-# 地区-AU | 15 nodes
+# 地区-AU | 18 nodes
 proxies:
-  - name: "vmess-2200069407"
-    type: vmess
-    server: 158.173.18.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "vless-2232992295"
-    type: vless
-    server: 203.57.51.177
-    port: 8443
-    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
-    network: "ws"
-    udp: true
-  - name: "vmess-2179475644"
+  - name: "vmess-2199366404"
     type: vmess
     server: 158.173.18.208
     port: 1270
@@ -28,52 +9,44 @@ proxies:
     alterId: "0"
     network: "tcp"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "🇦🇺139754"
-    type: ss
-    server: 104.156.233.234
-    port: 27116
-    # full params preserved via source subscription
-  - name: "🇦🇺"
-    type: ss
-    server: 13.211.199.210
-    port: 18173
-    # full params preserved via source subscription
-  - name: "澳大利亚 001"
-    type: vmess
-    server: 1.1.1.1
-    port: 443
-    cipher: "auto"
-    uuid: "36f71b02-04bf-4ab6-8f17-850a002b448d"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    servername: "usbk.cfip.top"
     skip-cert-verify: true
     udp: true
-  - name: "🇦🇺[www.v2nodes.com] ss-AU-1626..."
+  - name: "shadowsocks-2182187236"
     type: ss
     server: 158.173.18.9
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🏳[www.v2nodes.com] ss-"
+    udp: true
+  - name: "vmess-2205849310"
+    type: vmess
+    server: 158.173.18.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "shadowsocks-2169848534"
     type: ss
     server: 158.173.18.209
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "4.195.16.140:80"
-    type: http
-    server: 4.195.16.140
-    port: 80
-    # full params preserved via source subscription
-  - name: "114.111.151.41:80"
-    type: http
-    server: 114.111.151.41
-    port: 80
+    udp: true
+  - name: "vless-2232992295"
+    type: vless
+    server: 203.57.51.177
+    port: 8443
+    uuid: "cc6d1712-d08a-4462-b468-772f3aa772d9"
+    network: "ws"
+    udp: true
+  - name: "🇦🇺139754"
+    type: ss
+    server: 104.156.233.234
+    port: 27116
     # full params preserved via source subscription
   - name: "210.8.69.106:808"
     type: http
@@ -85,10 +58,20 @@ proxies:
     server: 61.29.96.146
     port: 8000
     # full params preserved via source subscription
-  - name: "61.29.96.146:80"
+  - name: "4.195.16.140:80"
     type: http
-    server: 61.29.96.146
+    server: 4.195.16.140
     port: 80
+    # full params preserved via source subscription
+  - name: "159.196.182.72:8080"
+    type: http
+    server: 159.196.182.72
+    port: 8080
+    # full params preserved via source subscription
+  - name: "180.181.215.232:3128"
+    type: http
+    server: 180.181.215.232
+    port: 3128
     # full params preserved via source subscription
   - name: "152.67.99.80:80"
     type: http
@@ -100,26 +83,54 @@ proxies:
     server: 172.105.166.114
     port: 31282
     # full params preserved via source subscription
+  - name: "61.29.96.146:80"
+    type: http
+    server: 61.29.96.146
+    port: 80
+    # full params preserved via source subscription
+  - name: "3.106.217.241:3129"
+    type: http
+    server: 3.106.217.241
+    port: 3129
+    # full params preserved via source subscription
+  - name: "103.83.19.126:80"
+    type: http
+    server: 103.83.19.126
+    port: 80
+    # full params preserved via source subscription
+  - name: "103.162.154.3:8888"
+    type: http
+    server: 103.162.154.3
+    port: 8888
+    # full params preserved via source subscription
+  - name: "103.168.86.2:8080"
+    type: http
+    server: 103.168.86.2
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AU"
     type: url-test
     proxies:
-      - "vmess-2200069407"
+      - "vmess-2199366404"
+      - "shadowsocks-2182187236"
+      - "vmess-2205849310"
+      - "shadowsocks-2169848534"
       - "vless-2232992295"
-      - "vmess-2179475644"
       - "🇦🇺139754"
-      - "🇦🇺"
-      - "澳大利亚 001"
-      - "🇦🇺[www.v2nodes.com] ss-AU-1626..."
-      - "🏳[www.v2nodes.com] ss-"
-      - "4.195.16.140:80"
-      - "114.111.151.41:80"
       - "210.8.69.106:808"
       - "61.29.96.146:8000"
-      - "61.29.96.146:80"
+      - "4.195.16.140:80"
+      - "159.196.182.72:8080"
+      - "180.181.215.232:3128"
       - "152.67.99.80:80"
       - "172.105.166.114:31282"
+      - "61.29.96.146:80"
+      - "3.106.217.241:3129"
+      - "103.83.19.126:80"
+      - "103.162.154.3:8888"
+      - "103.168.86.2:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

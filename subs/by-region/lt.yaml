@@ -1,5 +1,10 @@
-# 地区-LT | 7 nodes
+# 地区-LT | 8 nodes
 proxies:
+  - name: "@filembad"
+    type: ss
+    server: 85.208.108.60
+    port: 5600
+    # full params preserved via source subscription
   - name: "@proxy_online_net"
     type: ss
     server: 87.86.208.18
@@ -15,38 +20,39 @@ proxies:
     server: 84.55.46.85
     port: 8000
     # full params preserved via source subscription
-  - name: "81.7.112.174:4145"
-    type: socks5
-    server: 81.7.112.174
-    port: 4145
-    # full params preserved via source subscription
-  - name: "193.216.224.108:8192"
-    type: http
-    server: 193.216.224.108
-    port: 8192
-    # full params preserved via source subscription
   - name: "46.166.167.60:8080"
     type: http
     server: 46.166.167.60
     port: 8080
+    # full params preserved via source subscription
+  - name: "93.93.61.153:1080"
+    type: socks5
+    server: 93.93.61.153
+    port: 1080
     # full params preserved via source subscription
   - name: "89.116.173.233:2224"
     type: http
     server: 89.116.173.233
     port: 2224
     # full params preserved via source subscription
+  - name: "193.216.224.108:8192"
+    type: http
+    server: 193.216.224.108
+    port: 8192
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
+      - "@filembad"
       - "@proxy_online_net"
       - "84.55.46.85:8080"
       - "84.55.46.85:8000"
-      - "81.7.112.174:4145"
-      - "193.216.224.108:8192"
       - "46.166.167.60:8080"
+      - "93.93.61.153:1080"
       - "89.116.173.233:2224"
+      - "193.216.224.108:8192"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

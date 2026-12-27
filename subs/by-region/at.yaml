@@ -1,4 +1,4 @@
-# 地区-AT | 19 nodes
+# 地区-AT | 18 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -20,10 +20,15 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
-  - name: "@hex_proxy"
+  - name: "🇦🇹"
     type: ss
     server: 152.53.1.57
     port: 8388
+    # full params preserved via source subscription
+  - name: "🇦🇹"
+    type: ss
+    server: 154.47.19.43
+    port: 19999
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
     type: ss
@@ -33,11 +38,6 @@ proxies:
   - name: "@ConfigV2RayNG"
     type: ss
     server: 154.47.19.38
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@ConfigV2RayNG"
-    type: ss
-    server: 154.47.19.43
     port: 19999
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
@@ -70,20 +70,10 @@ proxies:
     server: 213.33.126.130
     port: 80
     # full params preserved via source subscription
-  - name: "90.146.196.18:8080"
+  - name: "178.115.230.100:8080"
     type: http
-    server: 90.146.196.18
+    server: 178.115.230.100
     port: 8080
-    # full params preserved via source subscription
-  - name: "178.189.56.158:4153"
-    type: socks5
-    server: 178.189.56.158
-    port: 4153
-    # full params preserved via source subscription
-  - name: "83.218.186.22:5678"
-    type: http
-    server: 83.218.186.22
-    port: 5678
     # full params preserved via source subscription
   - name: "194.182.187.78:3128"
     type: http
@@ -95,6 +85,11 @@ proxies:
     server: 159.195.246.123
     port: 3128
     # full params preserved via source subscription
+  - name: "194.182.187.78:1080"
+    type: socks5
+    server: 194.182.187.78
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AT"
@@ -104,8 +99,8 @@ proxy-groups:
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "@hex_proxy"
-      - "@ConfigV2RayNG"
+      - "🇦🇹"
+      - "🇦🇹"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
@@ -114,11 +109,10 @@ proxy-groups:
       - "62.99.138.162:80"
       - "213.143.113.82:80"
       - "213.33.126.130:80"
-      - "90.146.196.18:8080"
-      - "178.189.56.158:4153"
-      - "83.218.186.22:5678"
+      - "178.115.230.100:8080"
       - "194.182.187.78:3128"
       - "159.195.246.123:3128"
+      - "194.182.187.78:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
