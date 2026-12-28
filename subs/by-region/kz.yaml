@@ -1,4 +1,4 @@
-# 地区-KZ | 17 nodes
+# 地区-KZ | 16 nodes
 proxies:
   - name: "🇰🇿"
     type: ss
@@ -24,69 +24,68 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "🇰🇿 哈萨克斯坦 | KAZ"
-    type: vmess
-    server: 89.44.193.52
-    port: 443
-    cipher: "auto"
-    uuid: "34417210-fdd7-4168-f99f-9b68e8874a7d"
-    alterId: "0"
-    tls: true
-  - name: "🇰🇿 哈萨克斯坦 | KAZ 2"
+  - name: "🇰🇿[www.v2nodes.com] vless-KZ-1..."
     type: vless
     server: 2.27.130.64
     port: 443
     uuid: "2a33b816-991a-4a10-8dd4-d570758dc484"
+    tls: false
+  - name: "🇰🇿 哈萨克斯坦 | KAZ 2"
+    type: vmess
+    server: 136.176.125.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇰🇿 哈萨克斯坦 | KAZ"
+    type: vless
+    server: 136.176.125.7
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
-    servername: "kz.pink-service.ru"
+    servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "firefox"
-  - name: "46.8.252.17:8123"
-    type: http
-    server: 46.8.252.17
-    port: 8123
-    # full params preserved via source subscription
-  - name: "92.240.243.117:81"
-    type: http
-    server: 92.240.243.117
-    port: 81
-    # full params preserved via source subscription
-  - name: "91.185.20.162:8080"
-    type: http
-    server: 91.185.20.162
-    port: 8080
+    client-fingerprint: "random"
+  - name: "95.182.107.210:1080"
+    type: socks5
+    server: 95.182.107.210
+    port: 1080
     # full params preserved via source subscription
   - name: "87.255.200.108:60080"
     type: http
     server: 87.255.200.108
     port: 60080
     # full params preserved via source subscription
-  - name: "93.185.68.82:8080"
+  - name: "91.185.20.162:8080"
     type: http
-    server: 93.185.68.82
+    server: 91.185.20.162
     port: 8080
     # full params preserved via source subscription
-  - name: "89.218.175.84:8080"
+  - name: "88.204.134.234:1080"
     type: http
-    server: 89.218.175.84
-    port: 8080
+    server: 88.204.134.234
+    port: 1080
+    # full params preserved via source subscription
+  - name: "31.169.30.214:1080"
+    type: socks5
+    server: 31.169.30.214
+    port: 1080
+    # full params preserved via source subscription
+  - name: "92.46.70.174:1080"
+    type: http
+    server: 92.46.70.174
+    port: 1080
     # full params preserved via source subscription
   - name: "93.185.74.214:8088"
     type: http
     server: 93.185.74.214
     port: 8088
-    # full params preserved via source subscription
-  - name: "79.142.95.90:55443"
-    type: http
-    server: 79.142.95.90
-    port: 55443
-    # full params preserved via source subscription
-  - name: "82.200.150.194:443"
-    type: http
-    server: 82.200.150.194
-    port: 443
     # full params preserved via source subscription
   - name: "90.156.230.224:3128"
     type: http
@@ -111,17 +110,16 @@ proxy-groups:
       - "🇰🇿"
       - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
-      - "🇰🇿 哈萨克斯坦 | KAZ"
+      - "🇰🇿[www.v2nodes.com] vless-KZ-1..."
       - "🇰🇿 哈萨克斯坦 | KAZ 2"
-      - "46.8.252.17:8123"
-      - "92.240.243.117:81"
-      - "91.185.20.162:8080"
+      - "🇰🇿 哈萨克斯坦 | KAZ"
+      - "95.182.107.210:1080"
       - "87.255.200.108:60080"
-      - "93.185.68.82:8080"
-      - "89.218.175.84:8080"
+      - "91.185.20.162:8080"
+      - "88.204.134.234:1080"
+      - "31.169.30.214:1080"
+      - "92.46.70.174:1080"
       - "93.185.74.214:8088"
-      - "79.142.95.90:55443"
-      - "82.200.150.194:443"
       - "90.156.230.224:3128"
       - "95.56.254.139:3128"
       - "95.57.216.118:8080"

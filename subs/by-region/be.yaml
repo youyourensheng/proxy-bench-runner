@@ -1,19 +1,10 @@
 # 地区-BE | 5 nodes
 proxies:
-  - name: "shadowsocks-2171699227"
+  - name: "@proxy_online_net"
     type: ss
-    server: 82.152.192.250
+    server: 82.152.192.39
     port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "shadowsocks-2178648853"
-    type: ss
-    server: 82.152.192.60
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
+    # full params preserved via source subscription
   - name: "罗马尼亚 001"
     type: vmess
     server: 37.120.236.251
@@ -24,13 +15,24 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇧🇪BE_1|1.7MB/s"
+  - name: "🇧🇪BE_1|1.4MB/s"
     type: http
     server: 146.70.123.98
     port: 443
     tls: true
     skip-cert-verify: true
     udp: true
+  - name: "🇧🇪 比利时 | BEL"
+    type: vless
+    server: 82.152.192.192
+    port: 52014
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    servername: "cloudflare.com"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "random"
   - name: "34.140.137.151:80"
     type: http
     server: 34.140.137.151
@@ -41,10 +43,10 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "shadowsocks-2171699227"
-      - "shadowsocks-2178648853"
+      - "@proxy_online_net"
       - "罗马尼亚 001"
-      - "🇧🇪BE_1|1.7MB/s"
+      - "🇧🇪BE_1|1.4MB/s"
+      - "🇧🇪 比利时 | BEL"
       - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

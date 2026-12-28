@@ -1,34 +1,42 @@
-# 协议-Hysteria | 3 nodes
+# 协议-Hysteria | 4 nodes
 proxies:
-  - name: "ProxyPool | 🇫🇷 法国 | FRA"
+  - name: "🇫🇷 法国 | FRA"
     type: hysteria
-    server: 195.154.44.227
-    port: 55668
-    skip-cert-verify: true
-    up: "20"
-    down: "20"
-  - name: "🇺🇸 美国 | USA 7"
-    type: hysteria
-    server: 137.175.82.44
-    port: 25673
+    server: 62.210.70.191
+    port: 33221
     skip-cert-verify: true
     up: "11"
     down: "55"
-  - name: "🇺🇸 美国 | USA 8"
+  - name: "ProxyPool | 🇺🇸 美国 | USA 2"
     type: hysteria
-    server: 38.174.184.194
-    port: 20022
+    server: 137.175.82.41
+    port: 25672
+    skip-cert-verify: true
+    up: "11"
+    down: "55"
+  - name: "🇺🇸 美国 | USA 6"
+    type: hysteria
+    server: 204.202.24.22
+    port: 35678
     skip-cert-verify: true
     up: "20"
     down: "20"
+  - name: "ProxyPool | 🇺🇸 美国 | USA 7"
+    type: hysteria
+    server: 38.6.222.132
+    port: 11008
+    skip-cert-verify: true
+    up: "11"
+    down: "55"
 
 proxy-groups:
   - name: "协议-Hysteria"
     type: url-test
     proxies:
-      - "ProxyPool | 🇫🇷 法国 | FRA"
-      - "🇺🇸 美国 | USA 7"
-      - "🇺🇸 美国 | USA 8"
+      - "🇫🇷 法国 | FRA"
+      - "ProxyPool | 🇺🇸 美国 | USA 2"
+      - "🇺🇸 美国 | USA 6"
+      - "ProxyPool | 🇺🇸 美国 | USA 7"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

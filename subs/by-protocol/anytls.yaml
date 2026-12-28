@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 7 nodes
+# 协议-AnyTLS | 9 nodes
 proxies:
   - name: "🇹🇼 台湾2|@ripaojiedian"
     type: anytls
@@ -53,12 +53,28 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇫🇷 法国 | FRA 2"
+  - name: "🇨🇭 瑞士 | CHE"
     type: anytls
-    server: jx-1.44661573.xyz
-    port: 64082
-    password: "9f2f602f-19f2-4ee9-bd5a-f9038594148d"
-    sni: "9527app.site"
+    server: 177.2.20.151
+    port: 36779
+    password: "2a89333f-8ef0-43ba-8487-9341a7f5f174"
+    sni: "www.lamer.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵 日本 | JPN"
+    type: anytls
+    server: 177.0.139.170
+    port: 56777
+    password: "7435d9dc-af4e-4e81-a3d8-97750a428fa7"
+    sni: "www.lamer.com.jp"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇰🇷 韩国 | KOR 2"
+    type: anytls
+    server: 177.0.139.170
+    port: 56778
+    password: "47f74d8a-31f4-40fa-bea1-7a4643fd77ca"
+    sni: "www.lamer.com.jp"
     skip-cert-verify: true
     udp: true
 
@@ -72,7 +88,9 @@ proxy-groups:
       - "🇭🇰 香港3|@ripaojiedian"
       - "🇰🇷 韩国|@ripaojiedian"
       - "🇭🇰 香港2|@ripaojiedian"
-      - "🇫🇷 法国 | FRA 2"
+      - "🇨🇭 瑞士 | CHE"
+      - "🇯🇵 日本 | JPN"
+      - "🇰🇷 韩国 | KOR 2"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
