@@ -1,96 +1,48 @@
-# 协议-AnyTLS | 9 nodes
+# 协议-AnyTLS | 4 nodes
 proxies:
-  - name: "🇹🇼 台湾2|@ripaojiedian"
+  - name: "🇰🇷 韩国2|@ripaojiedian"
     type: anytls
-    server: a54ge.df6h451rh.xin
-    port: 443
-    password: "0324fbc29561"
-    sni: "docs.microsoft.com"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇹🇼 台湾3|@ripaojiedian"
-    type: anytls
-    server: er8u54dh.df6h451rh.xin
-    port: 443
-    password: "2902c46c8493"
-    sni: "px.ads.linkedin.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "🇹🇼 台湾|@ripaojiedian"
-    type: anytls
-    server: mfjh645drfj1dr6j5.df6h451rh.xin
-    port: 443
-    password: "0324fbc29561"
-    sni: "px.ads.linkedin.com"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇭🇰 香港3|@ripaojiedian"
-    type: anytls
-    server: ibsdsf.df6h451rh.xin
-    port: 443
-    password: "2902c46c8493"
-    sni: "docs.microsoft.com"
-    skip-cert-verify: true
-    udp: true
-    client-fingerprint: "chrome"
-  - name: "🇰🇷 韩国|@ripaojiedian"
-    type: anytls
-    server: 177.2.20.245
+    server: 177.2.20.241
     port: 36779
     password: "47f74d8a-31f4-40fa-bea1-7a4643fd77ca"
     sni: "www.lamer.com"
     skip-cert-verify: true
     udp: true
     client-fingerprint: "random"
-  - name: "🇭🇰 香港2|@ripaojiedian"
+  - name: "🇯🇵 日本5|@ripaojiedian"
     type: anytls
-    server: 177.2.20.245
-    port: 35754
-    password: "f3153267-c42e-44fc-ae94-b625701af006"
-    sni: "www.lamer.com"
+    server: jp-1.fzvip1.com
+    port: 24160
+    password: "bd596c57-76fe-4da7-8832-4fa46c67d02d"
+    sni: "www.mihoyo.com"
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇨🇭 瑞士 | CHE"
+  - name: "🇸🇬 新加坡2|@ripaojiedian"
     type: anytls
-    server: 177.2.20.151
-    port: 36779
-    password: "2a89333f-8ef0-43ba-8487-9341a7f5f174"
-    sni: "www.lamer.com"
+    server: hk-1.fzvip1.com
+    port: 24200
+    password: "bd596c57-76fe-4da7-8832-4fa46c67d02d"
+    sni: "www.lamer.com.sg"
     skip-cert-verify: true
     udp: true
-  - name: "🇯🇵 日本 | JPN"
+    client-fingerprint: "chrome"
+  - name: "🇩🇪 德国 | DEU 12"
     type: anytls
-    server: 177.0.139.170
-    port: 56777
-    password: "7435d9dc-af4e-4e81-a3d8-97750a428fa7"
-    sni: "www.lamer.com.jp"
+    server: 084e1d46-0ec4-4271-b135-be4dc0fa792e.norvemalia.cc
+    port: 3443
+    password: "a5be33ac-31bd-41c2-b07b-6526528a9395"
+    sni: "speedtest-germany-de-normal-01.grandmacdn.cc"
     skip-cert-verify: true
-    udp: true
-  - name: "🇰🇷 韩国 | KOR 2"
-    type: anytls
-    server: 177.0.139.170
-    port: 56778
-    password: "47f74d8a-31f4-40fa-bea1-7a4643fd77ca"
-    sni: "www.lamer.com.jp"
-    skip-cert-verify: true
-    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
     type: url-test
     proxies:
-      - "🇹🇼 台湾2|@ripaojiedian"
-      - "🇹🇼 台湾3|@ripaojiedian"
-      - "🇹🇼 台湾|@ripaojiedian"
-      - "🇭🇰 香港3|@ripaojiedian"
-      - "🇰🇷 韩国|@ripaojiedian"
-      - "🇭🇰 香港2|@ripaojiedian"
-      - "🇨🇭 瑞士 | CHE"
-      - "🇯🇵 日本 | JPN"
-      - "🇰🇷 韩国 | KOR 2"
+      - "🇰🇷 韩国2|@ripaojiedian"
+      - "🇯🇵 日本5|@ripaojiedian"
+      - "🇸🇬 新加坡2|@ripaojiedian"
+      - "🇩🇪 德国 | DEU 12"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

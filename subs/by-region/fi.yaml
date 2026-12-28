@@ -1,4 +1,4 @@
-# 地区-FI | 23 nodes
+# 地区-FI | 20 nodes
 proxies:
   - name: "Channel"
     type: ss
@@ -25,89 +25,50 @@ proxies:
     server: 65.109.178.10
     port: 1080
     # full params preserved via source subscription
-  - name: "@monix_shop8"
+  - name: "🇫🇮"
     type: ss
     server: 213.176.92.148
     port: 40647
     # full params preserved via source subscription
-  - name: "Telegram:@v2rayng3"
-    type: hysteria2
-    server: 31.76.80.69
-    port: 443
-    password: "6aab8efdf13945829ae3699c342be406"
-    tls: false
-    sni: "fiproxy1.lockdwn.com"
-    skip-cert-verify: false
-  - name: "🇹🇷 土耳其 | TUR"
-    type: vless
-    server: 164.5.225.111
-    port: 443
-    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
-    network: "tcp"
-    tls: true
-    servername: "6eceedt.tr2.safetunn.shop"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "firefox"
-  - name: "65.108.159.129:8081"
+  - name: "65.108.159.129:3128"
     type: http
     server: 65.108.159.129
-    port: 8081
-    # full params preserved via source subscription
-  - name: "77.42.95.221:8889"
-    type: http
-    server: 77.42.95.221
-    port: 8889
-    # full params preserved via source subscription
-  - name: "65.108.159.129:4145"
-    type: http
-    server: 65.108.159.129
-    port: 4145
+    port: 3128
     # full params preserved via source subscription
   - name: "65.108.159.129:8080"
     type: http
     server: 65.108.159.129
     port: 8080
     # full params preserved via source subscription
-  - name: "77.42.95.221:8888"
+  - name: "65.108.159.129:4145"
     type: http
-    server: 77.42.95.221
-    port: 8888
+    server: 65.108.159.129
+    port: 4145
     # full params preserved via source subscription
-  - name: "46.8.179.204:8080"
+  - name: "65.108.159.129:5678"
     type: http
-    server: 46.8.179.204
-    port: 8080
+    server: 65.108.159.129
+    port: 5678
     # full params preserved via source subscription
-  - name: "209.164.0.54:3128"
+  - name: "95.216.49.153:80"
     type: http
-    server: 209.164.0.54
-    port: 3128
+    server: 95.216.49.153
+    port: 80
     # full params preserved via source subscription
   - name: "65.109.231.48:8080"
     type: http
     server: 65.109.231.48
     port: 8080
     # full params preserved via source subscription
-  - name: "95.217.104.21:17942"
-    type: http
-    server: 95.217.104.21
-    port: 17942
-    # full params preserved via source subscription
-  - name: "65.109.230.25:8080"
-    type: http
-    server: 65.109.230.25
-    port: 8080
-    # full params preserved via source subscription
-  - name: "95.216.230.239:80"
-    type: http
-    server: 95.216.230.239
-    port: 80
-    # full params preserved via source subscription
   - name: "65.109.103.250:10808"
     type: socks5
     server: 65.109.103.250
     port: 10808
+    # full params preserved via source subscription
+  - name: "95.217.104.21:17942"
+    type: http
+    server: 95.217.104.21
+    port: 17942
     # full params preserved via source subscription
   - name: "135.181.116.225:3001"
     type: http
@@ -119,10 +80,25 @@ proxies:
     server: 2.29.110.194
     port: 1080
     # full params preserved via source subscription
-  - name: "65.21.186.173:3129"
+  - name: "65.109.230.25:8080"
     type: http
-    server: 65.21.186.173
-    port: 3129
+    server: 65.109.230.25
+    port: 8080
+    # full params preserved via source subscription
+  - name: "95.216.230.239:80"
+    type: http
+    server: 95.216.230.239
+    port: 80
+    # full params preserved via source subscription
+  - name: "85.92.153.132:1080"
+    type: socks5
+    server: 85.92.153.132
+    port: 1080
+    # full params preserved via source subscription
+  - name: "85.92.153.153:1080"
+    type: socks5
+    server: 85.92.153.153
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -134,24 +110,21 @@ proxy-groups:
       - "🇫🇮"
       - "Channel"
       - "@v2rayng3"
-      - "@monix_shop8"
-      - "Telegram:@v2rayng3"
-      - "🇹🇷 土耳其 | TUR"
-      - "65.108.159.129:8081"
-      - "77.42.95.221:8889"
-      - "65.108.159.129:4145"
+      - "🇫🇮"
+      - "65.108.159.129:3128"
       - "65.108.159.129:8080"
-      - "77.42.95.221:8888"
-      - "46.8.179.204:8080"
-      - "209.164.0.54:3128"
+      - "65.108.159.129:4145"
+      - "65.108.159.129:5678"
+      - "95.216.49.153:80"
       - "65.109.231.48:8080"
-      - "95.217.104.21:17942"
-      - "65.109.230.25:8080"
-      - "95.216.230.239:80"
       - "65.109.103.250:10808"
+      - "95.217.104.21:17942"
       - "135.181.116.225:3001"
       - "2.29.110.194:1080"
-      - "65.21.186.173:3129"
+      - "65.109.230.25:8080"
+      - "95.216.230.239:80"
+      - "85.92.153.132:1080"
+      - "85.92.153.153:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

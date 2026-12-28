@@ -1,9 +1,14 @@
-# 地区-LV | 6 nodes
+# 地区-LV | 10 nodes
 proxies:
   - name: "⚡01"
     type: ss
     server: 185.135.86.175
     port: 9094
+    # full params preserved via source subscription
+  - name: "195.13.182.211:20612"
+    type: http
+    server: 195.13.182.211
+    port: 20612
     # full params preserved via source subscription
   - name: "46.8.64.58:1080"
     type: http
@@ -20,15 +25,30 @@ proxies:
     server: 85.31.96.14
     port: 9150
     # full params preserved via source subscription
-  - name: "195.13.182.210:443"
-    type: socks5
-    server: 195.13.182.210
-    port: 443
+  - name: "31.58.171.182:8081"
+    type: http
+    server: 31.58.171.182
+    port: 8081
+    # full params preserved via source subscription
+  - name: "195.13.169.219:4153"
+    type: http
+    server: 195.13.169.219
+    port: 4153
     # full params preserved via source subscription
   - name: "195.13.182.210:8080"
     type: socks5
     server: 195.13.182.210
     port: 8080
+    # full params preserved via source subscription
+  - name: "31.58.171.182:3128"
+    type: http
+    server: 31.58.171.182
+    port: 3128
+    # full params preserved via source subscription
+  - name: "195.13.182.210:443"
+    type: socks5
+    server: 195.13.182.210
+    port: 443
     # full params preserved via source subscription
 
 proxy-groups:
@@ -36,11 +56,15 @@ proxy-groups:
     type: url-test
     proxies:
       - "⚡01"
+      - "195.13.182.211:20612"
       - "46.8.64.58:1080"
       - "195.13.182.210:20612"
       - "85.31.96.14:9150"
-      - "195.13.182.210:443"
+      - "31.58.171.182:8081"
+      - "195.13.169.219:4153"
       - "195.13.182.210:8080"
+      - "31.58.171.182:3128"
+      - "195.13.182.210:443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

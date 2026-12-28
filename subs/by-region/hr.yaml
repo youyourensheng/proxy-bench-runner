@@ -1,34 +1,28 @@
 # 地区-HR | 5 nodes
 proxies:
-  - name: "vless-2170321861"
-    type: vless
-    server: 82.47.142.7
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "[17544]"
+  - name: "@proxy_online_net"
     type: ss
-    server: 82.47.142.9
+    server: 79.127.144.65
     port: 19999
     # full params preserved via source subscription
-  - name: "188.129.8.242:81"
-    type: http
-    server: 188.129.8.242
-    port: 81
+  - name: "@proxy_online_net"
+    type: ss
+    server: 82.47.142.18
+    port: 19999
     # full params preserved via source subscription
-  - name: "91.208.100.76:1080"
-    type: http
-    server: 91.208.100.76
+  - name: "212.92.204.54:1080"
+    type: socks5
+    server: 212.92.204.54
     port: 1080
     # full params preserved via source subscription
-  - name: "85.222.163.82:8080"
+  - name: "212.92.204.54:80"
     type: http
-    server: 85.222.163.82
+    server: 212.92.204.54
+    port: 80
+    # full params preserved via source subscription
+  - name: "212.92.204.54:8080"
+    type: http
+    server: 212.92.204.54
     port: 8080
     # full params preserved via source subscription
 
@@ -36,11 +30,11 @@ proxy-groups:
   - name: "地区-HR"
     type: url-test
     proxies:
-      - "vless-2170321861"
-      - "[17544]"
-      - "188.129.8.242:81"
-      - "91.208.100.76:1080"
-      - "85.222.163.82:8080"
+      - "@proxy_online_net"
+      - "@proxy_online_net"
+      - "212.92.204.54:1080"
+      - "212.92.204.54:80"
+      - "212.92.204.54:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-AT | 15 nodes
+# 地区-AT | 19 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -20,15 +20,10 @@ proxies:
     server: 89.58.16.116
     port: 2342
     # full params preserved via source subscription
-  - name: "🇦🇹"
+  - name: "@Nexus_Panell"
     type: ss
     server: 152.53.1.57
     port: 8388
-    # full params preserved via source subscription
-  - name: "🇦🇹"
-    type: ss
-    server: 154.47.19.43
-    port: 19999
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
     type: ss
@@ -38,6 +33,11 @@ proxies:
   - name: "@ConfigV2RayNG"
     type: ss
     server: 154.47.19.38
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@ConfigV2RayNG"
+    type: ss
+    server: 154.47.19.43
     port: 19999
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
@@ -55,25 +55,45 @@ proxies:
     server: 31.77.117.18
     port: 19999
     # full params preserved via source subscription
+  - name: "213.143.113.82:80"
+    type: http
+    server: 213.143.113.82
+    port: 80
+    # full params preserved via source subscription
+  - name: "213.33.126.130:80"
+    type: http
+    server: 213.33.126.130
+    port: 80
+    # full params preserved via source subscription
+  - name: "62.99.138.162:80"
+    type: http
+    server: 62.99.138.162
+    port: 80
+    # full params preserved via source subscription
   - name: "89.26.83.25:8080"
     type: http
     server: 89.26.83.25
     port: 8080
-    # full params preserved via source subscription
-  - name: "185.199.81.66:1080"
-    type: socks5
-    server: 185.199.81.66
-    port: 1080
     # full params preserved via source subscription
   - name: "90.146.196.18:8080"
     type: http
     server: 90.146.196.18
     port: 8080
     # full params preserved via source subscription
-  - name: "178.189.56.158:4153"
+  - name: "80.64.140.192:31337"
     type: http
-    server: 178.189.56.158
-    port: 4153
+    server: 80.64.140.192
+    port: 31337
+    # full params preserved via source subscription
+  - name: "185.199.81.66:1080"
+    type: socks5
+    server: 185.199.81.66
+    port: 1080
+    # full params preserved via source subscription
+  - name: "95.163.153.221:1080"
+    type: http
+    server: 95.163.153.221
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -84,17 +104,21 @@ proxy-groups:
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "🇦🇹"
-      - "🇦🇹"
+      - "@Nexus_Panell"
+      - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@B2Hub"
       - "@VConfing"
+      - "213.143.113.82:80"
+      - "213.33.126.130:80"
+      - "62.99.138.162:80"
       - "89.26.83.25:8080"
-      - "185.199.81.66:1080"
       - "90.146.196.18:8080"
-      - "178.189.56.158:4153"
+      - "80.64.140.192:31337"
+      - "185.199.81.66:1080"
+      - "95.163.153.221:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
