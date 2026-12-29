@@ -1,14 +1,14 @@
-# 地区-IQ | 6 nodes
+# 地区-IQ | 5 nodes
 proxies:
-  - name: "185.166.24.221:1981"
-    type: http
-    server: 185.166.24.221
-    port: 1981
+  - name: "109.224.22.34:51372"
+    type: socks5
+    server: 109.224.22.34
+    port: 51372
     # full params preserved via source subscription
-  - name: "62.201.217.243:40010"
+  - name: "185.135.69.34:80"
     type: http
-    server: 62.201.217.243
-    port: 40010
+    server: 185.135.69.34
+    port: 80
     # full params preserved via source subscription
   - name: "31.24.252.97:8080"
     type: http
@@ -21,26 +21,20 @@ proxies:
     port: 8080
     # full params preserved via source subscription
   - name: "109.224.22.35:51372"
-    type: http
+    type: socks5
     server: 109.224.22.35
     port: 51372
-    # full params preserved via source subscription
-  - name: "130.255.95.177:4080"
-    type: socks5
-    server: 130.255.95.177
-    port: 4080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IQ"
     type: url-test
     proxies:
-      - "185.166.24.221:1981"
-      - "62.201.217.243:40010"
+      - "109.224.22.34:51372"
+      - "185.135.69.34:80"
       - "31.24.252.97:8080"
       - "109.224.2.58:8080"
       - "109.224.22.35:51372"
-      - "130.255.95.177:4080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

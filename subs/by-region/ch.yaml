@@ -1,4 +1,4 @@
-# 地区-CH | 50 nodes
+# 地区-CH | 52 nodes
 proxies:
   - name: "shadowsocks-2208904994"
     type: ss
@@ -184,19 +184,7 @@ proxies:
     server: 79.127.184.89
     port: 19999
     # full params preserved via source subscription
-  - name: "🇨🇭[www.v2nodes.com] ss-CH-1625... #5"
-    type: ss
-    server: 23.166.88.147
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇨🇭[www.v2nodes.com] ss-CH-1625... #6"
-    type: ss
-    server: 186.190.215.207
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇨🇭CH_2|2.5MB/s"
+  - name: "瑞士 002"
     type: vmess
     server: 178.83.209.69
     port: 11371
@@ -208,9 +196,49 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
-  - name: "🇨🇭 瑞士 | CHE"
+  - name: "瑞士 003"
+    type: vmess
+    server: 178.83.209.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "瑞士 004"
+    type: vmess
+    server: 178.83.209.42
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "乌克兰 018"
+    type: vmess
+    server: 178.94.213.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "瑞士 009"
     type: vless
-    server: 178.83.209.160
+    server: 179.43.187.67
+    port: 443
+    uuid: "9dd38d60-e683-47c6-bd53-d71bdfee78f3"
+    network: "tcp"
+    tls: true
+    servername: "portal.mavexa.ir"
+    skip-cert-verify: false
+    udp: true
+  - name: "ProxyPool | 🇨🇭 瑞士 | CHE"
+    type: vless
+    server: 178.83.209.97
     port: 52014
     uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
@@ -218,14 +246,14 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     client-fingerprint: "random"
+  - name: "165.225.66.41:11589"
+    type: http
+    server: 165.225.66.41
+    port: 11589
+    # full params preserved via source subscription
   - name: "165.225.66.41:11588"
     type: http
     server: 165.225.66.41
-    port: 11588
-    # full params preserved via source subscription
-  - name: "165.225.66.43:11588"
-    type: http
-    server: 165.225.66.43
     port: 11588
     # full params preserved via source subscription
   - name: "165.225.66.42:11588"
@@ -233,40 +261,40 @@ proxies:
     server: 165.225.66.42
     port: 11588
     # full params preserved via source subscription
-  - name: "165.225.66.41:11589"
+  - name: "147.161.246.16:11588"
     type: http
-    server: 165.225.66.41
-    port: 11589
+    server: 147.161.246.16
+    port: 11588
     # full params preserved via source subscription
   - name: "165.225.66.42:11589"
     type: http
     server: 165.225.66.42
     port: 11589
     # full params preserved via source subscription
+  - name: "185.191.239.248:3128"
+    type: http
+    server: 185.191.239.248
+    port: 3128
+    # full params preserved via source subscription
   - name: "185.85.111.18:80"
     type: http
     server: 185.85.111.18
     port: 80
-    # full params preserved via source subscription
-  - name: "213.3.34.39:443"
-    type: http
-    server: 213.3.34.39
-    port: 443
-    # full params preserved via source subscription
-  - name: "34.65.99.32:3128"
-    type: http
-    server: 34.65.99.32
-    port: 3128
     # full params preserved via source subscription
   - name: "51.103.137.65:80"
     type: http
     server: 51.103.137.65
     port: 80
     # full params preserved via source subscription
-  - name: "45.91.92.184:9050"
-    type: http
-    server: 45.91.92.184
-    port: 9050
+  - name: "91.92.155.207:1080"
+    type: socks5
+    server: 91.92.155.207
+    port: 1080
+    # full params preserved via source subscription
+  - name: "82.163.7.168:1080"
+    type: socks5
+    server: 82.163.7.168
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -309,20 +337,22 @@ proxy-groups:
       - "@VConfing"
       - "@VPsave"
       - "@OutlineReleasedKey"
-      - "🇨🇭[www.v2nodes.com] ss-CH-1625... #5"
-      - "🇨🇭[www.v2nodes.com] ss-CH-1625... #6"
-      - "🇨🇭CH_2|2.5MB/s"
-      - "🇨🇭 瑞士 | CHE"
-      - "165.225.66.41:11588"
-      - "165.225.66.43:11588"
-      - "165.225.66.42:11588"
+      - "瑞士 002"
+      - "瑞士 003"
+      - "瑞士 004"
+      - "乌克兰 018"
+      - "瑞士 009"
+      - "ProxyPool | 🇨🇭 瑞士 | CHE"
       - "165.225.66.41:11589"
+      - "165.225.66.41:11588"
+      - "165.225.66.42:11588"
+      - "147.161.246.16:11588"
       - "165.225.66.42:11589"
+      - "185.191.239.248:3128"
       - "185.85.111.18:80"
-      - "213.3.34.39:443"
-      - "34.65.99.32:3128"
       - "51.103.137.65:80"
-      - "45.91.92.184:9050"
+      - "91.92.155.207:1080"
+      - "82.163.7.168:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

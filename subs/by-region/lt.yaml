@@ -1,4 +1,4 @@
-# 地区-LT | 9 nodes
+# 地区-LT | 10 nodes
 proxies:
   - name: "[217461]"
     type: ss
@@ -20,30 +20,41 @@ proxies:
     server: 85.208.108.60
     port: 4444
     # full params preserved via source subscription
-  - name: "84.55.46.85:8000"
-    type: http
-    server: 84.55.46.85
-    port: 8000
-    # full params preserved via source subscription
+  - name: "立陶宛 001"
+    type: vless
+    server: 84.32.209.103
+    port: 443
+    uuid: "3f25b15b-1777-4c08-9ade-60336ac92a82"
+    network: "grpc"
+    tls: true
+    servername: "edge-lt.lindenpixel.com"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
   - name: "84.55.46.85:8080"
     type: http
     server: 84.55.46.85
     port: 8080
     # full params preserved via source subscription
-  - name: "93.93.61.153:1080"
-    type: socks5
-    server: 93.93.61.153
-    port: 1080
+  - name: "84.55.46.85:8000"
+    type: http
+    server: 84.55.46.85
+    port: 8000
+    # full params preserved via source subscription
+  - name: "88.119.139.237:53281"
+    type: http
+    server: 88.119.139.237
+    port: 53281
+    # full params preserved via source subscription
+  - name: "46.166.167.60:8080"
+    type: http
+    server: 46.166.167.60
+    port: 8080
     # full params preserved via source subscription
   - name: "193.216.224.108:8192"
     type: http
     server: 193.216.224.108
     port: 8192
-    # full params preserved via source subscription
-  - name: "81.7.112.174:4145"
-    type: socks5
-    server: 81.7.112.174
-    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
@@ -54,11 +65,12 @@ proxy-groups:
       - "[217446]"
       - "[217420]"
       - "[217439]"
-      - "84.55.46.85:8000"
+      - "立陶宛 001"
       - "84.55.46.85:8080"
-      - "93.93.61.153:1080"
+      - "84.55.46.85:8000"
+      - "88.119.139.237:53281"
+      - "46.166.167.60:8080"
       - "193.216.224.108:8192"
-      - "81.7.112.174:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

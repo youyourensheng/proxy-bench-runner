@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 4 nodes
+# 协议-AnyTLS | 3 nodes
 proxies:
   - name: "🇰🇷 韩国2|@ripaojiedian"
     type: anytls
@@ -27,13 +27,6 @@ proxies:
     skip-cert-verify: true
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇩🇪 德国 | DEU 12"
-    type: anytls
-    server: 084e1d46-0ec4-4271-b135-be4dc0fa792e.norvemalia.cc
-    port: 3443
-    password: "a5be33ac-31bd-41c2-b07b-6526528a9395"
-    sni: "speedtest-germany-de-normal-01.grandmacdn.cc"
-    skip-cert-verify: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -42,7 +35,6 @@ proxy-groups:
       - "🇰🇷 韩国2|@ripaojiedian"
       - "🇯🇵 日本5|@ripaojiedian"
       - "🇸🇬 新加坡2|@ripaojiedian"
-      - "🇩🇪 德国 | DEU 12"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

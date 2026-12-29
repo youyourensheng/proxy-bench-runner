@@ -1,13 +1,8 @@
-# 地区-EE | 6 nodes
+# 地区-EE | 8 nodes
 proxies:
-  - name: "@proxy_online_net"
+  - name: "🇪🇪"
     type: ss
     server: 158.173.197.18
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@proxy_online_net"
-    type: ss
-    server: 158.173.197.9
     port: 19999
     # full params preserved via source subscription
   - name: "@mehrosaboran"
@@ -15,43 +10,63 @@ proxies:
     server: 5.253.176.70
     port: 19999
     # full params preserved via source subscription
-  - name: "🇪🇪 爱沙尼亚 | EST"
+  - name: "丹麦 001"
+    type: vmess
+    server: 158.173.197.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "丹麦 007"
+    type: vmess
+    server: 158.173.197.15
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "捷克 014"
     type: vless
-    server: 132.243.65.76
+    server: 95.85.224.3
     port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-    network: "xhttp"
+    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
+    network: "grpc"
     tls: true
-    servername: "ee2.relaysurf.icu"
+    skip-cert-verify: false
     udp: true
-    client-fingerprint: "firefox"
-  - name: "ProxyPool | 🇪🇪 爱沙尼亚 | EST"
-    type: vless
-    server: 132.243.65.220
-    port: 8443
-    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
-    tls: true
-  - name: "🇵🇱 波兰 | POL 3"
-    type: vless
-    server: 79.182.72.100
-    port: 443
-    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
-    network: "xhttp"
-    tls: true
-    servername: "5852aax.pl7.fernpath.top"
-    udp: true
-    client-fingerprint: "firefox"
+  - name: "185.157.111.3:5678"
+    type: socks5
+    server: 185.157.111.3
+    port: 5678
+    # full params preserved via source subscription
+  - name: "64.188.82.126:40000"
+    type: socks5
+    server: 64.188.82.126
+    port: 40000
+    # full params preserved via source subscription
+  - name: "5.45.127.203:9090"
+    type: http
+    server: 5.45.127.203
+    port: 9090
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "@proxy_online_net"
-      - "@proxy_online_net"
+      - "🇪🇪"
       - "@mehrosaboran"
-      - "🇪🇪 爱沙尼亚 | EST"
-      - "ProxyPool | 🇪🇪 爱沙尼亚 | EST"
-      - "🇵🇱 波兰 | POL 3"
+      - "丹麦 001"
+      - "丹麦 007"
+      - "捷克 014"
+      - "185.157.111.3:5678"
+      - "64.188.82.126:40000"
+      - "5.45.127.203:9090"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

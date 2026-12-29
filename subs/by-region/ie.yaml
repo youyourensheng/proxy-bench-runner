@@ -1,4 +1,4 @@
-# 地区-IE | 72 nodes
+# 地区-IE | 73 nodes
 proxies:
   - name: "shadowsocks-2205942980"
     type: ss
@@ -390,10 +390,21 @@ proxies:
     server: 94.245.92.85
     port: 443
     # full params preserved via source subscription
-  - name: "45.94.73.133:8080"
+  - name: "爱尔兰 004"
+    type: vless
+    server: 34.255.236.200
+    port: 443
+    uuid: "8ebb90ec-bc3e-4a67-b230-040cb9fd2229"
+    network: "ws"
+    tls: true
+    servername: "aws23-5f99.ir-learn.com"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "63.32.199.205:3128"
     type: http
-    server: 45.94.73.133
-    port: 8080
+    server: 63.32.199.205
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -471,7 +482,8 @@ proxy-groups:
       - "🔺@DemonVpn🔻"
       - "@V2rayLs"
       - "@confiig_hub"
-      - "45.94.73.133:8080"
+      - "爱尔兰 004"
+      - "63.32.199.205:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,82 +1,52 @@
-# 地区-HU | 12 nodes
+# 地区-HU | 7 nodes
 proxies:
-  - name: "78.131.59.191:8080"
-    type: http
-    server: 78.131.59.191
-    port: 8080
+  - name: "178.48.13.177:80"
+    type: socks5
+    server: 178.48.13.177
+    port: 80
     # full params preserved via source subscription
   - name: "94.21.216.125:9999"
     type: http
     server: 94.21.216.125
     port: 9999
     # full params preserved via source subscription
-  - name: "91.82.46.156:56665"
-    type: socks5
-    server: 91.82.46.156
-    port: 56665
-    # full params preserved via source subscription
   - name: "85.238.74.91:8080"
     type: http
     server: 85.238.74.91
     port: 8080
     # full params preserved via source subscription
-  - name: "86.101.56.237:1080"
-    type: socks5
-    server: 86.101.56.237
-    port: 1080
-    # full params preserved via source subscription
-  - name: "185.174.17.62:1080"
-    type: socks5
-    server: 185.174.17.62
-    port: 1080
+  - name: "80.95.89.141:8080"
+    type: http
+    server: 80.95.89.141
+    port: 8080
     # full params preserved via source subscription
   - name: "78.131.12.138:1080"
     type: socks5
     server: 78.131.12.138
     port: 1080
     # full params preserved via source subscription
-  - name: "91.82.68.145:18080"
-    type: http
-    server: 91.82.68.145
-    port: 18080
-    # full params preserved via source subscription
   - name: "185.47.162.118:1080"
     type: socks5
     server: 185.47.162.118
     port: 1080
     # full params preserved via source subscription
-  - name: "80.98.239.126:1080"
+  - name: "86.101.56.237:1080"
     type: socks5
-    server: 80.98.239.126
+    server: 86.101.56.237
     port: 1080
-    # full params preserved via source subscription
-  - name: "37.221.215.135:1080"
-    type: socks5
-    server: 37.221.215.135
-    port: 1080
-    # full params preserved via source subscription
-  - name: "89.132.170.211:4145"
-    type: socks5
-    server: 89.132.170.211
-    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-HU"
     type: url-test
     proxies:
-      - "78.131.59.191:8080"
+      - "178.48.13.177:80"
       - "94.21.216.125:9999"
-      - "91.82.46.156:56665"
       - "85.238.74.91:8080"
-      - "86.101.56.237:1080"
-      - "185.174.17.62:1080"
+      - "80.95.89.141:8080"
       - "78.131.12.138:1080"
-      - "91.82.68.145:18080"
       - "185.47.162.118:1080"
-      - "80.98.239.126:1080"
-      - "37.221.215.135:1080"
-      - "89.132.170.211:4145"
+      - "86.101.56.237:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
