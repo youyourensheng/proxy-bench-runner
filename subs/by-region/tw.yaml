@@ -1,4 +1,4 @@
-# 地区-TW | 34 nodes
+# 地区-TW | 33 nodes
 proxies:
   - name: "TW TROJAN-29 | free-nodes"
     type: trojan
@@ -72,13 +72,8 @@ proxies:
     sni: "127.0.0.1"
     skip-cert-verify: true
   - name: "🇹🇼TW-🚀@VPNine1"
-    type: ss
-    server: 69.8.139.155
-    port: 443
-    # full params preserved via source subscription
-  - name: "🇹🇼TW-🚀@VPNine1"
-    type: trojan
-    server: 9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top
+    type: vless
+    server: e3c64d9b-ae65-4c95-b262-0821b77d0b69@35.236.181.93
     port: 443
     # full params preserved via source subscription
   - name: "中国 005"
@@ -99,60 +94,33 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
-  - name: "中国 007"
+  - name: "亚太地区 001"
     type: vmess
-    server: 45.121.51.103
-    port: 20715
+    server: 103.115.109.250
+    port: 40762
     cipher: "auto"
-    uuid: "f6406b6d-5487-46da-f793-46611269a306"
+    uuid: "35ce6e3a-4ddc-472c-9e9f-a34362c194e7"
     alterId: "0"
-    network: "http"
+    network: "tcp"
     skip-cert-verify: true
-  - name: "加拿大 013"
+  - name: "亚太地区 002"
     type: vmess
-    server: 165.154.246.71
-    port: 80
+    server: 103.159.207.84
+    port: 50832
     cipher: "auto"
-    uuid: "13581ae8-65c9-4fbe-9c78-77fac9ca503a"
+    uuid: "c31c40eb-95fc-4937-ba45-7a21e8f5da32"
     alterId: "0"
-    network: "ws"
+    network: "tcp"
     skip-cert-verify: true
-  - name: "中国 010"
+  - name: "中国 042"
     type: vmess
-    server: 211.72.35.110
+    server: 211.22.180.68
     port: 443
     cipher: "auto"
-    uuid: "2eb30779-2e8c-4b89-e6bd-a0ec760ca506"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "中国 011"
-    type: vmess
-    server: 220.130.80.179
-    port: 443
-    cipher: "auto"
-    uuid: "ceb8a7f4-a45b-48a7-8f8e-ca7124a5ebee"
-    alterId: "0"
-    network: "ws"
-    skip-cert-verify: true
-  - name: "中国 012"
-    type: vmess
-    server: 61.216.85.68
-    port: 443
-    cipher: "auto"
-    uuid: "5ba738e7-0abf-4935-b67e-d404a083d6a6"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
     alterId: "64"
     network: "ws"
-    skip-cert-verify: true
-  - name: "加拿大 015"
-    type: vmess
-    server: 165.154.246.107
-    port: 80
-    cipher: "auto"
-    uuid: "fa0702f4-8ec9-48e5-9b53-a0afb7c3717e"
-    alterId: "0"
-    network: "ws"
+    tls: true
     skip-cert-verify: true
   - name: "🇹🇼 🇨🇳 台湾 | TWN"
     type: anytls
@@ -162,39 +130,76 @@ proxies:
     sni: "huiduzl892.com"
     skip-cert-verify: true
     udp: true
+  - name: "🇹🇼 🇨🇳 台湾 | TWN 2"
+    type: ss
+    server: 69.8.139.155
+    port: 443
+    cipher: "2022-blake3-aes-256-gcm"
+    password: "ppVexAOsbUYHV3830aqetPR8GPsdT8rXr7bnOiWcwrs="
+    udp: true
+  - name: "43.213.79.120:2035"
+    type: http
+    server: 43.213.79.120
+    port: 2035
+    # full params preserved via source subscription
+  - name: "43.213.79.120:4130"
+    type: http
+    server: 43.213.79.120
+    port: 4130
+    # full params preserved via source subscription
   - name: "43.213.27.56:8080"
     type: http
     server: 43.213.27.56
     port: 8080
+    # full params preserved via source subscription
+  - name: "43.213.79.120:41048"
+    type: http
+    server: 43.213.79.120
+    port: 41048
+    # full params preserved via source subscription
+  - name: "43.213.79.120:58080"
+    type: http
+    server: 43.213.79.120
+    port: 58080
+    # full params preserved via source subscription
+  - name: "43.213.79.120:3128"
+    type: http
+    server: 43.213.79.120
+    port: 3128
+    # full params preserved via source subscription
+  - name: "43.213.79.120:57846"
+    type: http
+    server: 43.213.79.120
+    port: 57846
+    # full params preserved via source subscription
+  - name: "220.128.223.136:8082"
+    type: http
+    server: 220.128.223.136
+    port: 8082
+    # full params preserved via source subscription
+  - name: "220.128.223.136:8081"
+    type: http
+    server: 220.128.223.136
+    port: 8081
     # full params preserved via source subscription
   - name: "220.128.223.136:8085"
     type: http
     server: 220.128.223.136
     port: 8085
     # full params preserved via source subscription
-  - name: "220.128.223.136:8084"
+  - name: "114.34.145.135:8080"
     type: http
-    server: 220.128.223.136
-    port: 8084
-    # full params preserved via source subscription
-  - name: "34.81.160.132:80"
-    type: http
-    server: 34.81.160.132
-    port: 80
-    # full params preserved via source subscription
-  - name: "60.250.205.181:80"
-    type: http
-    server: 60.250.205.181
-    port: 80
-    # full params preserved via source subscription
-  - name: "27.147.28.73:8080"
-    type: http
-    server: 27.147.28.73
+    server: 114.34.145.135
     port: 8080
     # full params preserved via source subscription
-  - name: "34.80.202.6:3128"
+  - name: "35.189.183.169:3128"
     type: http
-    server: 34.80.202.6
+    server: 35.189.183.169
+    port: 3128
+    # full params preserved via source subscription
+  - name: "104.199.219.13:3128"
+    type: http
+    server: 104.199.219.13
     port: 3128
     # full params preserved via source subscription
   - name: "210.201.86.72:8080"
@@ -202,45 +207,25 @@ proxies:
     server: 210.201.86.72
     port: 8080
     # full params preserved via source subscription
-  - name: "104.199.219.13:3128"
+  - name: "34.80.202.6:3128"
     type: http
-    server: 104.199.219.13
+    server: 34.80.202.6
     port: 3128
-    # full params preserved via source subscription
-  - name: "35.189.183.169:3128"
-    type: http
-    server: 35.189.183.169
-    port: 3128
-    # full params preserved via source subscription
-  - name: "210.61.216.63:60808"
-    type: http
-    server: 210.61.216.63
-    port: 60808
     # full params preserved via source subscription
   - name: "35.194.228.247:3128"
     type: http
     server: 35.194.228.247
     port: 3128
     # full params preserved via source subscription
-  - name: "220.128.223.136:8082"
+  - name: "164.52.11.194:18080"
+    type: http
+    server: 164.52.11.194
+    port: 18080
+    # full params preserved via source subscription
+  - name: "220.128.223.136:8084"
     type: http
     server: 220.128.223.136
-    port: 8082
-    # full params preserved via source subscription
-  - name: "61.216.156.222:60808"
-    type: http
-    server: 61.216.156.222
-    port: 60808
-    # full params preserved via source subscription
-  - name: "118.163.13.200:8080"
-    type: http
-    server: 118.163.13.200
-    port: 8080
-    # full params preserved via source subscription
-  - name: "118.163.120.181:58837"
-    type: http
-    server: 118.163.120.181
-    port: 58837
+    port: 8084
     # full params preserved via source subscription
 
 proxy-groups:
@@ -255,32 +240,31 @@ proxy-groups:
       - "vmess-2208782578"
       - "hysteria2-1832765364"
       - "🇹🇼TW-🚀@VPNine1"
-      - "🇹🇼TW-🚀@VPNine1"
       - "中国 005"
       - "中国 006"
-      - "中国 007"
-      - "加拿大 013"
-      - "中国 010"
-      - "中国 011"
-      - "中国 012"
-      - "加拿大 015"
+      - "亚太地区 001"
+      - "亚太地区 002"
+      - "中国 042"
       - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "🇹🇼 🇨🇳 台湾 | TWN 2"
+      - "43.213.79.120:2035"
+      - "43.213.79.120:4130"
       - "43.213.27.56:8080"
-      - "220.128.223.136:8085"
-      - "220.128.223.136:8084"
-      - "34.81.160.132:80"
-      - "60.250.205.181:80"
-      - "27.147.28.73:8080"
-      - "34.80.202.6:3128"
-      - "210.201.86.72:8080"
-      - "104.199.219.13:3128"
-      - "35.189.183.169:3128"
-      - "210.61.216.63:60808"
-      - "35.194.228.247:3128"
+      - "43.213.79.120:41048"
+      - "43.213.79.120:58080"
+      - "43.213.79.120:3128"
+      - "43.213.79.120:57846"
       - "220.128.223.136:8082"
-      - "61.216.156.222:60808"
-      - "118.163.13.200:8080"
-      - "118.163.120.181:58837"
+      - "220.128.223.136:8081"
+      - "220.128.223.136:8085"
+      - "114.34.145.135:8080"
+      - "35.189.183.169:3128"
+      - "104.199.219.13:3128"
+      - "210.201.86.72:8080"
+      - "34.80.202.6:3128"
+      - "35.194.228.247:3128"
+      - "164.52.11.194:18080"
+      - "220.128.223.136:8084"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

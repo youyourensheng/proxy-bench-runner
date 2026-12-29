@@ -1,11 +1,6 @@
-# 地区-NO | 8 nodes
+# 地区-NO | 7 nodes
 proxies:
-  - name: "@OutlineReleasedKey"
-    type: ss
-    server: 82.40.51.18
-    port: 19999
-    # full params preserved via source subscription
-  - name: "法国 010"
+  - name: "法国 004"
     type: vless
     server: 141.227.166.102
     port: 31156
@@ -14,7 +9,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 044"
+  - name: "法国 038"
     type: vless
     server: 141.227.166.177
     port: 37421
@@ -23,7 +18,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 046"
+  - name: "法国 040"
     type: vless
     server: 141.227.166.78
     port: 35728
@@ -32,7 +27,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 055"
+  - name: "法国 049"
     type: vless
     server: 141.227.166.102
     port: 31155
@@ -41,7 +36,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 057"
+  - name: "法国 051"
     type: vless
     server: 141.227.166.22
     port: 11230
@@ -50,7 +45,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 060"
+  - name: "法国 054"
     type: vless
     server: 141.227.166.55
     port: 20421
@@ -69,13 +64,12 @@ proxy-groups:
   - name: "地区-NO"
     type: url-test
     proxies:
-      - "@OutlineReleasedKey"
-      - "法国 010"
-      - "法国 044"
-      - "法国 046"
-      - "法国 055"
-      - "法国 057"
-      - "法国 060"
+      - "法国 004"
+      - "法国 038"
+      - "法国 040"
+      - "法国 049"
+      - "法国 051"
+      - "法国 054"
       - "84.214.150.146:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

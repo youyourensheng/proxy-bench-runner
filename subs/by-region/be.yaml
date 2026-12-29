@@ -1,14 +1,9 @@
-# 地区-BE | 5 nodes
+# 地区-BE | 6 nodes
 proxies:
   - name: "@OutlineReleasedKey"
     type: ss
     server: 82.152.192.87
     port: 19999
-    # full params preserved via source subscription
-  - name: "@filembad"
-    type: ss
-    server: 194.110.115.83
-    port: 40093
     # full params preserved via source subscription
   - name: "罗马尼亚 001"
     type: vmess
@@ -20,6 +15,34 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "法国 046"
+    type: vless
+    server: 141.227.136.11
+    port: 11716
+    uuid: "98b988ba-fe55-402e-824a-6f7bb3436f22"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 058"
+    type: vless
+    server: 141.227.136.29
+    port: 13833
+    uuid: "b33105c5-e37d-4ad1-a3b9-102390b3e1b8"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "罗马尼亚 004"
+    type: vmess
+    server: 37.120.236.252
+    port: 443
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
   - name: "🇧🇪BE_1|2.9MB/s"
     type: http
     server: 146.70.123.98
@@ -27,21 +50,17 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "34.140.137.151:80"
-    type: http
-    server: 34.140.137.151
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
       - "@OutlineReleasedKey"
-      - "@filembad"
       - "罗马尼亚 001"
+      - "法国 046"
+      - "法国 058"
+      - "罗马尼亚 004"
       - "🇧🇪BE_1|2.9MB/s"
-      - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

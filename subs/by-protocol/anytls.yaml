@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 10 nodes
+# 协议-AnyTLS | 13 nodes
 proxies:
   - name: "🇭🇰 香港 | HKG"
     type: anytls
@@ -80,6 +80,25 @@ proxies:
     sni: "huiduzl892.com"
     skip-cert-verify: true
     udp: true
+  - name: "DE - zhuhai.uk"
+    type: http
+    server: 501360df-b016-4a2f-afad-bfc224b19253@male.windd.pics
+    port: 34027
+    # full params preserved via source subscription
+  - name: "DE - zhuhai.uk"
+    type: anytls
+    server: male.windd.pics
+    port: 34027
+    password: "501360df-b016-4a2f-afad-bfc224b19253"
+    skip-cert-verify: true
+    udp: true
+  - name: "KR - zhuhai.uk"
+    type: anytls
+    server: h1.woyaosongwaimai.top
+    port: 55014
+    password: "9a172c5c-65b1-42a6-9d76-8e7f50e603df"
+    sni: "atlkr1.jueduibupao.top"
+    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -95,6 +114,9 @@ proxy-groups:
       - "🇭🇰 香港 | HKG 2"
       - "🇺🇸 美国 | USA 13"
       - "🇺🇸 美国 | USA 15"
+      - "DE - zhuhai.uk"
+      - "DE - zhuhai.uk"
+      - "KR - zhuhai.uk"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

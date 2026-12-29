@@ -1,4 +1,4 @@
-# 地区-SE | 37 nodes
+# 地区-SE | 22 nodes
 proxies:
   - name: "🇸🇪"
     type: ss
@@ -13,6 +13,11 @@ proxies:
   - name: "🇸🇪"
     type: ss
     server: 151.247.88.63
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇸🇪"
+    type: ss
+    server: 151.247.88.9
     port: 19999
     # full params preserved via source subscription
   - name: "@proxy_online_net"
@@ -30,7 +35,69 @@ proxies:
     server: 172.238.244.13
     port: 17000
     # full params preserved via source subscription
-  - name: "瑞士 001"
+  - name: "中国 008"
+    type: vless
+    server: 62.60.153.55
+    port: 14703
+    uuid: "19b55d51-0506-4ae1-9583-97e279306905"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 028"
+    type: vless
+    server: 141.227.160.91
+    port: 58361
+    uuid: "57534a80-f86f-484c-9ee3-61d0d3436050"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 066"
+    type: vless
+    server: 141.227.160.19
+    port: 443
+    uuid: "c4ac8a93-2c54-462d-962c-46aa4332f5e8"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "法国 070"
+    type: vless
+    server: 141.227.160.163
+    port: 44606
+    uuid: "dd75ec90-541f-4150-8784-6095381c9894"
+    network: "grpc"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "瑞典 009"
+    type: vmess
+    server: 185.146.173.25
+    port: 80
+    cipher: "auto"
+    uuid: "e3cb5c38-1168-46ad-aec4-62ffd3614690"
+    alterId: "0"
+    network: "ws"
+    skip-cert-verify: true
+  - name: "瑞典 010"
+    type: vmess
+    server: 37.120.209.126
+    port: 31002
+    cipher: "auto"
+    uuid: "dc0cf22d-e35c-4b77-8924-977f6844909b"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "@OutlineReleasedKey #5"
+    type: hysteria2
+    server: 50.7.38.243
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    tls: false
+    sni: "promo.betust.net"
+  - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #2"
     type: vless
     server: 138.124.86.230
     port: 48115
@@ -39,188 +106,6 @@ proxies:
     tls: true
     servername: "138-124-86-230.sslip.io"
     client-fingerprint: "firefox"
-  - name: "西班牙 001"
-    type: vmess
-    server: 62.93.166.184
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "荷兰 010"
-    type: vmess
-    server: 45.159.13.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "伊朗 008"
-    type: vmess
-    server: 151.247.88.33
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "伊朗 009"
-    type: vmess
-    server: 151.247.88.69
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "荷兰 011"
-    type: vmess
-    server: 194.45.47.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "伊朗 014"
-    type: vmess
-    server: 151.247.88.35
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "西班牙 005"
-    type: vmess
-    server: 62.93.166.148
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "西班牙 006"
-    type: vmess
-    server: 62.93.166.169
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "西班牙 007"
-    type: vmess
-    server: 62.93.166.174
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "欧洲 002"
-    type: vmess
-    server: 138.199.55.230
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "伊朗 016"
-    type: vmess
-    server: 151.247.88.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "伊朗 017"
-    type: vmess
-    server: 151.247.88.17
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "伊朗 018"
-    type: vmess
-    server: 151.247.88.87
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "瑞典 009"
-    type: vless
-    server: 185.146.173.59
-    port: 80
-    uuid: "--DIGiV2RAY---"
-    network: "ws"
-    tls: true
-    servername: "digi--v2raycncfs.RadioTeHran.oRG."
-    skip-cert-verify: false
-    udp: true
-  - name: "伊朗 050"
-    type: vless
-    server: 46.249.103.67
-    port: 443
-    uuid: "2c11796c-d642-4d80-819b-226ddba44561"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "巴西 033"
-    type: vless
-    server: 201.8.87.57
-    port: 2053
-    uuid: "4afb90bf-2c5a-4268-8860-84b4b071655d"
-    network: "xhttp"
-    tls: true
-    servername: "media.flagmanvpn.com"
-    skip-cert-verify: false
-    udp: true
-  - name: "瑞典 014"
-    type: vless
-    server: 185.146.173.20
-    port: 80
-    uuid: "a1acd85e-857f-4b89-9a5f-4ad83a35ef86"
-    network: "ws"
-    tls: true
-    servername: "AERo.SHoKR.DE"
-    skip-cert-verify: false
-    udp: true
-  - name: "@OutlineReleasedKey #5"
-    type: hysteria2
-    server: 50.7.38.243
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    tls: false
-    sni: "promo.betust.net"
-  - name: "🇸🇪[www.v2nodes.com] ss-SE-1626..."
-    type: ss
-    server: 151.247.88.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "SE_speednode_0124"
     type: http
     server: 77.221.136.60
@@ -238,50 +123,30 @@ proxies:
     servername: "19636dx.pl15.hollins.pics"
     udp: true
     client-fingerprint: "chrome"
-  - name: "194.14.207.87:80"
+  - name: "213.21.254.26:1081"
     type: http
-    server: 194.14.207.87
-    port: 80
-    # full params preserved via source subscription
-  - name: "194.14.207.87:8001"
-    type: http
-    server: 194.14.207.87
-    port: 8001
-    # full params preserved via source subscription
-  - name: "90.226.82.203:1080"
-    type: socks5
-    server: 90.226.82.203
-    port: 1080
-    # full params preserved via source subscription
-  - name: "194.154.31.227:3128"
-    type: http
-    server: 194.154.31.227
-    port: 3128
-    # full params preserved via source subscription
-  - name: "194.154.25.145:8081"
-    type: http
-    server: 194.154.25.145
-    port: 8081
-    # full params preserved via source subscription
-  - name: "79.136.112.244:1080"
-    type: socks5
-    server: 79.136.112.244
-    port: 1080
-    # full params preserved via source subscription
-  - name: "147.45.72.17:3129"
-    type: http
-    server: 147.45.72.17
-    port: 3129
+    server: 213.21.254.26
+    port: 1081
     # full params preserved via source subscription
   - name: "176.74.192.44:24822"
     type: http
     server: 176.74.192.44
     port: 24822
     # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
+  - name: "91.198.92.153:8080"
     type: http
-    server: 176.74.197.163
-    port: 36918
+    server: 91.198.92.153
+    port: 8080
+    # full params preserved via source subscription
+  - name: "185.6.9.176:8072"
+    type: http
+    server: 185.6.9.176
+    port: 8072
+    # full params preserved via source subscription
+  - name: "194.154.25.145:8081"
+    type: http
+    server: 194.154.25.145
+    port: 8081
     # full params preserved via source subscription
 
 proxy-groups:
@@ -291,40 +156,25 @@ proxy-groups:
       - "🇸🇪"
       - "🇸🇪"
       - "🇸🇪"
+      - "🇸🇪"
       - "@proxy_online_net"
       - "𝗧𝗲𝗹:"
       - "@daredevill_404"
-      - "瑞士 001"
-      - "西班牙 001"
-      - "荷兰 010"
-      - "伊朗 008"
-      - "伊朗 009"
-      - "荷兰 011"
-      - "伊朗 014"
-      - "西班牙 005"
-      - "西班牙 006"
-      - "西班牙 007"
-      - "欧洲 002"
-      - "伊朗 016"
-      - "伊朗 017"
-      - "伊朗 018"
+      - "中国 008"
+      - "法国 028"
+      - "法国 066"
+      - "法国 070"
       - "瑞典 009"
-      - "伊朗 050"
-      - "巴西 033"
-      - "瑞典 014"
+      - "瑞典 010"
       - "@OutlineReleasedKey #5"
-      - "🇸🇪[www.v2nodes.com] ss-SE-1626..."
+      - "🇸🇪[www.v2nodes.com] vless-SE-1... #2"
       - "SE_speednode_0124"
       - "🇵🇱 波兰 | POL 3"
-      - "194.14.207.87:80"
-      - "194.14.207.87:8001"
-      - "90.226.82.203:1080"
-      - "194.154.31.227:3128"
-      - "194.154.25.145:8081"
-      - "79.136.112.244:1080"
-      - "147.45.72.17:3129"
+      - "213.21.254.26:1081"
       - "176.74.192.44:24822"
-      - "176.74.197.163:36918"
+      - "91.198.92.153:8080"
+      - "185.6.9.176:8072"
+      - "194.154.25.145:8081"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

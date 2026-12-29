@@ -1,8 +1,8 @@
 # 地区-GE | 5 nodes
 proxies:
-  - name: "85.117.56.85:8080"
+  - name: "85.117.61.112:8080"
     type: http
-    server: 85.117.56.85
+    server: 85.117.61.112
     port: 8080
     # full params preserved via source subscription
   - name: "85.117.56.29:8080"
@@ -10,31 +10,31 @@ proxies:
     server: 85.117.56.29
     port: 8080
     # full params preserved via source subscription
-  - name: "45.143.108.114:8080"
+  - name: "2.57.218.130:8080"
     type: http
-    server: 45.143.108.114
+    server: 2.57.218.130
     port: 8080
     # full params preserved via source subscription
-  - name: "45.143.109.137:8080"
+  - name: "85.117.56.147:8080"
     type: http
-    server: 45.143.109.137
+    server: 85.117.56.147
     port: 8080
     # full params preserved via source subscription
-  - name: "185.143.176.180:1080"
-    type: socks5
-    server: 185.143.176.180
-    port: 1080
+  - name: "92.51.122.174:8080"
+    type: http
+    server: 92.51.122.174
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-GE"
     type: url-test
     proxies:
-      - "85.117.56.85:8080"
+      - "85.117.61.112:8080"
       - "85.117.56.29:8080"
-      - "45.143.108.114:8080"
-      - "45.143.109.137:8080"
-      - "185.143.176.180:1080"
+      - "2.57.218.130:8080"
+      - "85.117.56.147:8080"
+      - "92.51.122.174:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
