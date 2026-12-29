@@ -1,4 +1,4 @@
-# 地区-AU | 24 nodes
+# 地区-AU | 29 nodes
 proxies:
   - name: "vless-2233737686"
     type: vless
@@ -97,30 +97,35 @@ proxies:
     servername: "1.1.1.4"
     udp: true
     client-fingerprint: "chrome"
+  - name: "3.26.199.107:8085"
+    type: http
+    server: 3.26.199.107
+    port: 8085
+    # full params preserved via source subscription
   - name: "3.26.199.107:42984"
     type: http
     server: 3.26.199.107
     port: 42984
+    # full params preserved via source subscription
+  - name: "3.26.199.107:58772"
+    type: http
+    server: 3.26.199.107
+    port: 58772
+    # full params preserved via source subscription
+  - name: "3.26.199.107:6535"
+    type: http
+    server: 3.26.199.107
+    port: 6535
     # full params preserved via source subscription
   - name: "16.51.53.116:2428"
     type: http
     server: 16.51.53.116
     port: 2428
     # full params preserved via source subscription
-  - name: "16.51.53.116:26678"
+  - name: "16.51.53.116:29256"
     type: http
     server: 16.51.53.116
-    port: 26678
-    # full params preserved via source subscription
-  - name: "16.51.53.116:28716"
-    type: http
-    server: 16.51.53.116
-    port: 28716
-    # full params preserved via source subscription
-  - name: "16.51.53.116:5052"
-    type: http
-    server: 16.51.53.116
-    port: 5052
+    port: 29256
     # full params preserved via source subscription
   - name: "114.111.151.41:80"
     type: http
@@ -132,40 +137,60 @@ proxies:
     server: 210.8.69.106
     port: 808
     # full params preserved via source subscription
-  - name: "203.206.235.153:50042"
-    type: socks5
-    server: 203.206.235.153
-    port: 50042
-    # full params preserved via source subscription
-  - name: "16.51.53.116:15890"
-    type: http
-    server: 16.51.53.116
-    port: 15890
-    # full params preserved via source subscription
   - name: "152.67.99.80:80"
     type: http
     server: 152.67.99.80
     port: 80
-    # full params preserved via source subscription
-  - name: "172.105.166.114:31282"
-    type: http
-    server: 172.105.166.114
-    port: 31282
-    # full params preserved via source subscription
-  - name: "159.196.182.72:8080"
-    type: http
-    server: 159.196.182.72
-    port: 8080
     # full params preserved via source subscription
   - name: "103.249.237.158:8888"
     type: http
     server: 103.249.237.158
     port: 8888
     # full params preserved via source subscription
+  - name: "159.196.182.72:8080"
+    type: http
+    server: 159.196.182.72
+    port: 8080
+    # full params preserved via source subscription
+  - name: "61.29.96.146:8000"
+    type: http
+    server: 61.29.96.146
+    port: 8000
+    # full params preserved via source subscription
   - name: "134.199.148.128:1080"
     type: http
     server: 134.199.148.128
     port: 1080
+    # full params preserved via source subscription
+  - name: "172.105.166.114:31282"
+    type: http
+    server: 172.105.166.114
+    port: 31282
+    # full params preserved via source subscription
+  - name: "61.29.96.146:80"
+    type: http
+    server: 61.29.96.146
+    port: 80
+    # full params preserved via source subscription
+  - name: "209.38.90.115:8118"
+    type: http
+    server: 209.38.90.115
+    port: 8118
+    # full params preserved via source subscription
+  - name: "103.83.19.126:80"
+    type: http
+    server: 103.83.19.126
+    port: 80
+    # full params preserved via source subscription
+  - name: "103.162.154.3:8888"
+    type: http
+    server: 103.162.154.3
+    port: 8888
+    # full params preserved via source subscription
+  - name: "103.168.86.2:8080"
+    type: http
+    server: 103.168.86.2
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -182,20 +207,25 @@ proxy-groups:
       - "澳大利亚 003"
       - "澳大利亚 004"
       - "澳大利亚 005"
+      - "3.26.199.107:8085"
       - "3.26.199.107:42984"
+      - "3.26.199.107:58772"
+      - "3.26.199.107:6535"
       - "16.51.53.116:2428"
-      - "16.51.53.116:26678"
-      - "16.51.53.116:28716"
-      - "16.51.53.116:5052"
+      - "16.51.53.116:29256"
       - "114.111.151.41:80"
       - "210.8.69.106:808"
-      - "203.206.235.153:50042"
-      - "16.51.53.116:15890"
       - "152.67.99.80:80"
-      - "172.105.166.114:31282"
-      - "159.196.182.72:8080"
       - "103.249.237.158:8888"
+      - "159.196.182.72:8080"
+      - "61.29.96.146:8000"
       - "134.199.148.128:1080"
+      - "172.105.166.114:31282"
+      - "61.29.96.146:80"
+      - "209.38.90.115:8118"
+      - "103.83.19.126:80"
+      - "103.162.154.3:8888"
+      - "103.168.86.2:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

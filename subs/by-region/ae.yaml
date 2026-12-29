@@ -29,15 +29,15 @@ proxies:
     servername: "aza002.vaslbash.site"
     skip-cert-verify: true
     udp: true
-  - name: "47.91.121.127:8443"
-    type: http
-    server: 47.91.121.127
-    port: 8443
-    # full params preserved via source subscription
-  - name: "47.91.110.148:8008"
+  - name: "47.91.110.148:9080"
     type: http
     server: 47.91.110.148
-    port: 8008
+    port: 9080
+    # full params preserved via source subscription
+  - name: "47.91.115.179:8090"
+    type: http
+    server: 47.91.115.179
+    port: 8090
     # full params preserved via source subscription
 
 proxy-groups:
@@ -47,8 +47,8 @@ proxy-groups:
       - "匈牙利 001"
       - "荷兰 041"
       - "法国 030"
-      - "47.91.121.127:8443"
-      - "47.91.110.148:8008"
+      - "47.91.110.148:9080"
+      - "47.91.115.179:8090"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

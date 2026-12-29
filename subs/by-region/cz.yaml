@@ -1,4 +1,4 @@
-# 地区-CZ | 12 nodes
+# 地区-CZ | 17 nodes
 proxies:
   - name: "🏳️"
     type: ss
@@ -21,37 +21,30 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "🇨🇿CZ_1|2.8MB/s"
+  - name: "77.240.102.149:800"
     type: http
-    server: 185.216.35.66
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: true
+    server: 77.240.102.149
+    port: 800
+    # full params preserved via source subscription
   - name: "147.231.163.133:80"
     type: http
     server: 147.231.163.133
     port: 80
     # full params preserved via source subscription
-  - name: "217.75.208.181:8080"
+  - name: "217.75.208.178:8080"
     type: http
-    server: 217.75.208.181
+    server: 217.75.208.178
     port: 8080
     # full params preserved via source subscription
-  - name: "185.71.233.113:8080"
+  - name: "185.73.103.23:3128"
     type: http
-    server: 185.71.233.113
-    port: 8080
+    server: 185.73.103.23
+    port: 3128
     # full params preserved via source subscription
   - name: "213.151.79.84:8080"
     type: http
     server: 213.151.79.84
     port: 8080
-    # full params preserved via source subscription
-  - name: "188.119.98.126:9999"
-    type: http
-    server: 188.119.98.126
-    port: 9999
     # full params preserved via source subscription
   - name: "176.62.237.51:1080"
     type: socks5
@@ -63,9 +56,39 @@ proxies:
     server: 78.80.157.35
     port: 1080
     # full params preserved via source subscription
+  - name: "185.71.233.113:8080"
+    type: http
+    server: 185.71.233.113
+    port: 8080
+    # full params preserved via source subscription
   - name: "91.237.237.201:1080"
     type: socks5
     server: 91.237.237.201
+    port: 1080
+    # full params preserved via source subscription
+  - name: "188.127.247.152:3129"
+    type: http
+    server: 188.127.247.152
+    port: 3129
+    # full params preserved via source subscription
+  - name: "93.99.104.206:1080"
+    type: socks5
+    server: 93.99.104.206
+    port: 1080
+    # full params preserved via source subscription
+  - name: "188.120.198.182:1080"
+    type: http
+    server: 188.120.198.182
+    port: 1080
+    # full params preserved via source subscription
+  - name: "193.179.52.197:3128"
+    type: http
+    server: 193.179.52.197
+    port: 3128
+    # full params preserved via source subscription
+  - name: "193.124.57.218:1080"
+    type: socks5
+    server: 193.124.57.218
     port: 1080
     # full params preserved via source subscription
 
@@ -76,15 +99,20 @@ proxy-groups:
       - "🏳️"
       - "@Tarkshodeh"
       - "捷克 012"
-      - "🇨🇿CZ_1|2.8MB/s"
+      - "77.240.102.149:800"
       - "147.231.163.133:80"
-      - "217.75.208.181:8080"
-      - "185.71.233.113:8080"
+      - "217.75.208.178:8080"
+      - "185.73.103.23:3128"
       - "213.151.79.84:8080"
-      - "188.119.98.126:9999"
       - "176.62.237.51:1080"
       - "78.80.157.35:1080"
+      - "185.71.233.113:8080"
       - "91.237.237.201:1080"
+      - "188.127.247.152:3129"
+      - "93.99.104.206:1080"
+      - "188.120.198.182:1080"
+      - "193.179.52.197:3128"
+      - "193.124.57.218:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

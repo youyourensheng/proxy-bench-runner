@@ -1,4 +1,4 @@
-# 地区-IL | 5 nodes
+# 地区-IL | 8 nodes
 proxies:
   - name: "vless-2226707476"
     type: vless
@@ -15,20 +15,35 @@ proxies:
     server: 79.176.255.18
     port: 19999
     # full params preserved via source subscription
-  - name: "🇮🇱"
+  - name: "@proxy_online_net"
     type: ss
     server: 79.176.255.9
     port: 19999
     # full params preserved via source subscription
-  - name: "51.17.99.116:3158"
+  - name: "51.85.44.162:8443"
     type: http
-    server: 51.17.99.116
-    port: 3158
+    server: 51.85.44.162
+    port: 8443
     # full params preserved via source subscription
-  - name: "51.17.99.116:59306"
+  - name: "51.85.44.162:52547"
     type: http
-    server: 51.17.99.116
-    port: 59306
+    server: 51.85.44.162
+    port: 52547
+    # full params preserved via source subscription
+  - name: "51.85.44.162:39624"
+    type: http
+    server: 51.85.44.162
+    port: 39624
+    # full params preserved via source subscription
+  - name: "147.236.181.86:50009"
+    type: http
+    server: 147.236.181.86
+    port: 50009
+    # full params preserved via source subscription
+  - name: "83.229.73.225:13554"
+    type: http
+    server: 83.229.73.225
+    port: 13554
     # full params preserved via source subscription
 
 proxy-groups:
@@ -37,9 +52,12 @@ proxy-groups:
     proxies:
       - "vless-2226707476"
       - "🇮🇱"
-      - "🇮🇱"
-      - "51.17.99.116:3158"
-      - "51.17.99.116:59306"
+      - "@proxy_online_net"
+      - "51.85.44.162:8443"
+      - "51.85.44.162:52547"
+      - "51.85.44.162:39624"
+      - "147.236.181.86:50009"
+      - "83.229.73.225:13554"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

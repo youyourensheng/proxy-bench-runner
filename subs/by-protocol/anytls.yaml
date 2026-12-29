@@ -1,40 +1,100 @@
-# 协议-AnyTLS | 3 nodes
+# 协议-AnyTLS | 10 nodes
 proxies:
-  - name: "🇰🇷 韩国2|@ripaojiedian"
+  - name: "🇭🇰 香港 | HKG"
     type: anytls
-    server: 177.2.20.241
-    port: 36779
-    password: "47f74d8a-31f4-40fa-bea1-7a4643fd77ca"
-    sni: "www.lamer.com"
+    server: hk.huidu51.com
+    port: 51305
+    password: "05e07026-0e23-408e-bb70-aad38c6a7a66"
+    sni: "huiduzl892.com"
     skip-cert-verify: true
     udp: true
-    client-fingerprint: "random"
-  - name: "🇯🇵 日本5|@ripaojiedian"
+  - name: "🇭🇰 香港 | HKG 3"
     type: anytls
-    server: jp-1.fzvip1.com
-    port: 24160
-    password: "bd596c57-76fe-4da7-8832-4fa46c67d02d"
-    sni: "www.mihoyo.com"
+    server: hk.huidu51.com
+    port: 51310
+    password: "05e07026-0e23-408e-bb70-aad38c6a7a66"
+    sni: "huiduzl892.com"
     skip-cert-verify: true
     udp: true
-    client-fingerprint: "chrome"
-  - name: "🇸🇬 新加坡2|@ripaojiedian"
+  - name: "🇭🇰 香港 | HKG 4"
     type: anytls
-    server: hk-1.fzvip1.com
-    port: 24200
-    password: "bd596c57-76fe-4da7-8832-4fa46c67d02d"
-    sni: "www.lamer.com.sg"
+    server: hk.huidu51.com
+    port: 51306
+    password: "05e07026-0e23-408e-bb70-aad38c6a7a66"
+    sni: "huiduzl892.com"
     skip-cert-verify: true
     udp: true
-    client-fingerprint: "chrome"
+  - name: "🇭🇰 香港 | HKG 5"
+    type: anytls
+    server: hk.huidu51.com
+    port: 51308
+    password: "05e07026-0e23-408e-bb70-aad38c6a7a66"
+    sni: "huiduzl892.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇭🇰 香港 | HKG 6"
+    type: anytls
+    server: hk.huidu51.com
+    port: 51307
+    password: "05e07026-0e23-408e-bb70-aad38c6a7a66"
+    sni: "huiduzl892.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇹🇼 🇨🇳 台湾 | TWN"
+    type: anytls
+    server: tw.huidu51.com
+    port: 51341
+    password: "05e07026-0e23-408e-bb70-aad38c6a7a66"
+    sni: "huiduzl892.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "ProxyPool | 🇭🇰 香港 | HKG"
+    type: anytls
+    server: hk2.ztjcloud.org
+    port: 8445
+    password: "39a6a2e9-194b-44f0-ba08-b4b83b2c9024"
+    sni: "hk2.ztjcloud.org"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇭🇰 香港 | HKG 2"
+    type: anytls
+    server: hk4.ztjcloud.org
+    port: 8444
+    password: "39a6a2e9-194b-44f0-ba08-b4b83b2c9024"
+    sni: "hk4.ztjcloud.org"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 13"
+    type: anytls
+    server: us.huidu51.com
+    port: 51331
+    password: "05e07026-0e23-408e-bb70-aad38c6a7a66"
+    sni: "huiduzl892.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 15"
+    type: anytls
+    server: us.huidu51.com
+    port: 51332
+    password: "05e07026-0e23-408e-bb70-aad38c6a7a66"
+    sni: "huiduzl892.com"
+    skip-cert-verify: true
+    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
     type: url-test
     proxies:
-      - "🇰🇷 韩国2|@ripaojiedian"
-      - "🇯🇵 日本5|@ripaojiedian"
-      - "🇸🇬 新加坡2|@ripaojiedian"
+      - "🇭🇰 香港 | HKG"
+      - "🇭🇰 香港 | HKG 3"
+      - "🇭🇰 香港 | HKG 4"
+      - "🇭🇰 香港 | HKG 5"
+      - "🇭🇰 香港 | HKG 6"
+      - "🇹🇼 🇨🇳 台湾 | TWN"
+      - "ProxyPool | 🇭🇰 香港 | HKG"
+      - "🇭🇰 香港 | HKG 2"
+      - "🇺🇸 美国 | USA 13"
+      - "🇺🇸 美国 | USA 15"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

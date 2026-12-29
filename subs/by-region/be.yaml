@@ -1,9 +1,14 @@
 # 地区-BE | 5 nodes
 proxies:
-  - name: "@proxy_online_net"
+  - name: "@OutlineReleasedKey"
     type: ss
-    server: 82.152.192.39
+    server: 82.152.192.87
     port: 19999
+    # full params preserved via source subscription
+  - name: "@filembad"
+    type: ss
+    server: 194.110.115.83
+    port: 40093
     # full params preserved via source subscription
   - name: "罗马尼亚 001"
     type: vmess
@@ -15,24 +20,13 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇧🇪BE_1|1.4MB/s"
+  - name: "🇧🇪BE_1|2.9MB/s"
     type: http
     server: 146.70.123.98
     port: 443
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "🇧🇪 比利时 | BEL"
-    type: vless
-    server: 82.152.192.192
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
   - name: "34.140.137.151:80"
     type: http
     server: 34.140.137.151
@@ -43,10 +37,10 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
-      - "@proxy_online_net"
+      - "@OutlineReleasedKey"
+      - "@filembad"
       - "罗马尼亚 001"
-      - "🇧🇪BE_1|1.4MB/s"
-      - "🇧🇪 比利时 | BEL"
+      - "🇧🇪BE_1|2.9MB/s"
       - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

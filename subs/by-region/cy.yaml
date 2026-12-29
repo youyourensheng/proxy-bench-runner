@@ -30,11 +30,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "213.7.193.30:1080"
-    type: socks5
-    server: 213.7.193.30
-    port: 1080
-    # full params preserved via source subscription
   - name: "213.7.196.26:4153"
     type: socks5
     server: 213.7.196.26
@@ -45,6 +40,11 @@ proxies:
     server: 82.114.56.99
     port: 1080
     # full params preserved via source subscription
+  - name: "87.228.228.101:4145"
+    type: http
+    server: 87.228.228.101
+    port: 4145
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CY"
@@ -53,9 +53,9 @@ proxy-groups:
       - "澳大利亚 009"
       - "澳大利亚 010"
       - "澳大利亚 011"
-      - "213.7.193.30:1080"
       - "213.7.196.26:4153"
       - "82.114.56.99:1080"
+      - "87.228.228.101:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -5,11 +5,6 @@ proxies:
     server: 154.127.83.187
     port: 3128
     # full params preserved via source subscription
-  - name: "129.222.104.186:1080"
-    type: socks5
-    server: 129.222.104.186
-    port: 1080
-    # full params preserved via source subscription
   - name: "129.222.104.28:1080"
     type: socks5
     server: 129.222.104.28
@@ -20,19 +15,24 @@ proxies:
     server: 129.222.104.83
     port: 1080
     # full params preserved via source subscription
-  - name: "129.222.104.24:1080"
-    type: socks5
-    server: 129.222.104.24
-    port: 1080
-    # full params preserved via source subscription
   - name: "129.222.104.120:1080"
     type: socks5
     server: 129.222.104.120
     port: 1080
     # full params preserved via source subscription
-  - name: "154.127.83.187:1080"
+  - name: "129.222.104.124:1080"
     type: http
-    server: 154.127.83.187
+    server: 129.222.104.124
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.24:1080"
+    type: socks5
+    server: 129.222.104.24
+    port: 1080
+    # full params preserved via source subscription
+  - name: "129.222.104.186:1080"
+    type: socks5
+    server: 129.222.104.186
     port: 1080
     # full params preserved via source subscription
 
@@ -41,12 +41,12 @@ proxy-groups:
     type: url-test
     proxies:
       - "154.127.83.187:3128"
-      - "129.222.104.186:1080"
       - "129.222.104.28:1080"
       - "129.222.104.83:1080"
-      - "129.222.104.24:1080"
       - "129.222.104.120:1080"
-      - "154.127.83.187:1080"
+      - "129.222.104.124:1080"
+      - "129.222.104.24:1080"
+      - "129.222.104.186:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

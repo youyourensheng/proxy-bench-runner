@@ -1,8 +1,8 @@
-# 地区-KM | 10 nodes
+# 地区-KM | 7 nodes
 proxies:
-  - name: "164.160.137.40:3128"
+  - name: "102.223.120.77:3128"
     type: http
-    server: 164.160.137.40
+    server: 102.223.120.77
     port: 3128
     # full params preserved via source subscription
   - name: "102.223.120.93:3128"
@@ -10,19 +10,14 @@ proxies:
     server: 102.223.120.93
     port: 3128
     # full params preserved via source subscription
-  - name: "102.223.123.27:3128"
+  - name: "164.160.137.40:3128"
     type: http
-    server: 102.223.123.27
+    server: 164.160.137.40
     port: 3128
     # full params preserved via source subscription
-  - name: "102.223.120.93:3129"
+  - name: "164.160.137.40:3129"
     type: http
-    server: 102.223.120.93
-    port: 3129
-    # full params preserved via source subscription
-  - name: "102.223.120.77:3129"
-    type: http
-    server: 102.223.120.77
+    server: 164.160.137.40
     port: 3129
     # full params preserved via source subscription
   - name: "102.223.120.93:1080"
@@ -30,19 +25,9 @@ proxies:
     server: 102.223.120.93
     port: 1080
     # full params preserved via source subscription
-  - name: "102.223.120.77:3128"
-    type: http
-    server: 102.223.120.77
-    port: 3128
-    # full params preserved via source subscription
   - name: "102.223.120.77:1080"
     type: socks5
     server: 102.223.120.77
-    port: 1080
-    # full params preserved via source subscription
-  - name: "102.223.123.27:1080"
-    type: socks5
-    server: 102.223.123.27
     port: 1080
     # full params preserved via source subscription
   - name: "164.160.137.40:1080"
@@ -55,15 +40,12 @@ proxy-groups:
   - name: "地区-KM"
     type: url-test
     proxies:
-      - "164.160.137.40:3128"
-      - "102.223.120.93:3128"
-      - "102.223.123.27:3128"
-      - "102.223.120.93:3129"
-      - "102.223.120.77:3129"
-      - "102.223.120.93:1080"
       - "102.223.120.77:3128"
+      - "102.223.120.93:3128"
+      - "164.160.137.40:3128"
+      - "164.160.137.40:3129"
+      - "102.223.120.93:1080"
       - "102.223.120.77:1080"
-      - "102.223.123.27:1080"
       - "164.160.137.40:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
