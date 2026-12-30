@@ -1,4 +1,4 @@
-# 地区-HU | 8 nodes
+# 地区-HU | 9 nodes
 proxies:
   - name: "法国 020"
     type: vless
@@ -20,6 +20,11 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "91.82.46.156:56665"
+    type: socks5
+    server: 91.82.46.156
+    port: 56665
+    # full params preserved via source subscription
   - name: "94.21.216.125:9999"
     type: http
     server: 94.21.216.125
@@ -45,10 +50,10 @@ proxies:
     server: 79.172.212.71
     port: 1080
     # full params preserved via source subscription
-  - name: "84.236.30.237:8080"
-    type: http
-    server: 84.236.30.237
-    port: 8080
+  - name: "78.131.12.138:1080"
+    type: socks5
+    server: 78.131.12.138
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -57,12 +62,13 @@ proxy-groups:
     proxies:
       - "法国 020"
       - "匈牙利 001"
+      - "91.82.46.156:56665"
       - "94.21.216.125:9999"
       - "89.132.170.211:4145"
       - "85.238.74.91:8080"
       - "86.101.56.237:1080"
       - "79.172.212.71:1080"
-      - "84.236.30.237:8080"
+      - "78.131.12.138:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

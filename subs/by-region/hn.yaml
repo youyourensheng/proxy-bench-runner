@@ -1,39 +1,19 @@
-# 地区-HN | 12 nodes
+# 地区-HN | 11 nodes
 proxies:
   - name: "45.170.34.154:999"
     type: http
     server: 45.170.34.154
     port: 999
     # full params preserved via source subscription
-  - name: "200.107.239.218:999"
+  - name: "45.182.22.251:999"
     type: http
-    server: 200.107.239.218
-    port: 999
-    # full params preserved via source subscription
-  - name: "190.61.37.136:999"
-    type: http
-    server: 190.61.37.136
-    port: 999
-    # full params preserved via source subscription
-  - name: "200.52.148.212:999"
-    type: http
-    server: 200.52.148.212
+    server: 45.182.22.251
     port: 999
     # full params preserved via source subscription
   - name: "190.61.37.142:999"
     type: http
     server: 190.61.37.142
     port: 999
-    # full params preserved via source subscription
-  - name: "181.115.67.3:999"
-    type: http
-    server: 181.115.67.3
-    port: 999
-    # full params preserved via source subscription
-  - name: "179.49.115.201:8080"
-    type: http
-    server: 179.49.115.201
-    port: 8080
     # full params preserved via source subscription
   - name: "45.190.13.12:1080"
     type: socks5
@@ -50,6 +30,16 @@ proxies:
     server: 179.49.117.20
     port: 999
     # full params preserved via source subscription
+  - name: "181.115.75.102:5678"
+    type: socks5
+    server: 181.115.75.102
+    port: 5678
+    # full params preserved via source subscription
+  - name: "192.141.7.29:8080"
+    type: http
+    server: 192.141.7.29
+    port: 8080
+    # full params preserved via source subscription
   - name: "190.124.166.227:999"
     type: http
     server: 190.124.166.227
@@ -60,23 +50,27 @@ proxies:
     server: 179.49.117.19
     port: 999
     # full params preserved via source subscription
+  - name: "181.115.67.3:999"
+    type: http
+    server: 181.115.67.3
+    port: 999
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-HN"
     type: url-test
     proxies:
       - "45.170.34.154:999"
-      - "200.107.239.218:999"
-      - "190.61.37.136:999"
-      - "200.52.148.212:999"
+      - "45.182.22.251:999"
       - "190.61.37.142:999"
-      - "181.115.67.3:999"
-      - "179.49.115.201:8080"
       - "45.190.13.12:1080"
       - "200.52.148.10:999"
       - "179.49.117.20:999"
+      - "181.115.75.102:5678"
+      - "192.141.7.29:8080"
       - "190.124.166.227:999"
       - "179.49.117.19:999"
+      - "181.115.67.3:999"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

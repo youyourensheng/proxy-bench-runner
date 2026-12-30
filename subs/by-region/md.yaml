@@ -5,7 +5,7 @@ proxies:
     server: 158.173.196.73
     port: 19999
     # full params preserved via source subscription
-  - name: "@proxy_online_net"
+  - name: "🇲🇩"
     type: ss
     server: 158.173.196.82
     port: 19999
@@ -166,15 +166,15 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "46.55.3.113:1080"
-    type: socks5
-    server: 46.55.3.113
-    port: 1080
-    # full params preserved via source subscription
   - name: "45.86.86.179:3128"
     type: http
     server: 45.86.86.179
     port: 3128
+    # full params preserved via source subscription
+  - name: "85.120.255.185:8899"
+    type: http
+    server: 85.120.255.185
+    port: 8899
     # full params preserved via source subscription
 
 proxy-groups:
@@ -182,7 +182,7 @@ proxy-groups:
     type: url-test
     proxies:
       - "@proxy_online_net"
-      - "@proxy_online_net"
+      - "🇲🇩"
       - "乌克兰 001"
       - "荷兰 016"
       - "荷兰 017"
@@ -200,8 +200,8 @@ proxy-groups:
       - "乌克兰 017"
       - "乌克兰 018"
       - "摩尔多瓦 001"
-      - "46.55.3.113:1080"
       - "45.86.86.179:3128"
+      - "85.120.255.185:8899"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

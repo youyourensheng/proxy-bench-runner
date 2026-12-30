@@ -1,4 +1,4 @@
-# 地区-BG | 25 nodes
+# 地区-BG | 34 nodes
 proxies:
   - name: "@OutlineReleasedKey"
     type: ss
@@ -114,35 +114,31 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "213.149.156.87:5678"
-    type: socks5
-    server: 213.149.156.87
-    port: 5678
-    # full params preserved via source subscription
+  - name: "🇧🇬 保加利亚 | BGR 2"
+    type: vless
+    server: 103.5.203.71
+    port: 443
+    uuid: "6a3137ad-8cae-4598-b2e0-4f14c868d5dd"
+    tls: true
   - name: "82.137.90.220:80"
     type: http
     server: 82.137.90.220
     port: 80
     # full params preserved via source subscription
-  - name: "82.137.90.253:80"
-    type: http
-    server: 82.137.90.253
-    port: 80
+  - name: "213.149.156.87:5678"
+    type: socks5
+    server: 213.149.156.87
+    port: 5678
     # full params preserved via source subscription
   - name: "85.187.224.21:8080"
     type: http
     server: 85.187.224.21
     port: 8080
     # full params preserved via source subscription
-  - name: "46.10.209.230:8080"
+  - name: "82.137.90.253:80"
     type: http
-    server: 46.10.209.230
-    port: 8080
-    # full params preserved via source subscription
-  - name: "78.154.10.164:3128"
-    type: http
-    server: 78.154.10.164
-    port: 3128
+    server: 82.137.90.253
+    port: 80
     # full params preserved via source subscription
   - name: "213.169.52.101:8185"
     type: http
@@ -154,25 +150,75 @@ proxies:
     server: 109.160.97.49
     port: 4145
     # full params preserved via source subscription
-  - name: "151.237.84.9:8080"
-    type: http
-    server: 151.237.84.9
-    port: 8080
-    # full params preserved via source subscription
   - name: "77.238.79.111:8080"
     type: http
     server: 77.238.79.111
     port: 8080
     # full params preserved via source subscription
-  - name: "194.182.178.90:3128"
+  - name: "78.128.124.108:5678"
+    type: socks5
+    server: 78.128.124.108
+    port: 5678
+    # full params preserved via source subscription
+  - name: "213.169.33.7:8001"
     type: http
+    server: 213.169.33.7
+    port: 8001
+    # full params preserved via source subscription
+  - name: "194.182.178.90:1080"
+    type: socks5
     server: 194.182.178.90
-    port: 3128
+    port: 1080
+    # full params preserved via source subscription
+  - name: "213.169.33.12:8001"
+    type: http
+    server: 213.169.33.12
+    port: 8001
+    # full params preserved via source subscription
+  - name: "91.92.78.207:4145"
+    type: socks5
+    server: 91.92.78.207
+    port: 4145
     # full params preserved via source subscription
   - name: "217.217.227.158:8081"
     type: http
     server: 217.217.227.158
     port: 8081
+    # full params preserved via source subscription
+  - name: "85.187.5.66:48293"
+    type: socks5
+    server: 85.187.5.66
+    port: 48293
+    # full params preserved via source subscription
+  - name: "46.10.209.230:8080"
+    type: http
+    server: 46.10.209.230
+    port: 8080
+    # full params preserved via source subscription
+  - name: "87.126.65.11:1388"
+    type: http
+    server: 87.126.65.11
+    port: 1388
+    # full params preserved via source subscription
+  - name: "94.101.200.172:1080"
+    type: socks5
+    server: 94.101.200.172
+    port: 1080
+    # full params preserved via source subscription
+  - name: "23.137.251.202:9050"
+    type: http
+    server: 23.137.251.202
+    port: 9050
+    # full params preserved via source subscription
+  - name: "85.196.179.34:8080"
+    type: http
+    server: 85.196.179.34
+    port: 8080
+    # full params preserved via source subscription
+  - name: "93.183.184.252:8080"
+    type: http
+    server: 93.183.184.252
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -192,18 +238,27 @@ proxy-groups:
       - "乌克兰 023"
       - "乌克兰 024"
       - "乌克兰 025"
-      - "213.149.156.87:5678"
+      - "🇧🇬 保加利亚 | BGR 2"
       - "82.137.90.220:80"
-      - "82.137.90.253:80"
+      - "213.149.156.87:5678"
       - "85.187.224.21:8080"
-      - "46.10.209.230:8080"
-      - "78.154.10.164:3128"
+      - "82.137.90.253:80"
       - "213.169.52.101:8185"
       - "109.160.97.49:4145"
-      - "151.237.84.9:8080"
       - "77.238.79.111:8080"
-      - "194.182.178.90:3128"
+      - "78.128.124.108:5678"
+      - "213.169.33.7:8001"
+      - "194.182.178.90:1080"
+      - "213.169.33.12:8001"
+      - "91.92.78.207:4145"
       - "217.217.227.158:8081"
+      - "85.187.5.66:48293"
+      - "46.10.209.230:8080"
+      - "87.126.65.11:1388"
+      - "94.101.200.172:1080"
+      - "23.137.251.202:9050"
+      - "85.196.179.34:8080"
+      - "93.183.184.252:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

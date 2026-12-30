@@ -1,66 +1,54 @@
-# 地区-EE | 7 nodes
+# 地区-EE | 6 nodes
 proxies:
   - name: "🇪🇪"
     type: ss
     server: 158.173.197.18
     port: 19999
     # full params preserved via source subscription
-  - name: "@mehrosaboran"
+  - name: "@monix_shop8"
     type: ss
     server: 5.253.176.70
     port: 19999
     # full params preserved via source subscription
-  - name: "丹麦 001"
-    type: vmess
-    server: 158.173.197.6
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "丹麦 007"
-    type: vmess
-    server: 158.173.197.15
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "捷克 014"
+  - name: "法国 009"
     type: vless
-    server: 95.85.224.3
-    port: 8443
-    uuid: "7e8f7489-e65f-4be6-93ed-867a74ec6759"
-    network: "grpc"
+    server: 45.80.108.54
+    port: 2096
+    uuid: "12345678-1234-1234-1234-123456789123"
+    network: "ws"
     tls: true
+    servername: "sni.aizrf.com"
     skip-cert-verify: false
     udp: true
-  - name: "64.188.82.126:40000"
-    type: socks5
-    server: 64.188.82.126
-    port: 40000
-    # full params preserved via source subscription
-  - name: "5.45.127.203:9090"
-    type: http
-    server: 5.45.127.203
-    port: 9090
-    # full params preserved via source subscription
+  - name: "🇪🇪 爱沙尼亚 | EST"
+    type: vless
+    server: 31.77.30.239
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    tls: true
+  - name: "🇪🇪 爱沙尼亚 | EST 2"
+    type: vless
+    server: 132.243.65.220
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    tls: true
+  - name: "🇪🇪 爱沙尼亚 | EST 3"
+    type: vless
+    server: 31.77.30.236
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    tls: true
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
       - "🇪🇪"
-      - "@mehrosaboran"
-      - "丹麦 001"
-      - "丹麦 007"
-      - "捷克 014"
-      - "64.188.82.126:40000"
-      - "5.45.127.203:9090"
+      - "@monix_shop8"
+      - "法国 009"
+      - "🇪🇪 爱沙尼亚 | EST"
+      - "🇪🇪 爱沙尼亚 | EST 2"
+      - "🇪🇪 爱沙尼亚 | EST 3"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

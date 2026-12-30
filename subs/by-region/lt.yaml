@@ -38,15 +38,15 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "88.222.65.45:3128"
-    type: http
-    server: 88.222.65.45
-    port: 3128
-    # full params preserved via source subscription
   - name: "88.119.139.237:53281"
     type: http
     server: 88.119.139.237
     port: 53281
+    # full params preserved via source subscription
+  - name: "81.7.112.174:4145"
+    type: socks5
+    server: 81.7.112.174
+    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
@@ -57,8 +57,8 @@ proxy-groups:
       - "立陶宛 002"
       - "立陶宛 005"
       - "立陶宛 006"
-      - "88.222.65.45:3128"
       - "88.119.139.237:53281"
+      - "81.7.112.174:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

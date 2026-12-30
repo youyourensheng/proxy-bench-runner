@@ -5,7 +5,7 @@ proxies:
     server: 185.135.86.175
     port: 9094
     # full params preserved via source subscription
-  - name: "🇱🇻 拉脱维亚 | LVA #1"
+  - name: "🇱🇻[www.v2nodes.com] vless-LV-1..."
     type: vless
     server: 31.76.104.19
     port: 2083
@@ -13,17 +13,21 @@ proxies:
     network: "ws"
     tls: true
     servername: "onecloudstream.com"
-    udp: true
     client-fingerprint: "firefox"
+  - name: "🇱🇻 拉脱维亚 | LVA"
+    type: vless
+    server: 31.56.197.165
+    port: 443
+    uuid: "b538377e-c372-414d-bd02-becfed21852f"
+    network: "ws"
+    tls: true
+    servername: "shazam.wbciran.com"
+    udp: true
+    client-fingerprint: "chrome"
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
     port: 80
-    # full params preserved via source subscription
-  - name: "31.170.17.225:4153"
-    type: socks5
-    server: 31.170.17.225
-    port: 4153
     # full params preserved via source subscription
   - name: "159.148.146.65:5678"
     type: socks5
@@ -41,9 +45,9 @@ proxy-groups:
     type: url-test
     proxies:
       - "⚡02"
-      - "🇱🇻 拉脱维亚 | LVA #1"
+      - "🇱🇻[www.v2nodes.com] vless-LV-1..."
+      - "🇱🇻 拉脱维亚 | LVA"
       - "77.38.244.214:80"
-      - "31.170.17.225:4153"
       - "159.148.146.65:5678"
       - "195.13.169.219:4153"
     url: http://www.gstatic.com/generate_204

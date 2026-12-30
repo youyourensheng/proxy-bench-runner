@@ -1,4 +1,4 @@
-# 地区-BE | 8 nodes
+# 地区-BE | 7 nodes
 proxies:
   - name: "@proxy_online_net"
     type: ss
@@ -55,11 +55,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "34.140.137.151:80"
-    type: http
-    server: 34.140.137.151
-    port: 80
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-BE"
@@ -72,7 +67,6 @@ proxy-groups:
       - "法国 058"
       - "罗马尼亚 004"
       - "🇧🇪BE_1|1.7MB/s"
-      - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,4 +1,4 @@
-# 地区-LU | 6 nodes
+# 地区-LU | 7 nodes
 proxies:
   - name: "@proxy_online_net"
     type: ss
@@ -32,6 +32,11 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "104.244.78.150:5555"
+    type: http
+    server: 104.244.78.150
+    port: 5555
+    # full params preserved via source subscription
   - name: "107.189.11.28:8443"
     type: socks5
     server: 107.189.11.28
@@ -51,6 +56,7 @@ proxy-groups:
       - "法国 015"
       - "法国 025"
       - "法国 078"
+      - "104.244.78.150:5555"
       - "107.189.11.28:8443"
       - "107.189.11.28:7443"
     url: http://www.gstatic.com/generate_204

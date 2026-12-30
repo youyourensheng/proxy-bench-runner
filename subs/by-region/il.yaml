@@ -1,4 +1,4 @@
-# 地区-IL | 5 nodes
+# 地区-IL | 7 nodes
 proxies:
   - name: "vless-2226707476"
     type: vless
@@ -12,13 +12,19 @@ proxies:
     client-fingerprint: "firefox"
   - name: "🇮🇱"
     type: ss
-    server: 79.176.255.18
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@proxy_online_net"
-    type: ss
     server: 79.176.255.9
     port: 19999
+    # full params preserved via source subscription
+  - name: "🇮🇱[www.v2nodes.com] ss-IL-1626..."
+    type: ss
+    server: 79.176.255.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "51.17.99.135:13010"
+    type: http
+    server: 51.17.99.135
+    port: 13010
     # full params preserved via source subscription
   - name: "147.236.181.86:50009"
     type: http
@@ -30,6 +36,11 @@ proxies:
     server: 199.203.152.99
     port: 8111
     # full params preserved via source subscription
+  - name: "83.229.73.113:13554"
+    type: http
+    server: 83.229.73.113
+    port: 13554
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IL"
@@ -37,9 +48,11 @@ proxy-groups:
     proxies:
       - "vless-2226707476"
       - "🇮🇱"
-      - "@proxy_online_net"
+      - "🇮🇱[www.v2nodes.com] ss-IL-1626..."
+      - "51.17.99.135:13010"
       - "147.236.181.86:50009"
       - "199.203.152.99:8111"
+      - "83.229.73.113:13554"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

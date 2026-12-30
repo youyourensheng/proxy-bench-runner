@@ -1,4 +1,4 @@
-# 地区-RS | 5 nodes
+# 地区-RS | 14 nodes
 proxies:
   - name: "塞尔维亚 001"
     type: vmess
@@ -10,14 +10,20 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "95.140.113.74:6666"
+  - name: "🇷🇸RS_1|3.0MB/s"
     type: http
-    server: 95.140.113.74
-    port: 6666
+    server: 146.70.221.34
+    port: 443
+    tls: true
+    skip-cert-verify: true
+  - name: "82.117.211.42:8085"
+    type: http
+    server: 82.117.211.42
+    port: 8085
     # full params preserved via source subscription
-  - name: "87.250.63.90:8080"
+  - name: "77.46.138.233:8080"
     type: http
-    server: 87.250.63.90
+    server: 77.46.138.233
     port: 8080
     # full params preserved via source subscription
   - name: "109.111.242.134:6666"
@@ -25,10 +31,50 @@ proxies:
     server: 109.111.242.134
     port: 6666
     # full params preserved via source subscription
+  - name: "87.250.63.90:8080"
+    type: http
+    server: 87.250.63.90
+    port: 8080
+    # full params preserved via source subscription
+  - name: "195.178.56.35:8080"
+    type: http
+    server: 195.178.56.35
+    port: 8080
+    # full params preserved via source subscription
+  - name: "109.245.231.73:8192"
+    type: http
+    server: 109.245.231.73
+    port: 8192
+    # full params preserved via source subscription
+  - name: "178.254.173.221:1080"
+    type: socks5
+    server: 178.254.173.221
+    port: 1080
+    # full params preserved via source subscription
+  - name: "79.101.45.94:54037"
+    type: http
+    server: 79.101.45.94
+    port: 54037
+    # full params preserved via source subscription
   - name: "87.250.63.90:80"
     type: http
     server: 87.250.63.90
     port: 80
+    # full params preserved via source subscription
+  - name: "92.42.248.130:8888"
+    type: http
+    server: 92.42.248.130
+    port: 8888
+    # full params preserved via source subscription
+  - name: "109.111.251.158:6666"
+    type: http
+    server: 109.111.251.158
+    port: 6666
+    # full params preserved via source subscription
+  - name: "79.101.45.94:56921"
+    type: http
+    server: 79.101.45.94
+    port: 56921
     # full params preserved via source subscription
 
 proxy-groups:
@@ -36,10 +82,19 @@ proxy-groups:
     type: url-test
     proxies:
       - "塞尔维亚 001"
-      - "95.140.113.74:6666"
-      - "87.250.63.90:8080"
+      - "🇷🇸RS_1|3.0MB/s"
+      - "82.117.211.42:8085"
+      - "77.46.138.233:8080"
       - "109.111.242.134:6666"
+      - "87.250.63.90:8080"
+      - "195.178.56.35:8080"
+      - "109.245.231.73:8192"
+      - "178.254.173.221:1080"
+      - "79.101.45.94:54037"
       - "87.250.63.90:80"
+      - "92.42.248.130:8888"
+      - "109.111.251.158:6666"
+      - "79.101.45.94:56921"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

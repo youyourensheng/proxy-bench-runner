@@ -1,4 +1,4 @@
-# 地区-CZ | 17 nodes
+# 地区-CZ | 21 nodes
 proxies:
   - name: "🏳️"
     type: ss
@@ -55,25 +55,32 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "93.91.156.65:8080"
+  - name: "🇨🇿CZ_1|1.3MB/s"
     type: http
-    server: 93.91.156.65
+    server: 185.216.35.66
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: true
+  - name: "147.231.163.133:80"
+    type: http
+    server: 147.231.163.133
+    port: 80
+    # full params preserved via source subscription
+  - name: "185.82.238.42:8888"
+    type: http
+    server: 185.82.238.42
+    port: 8888
+    # full params preserved via source subscription
+  - name: "185.71.233.113:8080"
+    type: http
+    server: 185.71.233.113
     port: 8080
     # full params preserved via source subscription
   - name: "77.240.102.149:800"
     type: http
     server: 77.240.102.149
     port: 800
-    # full params preserved via source subscription
-  - name: "185.137.147.147:8080"
-    type: http
-    server: 185.137.147.147
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.71.233.113:8080"
-    type: http
-    server: 185.71.233.113
-    port: 8080
     # full params preserved via source subscription
   - name: "31.192.68.194:1080"
     type: socks5
@@ -84,6 +91,11 @@ proxies:
     type: http
     server: 185.115.74.222
     port: 8081
+    # full params preserved via source subscription
+  - name: "217.75.208.181:8080"
+    type: http
+    server: 217.75.208.181
+    port: 8080
     # full params preserved via source subscription
   - name: "213.151.79.84:8080"
     type: http
@@ -100,10 +112,20 @@ proxies:
     server: 185.73.103.23
     port: 3128
     # full params preserved via source subscription
-  - name: "78.80.157.35:1080"
+  - name: "93.99.104.201:1080"
     type: socks5
-    server: 78.80.157.35
+    server: 93.99.104.201
     port: 1080
+    # full params preserved via source subscription
+  - name: "89.203.235.110:9999"
+    type: http
+    server: 89.203.235.110
+    port: 9999
+    # full params preserved via source subscription
+  - name: "94.112.220.52:8118"
+    type: http
+    server: 94.112.220.52
+    port: 8118
     # full params preserved via source subscription
 
 proxy-groups:
@@ -117,16 +139,20 @@ proxy-groups:
       - "法国 050"
       - "法国 059"
       - "法国 067"
-      - "93.91.156.65:8080"
-      - "77.240.102.149:800"
-      - "185.137.147.147:8080"
+      - "🇨🇿CZ_1|1.3MB/s"
+      - "147.231.163.133:80"
+      - "185.82.238.42:8888"
       - "185.71.233.113:8080"
+      - "77.240.102.149:800"
       - "31.192.68.194:1080"
       - "185.115.74.222:8081"
+      - "217.75.208.181:8080"
       - "213.151.79.84:8080"
       - "90.178.216.215:4153"
       - "185.73.103.23:3128"
-      - "78.80.157.35:1080"
+      - "93.99.104.201:1080"
+      - "89.203.235.110:9999"
+      - "94.112.220.52:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

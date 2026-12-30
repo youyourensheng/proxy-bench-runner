@@ -1,24 +1,29 @@
-# 地区-HR | 5 nodes
+# 地区-HR | 6 nodes
 proxies:
-  - name: "@proxy_online_net"
-    type: ss
-    server: 79.127.144.65
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@proxy_online_net"
-    type: ss
-    server: 82.47.142.18
-    port: 19999
-    # full params preserved via source subscription
   - name: "212.92.204.54:1080"
     type: socks5
     server: 212.92.204.54
     port: 1080
     # full params preserved via source subscription
+  - name: "178.254.186.1:6666"
+    type: http
+    server: 178.254.186.1
+    port: 6666
+    # full params preserved via source subscription
+  - name: "188.129.8.242:81"
+    type: http
+    server: 188.129.8.242
+    port: 81
+    # full params preserved via source subscription
   - name: "212.92.204.54:80"
     type: http
     server: 212.92.204.54
     port: 80
+    # full params preserved via source subscription
+  - name: "85.222.163.82:8080"
+    type: http
+    server: 85.222.163.82
+    port: 8080
     # full params preserved via source subscription
   - name: "212.92.204.54:8080"
     type: http
@@ -30,10 +35,11 @@ proxy-groups:
   - name: "地区-HR"
     type: url-test
     proxies:
-      - "@proxy_online_net"
-      - "@proxy_online_net"
       - "212.92.204.54:1080"
+      - "178.254.186.1:6666"
+      - "188.129.8.242:81"
       - "212.92.204.54:80"
+      - "85.222.163.82:8080"
       - "212.92.204.54:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
