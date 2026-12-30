@@ -1,52 +1,64 @@
-# 地区-IQ | 7 nodes
+# 地区-IQ | 9 nodes
 proxies:
-  - name: "185.166.24.221:1976"
-    type: http
-    server: 185.166.24.221
-    port: 1976
+  - name: "185.136.150.252:1080"
+    type: socks5
+    server: 185.136.150.252
+    port: 1080
     # full params preserved via source subscription
-  - name: "62.201.217.194:8080"
+  - name: "185.135.69.34:80"
     type: http
-    server: 62.201.217.194
-    port: 8080
+    server: 185.135.69.34
+    port: 80
+    # full params preserved via source subscription
+  - name: "62.201.233.59:4145"
+    type: socks5
+    server: 62.201.233.59
+    port: 4145
     # full params preserved via source subscription
   - name: "109.224.2.58:8080"
     type: http
     server: 109.224.2.58
     port: 8080
     # full params preserved via source subscription
-  - name: "185.122.252.42:8080"
-    type: http
-    server: 185.122.252.42
-    port: 8080
-    # full params preserved via source subscription
-  - name: "62.201.217.243:40010"
-    type: http
-    server: 62.201.217.243
-    port: 40010
-    # full params preserved via source subscription
-  - name: "159.255.164.163:1080"
-    type: socks5
-    server: 159.255.164.163
-    port: 1080
-    # full params preserved via source subscription
   - name: "185.166.24.221:1981"
     type: http
     server: 185.166.24.221
     port: 1981
+    # full params preserved via source subscription
+  - name: "65.20.230.118:9090"
+    type: http
+    server: 65.20.230.118
+    port: 9090
+    # full params preserved via source subscription
+  - name: "65.20.154.62:28080"
+    type: http
+    server: 65.20.154.62
+    port: 28080
+    # full params preserved via source subscription
+  - name: "185.166.24.221:1976"
+    type: http
+    server: 185.166.24.221
+    port: 1976
+    # full params preserved via source subscription
+  - name: "185.136.150.252:4145"
+    type: http
+    server: 185.136.150.252
+    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IQ"
     type: url-test
     proxies:
-      - "185.166.24.221:1976"
-      - "62.201.217.194:8080"
+      - "185.136.150.252:1080"
+      - "185.135.69.34:80"
+      - "62.201.233.59:4145"
       - "109.224.2.58:8080"
-      - "185.122.252.42:8080"
-      - "62.201.217.243:40010"
-      - "159.255.164.163:1080"
       - "185.166.24.221:1981"
+      - "65.20.230.118:9090"
+      - "65.20.154.62:28080"
+      - "185.166.24.221:1976"
+      - "185.136.150.252:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

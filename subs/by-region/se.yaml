@@ -15,11 +15,6 @@ proxies:
     server: 151.247.88.63
     port: 19999
     # full params preserved via source subscription
-  - name: "🇸🇪"
-    type: ss
-    server: 151.247.88.9
-    port: 19999
-    # full params preserved via source subscription
   - name: "@proxy_online_net"
     type: ss
     server: 45.159.13.18
@@ -90,13 +85,6 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "@OutlineReleasedKey #5"
-    type: hysteria2
-    server: 50.7.38.243
-    port: 443
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
-    tls: false
-    sni: "promo.betust.net"
   - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #2"
     type: vless
     server: 138.124.86.230
@@ -106,6 +94,12 @@ proxies:
     tls: true
     servername: "138-124-86-230.sslip.io"
     client-fingerprint: "firefox"
+  - name: "🇸🇪[www.v2nodes.com] ss-SE-1626..."
+    type: ss
+    server: 151.247.88.9
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "SE_speednode_0124"
     type: http
     server: 77.221.136.60
@@ -113,47 +107,52 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: true
-  - name: "🇵🇱 波兰 | POL 3"
+  - name: "🇸🇪 瑞典 | SWE"
     type: vless
-    server: 82.41.162.5
+    server: 185.229.221.61
     port: 443
-    uuid: "8bb9eb74-b75c-42a5-8679-eec47e8169ec"
-    network: "xhttp"
+    uuid: "109bf263-84ae-4383-a535-9aa3afc41fea"
+    network: "tcp"
     tls: true
-    servername: "19636dx.pl15.hollins.pics"
+    servername: "app.mediarice.com"
+    flow: "xtls-rprx-vision"
     udp: true
-    client-fingerprint: "chrome"
-  - name: "213.21.254.26:1081"
+    client-fingerprint: "firefox"
+  - name: "193.181.35.198:8118"
     type: http
-    server: 213.21.254.26
-    port: 1081
+    server: 193.181.35.198
+    port: 8118
     # full params preserved via source subscription
-  - name: "176.74.192.44:24822"
-    type: http
-    server: 176.74.192.44
-    port: 24822
+  - name: "188.150.229.60:5678"
+    type: socks5
+    server: 188.150.229.60
+    port: 5678
     # full params preserved via source subscription
-  - name: "91.198.92.153:8080"
-    type: http
-    server: 91.198.92.153
-    port: 8080
+  - name: "213.165.46.180:1080"
+    type: socks5
+    server: 213.165.46.180
+    port: 1080
     # full params preserved via source subscription
-  - name: "185.6.9.176:8072"
+  - name: "77.221.136.153:1080"
     type: http
-    server: 185.6.9.176
-    port: 8072
+    server: 77.221.136.153
+    port: 1080
     # full params preserved via source subscription
-  - name: "194.154.25.145:8081"
+  - name: "81.228.44.187:65530"
+    type: socks5
+    server: 81.228.44.187
+    port: 65530
+    # full params preserved via source subscription
+  - name: "132.243.246.97:8443"
     type: http
-    server: 194.154.25.145
-    port: 8081
+    server: 132.243.246.97
+    port: 8443
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-SE"
     type: url-test
     proxies:
-      - "🇸🇪"
       - "🇸🇪"
       - "🇸🇪"
       - "🇸🇪"
@@ -166,15 +165,16 @@ proxy-groups:
       - "法国 070"
       - "瑞典 009"
       - "瑞典 010"
-      - "@OutlineReleasedKey #5"
       - "🇸🇪[www.v2nodes.com] vless-SE-1... #2"
+      - "🇸🇪[www.v2nodes.com] ss-SE-1626..."
       - "SE_speednode_0124"
-      - "🇵🇱 波兰 | POL 3"
-      - "213.21.254.26:1081"
-      - "176.74.192.44:24822"
-      - "91.198.92.153:8080"
-      - "185.6.9.176:8072"
-      - "194.154.25.145:8081"
+      - "🇸🇪 瑞典 | SWE"
+      - "193.181.35.198:8118"
+      - "188.150.229.60:5678"
+      - "213.165.46.180:1080"
+      - "77.221.136.153:1080"
+      - "81.228.44.187:65530"
+      - "132.243.246.97:8443"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

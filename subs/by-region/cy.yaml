@@ -1,61 +1,46 @@
-# 地区-CY | 6 nodes
+# 地区-CY | 5 nodes
 proxies:
-  - name: "澳大利亚 009"
-    type: vmess
-    server: 203.24.108.9
+  - name: "中国 014"
+    type: vless
+    server: 154.92.9.46
     port: 443
-    cipher: "auto"
-    uuid: "56a2188b-2ab7-402c-b9b8-34847fdf0958"
-    alterId: "0"
+    uuid: "ec8a65ad-aafc-4095-9b8c-ea10890ca629"
     network: "ws"
     tls: true
-    skip-cert-verify: true
-  - name: "澳大利亚 010"
-    type: vmess
-    server: 203.24.108.8
-    port: 443
-    cipher: "auto"
-    uuid: "c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "澳大利亚 011"
-    type: vmess
-    server: 203.24.108.10
-    port: 443
-    cipher: "auto"
-    uuid: "17b2a313-37a0-4945-a8e4-e63375506b4a"
-    alterId: "0"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
+    servername: "simorgh.hpcode.ir"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "firefox"
+  - name: "213.7.193.30:1080"
+    type: socks5
+    server: 213.7.193.30
+    port: 1080
+    # full params preserved via source subscription
+  - name: "87.228.228.101:4145"
+    type: socks5
+    server: 87.228.228.101
+    port: 4145
+    # full params preserved via source subscription
+  - name: "213.7.200.177:1080"
+    type: socks5
+    server: 213.7.200.177
+    port: 1080
+    # full params preserved via source subscription
   - name: "213.7.196.26:4153"
     type: socks5
     server: 213.7.196.26
     port: 4153
-    # full params preserved via source subscription
-  - name: "82.114.56.99:1080"
-    type: socks5
-    server: 82.114.56.99
-    port: 1080
-    # full params preserved via source subscription
-  - name: "87.228.228.101:4145"
-    type: http
-    server: 87.228.228.101
-    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-CY"
     type: url-test
     proxies:
-      - "澳大利亚 009"
-      - "澳大利亚 010"
-      - "澳大利亚 011"
-      - "213.7.196.26:4153"
-      - "82.114.56.99:1080"
+      - "中国 014"
+      - "213.7.193.30:1080"
       - "87.228.228.101:4145"
+      - "213.7.200.177:1080"
+      - "213.7.196.26:4153"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
