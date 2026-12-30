@@ -1,4 +1,4 @@
-# 地区-LK | 7 nodes
+# 地区-LK | 8 nodes
 proxies:
   - name: "vless-2207880552"
     type: vless
@@ -77,6 +77,11 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: false
     udp: true
+  - name: "192.248.95.98:54126"
+    type: http
+    server: 192.248.95.98
+    port: 54126
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LK"
@@ -89,6 +94,7 @@ proxy-groups:
       - "shadowsocks-2206938448"
       - "vless-2207880595"
       - "vmess-2239141445"
+      - "192.248.95.98:54126"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

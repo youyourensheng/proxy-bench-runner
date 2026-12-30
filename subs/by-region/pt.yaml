@@ -5,15 +5,26 @@ proxies:
     server: 185.231.233.146
     port: 19999
     # full params preserved via source subscription
-  - name: "法国 044"
-    type: vless
-    server: 141.227.176.171
-    port: 36090
-    uuid: "8347825d-e85b-4735-b27d-7c60ca32bd0c"
-    network: "grpc"
+  - name: "瑞士 002"
+    type: vmess
+    server: 185.222.203.17
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
     tls: true
-    skip-cert-verify: false
-    udp: true
+    skip-cert-verify: true
+  - name: "瑞士 006"
+    type: vmess
+    server: 185.222.203.6
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
   - name: "176.61.151.123:80"
     type: http
     server: 176.61.151.123
@@ -24,21 +35,16 @@ proxies:
     server: 94.60.14.97
     port: 3128
     # full params preserved via source subscription
-  - name: "94.60.14.97:3129"
-    type: http
-    server: 94.60.14.97
-    port: 3129
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-PT"
     type: url-test
     proxies:
       - "برای"
-      - "法国 044"
+      - "瑞士 002"
+      - "瑞士 006"
       - "176.61.151.123:80"
       - "94.60.14.97:3128"
-      - "94.60.14.97:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

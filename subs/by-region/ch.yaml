@@ -1,4 +1,4 @@
-# 地区-CH | 52 nodes
+# 地区-CH | 51 nodes
 proxies:
   - name: "shadowsocks-2208904994"
     type: ss
@@ -24,19 +24,19 @@ proxies:
     server: 156.146.62.162
     port: 443
     # full params preserved via source subscription
-  - name: "@V2rayNGVPN"
-    type: ss
-    server: 134.195.199.25
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@vpnsal"
-    type: ss
-    server: 134.195.199.29
-    port: 19999
-    # full params preserved via source subscription
   - name: "[210406]"
     type: ss
     server: 149.50.214.2
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@V2rayNGVPN"
+    type: ss
+    server: 149.50.214.4
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇨🇭"
+    type: ss
+    server: 178.94.213.18
     port: 19999
     # full params preserved via source subscription
   - name: "@proxy_online_net"
@@ -54,7 +54,7 @@ proxies:
     server: 186.190.215.177
     port: 19999
     # full params preserved via source subscription
-  - name: "ᴛᴇʟᴇɢʀᴀᴍ"
+  - name: "🇨🇭"
     type: ss
     server: 186.190.215.25
     port: 19999
@@ -64,12 +64,17 @@ proxies:
     server: 186.190.215.60
     port: 19999
     # full params preserved via source subscription
-  - name: "🇨🇭"
+  - name: "@taziyanteam"
     type: ss
-    server: 23.166.88.147
+    server: 23.166.88.189
     port: 19999
     # full params preserved via source subscription
-  - name: "@V2rayNGVPN"
+  - name: "@taziyanteam"
+    type: ss
+    server: 23.166.88.35
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@taziyanteam"
     type: ss
     server: 79.127.184.101
     port: 19999
@@ -89,14 +94,19 @@ proxies:
     server: 79.127.184.75
     port: 19999
     # full params preserved via source subscription
-  - name: "🇨🇭253964"
-    type: ss
-    server: 79.127.184.78
-    port: 19999
-    # full params preserved via source subscription
   - name: "@V2ray_Alpha🚃"
     type: ss
     server: 134.195.199.19
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@ICV2RAY"
+    type: ss
+    server: 134.195.199.25
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@hex_proxy"
+    type: ss
+    server: 134.195.199.29
     port: 19999
     # full params preserved via source subscription
   - name: "@ICV2RAY"
@@ -106,22 +116,12 @@ proxies:
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
     type: ss
-    server: 149.50.214.4
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@ConfigV2RayNG"
-    type: ss
     server: 149.50.214.5
     port: 19999
     # full params preserved via source subscription
-  - name: "@V2ray_confiig"
+  - name: "🔰"
     type: ss
     server: 178.83.209.171
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@filembad"
-    type: ss
-    server: 178.83.209.36
     port: 19999
     # full params preserved via source subscription
   - name: "@hex_proxy"
@@ -134,19 +134,9 @@ proxies:
     server: 23.166.88.113
     port: 19999
     # full params preserved via source subscription
-  - name: "@VConfing"
-    type: ss
-    server: 23.166.88.189
-    port: 19999
-    # full params preserved via source subscription
-  - name: "@hex_proxy"
-    type: ss
-    server: 23.166.88.207
-    port: 19999
-    # full params preserved via source subscription
   - name: "@ICV2RAY"
     type: ss
-    server: 23.166.88.35
+    server: 23.166.88.207
     port: 19999
     # full params preserved via source subscription
   - name: "@v2raybaaz"
@@ -154,7 +144,7 @@ proxies:
     server: 23.166.88.74
     port: 19999
     # full params preserved via source subscription
-  - name: "@hex_proxy"
+  - name: "@ICV2RAY"
     type: ss
     server: 23.166.88.7
     port: 19999
@@ -184,39 +174,36 @@ proxies:
     server: 79.127.184.89
     port: 19999
     # full params preserved via source subscription
-  - name: "法国 023"
-    type: vless
-    server: 141.227.138.82
-    port: 18541
-    uuid: "49ffd741-9736-40fb-9217-76a8fcfb3ffd"
-    network: "grpc"
+  - name: "瑞士 003"
+    type: vmess
+    server: 178.83.209.42
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
     tls: true
+    skip-cert-verify: true
+  - name: "乌克兰 016"
+    type: vmess
+    server: 178.94.213.8
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "瑞士 008"
+    type: vless
+    server: 179.43.187.67
+    port: 443
+    uuid: "9dd38d60-e683-47c6-bd53-d71bdfee78f3"
+    network: "tcp"
+    tls: true
+    servername: "portal.mavexa.ir"
     skip-cert-verify: false
     udp: true
-  - name: "法国 052"
-    type: vless
-    server: 141.227.138.176
-    port: 30624
-    uuid: "a266d993-d44d-4893-b4a0-b51c3ebfb45f"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 079"
-    type: vless
-    server: 141.227.138.120
-    port: 24586
-    uuid: "e857ff76-71a7-4999-af17-9bc06eff850e"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "🇨🇭[www.v2nodes.com] ss-CH-1626... #3"
-    type: ss
-    server: 178.94.213.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇨🇭[www.v2nodes.com] ss-CH-1625... #3"
     type: ss
     server: 23.166.88.65
@@ -226,6 +213,12 @@ proxies:
   - name: "🇨🇭[www.v2nodes.com] ss-CH-1625... #4"
     type: ss
     server: 23.166.88.63
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇨🇭[www.v2nodes.com] ss-CH-1625... #5"
+    type: ss
+    server: 23.166.88.147
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -241,45 +234,50 @@ proxies:
     port: 9443
     tls: true
     skip-cert-verify: true
+  - name: "185.85.111.18:80"
+    type: http
+    server: 185.85.111.18
+    port: 80
+    # full params preserved via source subscription
   - name: "165.225.66.42:11588"
     type: http
     server: 165.225.66.42
     port: 11588
-    # full params preserved via source subscription
-  - name: "165.225.66.42:11589"
-    type: http
-    server: 165.225.66.42
-    port: 11589
     # full params preserved via source subscription
   - name: "147.161.246.16:11588"
     type: http
     server: 147.161.246.16
     port: 11588
     # full params preserved via source subscription
+  - name: "217.162.8.134:80"
+    type: http
+    server: 217.162.8.134
+    port: 80
+    # full params preserved via source subscription
+  - name: "165.225.66.42:11589"
+    type: http
+    server: 165.225.66.42
+    port: 11589
+    # full params preserved via source subscription
   - name: "165.225.66.43:11588"
     type: http
     server: 165.225.66.43
     port: 11588
-    # full params preserved via source subscription
-  - name: "185.85.111.18:80"
-    type: http
-    server: 185.85.111.18
-    port: 80
     # full params preserved via source subscription
   - name: "51.103.137.65:80"
     type: http
     server: 51.103.137.65
     port: 80
     # full params preserved via source subscription
-  - name: "194.182.163.117:1080"
-    type: socks5
-    server: 194.182.163.117
-    port: 1080
-    # full params preserved via source subscription
   - name: "82.163.7.168:1080"
     type: socks5
     server: 82.163.7.168
     port: 1080
+    # full params preserved via source subscription
+  - name: "195.225.116.15:4145"
+    type: http
+    server: 195.225.116.15
+    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
@@ -290,54 +288,53 @@ proxy-groups:
       - "shadowsocks-2175252795"
       - "[🇨🇭]t.me/v2ray_configs_pools]"
       - "🩵+@Azarakhsh_Proxy+🩷"
-      - "@V2rayNGVPN"
-      - "@vpnsal"
       - "[210406]"
+      - "@V2rayNGVPN"
+      - "🇨🇭"
       - "@proxy_online_net"
       - "🇨🇭"
       - "🇨🇭"
-      - "ᴛᴇʟᴇɢʀᴀᴍ"
       - "🇨🇭"
       - "🇨🇭"
-      - "@V2rayNGVPN"
+      - "@taziyanteam"
+      - "@taziyanteam"
+      - "@taziyanteam"
       - "@V2rayNGVPN"
       - "@proxy_online_net"
       - "ss-79.127.184.75"
-      - "🇨🇭253964"
       - "@V2ray_Alpha🚃"
       - "@ICV2RAY"
-      - "@ConfigV2RayNG"
-      - "@ConfigV2RayNG"
-      - "@V2ray_confiig"
-      - "@filembad"
-      - "@hex_proxy"
-      - "configraygan"
-      - "@VConfing"
       - "@hex_proxy"
       - "@ICV2RAY"
-      - "@v2raybaaz"
+      - "@ConfigV2RayNG"
+      - "🔰"
       - "@hex_proxy"
+      - "configraygan"
+      - "@ICV2RAY"
+      - "@v2raybaaz"
+      - "@ICV2RAY"
       - "@EXPRESSVPN_420-New²"
       - "@proxy_online_net"
       - "@ICV2RAY"
       - "@VPsave"
       - "@OutlineReleasedKey"
-      - "法国 023"
-      - "法国 052"
-      - "法国 079"
-      - "🇨🇭[www.v2nodes.com] ss-CH-1626... #3"
+      - "瑞士 003"
+      - "乌克兰 016"
+      - "瑞士 008"
       - "🇨🇭[www.v2nodes.com] ss-CH-1625... #3"
       - "🇨🇭[www.v2nodes.com] ss-CH-1625... #4"
+      - "🇨🇭[www.v2nodes.com] ss-CH-1625... #5"
       - "🇨🇭[www.v2nodes.com] ss-CH-1625... #6"
       - "🇨🇭CH_1|1.7MB/s"
-      - "165.225.66.42:11588"
-      - "165.225.66.42:11589"
-      - "147.161.246.16:11588"
-      - "165.225.66.43:11588"
       - "185.85.111.18:80"
+      - "165.225.66.42:11588"
+      - "147.161.246.16:11588"
+      - "217.162.8.134:80"
+      - "165.225.66.42:11589"
+      - "165.225.66.43:11588"
       - "51.103.137.65:80"
-      - "194.182.163.117:1080"
       - "82.163.7.168:1080"
+      - "195.225.116.15:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

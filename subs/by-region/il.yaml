@@ -1,4 +1,4 @@
-# 地区-IL | 7 nodes
+# 地区-IL | 9 nodes
 proxies:
   - name: "vless-2226707476"
     type: vless
@@ -12,34 +12,43 @@ proxies:
     client-fingerprint: "firefox"
   - name: "🇮🇱"
     type: ss
+    server: 79.176.255.18
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇮🇱"
+    type: ss
     server: 79.176.255.9
     port: 19999
     # full params preserved via source subscription
-  - name: "🇮🇱[www.v2nodes.com] ss-IL-1626..."
-    type: ss
-    server: 79.176.255.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "51.17.99.135:13010"
+  - name: "51.16.4.39:17647"
+    type: http
+    server: 51.16.4.39
+    port: 17647
+    # full params preserved via source subscription
+  - name: "51.17.99.135:25939"
     type: http
     server: 51.17.99.135
-    port: 13010
+    port: 25939
+    # full params preserved via source subscription
+  - name: "51.16.4.39:4226"
+    type: http
+    server: 51.16.4.39
+    port: 4226
+    # full params preserved via source subscription
+  - name: "2.54.100.184:8080"
+    type: http
+    server: 2.54.100.184
+    port: 8080
     # full params preserved via source subscription
   - name: "147.236.181.86:50009"
     type: http
     server: 147.236.181.86
     port: 50009
     # full params preserved via source subscription
-  - name: "199.203.152.99:8111"
+  - name: "45.130.99.42:8080"
     type: http
-    server: 199.203.152.99
-    port: 8111
-    # full params preserved via source subscription
-  - name: "83.229.73.113:13554"
-    type: http
-    server: 83.229.73.113
-    port: 13554
+    server: 45.130.99.42
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -48,11 +57,13 @@ proxy-groups:
     proxies:
       - "vless-2226707476"
       - "🇮🇱"
-      - "🇮🇱[www.v2nodes.com] ss-IL-1626..."
-      - "51.17.99.135:13010"
+      - "🇮🇱"
+      - "51.16.4.39:17647"
+      - "51.17.99.135:25939"
+      - "51.16.4.39:4226"
+      - "2.54.100.184:8080"
       - "147.236.181.86:50009"
-      - "199.203.152.99:8111"
-      - "83.229.73.113:13554"
+      - "45.130.99.42:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

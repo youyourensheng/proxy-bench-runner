@@ -1,20 +1,11 @@
-# 地区-LV | 6 nodes
+# 地区-LV | 9 nodes
 proxies:
   - name: "⚡02"
     type: ss
     server: 185.135.86.175
     port: 9094
     # full params preserved via source subscription
-  - name: "🇱🇻[www.v2nodes.com] vless-LV-1..."
-    type: vless
-    server: 31.76.104.19
-    port: 2083
-    uuid: "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
-    network: "ws"
-    tls: true
-    servername: "onecloudstream.com"
-    client-fingerprint: "firefox"
-  - name: "🇱🇻 拉脱维亚 | LVA"
+  - name: "伊朗 002"
     type: vless
     server: 31.56.197.165
     port: 443
@@ -24,20 +15,44 @@ proxies:
     servername: "shazam.wbciran.com"
     udp: true
     client-fingerprint: "chrome"
+  - name: "🇱🇻[www.v2nodes.com] vless-LV-1..."
+    type: vless
+    server: 31.76.104.19
+    port: 2083
+    uuid: "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
+    network: "ws"
+    tls: true
+    servername: "onecloudstream.com"
+    client-fingerprint: "firefox"
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
     port: 80
     # full params preserved via source subscription
-  - name: "159.148.146.65:5678"
+  - name: "31.170.19.4:4153"
     type: socks5
-    server: 159.148.146.65
-    port: 5678
-    # full params preserved via source subscription
-  - name: "195.13.169.219:4153"
-    type: http
-    server: 195.13.169.219
+    server: 31.170.19.4
     port: 4153
+    # full params preserved via source subscription
+  - name: "195.13.182.210:20612"
+    type: http
+    server: 195.13.182.210
+    port: 20612
+    # full params preserved via source subscription
+  - name: "188.253.22.75:1081"
+    type: socks5
+    server: 188.253.22.75
+    port: 1081
+    # full params preserved via source subscription
+  - name: "195.13.182.210:443"
+    type: socks5
+    server: 195.13.182.210
+    port: 443
+    # full params preserved via source subscription
+  - name: "195.13.182.210:8080"
+    type: socks5
+    server: 195.13.182.210
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -45,11 +60,14 @@ proxy-groups:
     type: url-test
     proxies:
       - "⚡02"
+      - "伊朗 002"
       - "🇱🇻[www.v2nodes.com] vless-LV-1..."
-      - "🇱🇻 拉脱维亚 | LVA"
       - "77.38.244.214:80"
-      - "159.148.146.65:5678"
-      - "195.13.169.219:4153"
+      - "31.170.19.4:4153"
+      - "195.13.182.210:20612"
+      - "188.253.22.75:1081"
+      - "195.13.182.210:443"
+      - "195.13.182.210:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

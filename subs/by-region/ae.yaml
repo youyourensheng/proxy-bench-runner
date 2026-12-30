@@ -1,6 +1,6 @@
-# 地区-AE | 5 nodes
+# 地区-AE | 10 nodes
 proxies:
-  - name: "匈牙利 001"
+  - name: "匈牙利 002"
     type: vmess
     server: 109.61.18.188
     port: 80
@@ -9,17 +9,7 @@ proxies:
     alterId: "0"
     network: "tcp"
     skip-cert-verify: true
-  - name: "荷兰 041"
-    type: vless
-    server: 95.174.68.188
-    port: 14430
-    uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
-    network: "ws"
-    tls: true
-    servername: "95.174.68.188"
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 030"
+  - name: "法国 044"
     type: vless
     server: 94.140.0.74
     port: 2087
@@ -29,26 +19,61 @@ proxies:
     servername: "aza002.vaslbash.site"
     skip-cert-verify: true
     udp: true
-  - name: "47.91.110.148:9080"
+  - name: "47.91.110.148:8123"
+    type: socks5
+    server: 47.91.110.148
+    port: 8123
+    # full params preserved via source subscription
+  - name: "47.91.121.127:10000"
+    type: http
+    server: 47.91.121.127
+    port: 10000
+    # full params preserved via source subscription
+  - name: "47.91.110.148:1266"
+    type: socks5
+    server: 47.91.110.148
+    port: 1266
+    # full params preserved via source subscription
+  - name: "47.91.110.148:13"
     type: http
     server: 47.91.110.148
-    port: 9080
+    port: 13
     # full params preserved via source subscription
-  - name: "47.91.115.179:8090"
+  - name: "47.91.121.127:8443"
     type: http
-    server: 47.91.115.179
-    port: 8090
+    server: 47.91.121.127
+    port: 8443
+    # full params preserved via source subscription
+  - name: "47.91.109.17:8101"
+    type: http
+    server: 47.91.109.17
+    port: 8101
+    # full params preserved via source subscription
+  - name: "47.91.120.190:2021"
+    type: http
+    server: 47.91.120.190
+    port: 2021
+    # full params preserved via source subscription
+  - name: "20.74.169.104:8118"
+    type: http
+    server: 20.74.169.104
+    port: 8118
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-AE"
     type: url-test
     proxies:
-      - "匈牙利 001"
-      - "荷兰 041"
-      - "法国 030"
-      - "47.91.110.148:9080"
-      - "47.91.115.179:8090"
+      - "匈牙利 002"
+      - "法国 044"
+      - "47.91.110.148:8123"
+      - "47.91.121.127:10000"
+      - "47.91.110.148:1266"
+      - "47.91.110.148:13"
+      - "47.91.121.127:8443"
+      - "47.91.109.17:8101"
+      - "47.91.120.190:2021"
+      - "20.74.169.104:8118"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

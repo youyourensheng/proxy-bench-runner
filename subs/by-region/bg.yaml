@@ -1,5 +1,10 @@
-# 地区-BG | 34 nodes
+# 地区-BG | 18 nodes
 proxies:
+  - name: "⚡01"
+    type: ss
+    server: 213.183.63.60
+    port: 9054
+    # full params preserved via source subscription
   - name: "@OutlineReleasedKey"
     type: ss
     server: 82.22.99.9
@@ -14,210 +19,85 @@ proxies:
     alterId: "0"
     network: "ws"
     skip-cert-verify: true
-  - name: "乌克兰 003"
-    type: vless
-    server: 95.164.45.122
-    port: 50268
-    uuid: "005a5104-82c5-4a6b-b023-6e621ec9071d"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 024"
-    type: vless
-    server: 141.227.178.223
-    port: 34935
-    uuid: "4d7fdb66-eff3-4949-882b-d1115e1bc1e4"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 006"
-    type: vless
-    server: 95.164.47.60
+  - name: "乌克兰 004"
+    type: vmess
+    server: 95.164.37.67
     port: 443
-    uuid: "588f094b-431b-422c-b80b-007945037072"
-    network: "ws"
-    tls: true
-    servername: "de02.abvpn.ru"
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 065"
-    type: vless
-    server: 141.227.178.165
-    port: 25366
-    uuid: "c3cf87f7-df1a-4e53-a7b6-495c16db3053"
+    cipher: "auto"
+    uuid: "81594e2a-a2a1-4190-9a62-dc389f829807"
+    alterId: "0"
     network: "grpc"
     tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 019"
-    type: vless
-    server: 95.164.18.181
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 020"
-    type: vless
-    server: 95.164.37.43
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 021"
-    type: vless
-    server: 95.164.45.70
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 022"
-    type: vless
-    server: 95.164.45.78
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 023"
-    type: vless
-    server: 95.164.45.94
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 024"
-    type: vless
-    server: 95.164.45.95
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "乌克兰 025"
-    type: vless
-    server: 95.164.6.149
-    port: 8880
-    uuid: "df0680ca-e43c-498d-ed86-8e196eedd012"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
+    skip-cert-verify: true
   - name: "🇧🇬 保加利亚 | BGR 2"
     type: vless
     server: 103.5.203.71
     port: 443
     uuid: "6a3137ad-8cae-4598-b2e0-4f14c868d5dd"
     tls: true
-  - name: "82.137.90.220:80"
+  - name: "213.169.33.12:8001"
     type: http
-    server: 82.137.90.220
-    port: 80
+    server: 213.169.33.12
+    port: 8001
     # full params preserved via source subscription
-  - name: "213.149.156.87:5678"
+  - name: "213.169.33.10:8001"
+    type: http
+    server: 213.169.33.10
+    port: 8001
+    # full params preserved via source subscription
+  - name: "5.104.174.199:23500"
+    type: http
+    server: 5.104.174.199
+    port: 23500
+    # full params preserved via source subscription
+  - name: "176.241.182.64:1080"
     type: socks5
-    server: 213.149.156.87
-    port: 5678
+    server: 176.241.182.64
+    port: 1080
     # full params preserved via source subscription
-  - name: "85.187.224.21:8080"
-    type: http
-    server: 85.187.224.21
-    port: 8080
-    # full params preserved via source subscription
-  - name: "82.137.90.253:80"
-    type: http
-    server: 82.137.90.253
-    port: 80
-    # full params preserved via source subscription
-  - name: "213.169.52.101:8185"
-    type: http
-    server: 213.169.52.101
-    port: 8185
-    # full params preserved via source subscription
-  - name: "109.160.97.49:4145"
+  - name: "77.238.79.111:5678"
     type: socks5
-    server: 109.160.97.49
-    port: 4145
-    # full params preserved via source subscription
-  - name: "77.238.79.111:8080"
-    type: http
     server: 77.238.79.111
-    port: 8080
+    port: 5678
     # full params preserved via source subscription
   - name: "78.128.124.108:5678"
     type: socks5
     server: 78.128.124.108
     port: 5678
     # full params preserved via source subscription
-  - name: "213.169.33.7:8001"
+  - name: "87.126.65.11:1388"
     type: http
-    server: 213.169.33.7
-    port: 8001
-    # full params preserved via source subscription
-  - name: "194.182.178.90:1080"
-    type: socks5
-    server: 194.182.178.90
-    port: 1080
-    # full params preserved via source subscription
-  - name: "213.169.33.12:8001"
-    type: http
-    server: 213.169.33.12
-    port: 8001
-    # full params preserved via source subscription
-  - name: "91.92.78.207:4145"
-    type: socks5
-    server: 91.92.78.207
-    port: 4145
+    server: 87.126.65.11
+    port: 1388
     # full params preserved via source subscription
   - name: "217.217.227.158:8081"
     type: http
     server: 217.217.227.158
     port: 8081
     # full params preserved via source subscription
-  - name: "85.187.5.66:48293"
+  - name: "46.10.198.10:4153"
     type: socks5
-    server: 85.187.5.66
-    port: 48293
+    server: 46.10.198.10
+    port: 4153
+    # full params preserved via source subscription
+  - name: "77.238.79.111:8080"
+    type: http
+    server: 77.238.79.111
+    port: 8080
+    # full params preserved via source subscription
+  - name: "109.160.97.49:4145"
+    type: socks5
+    server: 109.160.97.49
+    port: 4145
+    # full params preserved via source subscription
+  - name: "151.237.84.9:8080"
+    type: http
+    server: 151.237.84.9
+    port: 8080
     # full params preserved via source subscription
   - name: "46.10.209.230:8080"
     type: http
     server: 46.10.209.230
-    port: 8080
-    # full params preserved via source subscription
-  - name: "87.126.65.11:1388"
-    type: http
-    server: 87.126.65.11
-    port: 1388
-    # full params preserved via source subscription
-  - name: "94.101.200.172:1080"
-    type: socks5
-    server: 94.101.200.172
-    port: 1080
-    # full params preserved via source subscription
-  - name: "23.137.251.202:9050"
-    type: http
-    server: 23.137.251.202
-    port: 9050
-    # full params preserved via source subscription
-  - name: "85.196.179.34:8080"
-    type: http
-    server: 85.196.179.34
-    port: 8080
-    # full params preserved via source subscription
-  - name: "93.183.184.252:8080"
-    type: http
-    server: 93.183.184.252
     port: 8080
     # full params preserved via source subscription
 
@@ -225,40 +105,24 @@ proxy-groups:
   - name: "地区-BG"
     type: url-test
     proxies:
+      - "⚡01"
       - "@OutlineReleasedKey"
       - "乌克兰 002"
-      - "乌克兰 003"
-      - "法国 024"
-      - "乌克兰 006"
-      - "法国 065"
-      - "乌克兰 019"
-      - "乌克兰 020"
-      - "乌克兰 021"
-      - "乌克兰 022"
-      - "乌克兰 023"
-      - "乌克兰 024"
-      - "乌克兰 025"
+      - "乌克兰 004"
       - "🇧🇬 保加利亚 | BGR 2"
-      - "82.137.90.220:80"
-      - "213.149.156.87:5678"
-      - "85.187.224.21:8080"
-      - "82.137.90.253:80"
-      - "213.169.52.101:8185"
-      - "109.160.97.49:4145"
-      - "77.238.79.111:8080"
-      - "78.128.124.108:5678"
-      - "213.169.33.7:8001"
-      - "194.182.178.90:1080"
       - "213.169.33.12:8001"
-      - "91.92.78.207:4145"
-      - "217.217.227.158:8081"
-      - "85.187.5.66:48293"
-      - "46.10.209.230:8080"
+      - "213.169.33.10:8001"
+      - "5.104.174.199:23500"
+      - "176.241.182.64:1080"
+      - "77.238.79.111:5678"
+      - "78.128.124.108:5678"
       - "87.126.65.11:1388"
-      - "94.101.200.172:1080"
-      - "23.137.251.202:9050"
-      - "85.196.179.34:8080"
-      - "93.183.184.252:8080"
+      - "217.217.227.158:8081"
+      - "46.10.198.10:4153"
+      - "77.238.79.111:8080"
+      - "109.160.97.49:4145"
+      - "151.237.84.9:8080"
+      - "46.10.209.230:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

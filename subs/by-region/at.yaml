@@ -1,4 +1,4 @@
-# 地区-AT | 20 nodes
+# 地区-AT | 17 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -15,7 +15,7 @@ proxies:
     server: 138.124.90.40
     port: 40374
     # full params preserved via source subscription
-  - name: "🇦🇹"
+  - name: "@Nexus_Panell"
     type: ss
     server: 152.53.1.57
     port: 8388
@@ -40,38 +40,16 @@ proxies:
     server: 154.47.19.45
     port: 19999
     # full params preserved via source subscription
-  - name: "@B2Hub"
-    type: ss
-    server: 154.47.19.45
-    port: 199992222222222
-    # full params preserved via source subscription
-  - name: "荷兰 004"
-    type: vless
-    server: 45.88.183.156
-    port: 12794
-    uuid: "08704c01-7edb-454a-98a2-328ccb9936fa"
+  - name: "欧洲 004"
+    type: vmess
+    server: 154.47.19.225
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
     network: "tcp"
     tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "法国 013"
-    type: vless
-    server: 141.227.164.187
-    port: 57923
-    uuid: "1ede815e-b941-4232-9a43-57821d473ec4"
-    network: "grpc"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "荷兰 028"
-    type: vless
-    server: 45.88.183.164
-    port: 49355
-    uuid: "ef246c6f-6e7d-4286-af33-5485544b0ba8"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: false
-    udp: true
+    skip-cert-verify: true
   - name: "🇦🇹 奥地利 | AUT"
     type: vmess
     server: 154.47.19.26
@@ -104,6 +82,11 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
+  - name: "62.99.138.162:80"
+    type: http
+    server: 62.99.138.162
+    port: 80
+    # full params preserved via source subscription
   - name: "213.33.126.130:80"
     type: http
     server: 213.33.126.130
@@ -114,20 +97,15 @@ proxies:
     server: 213.143.113.82
     port: 80
     # full params preserved via source subscription
-  - name: "62.99.138.162:80"
+  - name: "178.115.236.219:8080"
     type: http
-    server: 62.99.138.162
-    port: 80
+    server: 178.115.236.219
+    port: 8080
     # full params preserved via source subscription
   - name: "185.196.178.238:60606"
     type: socks5
     server: 185.196.178.238
     port: 60606
-    # full params preserved via source subscription
-  - name: "90.146.196.18:8080"
-    type: http
-    server: 90.146.196.18
-    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -137,23 +115,20 @@ proxy-groups:
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
-      - "🇦🇹"
+      - "@Nexus_Panell"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
-      - "@B2Hub"
-      - "荷兰 004"
-      - "法国 013"
-      - "荷兰 028"
+      - "欧洲 004"
       - "🇦🇹 奥地利 | AUT"
       - "🇦🇹 奥地利 | AUT 2"
       - "🇦🇹 奥地利 | AUT 3"
+      - "62.99.138.162:80"
       - "213.33.126.130:80"
       - "213.143.113.82:80"
-      - "62.99.138.162:80"
+      - "178.115.236.219:8080"
       - "185.196.178.238:60606"
-      - "90.146.196.18:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
