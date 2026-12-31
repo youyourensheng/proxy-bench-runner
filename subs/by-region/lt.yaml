@@ -1,5 +1,10 @@
-# 地区-LT | 5 nodes
+# 地区-LT | 10 nodes
 proxies:
+  - name: "[221609]"
+    type: ss
+    server: 85.208.108.18
+    port: 5001
+    # full params preserved via source subscription
   - name: "立陶宛 001"
     type: vmess
     server: 85.206.168.71
@@ -21,31 +26,56 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
-    # full params preserved via source subscription
   - name: "84.55.46.85:8000"
     type: http
     server: 84.55.46.85
     port: 8000
     # full params preserved via source subscription
-  - name: "89.116.173.233:2224"
+  - name: "84.55.46.85:8080"
     type: http
-    server: 89.116.173.233
-    port: 2224
+    server: 84.55.46.85
+    port: 8080
+    # full params preserved via source subscription
+  - name: "93.93.61.153:1080"
+    type: socks5
+    server: 93.93.61.153
+    port: 1080
+    # full params preserved via source subscription
+  - name: "88.119.139.237:53281"
+    type: http
+    server: 88.119.139.237
+    port: 53281
+    # full params preserved via source subscription
+  - name: "194.165.16.21:1080"
+    type: http
+    server: 194.165.16.21
+    port: 1080
+    # full params preserved via source subscription
+  - name: "193.216.224.108:8192"
+    type: http
+    server: 193.216.224.108
+    port: 8192
+    # full params preserved via source subscription
+  - name: "81.7.112.174:4145"
+    type: socks5
+    server: 81.7.112.174
+    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
+      - "[221609]"
       - "立陶宛 001"
       - "立陶宛 003"
-      - "84.55.46.85:8080"
       - "84.55.46.85:8000"
-      - "89.116.173.233:2224"
+      - "84.55.46.85:8080"
+      - "93.93.61.153:1080"
+      - "88.119.139.237:53281"
+      - "194.165.16.21:1080"
+      - "193.216.224.108:8192"
+      - "81.7.112.174:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

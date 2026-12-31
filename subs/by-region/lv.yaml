@@ -1,4 +1,4 @@
-# 地区-LV | 9 nodes
+# 地区-LV | 12 nodes
 proxies:
   - name: "⚡02"
     type: ss
@@ -24,6 +24,16 @@ proxies:
     tls: true
     servername: "onecloudstream.com"
     client-fingerprint: "firefox"
+  - name: "31.170.18.193:4153"
+    type: socks5
+    server: 31.170.18.193
+    port: 4153
+    # full params preserved via source subscription
+  - name: "31.170.17.225:4153"
+    type: socks5
+    server: 31.170.17.225
+    port: 4153
+    # full params preserved via source subscription
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
@@ -34,25 +44,30 @@ proxies:
     server: 31.170.19.4
     port: 4153
     # full params preserved via source subscription
-  - name: "195.13.182.210:20612"
+  - name: "31.170.18.1:4153"
+    type: socks5
+    server: 31.170.18.1
+    port: 4153
+    # full params preserved via source subscription
+  - name: "31.58.137.19:8888"
     type: http
-    server: 195.13.182.210
-    port: 20612
+    server: 31.58.137.19
+    port: 8888
     # full params preserved via source subscription
-  - name: "188.253.22.75:1081"
-    type: socks5
-    server: 188.253.22.75
-    port: 1081
+  - name: "109.248.161.54:8081"
+    type: http
+    server: 109.248.161.54
+    port: 8081
     # full params preserved via source subscription
-  - name: "195.13.182.210:443"
-    type: socks5
-    server: 195.13.182.210
-    port: 443
+  - name: "188.130.206.22:3129"
+    type: http
+    server: 188.130.206.22
+    port: 3129
     # full params preserved via source subscription
-  - name: "195.13.182.210:8080"
-    type: socks5
-    server: 195.13.182.210
-    port: 8080
+  - name: "109.248.161.54:3128"
+    type: http
+    server: 109.248.161.54
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -62,12 +77,15 @@ proxy-groups:
       - "⚡02"
       - "伊朗 002"
       - "🇱🇻[www.v2nodes.com] vless-LV-1..."
+      - "31.170.18.193:4153"
+      - "31.170.17.225:4153"
       - "77.38.244.214:80"
       - "31.170.19.4:4153"
-      - "195.13.182.210:20612"
-      - "188.253.22.75:1081"
-      - "195.13.182.210:443"
-      - "195.13.182.210:8080"
+      - "31.170.18.1:4153"
+      - "31.58.137.19:8888"
+      - "109.248.161.54:8081"
+      - "188.130.206.22:3129"
+      - "109.248.161.54:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

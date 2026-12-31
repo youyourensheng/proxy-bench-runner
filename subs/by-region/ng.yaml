@@ -1,5 +1,10 @@
-# 地区-NG | 12 nodes
+# 地区-NG | 24 nodes
 proxies:
+  - name: "🇳🇬"
+    type: ss
+    server: 31.57.98.9
+    port: 19999
+    # full params preserved via source subscription
   - name: "@OutlineReleasedKey #4"
     type: hysteria2
     server: 103.97.91.17
@@ -8,46 +13,90 @@ proxies:
     tls: false
     sni: "la.freeguard.org"
     skip-cert-verify: false
-  - name: "🇳🇬[www.v2nodes.com] ss-NG-1627..."
-    type: ss
-    server: 31.57.98.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "154.113.18.189:9099"
+    type: http
+    server: 154.113.18.189
+    port: 9099
+    # full params preserved via source subscription
+  - name: "105.235.201.234:32639"
+    type: socks5
+    server: 105.235.201.234
+    port: 32639
+    # full params preserved via source subscription
+  - name: "45.222.97.238:3128"
+    type: http
+    server: 45.222.97.238
+    port: 3128
+    # full params preserved via source subscription
+  - name: "41.75.84.86:4153"
+    type: socks5
+    server: 41.75.84.86
+    port: 4153
+    # full params preserved via source subscription
   - name: "197.156.229.82:1080"
     type: socks5
     server: 197.156.229.82
     port: 1080
     # full params preserved via source subscription
-  - name: "41.203.76.166:8080"
+  - name: "197.156.229.82:3128"
     type: http
-    server: 41.203.76.166
+    server: 197.156.229.82
+    port: 3128
+    # full params preserved via source subscription
+  - name: "102.134.19.170:8080"
+    type: http
+    server: 102.134.19.170
     port: 8080
+    # full params preserved via source subscription
+  - name: "105.113.53.98:3128"
+    type: http
+    server: 105.113.53.98
+    port: 3128
+    # full params preserved via source subscription
+  - name: "154.113.195.161:5678"
+    type: http
+    server: 154.113.195.161
+    port: 5678
     # full params preserved via source subscription
   - name: "41.203.83.242:8080"
     type: http
     server: 41.203.83.242
     port: 8080
     # full params preserved via source subscription
-  - name: "102.36.133.62:8080"
+  - name: "102.135.198.94:8082"
     type: http
-    server: 102.36.133.62
+    server: 102.135.198.94
+    port: 8082
+    # full params preserved via source subscription
+  - name: "154.113.175.161:5678"
+    type: http
+    server: 154.113.175.161
+    port: 5678
+    # full params preserved via source subscription
+  - name: "41.242.72.68:8080"
+    type: http
+    server: 41.242.72.68
     port: 8080
+    # full params preserved via source subscription
+  - name: "41.203.76.166:8080"
+    type: http
+    server: 41.203.76.166
+    port: 8080
+    # full params preserved via source subscription
+  - name: "129.222.204.27:10000"
+    type: http
+    server: 129.222.204.27
+    port: 10000
     # full params preserved via source subscription
   - name: "102.69.240.22:1080"
     type: socks5
     server: 102.69.240.22
     port: 1080
     # full params preserved via source subscription
-  - name: "154.113.196.49:5678"
-    type: http
-    server: 154.113.196.49
-    port: 5678
-    # full params preserved via source subscription
-  - name: "197.156.229.82:3129"
-    type: http
-    server: 197.156.229.82
-    port: 3129
+  - name: "102.208.114.108:1080"
+    type: socks5
+    server: 102.208.114.108
+    port: 1080
     # full params preserved via source subscription
   - name: "41.75.85.22:8080"
     type: http
@@ -64,23 +113,45 @@ proxies:
     server: 41.203.83.66
     port: 8080
     # full params preserved via source subscription
+  - name: "154.113.18.189:1080"
+    type: http
+    server: 154.113.18.189
+    port: 1080
+    # full params preserved via source subscription
+  - name: "154.113.18.189:8085"
+    type: http
+    server: 154.113.18.189
+    port: 8085
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NG"
     type: url-test
     proxies:
+      - "🇳🇬"
       - "@OutlineReleasedKey #4"
-      - "🇳🇬[www.v2nodes.com] ss-NG-1627..."
+      - "154.113.18.189:9099"
+      - "105.235.201.234:32639"
+      - "45.222.97.238:3128"
+      - "41.75.84.86:4153"
       - "197.156.229.82:1080"
-      - "41.203.76.166:8080"
+      - "197.156.229.82:3128"
+      - "102.134.19.170:8080"
+      - "105.113.53.98:3128"
+      - "154.113.195.161:5678"
       - "41.203.83.242:8080"
-      - "102.36.133.62:8080"
+      - "102.135.198.94:8082"
+      - "154.113.175.161:5678"
+      - "41.242.72.68:8080"
+      - "41.203.76.166:8080"
+      - "129.222.204.27:10000"
       - "102.69.240.22:1080"
-      - "154.113.196.49:5678"
-      - "197.156.229.82:3129"
+      - "102.208.114.108:1080"
       - "41.75.85.22:8080"
       - "41.78.173.81:80"
       - "41.203.83.66:8080"
+      - "154.113.18.189:1080"
+      - "154.113.18.189:8085"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

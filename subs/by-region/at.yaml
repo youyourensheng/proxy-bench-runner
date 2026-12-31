@@ -1,4 +1,4 @@
-# 地区-AT | 17 nodes
+# 地区-AT | 15 nodes
 proxies:
   - name: "🇦🇹139728"
     type: ss
@@ -15,7 +15,7 @@ proxies:
     server: 138.124.90.40
     port: 40374
     # full params preserved via source subscription
-  - name: "@Nexus_Panell"
+  - name: "🇦🇹"
     type: ss
     server: 152.53.1.57
     port: 8388
@@ -50,43 +50,6 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "🇦🇹 奥地利 | AUT"
-    type: vmess
-    server: 154.47.19.26
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "🇦🇹 奥地利 | AUT 2"
-    type: vless
-    server: 154.47.19.26
-    port: 52014
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    network: "tcp"
-    tls: true
-    servername: "cloudflare.com"
-    flow: "xtls-rprx-vision"
-    udp: true
-    client-fingerprint: "random"
-  - name: "🇦🇹 奥地利 | AUT 3"
-    type: vmess
-    server: 154.47.19.26
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-    udp: true
-  - name: "62.99.138.162:80"
-    type: http
-    server: 62.99.138.162
-    port: 80
-    # full params preserved via source subscription
   - name: "213.33.126.130:80"
     type: http
     server: 213.33.126.130
@@ -97,10 +60,20 @@ proxies:
     server: 213.143.113.82
     port: 80
     # full params preserved via source subscription
-  - name: "178.115.236.219:8080"
+  - name: "62.99.138.162:80"
     type: http
-    server: 178.115.236.219
-    port: 8080
+    server: 62.99.138.162
+    port: 80
+    # full params preserved via source subscription
+  - name: "194.182.187.78:3128"
+    type: http
+    server: 194.182.187.78
+    port: 3128
+    # full params preserved via source subscription
+  - name: "178.189.56.158:4153"
+    type: socks5
+    server: 178.189.56.158
+    port: 4153
     # full params preserved via source subscription
   - name: "185.196.178.238:60606"
     type: socks5
@@ -115,19 +88,17 @@ proxy-groups:
       - "🇦🇹139728"
       - "🇦🇹139725"
       - "🇦🇹139727"
-      - "@Nexus_Panell"
+      - "🇦🇹"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "欧洲 004"
-      - "🇦🇹 奥地利 | AUT"
-      - "🇦🇹 奥地利 | AUT 2"
-      - "🇦🇹 奥地利 | AUT 3"
-      - "62.99.138.162:80"
       - "213.33.126.130:80"
       - "213.143.113.82:80"
-      - "178.115.236.219:8080"
+      - "62.99.138.162:80"
+      - "194.182.187.78:3128"
+      - "178.189.56.158:4153"
       - "185.196.178.238:60606"
     url: http://www.gstatic.com/generate_204
     interval: 300

@@ -1,44 +1,29 @@
-# 地区-IQ | 12 nodes
+# 地区-IQ | 7 nodes
 proxies:
-  - name: "62.201.233.59:4145"
+  - name: "37.237.205.235:1080"
     type: socks5
-    server: 62.201.233.59
-    port: 4145
-    # full params preserved via source subscription
-  - name: "185.136.150.252:1080"
-    type: socks5
-    server: 185.136.150.252
+    server: 37.237.205.235
     port: 1080
     # full params preserved via source subscription
-  - name: "109.224.22.34:51372"
+  - name: "185.95.186.165:48293"
     type: socks5
-    server: 109.224.22.34
-    port: 51372
+    server: 185.95.186.165
+    port: 48293
+    # full params preserved via source subscription
+  - name: "31.7.86.35:1080"
+    type: socks5
+    server: 31.7.86.35
+    port: 1080
     # full params preserved via source subscription
   - name: "185.135.69.34:80"
     type: http
     server: 185.135.69.34
     port: 80
     # full params preserved via source subscription
-  - name: "185.166.24.191:1976"
+  - name: "62.201.217.194:8080"
     type: http
-    server: 185.166.24.191
-    port: 1976
-    # full params preserved via source subscription
-  - name: "5.175.151.66:8080"
-    type: http
-    server: 5.175.151.66
+    server: 62.201.217.194
     port: 8080
-    # full params preserved via source subscription
-  - name: "62.201.217.243:40010"
-    type: http
-    server: 62.201.217.243
-    port: 40010
-    # full params preserved via source subscription
-  - name: "185.181.111.160:1080"
-    type: socks5
-    server: 185.181.111.160
-    port: 1080
     # full params preserved via source subscription
   - name: "65.20.171.253:8080"
     type: http
@@ -50,33 +35,18 @@ proxies:
     server: 45.81.144.23
     port: 8080
     # full params preserved via source subscription
-  - name: "95.170.219.13:8080"
-    type: http
-    server: 95.170.219.13
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.136.150.252:4145"
-    type: http
-    server: 185.136.150.252
-    port: 4145
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-IQ"
     type: url-test
     proxies:
-      - "62.201.233.59:4145"
-      - "185.136.150.252:1080"
-      - "109.224.22.34:51372"
+      - "37.237.205.235:1080"
+      - "185.95.186.165:48293"
+      - "31.7.86.35:1080"
       - "185.135.69.34:80"
-      - "185.166.24.191:1976"
-      - "5.175.151.66:8080"
-      - "62.201.217.243:40010"
-      - "185.181.111.160:1080"
+      - "62.201.217.194:8080"
       - "65.20.171.253:8080"
       - "45.81.144.23:8080"
-      - "95.170.219.13:8080"
-      - "185.136.150.252:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
