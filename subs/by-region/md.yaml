@@ -1,4 +1,4 @@
-# 地区-MD | 11 nodes
+# 地区-MD | 9 nodes
 proxies:
   - name: "@ghand_sheken"
     type: ss
@@ -24,17 +24,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "丹麦 005"
-    type: vmess
-    server: 158.173.196.72
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "乌克兰 013"
+  - name: "乌克兰 010"
     type: vmess
     server: 94.131.9.155
     port: 38854
@@ -54,7 +44,7 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "伊朗 080"
+  - name: "伊朗 085"
     type: vless
     server: 85.133.228.198
     port: 41546
@@ -74,15 +64,10 @@ proxies:
     server: 45.86.86.179
     port: 3128
     # full params preserved via source subscription
-  - name: "85.122.114.135:10808"
+  - name: "87.248.171.0:49650"
     type: http
-    server: 85.122.114.135
-    port: 10808
-    # full params preserved via source subscription
-  - name: "5.56.92.25:8090"
-    type: http
-    server: 5.56.92.25
-    port: 8090
+    server: 87.248.171.0
+    port: 49650
     # full params preserved via source subscription
 
 proxy-groups:
@@ -92,14 +77,12 @@ proxy-groups:
       - "@ghand_sheken"
       - "乌克兰 001"
       - "摩尔多瓦 001"
-      - "丹麦 005"
-      - "乌克兰 013"
+      - "乌克兰 010"
       - "意大利 001"
-      - "伊朗 080"
+      - "伊朗 085"
       - "🇲🇩[www.v2nodes.com] ss-MD-1626..."
       - "45.86.86.179:3128"
-      - "85.122.114.135:10808"
-      - "5.56.92.25:8090"
+      - "87.248.171.0:49650"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

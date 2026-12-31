@@ -1,4 +1,4 @@
-# 地区-IT | 38 nodes
+# 地区-IT | 43 nodes
 proxies:
   - name: "shadowsocks-2220570780"
     type: ss
@@ -47,7 +47,7 @@ proxies:
     server: 57.131.27.21
     port: 8388
     # full params preserved via source subscription
-  - name: "伊朗 003"
+  - name: "伊朗 004"
     type: vmess
     server: 109.122.208.205
     port: 48377
@@ -58,6 +58,16 @@ proxies:
     skip-cert-verify: true
   - name: "新西兰 001"
     type: vmess
+    server: 202.50.253.78
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "新西兰 002"
+    type: vmess
     server: 202.50.253.51
     port: 11371
     cipher: "auto"
@@ -66,7 +76,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "法国 037"
+  - name: "法国 034"
     type: vless
     server: 151.115.164.134
     port: 8880
@@ -75,7 +85,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 038"
+  - name: "法国 035"
     type: vless
     server: 151.115.164.43
     port: 8880
@@ -84,7 +94,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 039"
+  - name: "法国 036"
     type: vless
     server: 151.115.165.172
     port: 8880
@@ -93,7 +103,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 040"
+  - name: "法国 037"
     type: vless
     server: 151.115.166.68
     port: 8880
@@ -102,7 +112,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 041"
+  - name: "法国 038"
     type: vless
     server: 151.115.167.188
     port: 8880
@@ -111,7 +121,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 042"
+  - name: "法国 039"
     type: vless
     server: 151.115.167.190
     port: 8880
@@ -120,16 +130,17 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "新西兰 003"
+  - name: "🇮🇹 意大利 | ITA"
     type: vmess
     server: 202.50.253.60
     port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: "0"
-    network: "tcp"
     tls: true
+    servername: "xmfhlpy.com"
     skip-cert-verify: true
+    udp: true
   - name: "🇮🇹 意大利 | ITA 2"
     type: vmess
     server: 202.50.253.87
@@ -141,49 +152,49 @@ proxies:
     servername: "xmfhlpy.com"
     skip-cert-verify: true
     udp: true
-  - name: "85.235.150.219:3128"
-    type: http
-    server: 85.235.150.219
-    port: 3128
-    # full params preserved via source subscription
-  - name: "77.242.177.57:3128"
-    type: http
-    server: 77.242.177.57
-    port: 3128
+  - name: "46.21.186.252:1080"
+    type: socks5
+    server: 46.21.186.252
+    port: 1080
     # full params preserved via source subscription
   - name: "15.160.16.245:11883"
     type: http
     server: 15.160.16.245
     port: 11883
     # full params preserved via source subscription
+  - name: "15.160.16.245:12089"
+    type: http
+    server: 15.160.16.245
+    port: 12089
+    # full params preserved via source subscription
+  - name: "77.108.53.117:1080"
+    type: socks5
+    server: 77.108.53.117
+    port: 1080
+    # full params preserved via source subscription
+  - name: "77.242.177.57:3128"
+    type: http
+    server: 77.242.177.57
+    port: 3128
+    # full params preserved via source subscription
   - name: "87.121.148.126:49200"
     type: http
     server: 87.121.148.126
     port: 49200
     # full params preserved via source subscription
-  - name: "194.105.85.19:8080"
-    type: http
-    server: 194.105.85.19
-    port: 8080
+  - name: "185.21.249.160:1080"
+    type: socks5
+    server: 185.21.249.160
+    port: 1080
     # full params preserved via source subscription
   - name: "77.108.53.117:3128"
     type: http
     server: 77.108.53.117
     port: 3128
     # full params preserved via source subscription
-  - name: "83.136.106.85:3128"
+  - name: "194.105.85.19:8080"
     type: http
-    server: 83.136.106.85
-    port: 3128
-    # full params preserved via source subscription
-  - name: "213.82.87.21:443"
-    type: http
-    server: 213.82.87.21
-    port: 443
-    # full params preserved via source subscription
-  - name: "79.59.124.55:8080"
-    type: http
-    server: 79.59.124.55
+    server: 194.105.85.19
     port: 8080
     # full params preserved via source subscription
   - name: "77.89.35.50:8080"
@@ -191,50 +202,70 @@ proxies:
     server: 77.89.35.50
     port: 8080
     # full params preserved via source subscription
-  - name: "188.95.20.139:5678"
-    type: http
-    server: 188.95.20.139
-    port: 5678
-    # full params preserved via source subscription
   - name: "93.55.126.190:8080"
     type: http
     server: 93.55.126.190
     port: 8080
     # full params preserved via source subscription
-  - name: "77.242.177.57:3129"
+  - name: "213.82.87.21:443"
     type: http
-    server: 77.242.177.57
-    port: 3129
-    # full params preserved via source subscription
-  - name: "78.134.20.48:8080"
-    type: http
-    server: 78.134.20.48
-    port: 8080
-    # full params preserved via source subscription
-  - name: "5.133.99.199:1080"
-    type: socks5
-    server: 5.133.99.199
-    port: 1080
+    server: 213.82.87.21
+    port: 443
     # full params preserved via source subscription
   - name: "149.12.110.109:5678"
     type: http
     server: 149.12.110.109
     port: 5678
     # full params preserved via source subscription
+  - name: "84.8.248.36:3128"
+    type: http
+    server: 84.8.248.36
+    port: 3128
+    # full params preserved via source subscription
   - name: "84.247.236.86:48293"
-    type: socks5
+    type: http
     server: 84.247.236.86
     port: 48293
     # full params preserved via source subscription
-  - name: "80.68.183.166:1080"
-    type: socks5
-    server: 80.68.183.166
-    port: 1080
-    # full params preserved via source subscription
-  - name: "151.22.181.229:8080"
+  - name: "79.59.124.55:8080"
     type: http
-    server: 151.22.181.229
+    server: 79.59.124.55
     port: 8080
+    # full params preserved via source subscription
+  - name: "45.142.134.5:8080"
+    type: http
+    server: 45.142.134.5
+    port: 8080
+    # full params preserved via source subscription
+  - name: "93.55.126.184:8080"
+    type: http
+    server: 93.55.126.184
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.108.53.117:3129"
+    type: http
+    server: 77.108.53.117
+    port: 3129
+    # full params preserved via source subscription
+  - name: "77.242.177.57:3129"
+    type: http
+    server: 77.242.177.57
+    port: 3129
+    # full params preserved via source subscription
+  - name: "149.86.203.217:8080"
+    type: http
+    server: 149.86.203.217
+    port: 8080
+    # full params preserved via source subscription
+  - name: "85.235.150.219:3129"
+    type: http
+    server: 85.235.150.219
+    port: 3129
+    # full params preserved via source subscription
+  - name: "185.8.148.81:8085"
+    type: http
+    server: 185.8.148.81
+    port: 8085
     # full params preserved via source subscription
 
 proxy-groups:
@@ -250,35 +281,40 @@ proxy-groups:
       - "🇮🇹"
       - "configraygan"
       - "🇮🇹"
-      - "伊朗 003"
+      - "伊朗 004"
       - "新西兰 001"
+      - "新西兰 002"
+      - "法国 034"
+      - "法国 035"
+      - "法国 036"
       - "法国 037"
       - "法国 038"
       - "法国 039"
-      - "法国 040"
-      - "法国 041"
-      - "法国 042"
-      - "新西兰 003"
+      - "🇮🇹 意大利 | ITA"
       - "🇮🇹 意大利 | ITA 2"
-      - "85.235.150.219:3128"
-      - "77.242.177.57:3128"
+      - "46.21.186.252:1080"
       - "15.160.16.245:11883"
+      - "15.160.16.245:12089"
+      - "77.108.53.117:1080"
+      - "77.242.177.57:3128"
       - "87.121.148.126:49200"
-      - "194.105.85.19:8080"
+      - "185.21.249.160:1080"
       - "77.108.53.117:3128"
-      - "83.136.106.85:3128"
-      - "213.82.87.21:443"
-      - "79.59.124.55:8080"
+      - "194.105.85.19:8080"
       - "77.89.35.50:8080"
-      - "188.95.20.139:5678"
       - "93.55.126.190:8080"
-      - "77.242.177.57:3129"
-      - "78.134.20.48:8080"
-      - "5.133.99.199:1080"
+      - "213.82.87.21:443"
       - "149.12.110.109:5678"
+      - "84.8.248.36:3128"
       - "84.247.236.86:48293"
-      - "80.68.183.166:1080"
-      - "151.22.181.229:8080"
+      - "79.59.124.55:8080"
+      - "45.142.134.5:8080"
+      - "93.55.126.184:8080"
+      - "77.108.53.117:3129"
+      - "77.242.177.57:3129"
+      - "149.86.203.217:8080"
+      - "85.235.150.219:3129"
+      - "185.8.148.81:8085"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

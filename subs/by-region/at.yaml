@@ -40,7 +40,27 @@ proxies:
     server: 154.47.19.45
     port: 19999
     # full params preserved via source subscription
-  - name: "欧洲 004"
+  - name: "欧洲 002"
+    type: vmess
+    server: 154.47.19.26
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "欧洲 003"
+    type: vmess
+    server: 154.47.19.26
+    port: 1270
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "欧洲 006"
     type: vmess
     server: 154.47.19.225
     port: 1270
@@ -50,16 +70,6 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "90.146.196.18:8080"
-    type: http
-    server: 90.146.196.18
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.199.81.66:1080"
-    type: socks5
-    server: 185.199.81.66
-    port: 1080
-    # full params preserved via source subscription
   - name: "178.189.56.158:4153"
     type: socks5
     server: 178.189.56.158
@@ -88,9 +98,9 @@ proxy-groups:
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
-      - "欧洲 004"
-      - "90.146.196.18:8080"
-      - "185.199.81.66:1080"
+      - "欧洲 002"
+      - "欧洲 003"
+      - "欧洲 006"
       - "178.189.56.158:4153"
       - "89.26.83.25:8080"
       - "185.196.178.238:60606"

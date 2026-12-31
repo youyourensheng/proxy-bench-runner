@@ -1,4 +1,4 @@
-# 地区-CH | 46 nodes
+# 地区-CH | 42 nodes
 proxies:
   - name: "shadowsocks-2208904994"
     type: ss
@@ -159,17 +159,7 @@ proxies:
     server: 79.127.184.89
     port: 19999
     # full params preserved via source subscription
-  - name: "瑞士 003"
-    type: vmess
-    server: 178.83.209.42
-    port: 11371
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "乌克兰 016"
+  - name: "乌克兰 012"
     type: vmess
     server: 178.94.213.8
     port: 1270
@@ -179,7 +169,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "瑞士 008"
+  - name: "瑞士 007"
     type: vless
     server: 179.43.187.67
     port: 443
@@ -199,25 +189,10 @@ proxies:
     servername: "cloudflare.com"
     flow: "xtls-rprx-vision"
     client-fingerprint: "random"
-  - name: "165.225.66.41:11588"
-    type: http
-    server: 165.225.66.41
-    port: 11588
-    # full params preserved via source subscription
-  - name: "165.225.66.41:11589"
-    type: http
-    server: 165.225.66.41
-    port: 11589
-    # full params preserved via source subscription
-  - name: "147.161.246.16:11588"
-    type: http
-    server: 147.161.246.16
-    port: 11588
-    # full params preserved via source subscription
-  - name: "165.225.66.42:11588"
+  - name: "165.225.66.42:11589"
     type: http
     server: 165.225.66.42
-    port: 11588
+    port: 11589
     # full params preserved via source subscription
   - name: "185.85.111.18:80"
     type: http
@@ -229,10 +204,15 @@ proxies:
     server: 165.225.66.43
     port: 11588
     # full params preserved via source subscription
-  - name: "165.225.66.42:11589"
+  - name: "165.225.66.42:11588"
     type: http
     server: 165.225.66.42
-    port: 11589
+    port: 11588
+    # full params preserved via source subscription
+  - name: "147.161.246.16:11588"
+    type: http
+    server: 147.161.246.16
+    port: 11588
     # full params preserved via source subscription
   - name: "185.191.239.248:3128"
     type: http
@@ -247,11 +227,6 @@ proxies:
   - name: "62.220.129.81:8080"
     type: http
     server: 62.220.129.81
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.191.239.248:8080"
-    type: http
-    server: 185.191.239.248
     port: 8080
     # full params preserved via source subscription
 
@@ -290,21 +265,17 @@ proxy-groups:
       - "@EXPRESSVPN_420-New²"
       - "@ICV2RAY"
       - "@OutlineReleasedKey"
-      - "瑞士 003"
-      - "乌克兰 016"
-      - "瑞士 008"
+      - "乌克兰 012"
+      - "瑞士 007"
       - "🇨🇭 瑞士 | CHE"
-      - "165.225.66.41:11588"
-      - "165.225.66.41:11589"
-      - "147.161.246.16:11588"
-      - "165.225.66.42:11588"
+      - "165.225.66.42:11589"
       - "185.85.111.18:80"
       - "165.225.66.43:11588"
-      - "165.225.66.42:11589"
+      - "165.225.66.42:11588"
+      - "147.161.246.16:11588"
       - "185.191.239.248:3128"
       - "51.103.137.65:80"
       - "62.220.129.81:8080"
-      - "185.191.239.248:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

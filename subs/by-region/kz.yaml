@@ -1,4 +1,4 @@
-# 地区-KZ | 10 nodes
+# 地区-KZ | 7 nodes
 proxies:
   - name: "哈萨克斯坦 001"
     type: vmess
@@ -25,40 +25,25 @@ proxies:
     port: 443
     uuid: "2a33b816-991a-4a10-8dd4-d570758dc484"
     tls: false
-  - name: "95.182.107.210:1080"
-    type: socks5
-    server: 95.182.107.210
+  - name: "92.240.243.117:81"
+    type: http
+    server: 92.240.243.117
+    port: 81
+    # full params preserved via source subscription
+  - name: "89.40.233.13:1080"
+    type: http
+    server: 89.40.233.13
     port: 1080
-    # full params preserved via source subscription
-  - name: "46.8.252.22:8123"
-    type: http
-    server: 46.8.252.22
-    port: 8123
-    # full params preserved via source subscription
-  - name: "109.248.213.98:1080"
-    type: socks5
-    server: 109.248.213.98
-    port: 1080
-    # full params preserved via source subscription
-  - name: "37.221.202.84:33333"
-    type: http
-    server: 37.221.202.84
-    port: 33333
-    # full params preserved via source subscription
-  - name: "93.185.68.82:8080"
-    type: http
-    server: 93.185.68.82
-    port: 8080
     # full params preserved via source subscription
   - name: "87.255.200.108:60080"
     type: http
     server: 87.255.200.108
     port: 60080
     # full params preserved via source subscription
-  - name: "89.40.233.13:1080"
+  - name: "93.185.74.214:8088"
     type: http
-    server: 89.40.233.13
-    port: 1080
+    server: 93.185.74.214
+    port: 8088
     # full params preserved via source subscription
 
 proxy-groups:
@@ -68,13 +53,10 @@ proxy-groups:
       - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
       - "🇰🇿[www.v2nodes.com] vless-KZ-1..."
-      - "95.182.107.210:1080"
-      - "46.8.252.22:8123"
-      - "109.248.213.98:1080"
-      - "37.221.202.84:33333"
-      - "93.185.68.82:8080"
-      - "87.255.200.108:60080"
+      - "92.240.243.117:81"
       - "89.40.233.13:1080"
+      - "87.255.200.108:60080"
+      - "93.185.74.214:8088"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
