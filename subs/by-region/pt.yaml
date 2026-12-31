@@ -25,15 +25,15 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "176.61.151.123:80"
-    type: http
-    server: 176.61.151.123
-    port: 80
-    # full params preserved via source subscription
   - name: "94.60.14.97:3128"
     type: http
     server: 94.60.14.97
     port: 3128
+    # full params preserved via source subscription
+  - name: "94.60.14.97:3129"
+    type: http
+    server: 94.60.14.97
+    port: 3129
     # full params preserved via source subscription
 
 proxy-groups:
@@ -43,8 +43,8 @@ proxy-groups:
       - "برای"
       - "瑞士 002"
       - "瑞士 006"
-      - "176.61.151.123:80"
       - "94.60.14.97:3128"
+      - "94.60.14.97:3129"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

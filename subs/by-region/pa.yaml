@@ -1,13 +1,8 @@
-# 地区-PA | 6 nodes
+# 地区-PA | 7 nodes
 proxies:
   - name: "200.108.50.254:1080"
     type: socks5
     server: 200.108.50.254
-    port: 1080
-    # full params preserved via source subscription
-  - name: "190.218.74.74:1080"
-    type: socks5
-    server: 190.218.74.74
     port: 1080
     # full params preserved via source subscription
   - name: "186.188.185.202:1080"
@@ -19,6 +14,16 @@ proxies:
     type: http
     server: 200.46.30.210
     port: 4153
+    # full params preserved via source subscription
+  - name: "190.218.162.253:1080"
+    type: socks5
+    server: 190.218.162.253
+    port: 1080
+    # full params preserved via source subscription
+  - name: "190.218.74.74:1080"
+    type: socks5
+    server: 190.218.74.74
+    port: 1080
     # full params preserved via source subscription
   - name: "45.229.58.33:999"
     type: http
@@ -36,9 +41,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "200.108.50.254:1080"
-      - "190.218.74.74:1080"
       - "186.188.185.202:1080"
       - "200.46.30.210:4153"
+      - "190.218.162.253:1080"
+      - "190.218.74.74:1080"
       - "45.229.58.33:999"
       - "200.108.50.254:4145"
     url: http://www.gstatic.com/generate_204

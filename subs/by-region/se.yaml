@@ -1,5 +1,10 @@
-# 地区-SE | 29 nodes
+# 地区-SE | 33 nodes
 proxies:
+  - name: "🇸🇪"
+    type: ss
+    server: 138.199.55.243
+    port: 19999
+    # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
     server: 151.247.88.27
@@ -7,12 +12,17 @@ proxies:
     # full params preserved via source subscription
   - name: "🇸🇪"
     type: ss
-    server: 45.159.13.9
+    server: 151.247.88.63
     port: 19999
     # full params preserved via source subscription
-  - name: "🔰"
+  - name: "🇸🇪"
     type: ss
-    server: 151.247.88.63
+    server: 151.247.88.9
+    port: 19999
+    # full params preserved via source subscription
+  - name: "𝗧𝗲𝗹:"
+    type: ss
+    server: 45.159.13.9
     port: 19999
     # full params preserved via source subscription
   - name: "@daredevill_404"
@@ -179,12 +189,6 @@ proxies:
     servername: "AERo.SHoKR.DE"
     skip-cert-verify: false
     udp: true
-  - name: "🇸🇪[www.v2nodes.com] ss-SE-1626..."
-    type: ss
-    server: 151.247.88.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "SE_speednode_0124"
     type: http
     server: 77.221.136.60
@@ -203,10 +207,30 @@ proxies:
     flow: "xtls-rprx-vision"
     udp: true
     client-fingerprint: "firefox"
-  - name: "109.120.134.7:8080"
+  - name: "77.221.149.241:10809"
     type: http
-    server: 109.120.134.7
-    port: 8080
+    server: 77.221.149.241
+    port: 10809
+    # full params preserved via source subscription
+  - name: "193.181.35.198:8118"
+    type: http
+    server: 193.181.35.198
+    port: 8118
+    # full params preserved via source subscription
+  - name: "193.23.200.117:1091"
+    type: socks5
+    server: 193.23.200.117
+    port: 1091
+    # full params preserved via source subscription
+  - name: "176.74.197.163:36918"
+    type: http
+    server: 176.74.197.163
+    port: 36918
+    # full params preserved via source subscription
+  - name: "89.22.238.103:38871"
+    type: http
+    server: 89.22.238.103
+    port: 38871
     # full params preserved via source subscription
   - name: "185.6.9.176:8072"
     type: http
@@ -218,20 +242,15 @@ proxies:
     server: 176.74.192.44
     port: 24822
     # full params preserved via source subscription
-  - name: "77.221.149.241:10809"
-    type: http
-    server: 77.221.149.241
-    port: 10809
+  - name: "193.23.200.117:1085"
+    type: socks5
+    server: 193.23.200.117
+    port: 1085
     # full params preserved via source subscription
-  - name: "194.14.207.87:80"
-    type: http
-    server: 194.14.207.87
-    port: 80
-    # full params preserved via source subscription
-  - name: "176.74.197.163:36918"
-    type: http
-    server: 176.74.197.163
-    port: 36918
+  - name: "193.23.200.117:1084"
+    type: socks5
+    server: 193.23.200.117
+    port: 1084
     # full params preserved via source subscription
 
 proxy-groups:
@@ -240,7 +259,9 @@ proxy-groups:
     proxies:
       - "🇸🇪"
       - "🇸🇪"
-      - "🔰"
+      - "🇸🇪"
+      - "🇸🇪"
+      - "𝗧𝗲𝗹:"
       - "@daredevill_404"
       - "瑞士 001"
       - "瑞典 007"
@@ -258,15 +279,17 @@ proxy-groups:
       - "荷兰 025"
       - "伊朗 058"
       - "瑞典 019"
-      - "🇸🇪[www.v2nodes.com] ss-SE-1626..."
       - "SE_speednode_0124"
       - "🇸🇪 瑞典 | SWE"
-      - "109.120.134.7:8080"
+      - "77.221.149.241:10809"
+      - "193.181.35.198:8118"
+      - "193.23.200.117:1091"
+      - "176.74.197.163:36918"
+      - "89.22.238.103:38871"
       - "185.6.9.176:8072"
       - "176.74.192.44:24822"
-      - "77.221.149.241:10809"
-      - "194.14.207.87:80"
-      - "176.74.197.163:36918"
+      - "193.23.200.117:1085"
+      - "193.23.200.117:1084"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

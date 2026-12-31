@@ -1,19 +1,39 @@
-# 地区-AL | 7 nodes
+# 地区-AL | 12 nodes
 proxies:
   - name: "@cnetvpn"
     type: ss
     server: 130.49.189.158
     port: 43558
     # full params preserved via source subscription
-  - name: "79.106.229.118:8989"
+  - name: "109.236.45.95:8989"
     type: http
-    server: 79.106.229.118
+    server: 109.236.45.95
     port: 8989
     # full params preserved via source subscription
   - name: "188.164.218.209:8080"
     type: http
     server: 188.164.218.209
     port: 8080
+    # full params preserved via source subscription
+  - name: "79.106.44.66:2095"
+    type: http
+    server: 79.106.44.66
+    port: 2095
+    # full params preserved via source subscription
+  - name: "84.22.42.41:8080"
+    type: http
+    server: 84.22.42.41
+    port: 8080
+    # full params preserved via source subscription
+  - name: "79.106.229.208:8989"
+    type: http
+    server: 79.106.229.208
+    port: 8989
+    # full params preserved via source subscription
+  - name: "46.252.38.247:1080"
+    type: socks5
+    server: 46.252.38.247
+    port: 1080
     # full params preserved via source subscription
   - name: "84.22.48.150:8080"
     type: http
@@ -25,15 +45,20 @@ proxies:
     server: 217.24.245.58
     port: 8079
     # full params preserved via source subscription
-  - name: "185.196.182.22:8080"
+  - name: "79.106.108.147:8079"
     type: http
-    server: 185.196.182.22
-    port: 8080
+    server: 79.106.108.147
+    port: 8079
     # full params preserved via source subscription
-  - name: "79.106.229.208:8989"
+  - name: "80.78.78.106:65530"
+    type: socks5
+    server: 80.78.78.106
+    port: 65530
+    # full params preserved via source subscription
+  - name: "185.23.110.106:8080"
     type: http
-    server: 79.106.229.208
-    port: 8989
+    server: 185.23.110.106
+    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -41,12 +66,17 @@ proxy-groups:
     type: url-test
     proxies:
       - "@cnetvpn"
-      - "79.106.229.118:8989"
+      - "109.236.45.95:8989"
       - "188.164.218.209:8080"
+      - "79.106.44.66:2095"
+      - "84.22.42.41:8080"
+      - "79.106.229.208:8989"
+      - "46.252.38.247:1080"
       - "84.22.48.150:8080"
       - "217.24.245.58:8079"
-      - "185.196.182.22:8080"
-      - "79.106.229.208:8989"
+      - "79.106.108.147:8079"
+      - "80.78.78.106:65530"
+      - "185.23.110.106:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
