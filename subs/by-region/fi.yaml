@@ -1,15 +1,5 @@
-# 地区-FI | 45 nodes
+# 地区-FI | 40 nodes
 proxies:
-  - name: "🇫🇮255193"
-    type: ss
-    server: 157.180.7.37
-    port: 27032
-    # full params preserved via source subscription
-  - name: "🇫🇮255124"
-    type: ss
-    server: 2.29.15.198
-    port: 53135
-    # full params preserved via source subscription
   - name: "𝗝𝗼𝗶𝗻"
     type: ss
     server: 5.222.151.52
@@ -226,25 +216,30 @@ proxies:
     tls: false
     sni: "fiproxy1.lockdwn.com"
     skip-cert-verify: false
-  - name: "157.228.143.68:8081"
-    type: http
-    server: 157.228.143.68
-    port: 8081
-    # full params preserved via source subscription
-  - name: "65.108.159.129:5153"
+  - name: "65.108.159.129:8080"
     type: http
     server: 65.108.159.129
-    port: 5153
-    # full params preserved via source subscription
-  - name: "65.108.159.129:1080"
-    type: http
-    server: 65.108.159.129
-    port: 1080
+    port: 8080
     # full params preserved via source subscription
   - name: "65.108.159.129:4145"
     type: http
     server: 65.108.159.129
     port: 4145
+    # full params preserved via source subscription
+  - name: "77.42.95.221:8888"
+    type: http
+    server: 77.42.95.221
+    port: 8888
+    # full params preserved via source subscription
+  - name: "65.108.159.129:8081"
+    type: http
+    server: 65.108.159.129
+    port: 8081
+    # full params preserved via source subscription
+  - name: "95.216.49.153:80"
+    type: http
+    server: 95.216.49.153
+    port: 80
     # full params preserved via source subscription
   - name: "135.181.116.225:3001"
     type: http
@@ -306,38 +301,16 @@ proxies:
     server: 65.108.203.35
     port: 28080
     # full params preserved via source subscription
-  - name: "31.76.42.91:3129"
-    type: http
-    server: 31.76.42.91
-    port: 3129
-    # full params preserved via source subscription
-  - name: "94.177.13.45:2000"
-    type: socks5
-    server: 94.177.13.45
-    port: 2000
-    # full params preserved via source subscription
-  - name: "65.109.57.248:1088"
-    type: http
-    server: 65.109.57.248
-    port: 1088
-    # full params preserved via source subscription
   - name: "65.21.186.173:3129"
     type: http
     server: 65.21.186.173
     port: 3129
-    # full params preserved via source subscription
-  - name: "65.109.57.248:1085"
-    type: socks5
-    server: 65.109.57.248
-    port: 1085
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-FI"
     type: url-test
     proxies:
-      - "🇫🇮255193"
-      - "🇫🇮255124"
       - "𝗝𝗼𝗶𝗻"
       - "@V2ray_confiig"
       - "@v2rayng3"
@@ -360,10 +333,11 @@ proxy-groups:
       - "荷兰 062"
       - "芬兰 003"
       - "Telegram:@v2rayng3"
-      - "157.228.143.68:8081"
-      - "65.108.159.129:5153"
-      - "65.108.159.129:1080"
+      - "65.108.159.129:8080"
       - "65.108.159.129:4145"
+      - "77.42.95.221:8888"
+      - "65.108.159.129:8081"
+      - "95.216.49.153:80"
       - "135.181.116.225:3001"
       - "65.109.231.48:8080"
       - "65.109.148.248:1080"
@@ -376,11 +350,7 @@ proxy-groups:
       - "194.113.38.227:1080"
       - "85.92.153.132:1080"
       - "65.108.203.35:28080"
-      - "31.76.42.91:3129"
-      - "94.177.13.45:2000"
-      - "65.109.57.248:1088"
       - "65.21.186.173:3129"
-      - "65.109.57.248:1085"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

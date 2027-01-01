@@ -1,4 +1,4 @@
-# 地区-HU | 10 nodes
+# 地区-HU | 7 nodes
 proxies:
   - name: "匈牙利 001"
     type: vmess
@@ -10,10 +10,10 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "46.107.230.122:1080"
+  - name: "91.82.46.156:56665"
     type: socks5
-    server: 46.107.230.122
-    port: 1080
+    server: 91.82.46.156
+    port: 56665
     # full params preserved via source subscription
   - name: "37.221.215.117:1080"
     type: socks5
@@ -35,21 +35,6 @@ proxies:
     server: 92.52.238.192
     port: 8080
     # full params preserved via source subscription
-  - name: "89.186.119.50:8080"
-    type: http
-    server: 89.186.119.50
-    port: 8080
-    # full params preserved via source subscription
-  - name: "185.47.162.118:1080"
-    type: socks5
-    server: 185.47.162.118
-    port: 1080
-    # full params preserved via source subscription
-  - name: "185.174.17.62:1080"
-    type: socks5
-    server: 185.174.17.62
-    port: 1080
-    # full params preserved via source subscription
   - name: "31.46.33.59:53281"
     type: http
     server: 31.46.33.59
@@ -61,14 +46,11 @@ proxy-groups:
     type: url-test
     proxies:
       - "匈牙利 001"
-      - "46.107.230.122:1080"
+      - "91.82.46.156:56665"
       - "37.221.215.117:1080"
       - "85.238.74.91:8080"
       - "94.21.216.125:9999"
       - "92.52.238.192:8080"
-      - "89.186.119.50:8080"
-      - "185.47.162.118:1080"
-      - "185.174.17.62:1080"
       - "31.46.33.59:53281"
     url: http://www.gstatic.com/generate_204
     interval: 300
