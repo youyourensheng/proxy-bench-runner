@@ -1,5 +1,10 @@
-# 地区-LT | 6 nodes
+# 地区-LT | 7 nodes
 proxies:
+  - name: "[222978]"
+    type: ss
+    server: 85.208.108.59
+    port: 5001
+    # full params preserved via source subscription
   - name: "立陶宛 001"
     type: vmess
     server: 85.206.168.71
@@ -21,37 +26,38 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "81.7.112.174:4145"
+  - name: "88.222.65.45:3128"
+    type: http
+    server: 88.222.65.45
+    port: 3128
+    # full params preserved via source subscription
+  - name: "78.63.115.20:8899"
     type: socks5
-    server: 81.7.112.174
-    port: 4145
+    server: 78.63.115.20
+    port: 8899
     # full params preserved via source subscription
-  - name: "84.55.46.85:8080"
-    type: http
-    server: 84.55.46.85
-    port: 8080
+  - name: "93.93.61.153:1080"
+    type: socks5
+    server: 93.93.61.153
+    port: 1080
     # full params preserved via source subscription
-  - name: "89.116.173.233:2224"
+  - name: "193.216.224.108:8192"
     type: http
-    server: 89.116.173.233
-    port: 2224
-    # full params preserved via source subscription
-  - name: "46.166.167.60:8080"
-    type: http
-    server: 46.166.167.60
-    port: 8080
+    server: 193.216.224.108
+    port: 8192
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
+      - "[222978]"
       - "立陶宛 001"
       - "立陶宛 003"
-      - "81.7.112.174:4145"
-      - "84.55.46.85:8080"
-      - "89.116.173.233:2224"
-      - "46.166.167.60:8080"
+      - "88.222.65.45:3128"
+      - "78.63.115.20:8899"
+      - "93.93.61.153:1080"
+      - "193.216.224.108:8192"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

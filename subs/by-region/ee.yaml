@@ -1,5 +1,10 @@
 # 地区-EE | 5 nodes
 proxies:
+  - name: "🇪🇪"
+    type: ss
+    server: 158.173.197.18
+    port: 19999
+    # full params preserved via source subscription
   - name: "丹麦 001"
     type: vmess
     server: 158.173.197.6
@@ -10,17 +15,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "丹麦 003"
-    type: vmess
-    server: 158.173.197.8
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "捷克 017"
+  - name: "捷克 022"
     type: vless
     server: 95.85.224.3
     port: 8443
@@ -29,12 +24,11 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "🇪🇪[www.v2nodes.com] ss-EE-1626..."
-    type: ss
-    server: 158.173.197.18
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "64.188.82.126:40000"
+    type: socks5
+    server: 64.188.82.126
+    port: 40000
+    # full params preserved via source subscription
   - name: "185.157.111.3:5678"
     type: socks5
     server: 185.157.111.3
@@ -45,10 +39,10 @@ proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
+      - "🇪🇪"
       - "丹麦 001"
-      - "丹麦 003"
-      - "捷克 017"
-      - "🇪🇪[www.v2nodes.com] ss-EE-1626..."
+      - "捷克 022"
+      - "64.188.82.126:40000"
       - "185.157.111.3:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300

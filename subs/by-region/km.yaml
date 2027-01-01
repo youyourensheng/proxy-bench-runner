@@ -1,40 +1,46 @@
-# 地区-KM | 5 nodes
+# 地区-KM | 6 nodes
 proxies:
-  - name: "102.223.120.77:1080"
-    type: socks5
-    server: 102.223.120.77
-    port: 1080
-    # full params preserved via source subscription
-  - name: "102.223.120.93:3129"
+  - name: "102.223.120.139:3128"
     type: http
-    server: 102.223.120.93
-    port: 3129
-    # full params preserved via source subscription
-  - name: "102.223.120.93:3128"
-    type: http
-    server: 102.223.120.93
+    server: 102.223.120.139
     port: 3128
     # full params preserved via source subscription
-  - name: "102.223.120.93:1080"
-    type: socks5
-    server: 102.223.120.93
-    port: 1080
+  - name: "164.160.137.40:3128"
+    type: http
+    server: 164.160.137.40
+    port: 3128
     # full params preserved via source subscription
   - name: "102.223.120.77:3128"
     type: http
     server: 102.223.120.77
     port: 3128
     # full params preserved via source subscription
+  - name: "164.160.137.40:1080"
+    type: socks5
+    server: 164.160.137.40
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.207.176.52:1080"
+    type: socks5
+    server: 102.207.176.52
+    port: 1080
+    # full params preserved via source subscription
+  - name: "102.223.120.77:1080"
+    type: socks5
+    server: 102.223.120.77
+    port: 1080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-KM"
     type: url-test
     proxies:
-      - "102.223.120.77:1080"
-      - "102.223.120.93:3129"
-      - "102.223.120.93:3128"
-      - "102.223.120.93:1080"
+      - "102.223.120.139:3128"
+      - "164.160.137.40:3128"
       - "102.223.120.77:3128"
+      - "164.160.137.40:1080"
+      - "102.207.176.52:1080"
+      - "102.223.120.77:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

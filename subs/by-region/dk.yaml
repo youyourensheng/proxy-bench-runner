@@ -10,17 +10,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "以色列 001"
-    type: vmess
-    server: 149.88.109.2
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "丹麦 009"
+  - name: "丹麦 005"
     type: vless
     server: 87.58.159.20
     port: 443
@@ -29,15 +19,20 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "194.150.110.134:80"
-    type: http
-    server: 194.150.110.134
-    port: 80
-    # full params preserved via source subscription
   - name: "91.132.92.231:80"
     type: http
     server: 91.132.92.231
     port: 80
+    # full params preserved via source subscription
+  - name: "92.113.147.54:1080"
+    type: socks5
+    server: 92.113.147.54
+    port: 1080
+    # full params preserved via source subscription
+  - name: "93.167.245.6:4145"
+    type: http
+    server: 93.167.245.6
+    port: 4145
     # full params preserved via source subscription
 
 proxy-groups:
@@ -45,10 +40,10 @@ proxy-groups:
     type: url-test
     proxies:
       - "罗马尼亚 002"
-      - "以色列 001"
-      - "丹麦 009"
-      - "194.150.110.134:80"
+      - "丹麦 005"
       - "91.132.92.231:80"
+      - "92.113.147.54:1080"
+      - "93.167.245.6:4145"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

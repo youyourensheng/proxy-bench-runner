@@ -1,4 +1,4 @@
-# 地区-KZ | 7 nodes
+# 地区-KZ | 13 nodes
 proxies:
   - name: "哈萨克斯坦 001"
     type: vmess
@@ -25,25 +25,55 @@ proxies:
     port: 443
     uuid: "2a33b816-991a-4a10-8dd4-d570758dc484"
     tls: false
-  - name: "92.240.243.117:81"
+  - name: "85.116.190.218:8080"
     type: http
-    server: 92.240.243.117
-    port: 81
+    server: 85.116.190.218
+    port: 8080
     # full params preserved via source subscription
-  - name: "89.40.233.13:1080"
+  - name: "93.185.68.82:8080"
     type: http
-    server: 89.40.233.13
-    port: 1080
+    server: 93.185.68.82
+    port: 8080
     # full params preserved via source subscription
   - name: "87.255.200.108:60080"
     type: http
     server: 87.255.200.108
     port: 60080
     # full params preserved via source subscription
+  - name: "85.198.91.145:1081"
+    type: http
+    server: 85.198.91.145
+    port: 1081
+    # full params preserved via source subscription
+  - name: "217.151.230.186:9055"
+    type: socks5
+    server: 217.151.230.186
+    port: 9055
+    # full params preserved via source subscription
+  - name: "212.154.248.46:1080"
+    type: socks5
+    server: 212.154.248.46
+    port: 1080
+    # full params preserved via source subscription
   - name: "93.185.74.214:8088"
     type: http
     server: 93.185.74.214
     port: 8088
+    # full params preserved via source subscription
+  - name: "79.142.95.90:55443"
+    type: http
+    server: 79.142.95.90
+    port: 55443
+    # full params preserved via source subscription
+  - name: "82.200.150.194:443"
+    type: http
+    server: 82.200.150.194
+    port: 443
+    # full params preserved via source subscription
+  - name: "90.156.230.224:3128"
+    type: http
+    server: 90.156.230.224
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -53,10 +83,16 @@ proxy-groups:
       - "哈萨克斯坦 001"
       - "哈萨克斯坦 002"
       - "🇰🇿[www.v2nodes.com] vless-KZ-1..."
-      - "92.240.243.117:81"
-      - "89.40.233.13:1080"
+      - "85.116.190.218:8080"
+      - "93.185.68.82:8080"
       - "87.255.200.108:60080"
+      - "85.198.91.145:1081"
+      - "217.151.230.186:9055"
+      - "212.154.248.46:1080"
       - "93.185.74.214:8088"
+      - "79.142.95.90:55443"
+      - "82.200.150.194:443"
+      - "90.156.230.224:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
