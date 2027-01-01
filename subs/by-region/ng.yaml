@@ -1,5 +1,10 @@
-# 地区-NG | 12 nodes
+# 地区-NG | 11 nodes
 proxies:
+  - name: "🇳🇬"
+    type: ss
+    server: 31.57.98.9
+    port: 19999
+    # full params preserved via source subscription
   - name: "@OutlineReleasedKey #2"
     type: hysteria2
     server: 103.97.91.17
@@ -8,46 +13,30 @@ proxies:
     tls: false
     sni: "la.freeguard.org"
     skip-cert-verify: false
-  - name: "🏳[www.v2nodes.com] ss- #13"
-    type: ss
-    server: 31.57.98.9
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "197.156.229.82:1080"
-    type: socks5
-    server: 197.156.229.82
-    port: 1080
-    # full params preserved via source subscription
-  - name: "105.235.201.234:32639"
-    type: socks5
-    server: 105.235.201.234
-    port: 32639
-    # full params preserved via source subscription
-  - name: "154.113.196.17:5678"
-    type: socks5
-    server: 154.113.196.17
-    port: 5678
-    # full params preserved via source subscription
-  - name: "102.36.133.62:8080"
+  - name: "41.184.92.221:80"
     type: http
-    server: 102.36.133.62
-    port: 8080
+    server: 41.184.92.221
+    port: 80
     # full params preserved via source subscription
-  - name: "102.134.19.170:8080"
+  - name: "105.113.53.98:3128"
     type: http
-    server: 102.134.19.170
-    port: 8080
-    # full params preserved via source subscription
-  - name: "41.203.83.242:8080"
-    type: http
-    server: 41.203.83.242
-    port: 8080
+    server: 105.113.53.98
+    port: 3128
     # full params preserved via source subscription
   - name: "102.220.189.201:8080"
     type: http
     server: 102.220.189.201
     port: 8080
+    # full params preserved via source subscription
+  - name: "129.222.204.27:10000"
+    type: http
+    server: 129.222.204.27
+    port: 10000
+    # full params preserved via source subscription
+  - name: "102.69.240.22:1080"
+    type: socks5
+    server: 102.69.240.22
+    port: 1080
     # full params preserved via source subscription
   - name: "41.75.85.22:8080"
     type: http
@@ -64,23 +53,27 @@ proxies:
     server: 41.203.83.66
     port: 8080
     # full params preserved via source subscription
+  - name: "41.203.83.242:8080"
+    type: http
+    server: 41.203.83.242
+    port: 8080
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-NG"
     type: url-test
     proxies:
+      - "🇳🇬"
       - "@OutlineReleasedKey #2"
-      - "🏳[www.v2nodes.com] ss- #13"
-      - "197.156.229.82:1080"
-      - "105.235.201.234:32639"
-      - "154.113.196.17:5678"
-      - "102.36.133.62:8080"
-      - "102.134.19.170:8080"
-      - "41.203.83.242:8080"
+      - "41.184.92.221:80"
+      - "105.113.53.98:3128"
       - "102.220.189.201:8080"
+      - "129.222.204.27:10000"
+      - "102.69.240.22:1080"
       - "41.75.85.22:8080"
       - "41.78.173.81:80"
       - "41.203.83.66:8080"
+      - "41.203.83.242:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

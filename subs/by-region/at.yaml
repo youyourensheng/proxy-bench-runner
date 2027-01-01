@@ -20,14 +20,19 @@ proxies:
     server: 152.53.1.57
     port: 8388
     # full params preserved via source subscription
-  - name: "@filembad"
+  - name: "@B2Hub"
     type: ss
-    server: 154.47.19.38
-    port: 19999
+    server: 152.53.1.57
+    port: 83882222222222
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
     type: ss
     server: 154.47.19.33
+    port: 19999
+    # full params preserved via source subscription
+  - name: "@ConfigV2RayNG"
+    type: ss
+    server: 154.47.19.38
     port: 19999
     # full params preserved via source subscription
   - name: "@ConfigV2RayNG"
@@ -40,7 +45,7 @@ proxies:
     server: 154.47.19.45
     port: 19999
     # full params preserved via source subscription
-  - name: "欧洲 002"
+  - name: "欧洲 001"
     type: vmess
     server: 154.47.19.26
     port: 11371
@@ -50,17 +55,7 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "欧洲 003"
-    type: vmess
-    server: 154.47.19.26
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
-    tls: true
-    skip-cert-verify: true
-  - name: "欧洲 006"
+  - name: "欧洲 002"
     type: vmess
     server: 154.47.19.225
     port: 1270
@@ -70,19 +65,14 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "194.182.187.78:3128"
+  - name: "62.99.138.162:80"
     type: http
-    server: 194.182.187.78
-    port: 3128
+    server: 62.99.138.162
+    port: 80
     # full params preserved via source subscription
   - name: "213.33.126.130:80"
     type: http
     server: 213.33.126.130
-    port: 80
-    # full params preserved via source subscription
-  - name: "62.99.138.162:80"
-    type: http
-    server: 62.99.138.162
     port: 80
     # full params preserved via source subscription
   - name: "213.143.113.82:80"
@@ -95,15 +85,20 @@ proxies:
     server: 90.146.196.18
     port: 8080
     # full params preserved via source subscription
+  - name: "194.182.187.78:1080"
+    type: socks5
+    server: 194.182.187.78
+    port: 1080
+    # full params preserved via source subscription
   - name: "178.189.56.158:4153"
     type: socks5
     server: 178.189.56.158
     port: 4153
     # full params preserved via source subscription
-  - name: "185.196.178.238:60606"
-    type: socks5
-    server: 185.196.178.238
-    port: 60606
+  - name: "194.182.187.78:3128"
+    type: http
+    server: 194.182.187.78
+    port: 3128
     # full params preserved via source subscription
 
 proxy-groups:
@@ -114,20 +109,20 @@ proxy-groups:
       - "🇦🇹139725"
       - "🇦🇹139727"
       - "🇦🇹"
-      - "@filembad"
+      - "@B2Hub"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
       - "@ConfigV2RayNG"
+      - "@ConfigV2RayNG"
+      - "欧洲 001"
       - "欧洲 002"
-      - "欧洲 003"
-      - "欧洲 006"
-      - "194.182.187.78:3128"
-      - "213.33.126.130:80"
       - "62.99.138.162:80"
+      - "213.33.126.130:80"
       - "213.143.113.82:80"
       - "90.146.196.18:8080"
+      - "194.182.187.78:1080"
       - "178.189.56.158:4153"
-      - "185.196.178.238:60606"
+      - "194.182.187.78:3128"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

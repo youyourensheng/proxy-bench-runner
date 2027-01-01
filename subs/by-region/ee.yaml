@@ -1,10 +1,5 @@
-# 地区-EE | 5 nodes
+# 地区-EE | 6 nodes
 proxies:
-  - name: "🇪🇪"
-    type: ss
-    server: 158.173.197.18
-    port: 19999
-    # full params preserved via source subscription
   - name: "丹麦 001"
     type: vmess
     server: 158.173.197.6
@@ -15,7 +10,18 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "捷克 022"
+  - name: "伊朗 047"
+    type: vless
+    server: 31.56.187.116
+    port: 443
+    uuid: "275d619a-a4a5-4327-415c-cbcf00000004"
+    network: "ws"
+    tls: true
+    servername: "delicate-lake-82cf.iami88.workers.dev"
+    skip-cert-verify: false
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "捷克 007"
     type: vless
     server: 95.85.224.3
     port: 8443
@@ -24,26 +30,33 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "64.188.82.126:40000"
-    type: socks5
-    server: 64.188.82.126
-    port: 40000
-    # full params preserved via source subscription
+  - name: "🇪🇪[www.v2nodes.com] ss-EE-1626..."
+    type: ss
+    server: 158.173.197.18
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "185.157.111.3:5678"
     type: socks5
     server: 185.157.111.3
     port: 5678
+    # full params preserved via source subscription
+  - name: "64.188.82.126:40000"
+    type: socks5
+    server: 64.188.82.126
+    port: 40000
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-EE"
     type: url-test
     proxies:
-      - "🇪🇪"
       - "丹麦 001"
-      - "捷克 022"
-      - "64.188.82.126:40000"
+      - "伊朗 047"
+      - "捷克 007"
+      - "🇪🇪[www.v2nodes.com] ss-EE-1626..."
       - "185.157.111.3:5678"
+      - "64.188.82.126:40000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

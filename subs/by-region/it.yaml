@@ -1,4 +1,4 @@
-# 地区-IT | 28 nodes
+# 地区-IT | 34 nodes
 proxies:
   - name: "shadowsocks-2220570780"
     type: ss
@@ -19,31 +19,17 @@ proxies:
     # full params preserved via source subscription
   - name: "🇮🇹"
     type: ss
-    server: 202.50.253.36
-    port: 2999
+    server: 202.50.253.119
+    port: 19999
     # full params preserved via source subscription
   - name: "ss-185.164.175.81"
     type: ss
     server: 185.164.175.81
     port: 19999
     # full params preserved via source subscription
-  - name: "🇮🇹"
-    type: ss
-    server: 57.131.27.21
-    port: 8388
-    # full params preserved via source subscription
-  - name: "伊朗 004"
-    type: vmess
-    server: 109.122.208.205
-    port: 48377
-    cipher: "auto"
-    uuid: "21745bfe-ef4d-4e61-c142-97b4848fdc14"
-    alterId: "0"
-    network: "http"
-    skip-cert-verify: true
   - name: "新西兰 001"
     type: vmess
-    server: 202.50.253.78
+    server: 202.50.253.60
     port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -53,7 +39,7 @@ proxies:
     skip-cert-verify: true
   - name: "新西兰 002"
     type: vmess
-    server: 202.50.253.51
+    server: 202.50.253.87
     port: 11371
     cipher: "auto"
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
@@ -61,7 +47,17 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "法国 034"
+  - name: "新西兰 003"
+    type: vmess
+    server: 202.50.253.78
+    port: 11371
+    cipher: "auto"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: "0"
+    network: "tcp"
+    tls: true
+    skip-cert-verify: true
+  - name: "法国 029"
     type: vless
     server: 151.115.164.134
     port: 8880
@@ -70,7 +66,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 035"
+  - name: "法国 030"
     type: vless
     server: 151.115.164.43
     port: 8880
@@ -79,7 +75,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 036"
+  - name: "法国 031"
     type: vless
     server: 151.115.165.172
     port: 8880
@@ -88,7 +84,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 037"
+  - name: "法国 032"
     type: vless
     server: 151.115.166.68
     port: 8880
@@ -97,7 +93,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 038"
+  - name: "法国 033"
     type: vless
     server: 151.115.167.188
     port: 8880
@@ -106,7 +102,7 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
-  - name: "法国 039"
+  - name: "法国 034"
     type: vless
     server: 151.115.167.190
     port: 8880
@@ -115,6 +111,15 @@ proxies:
     tls: true
     skip-cert-verify: false
     udp: true
+  - name: "伊朗 093"
+    type: vmess
+    server: 109.122.208.205
+    port: 48377
+    cipher: "auto"
+    uuid: "21745bfe-ef4d-4e61-c142-97b4848fdc14"
+    alterId: "0"
+    network: "http"
+    skip-cert-verify: true
   - name: "🇮🇹254896 | ⚡️Telegram = t.me/S..."
     type: hysteria2
     server: 104.105.95.80
@@ -123,55 +128,56 @@ proxies:
     tls: false
     sni: "api.push.apple.com"
     skip-cert-verify: true
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1625..."
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1623..."
     type: ss
-    server: 202.50.253.119
-    port: 19999
+    server: 57.131.27.21
+    port: 8388
+    cipher: "aes-256-gcm"
+    password: "itzvpn@321"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619..."
+    type: ss
+    server: 202.50.253.36
+    port: 2999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "15.160.16.245:11883"
+    type: http
+    server: 15.160.16.245
+    port: 11883
+    # full params preserved via source subscription
   - name: "46.21.186.252:1080"
     type: socks5
     server: 46.21.186.252
     port: 1080
     # full params preserved via source subscription
-  - name: "15.160.16.245:12089"
+  - name: "77.242.177.57:3128"
     type: http
-    server: 15.160.16.245
-    port: 12089
+    server: 77.242.177.57
+    port: 3128
     # full params preserved via source subscription
-  - name: "78.134.20.48:8080"
+  - name: "194.105.85.19:8080"
     type: http
-    server: 78.134.20.48
+    server: 194.105.85.19
     port: 8080
     # full params preserved via source subscription
-  - name: "149.86.206.27:8080"
+  - name: "77.108.53.117:3128"
     type: http
-    server: 149.86.206.27
-    port: 8080
+    server: 77.108.53.117
+    port: 3128
     # full params preserved via source subscription
-  - name: "45.142.134.5:8080"
+  - name: "185.8.148.81:8085"
     type: http
-    server: 45.142.134.5
-    port: 8080
+    server: 185.8.148.81
+    port: 8085
     # full params preserved via source subscription
-  - name: "77.89.35.50:8080"
-    type: http
-    server: 77.89.35.50
-    port: 8080
-    # full params preserved via source subscription
-  - name: "85.208.200.185:8081"
-    type: http
-    server: 85.208.200.185
-    port: 8081
+  - name: "188.215.44.164:1080"
+    type: socks5
+    server: 188.215.44.164
+    port: 1080
     # full params preserved via source subscription
   - name: "79.59.124.55:8080"
     type: http
     server: 79.59.124.55
-    port: 8080
-    # full params preserved via source subscription
-  - name: "93.55.126.184:8080"
-    type: http
-    server: 93.55.126.184
     port: 8080
     # full params preserved via source subscription
   - name: "213.82.87.21:443"
@@ -179,10 +185,40 @@ proxies:
     server: 213.82.87.21
     port: 443
     # full params preserved via source subscription
+  - name: "80.68.183.166:1080"
+    type: socks5
+    server: 80.68.183.166
+    port: 1080
+    # full params preserved via source subscription
+  - name: "77.89.35.50:8080"
+    type: http
+    server: 77.89.35.50
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.108.53.117:3129"
+    type: http
+    server: 77.108.53.117
+    port: 3129
+    # full params preserved via source subscription
   - name: "77.242.177.57:3129"
     type: http
     server: 77.242.177.57
     port: 3129
+    # full params preserved via source subscription
+  - name: "78.134.20.48:8080"
+    type: http
+    server: 78.134.20.48
+    port: 8080
+    # full params preserved via source subscription
+  - name: "77.108.53.117:1080"
+    type: socks5
+    server: 77.108.53.117
+    port: 1080
+    # full params preserved via source subscription
+  - name: "193.135.146.129:1080"
+    type: socks5
+    server: 193.135.146.129
+    port: 1080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -194,29 +230,35 @@ proxy-groups:
       - "🇮🇹"
       - "🇮🇹"
       - "ss-185.164.175.81"
-      - "🇮🇹"
-      - "伊朗 004"
       - "新西兰 001"
       - "新西兰 002"
+      - "新西兰 003"
+      - "法国 029"
+      - "法国 030"
+      - "法国 031"
+      - "法国 032"
+      - "法国 033"
       - "法国 034"
-      - "法国 035"
-      - "法国 036"
-      - "法国 037"
-      - "法国 038"
-      - "法国 039"
+      - "伊朗 093"
       - "🇮🇹254896 | ⚡️Telegram = t.me/S..."
-      - "🇮🇹[www.v2nodes.com] ss-IT-1625..."
+      - "🇮🇹[www.v2nodes.com] ss-IT-1623..."
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619..."
+      - "15.160.16.245:11883"
       - "46.21.186.252:1080"
-      - "15.160.16.245:12089"
-      - "78.134.20.48:8080"
-      - "149.86.206.27:8080"
-      - "45.142.134.5:8080"
-      - "77.89.35.50:8080"
-      - "85.208.200.185:8081"
+      - "77.242.177.57:3128"
+      - "194.105.85.19:8080"
+      - "77.108.53.117:3128"
+      - "185.8.148.81:8085"
+      - "188.215.44.164:1080"
       - "79.59.124.55:8080"
-      - "93.55.126.184:8080"
       - "213.82.87.21:443"
+      - "80.68.183.166:1080"
+      - "77.89.35.50:8080"
+      - "77.108.53.117:3129"
       - "77.242.177.57:3129"
+      - "78.134.20.48:8080"
+      - "77.108.53.117:1080"
+      - "193.135.146.129:1080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

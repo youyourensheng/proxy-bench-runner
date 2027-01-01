@@ -1,11 +1,11 @@
-# 地区-BE | 6 nodes
+# 地区-BE | 5 nodes
 proxies:
   - name: "@OutlineReleasedKey"
     type: ss
     server: 82.152.192.87
     port: 19999
     # full params preserved via source subscription
-  - name: "罗马尼亚 001"
+  - name: "罗马尼亚 006"
     type: vmess
     server: 37.120.236.251
     port: 443
@@ -15,7 +15,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "罗马尼亚 003"
+  - name: "罗马尼亚 008"
     type: vmess
     server: 37.120.236.252
     port: 443
@@ -23,16 +23,6 @@ proxies:
     uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
     alterId: "64"
     network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "荷兰 015"
-    type: vmess
-    server: 195.86.42.144
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
     tls: true
     skip-cert-verify: true
   - name: "🇧🇪BE_1|1.2MB/s"
@@ -53,9 +43,8 @@ proxy-groups:
     type: url-test
     proxies:
       - "@OutlineReleasedKey"
-      - "罗马尼亚 001"
-      - "罗马尼亚 003"
-      - "荷兰 015"
+      - "罗马尼亚 006"
+      - "罗马尼亚 008"
       - "🇧🇪BE_1|1.2MB/s"
       - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204

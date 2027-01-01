@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 3 nodes
+# 协议-AnyTLS | 4 nodes
 proxies:
   - name: "🇫🇷 法国 | FRA 3"
     type: anytls
@@ -15,11 +15,18 @@ proxies:
     sni: "www.microsoft.com"
     skip-cert-verify: true
     udp: true
-  - name: "FR - zhuhai.uk"
+  - name: "HK - zhuhai.uk 02"
     type: http
-    server: dongtaiwang.com@ip5.934618.xyz
-    port: 55001
+    server: 7dae6af2-c9d9-421d-b083-46bb68ca72aa@hk1.wmcdn.top
+    port: 2022
     # full params preserved via source subscription
+  - name: "HK - zhuhai.uk 02"
+    type: anytls
+    server: hk1.wmcdn.top
+    port: 2022
+    password: "7dae6af2-c9d9-421d-b083-46bb68ca72aa"
+    skip-cert-verify: true
+    udp: true
 
 proxy-groups:
   - name: "协议-AnyTLS"
@@ -27,7 +34,8 @@ proxy-groups:
     proxies:
       - "🇫🇷 法国 | FRA 3"
       - "🇺🇸 美国 | USA 2"
-      - "FR - zhuhai.uk"
+      - "HK - zhuhai.uk 02"
+      - "HK - zhuhai.uk 02"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
