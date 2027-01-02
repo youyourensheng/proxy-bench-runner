@@ -1,5 +1,10 @@
-# 地区-BE | 5 nodes
+# 地区-BE | 6 nodes
 proxies:
+  - name: "🇧🇪256658"
+    type: ss
+    server: 82.152.192.53
+    port: 19999
+    # full params preserved via source subscription
   - name: "@OutlineReleasedKey"
     type: ss
     server: 82.152.192.87
@@ -25,7 +30,7 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
-  - name: "🇧🇪BE_1|1.2MB/s"
+  - name: "🇧🇪BE_1|1.8MB/s"
     type: http
     server: 146.70.123.98
     port: 443
@@ -42,10 +47,11 @@ proxy-groups:
   - name: "地区-BE"
     type: url-test
     proxies:
+      - "🇧🇪256658"
       - "@OutlineReleasedKey"
       - "罗马尼亚 006"
       - "罗马尼亚 008"
-      - "🇧🇪BE_1|1.2MB/s"
+      - "🇧🇪BE_1|1.8MB/s"
       - "34.140.137.151:80"
     url: http://www.gstatic.com/generate_204
     interval: 300

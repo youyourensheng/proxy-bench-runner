@@ -1,4 +1,4 @@
-# 协议-AnyTLS | 3 nodes
+# 协议-AnyTLS | 7 nodes
 proxies:
   - name: "🇫🇷 法国 | FRA 3"
     type: anytls
@@ -15,12 +15,43 @@ proxies:
     sni: "www.microsoft.com"
     skip-cert-verify: true
     udp: true
-  - name: "JP - zhuhai.uk 03"
+  - name: "🇯🇵 日本 | JPN 7"
     type: anytls
     server: 168.110.45.7
     port: 8444
     password: "d97d007d55ba3d5ce8184c626c036550"
     sni: "www.bing.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "🇯🇵 日本 | JPN 8"
+    type: anytls
+    server: 161.33.185.142
+    port: 8444
+    password: "ac57971f6903eabaf989b22d1b149c50"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "ProxyPool | 🇺🇸 美国 | USA 2"
+    type: anytls
+    server: 192.3.64.202
+    port: 39099
+    password: "1e5a05fa-fe16-4651-aaa3-afc73cf1abc5"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+    udp: true
+  - name: "ProxyPool | 🇺🇸 美国 | USA 15"
+    type: anytls
+    server: 132.226.90.98
+    port: 8444
+    password: "1N3rTYGTRBvrYC4SBUSfoA=="
+    skip-cert-verify: true
+    udp: true
+  - name: "🇺🇸 美国 | USA 19"
+    type: anytls
+    server: 23.185.224.94
+    port: 2053
+    password: "duOSNJWobdaVe47lJQVpw4"
+    sni: "23-185-224-94.sslip.io"
     skip-cert-verify: true
     udp: true
 
@@ -30,7 +61,11 @@ proxy-groups:
     proxies:
       - "🇫🇷 法国 | FRA 3"
       - "🇺🇸 美国 | USA 2"
-      - "JP - zhuhai.uk 03"
+      - "🇯🇵 日本 | JPN 7"
+      - "🇯🇵 日本 | JPN 8"
+      - "ProxyPool | 🇺🇸 美国 | USA 2"
+      - "ProxyPool | 🇺🇸 美国 | USA 15"
+      - "🇺🇸 美国 | USA 19"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

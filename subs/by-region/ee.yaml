@@ -1,4 +1,4 @@
-# 地区-EE | 6 nodes
+# 地区-EE | 9 nodes
 proxies:
   - name: "丹麦 001"
     type: vmess
@@ -36,15 +36,48 @@ proxies:
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇳🇱NL_1|1.2MB/s"
+    type: vless
+    server: 141.0.187.228
+    port: 2083
+    uuid: "71b9b927-f2bd-4443-bd61-85518410be69"
+    network: "ws"
+    tls: true
+    servername: "speedtestmark.com"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 爱沙尼亚 | EST"
+    type: hysteria2
+    server: 141.0.187.113
+    port: 8443
+    password: "62850eab-7d07-4bba-a589-59a2007d67c9"
+    sni: "speedtestmark.com"
+    skip-cert-verify: true
+  - name: "🇪🇪 爱沙尼亚 | EST 2"
+    type: vless
+    server: 132.243.65.220
+    port: 8443
+    uuid: "7f2d908f-9773-42fd-be7d-7c7ccc6682d7"
+    network: "xhttp"
+    tls: true
+    servername: "ee3.relayhub.icu"
+    udp: true
+    client-fingerprint: "chrome"
+  - name: "🇪🇪 爱沙尼亚 | EST 3"
+    type: vless
+    server: 141.0.187.113
+    port: 443
+    uuid: "04ba63b1-be37-4feb-b7b4-d1cba7b94e15"
+    network: "tcp"
+    tls: true
+    servername: "auth.wetkiss.ru"
+    flow: "xtls-rprx-vision"
+    udp: true
+    client-fingerprint: "firefox"
   - name: "185.157.111.3:5678"
     type: socks5
     server: 185.157.111.3
     port: 5678
-    # full params preserved via source subscription
-  - name: "64.188.82.126:40000"
-    type: socks5
-    server: 64.188.82.126
-    port: 40000
     # full params preserved via source subscription
 
 proxy-groups:
@@ -55,8 +88,11 @@ proxy-groups:
       - "伊朗 047"
       - "捷克 007"
       - "🇪🇪[www.v2nodes.com] ss-EE-1626..."
+      - "🇳🇱NL_1|1.2MB/s"
+      - "🇪🇪 爱沙尼亚 | EST"
+      - "🇪🇪 爱沙尼亚 | EST 2"
+      - "🇪🇪 爱沙尼亚 | EST 3"
       - "185.157.111.3:5678"
-      - "64.188.82.126:40000"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

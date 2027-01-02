@@ -1,21 +1,6 @@
-# 地区-LT | 7 nodes
+# 地区-LT | 11 nodes
 proxies:
-  - name: "[222978]"
-    type: ss
-    server: 85.208.108.59
-    port: 5001
-    # full params preserved via source subscription
   - name: "立陶宛 001"
-    type: vmess
-    server: 85.206.168.71
-    port: 30000
-    cipher: "auto"
-    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
-    alterId: "64"
-    network: "ws"
-    tls: true
-    skip-cert-verify: true
-  - name: "立陶宛 003"
     type: vless
     server: 84.32.209.103
     port: 443
@@ -26,19 +11,49 @@ proxies:
     skip-cert-verify: false
     udp: true
     client-fingerprint: "chrome"
-  - name: "88.222.65.45:3128"
+  - name: "立陶宛 003"
+    type: vmess
+    server: 85.206.168.71
+    port: 30000
+    cipher: "auto"
+    uuid: "418048af-a293-4b99-9b0c-98ca3580dd24"
+    alterId: "64"
+    network: "ws"
+    tls: true
+    skip-cert-verify: true
+  - name: "84.55.46.85:8000"
     type: http
-    server: 88.222.65.45
-    port: 3128
+    server: 84.55.46.85
+    port: 8000
     # full params preserved via source subscription
-  - name: "78.63.115.20:8899"
+  - name: "84.55.46.85:8080"
+    type: http
+    server: 84.55.46.85
+    port: 8080
+    # full params preserved via source subscription
+  - name: "80.209.227.196:8443"
     type: socks5
-    server: 78.63.115.20
-    port: 8899
+    server: 80.209.227.196
+    port: 8443
     # full params preserved via source subscription
   - name: "93.93.61.153:1080"
     type: socks5
     server: 93.93.61.153
+    port: 1080
+    # full params preserved via source subscription
+  - name: "46.36.74.66:1080"
+    type: socks5
+    server: 46.36.74.66
+    port: 1080
+    # full params preserved via source subscription
+  - name: "78.153.131.244:8080"
+    type: socks5
+    server: 78.153.131.244
+    port: 8080
+    # full params preserved via source subscription
+  - name: "194.165.16.21:1080"
+    type: http
+    server: 194.165.16.21
     port: 1080
     # full params preserved via source subscription
   - name: "193.216.224.108:8192"
@@ -46,18 +61,27 @@ proxies:
     server: 193.216.224.108
     port: 8192
     # full params preserved via source subscription
+  - name: "89.116.173.233:2224"
+    type: http
+    server: 89.116.173.233
+    port: 2224
+    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LT"
     type: url-test
     proxies:
-      - "[222978]"
       - "立陶宛 001"
       - "立陶宛 003"
-      - "88.222.65.45:3128"
-      - "78.63.115.20:8899"
+      - "84.55.46.85:8000"
+      - "84.55.46.85:8080"
+      - "80.209.227.196:8443"
       - "93.93.61.153:1080"
+      - "46.36.74.66:1080"
+      - "78.153.131.244:8080"
+      - "194.165.16.21:1080"
       - "193.216.224.108:8192"
+      - "89.116.173.233:2224"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

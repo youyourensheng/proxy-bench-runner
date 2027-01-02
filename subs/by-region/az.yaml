@@ -1,14 +1,14 @@
-# 地区-AZ | 5 nodes
+# 地区-AZ | 6 nodes
 proxies:
-  - name: "85.132.108.42:3128"
+  - name: "94.20.247.34:8080"
     type: http
-    server: 85.132.108.42
-    port: 3128
+    server: 94.20.247.34
+    port: 8080
     # full params preserved via source subscription
-  - name: "185.43.189.253:3629"
+  - name: "185.129.0.78:8080"
     type: http
-    server: 185.43.189.253
-    port: 3629
+    server: 185.129.0.78
+    port: 8080
     # full params preserved via source subscription
   - name: "85.132.42.228:1080"
     type: socks5
@@ -20,6 +20,11 @@ proxies:
     server: 31.171.104.39
     port: 8080
     # full params preserved via source subscription
+  - name: "185.220.183.102:1080"
+    type: socks5
+    server: 185.220.183.102
+    port: 1080
+    # full params preserved via source subscription
   - name: "85.132.29.134:8080"
     type: http
     server: 85.132.29.134
@@ -30,10 +35,11 @@ proxy-groups:
   - name: "地区-AZ"
     type: url-test
     proxies:
-      - "85.132.108.42:3128"
-      - "185.43.189.253:3629"
+      - "94.20.247.34:8080"
+      - "185.129.0.78:8080"
       - "85.132.42.228:1080"
       - "31.171.104.39:8080"
+      - "185.220.183.102:1080"
       - "85.132.29.134:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300

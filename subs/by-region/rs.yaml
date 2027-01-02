@@ -1,4 +1,4 @@
-# 地区-RS | 22 nodes
+# 地区-RS | 15 nodes
 proxies:
   - name: "荷兰 018"
     type: vless
@@ -85,49 +85,25 @@ proxies:
     network: "ws"
     tls: true
     skip-cert-verify: true
+  - name: "🇷🇸RS_1|1.5MB/s"
+    type: http
+    server: 146.70.221.34
+    port: 443
+    tls: true
+    skip-cert-verify: true
   - name: "178.254.148.221:1080"
     type: socks5
     server: 178.254.148.221
     port: 1080
-    # full params preserved via source subscription
-  - name: "178.254.146.215:1080"
-    type: socks5
-    server: 178.254.146.215
-    port: 1080
-    # full params preserved via source subscription
-  - name: "212.200.223.89:8080"
-    type: http
-    server: 212.200.223.89
-    port: 8080
-    # full params preserved via source subscription
-  - name: "178.254.156.245:1080"
-    type: socks5
-    server: 178.254.156.245
-    port: 1080
-    # full params preserved via source subscription
-  - name: "82.117.211.42:8085"
-    type: http
-    server: 82.117.211.42
-    port: 8085
     # full params preserved via source subscription
   - name: "87.250.63.90:8080"
     type: http
     server: 87.250.63.90
     port: 8080
     # full params preserved via source subscription
-  - name: "109.245.110.145:4145"
-    type: socks5
-    server: 109.245.110.145
-    port: 4145
-    # full params preserved via source subscription
   - name: "195.178.56.37:8080"
     type: http
     server: 195.178.56.37
-    port: 8080
-    # full params preserved via source subscription
-  - name: "195.178.56.35:8080"
-    type: http
-    server: 195.178.56.35
     port: 8080
     # full params preserved via source subscription
   - name: "109.245.231.73:8192"
@@ -135,25 +111,15 @@ proxies:
     server: 109.245.231.73
     port: 8192
     # full params preserved via source subscription
-  - name: "109.111.242.134:6666"
-    type: http
-    server: 109.111.242.134
-    port: 6666
-    # full params preserved via source subscription
-  - name: "95.140.118.34:1080"
+  - name: "81.18.52.54:1080"
     type: socks5
-    server: 95.140.118.34
+    server: 81.18.52.54
     port: 1080
     # full params preserved via source subscription
   - name: "87.250.63.90:80"
     type: http
     server: 87.250.63.90
     port: 80
-    # full params preserved via source subscription
-  - name: "178.254.138.209:8080"
-    type: http
-    server: 178.254.138.209
-    port: 8080
     # full params preserved via source subscription
 
 proxy-groups:
@@ -168,20 +134,13 @@ proxy-groups:
       - "荷兰 038"
       - "荷兰 040"
       - "塞尔维亚 001"
+      - "🇷🇸RS_1|1.5MB/s"
       - "178.254.148.221:1080"
-      - "178.254.146.215:1080"
-      - "212.200.223.89:8080"
-      - "178.254.156.245:1080"
-      - "82.117.211.42:8085"
       - "87.250.63.90:8080"
-      - "109.245.110.145:4145"
       - "195.178.56.37:8080"
-      - "195.178.56.35:8080"
       - "109.245.231.73:8192"
-      - "109.111.242.134:6666"
-      - "95.140.118.34:1080"
+      - "81.18.52.54:1080"
       - "87.250.63.90:80"
-      - "178.254.138.209:8080"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

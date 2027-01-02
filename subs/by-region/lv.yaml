@@ -1,10 +1,5 @@
-# 地区-LV | 7 nodes
+# 地区-LV | 5 nodes
 proxies:
-  - name: "⚡02"
-    type: ss
-    server: 185.135.86.175
-    port: 9094
-    # full params preserved via source subscription
   - name: "荷兰 037"
     type: vless
     server: 185.126.66.96
@@ -15,47 +10,36 @@ proxies:
     servername: "84-38-184-32.sslip.io"
     skip-cert-verify: false
     udp: true
-  - name: "🇱🇻[www.v2nodes.com] vless-LV-1..."
-    type: vless
-    server: 31.76.104.19
-    port: 2083
-    uuid: "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
-    network: "ws"
-    tls: true
-    servername: "onecloudstream.com"
-    client-fingerprint: "firefox"
   - name: "77.38.244.214:80"
     type: http
     server: 77.38.244.214
     port: 80
     # full params preserved via source subscription
-  - name: "31.170.19.4:4153"
+  - name: "195.13.182.212:443"
     type: socks5
-    server: 31.170.19.4
-    port: 4153
+    server: 195.13.182.212
+    port: 443
     # full params preserved via source subscription
-  - name: "31.170.17.225:4153"
-    type: socks5
-    server: 31.170.17.225
-    port: 4153
+  - name: "195.13.182.212:20612"
+    type: http
+    server: 195.13.182.212
+    port: 20612
     # full params preserved via source subscription
-  - name: "195.13.182.211:8080"
+  - name: "159.148.146.65:5678"
     type: socks5
-    server: 195.13.182.211
-    port: 8080
+    server: 159.148.146.65
+    port: 5678
     # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LV"
     type: url-test
     proxies:
-      - "⚡02"
       - "荷兰 037"
-      - "🇱🇻[www.v2nodes.com] vless-LV-1..."
       - "77.38.244.214:80"
-      - "31.170.19.4:4153"
-      - "31.170.17.225:4153"
-      - "195.13.182.211:8080"
+      - "195.13.182.212:443"
+      - "195.13.182.212:20612"
+      - "159.148.146.65:5678"
     url: http://www.gstatic.com/generate_204
     interval: 300
 

@@ -1,16 +1,21 @@
-# 地区-LU | 6 nodes
+# 地区-LU | 5 nodes
 proxies:
-  - name: "@proxy_online_net"
+  - name: "🇱🇺256626"
+    type: ss
+    server: 158.173.198.18
+    port: 19999
+    # full params preserved via source subscription
+  - name: "🇱🇺256628"
     type: ss
     server: 158.173.198.9
     port: 19999
     # full params preserved via source subscription
-  - name: "🇱🇺254594"
+  - name: "@hex_proxy"
     type: ss
     server: 92.223.88.176
     port: 19999
     # full params preserved via source subscription
-  - name: "丹麦 002"
+  - name: "丹麦 003"
     type: vmess
     server: 158.173.198.6
     port: 11371
@@ -20,37 +25,22 @@ proxies:
     network: "tcp"
     tls: true
     skip-cert-verify: true
-  - name: "丹麦 006"
-    type: vmess
-    server: 158.173.198.17
-    port: 1270
-    cipher: "auto"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: "0"
-    network: "tcp"
+  - name: "🇱🇺LU_1|2.4MB/s"
+    type: http
+    server: 185.221.132.242
+    port: 443
     tls: true
     skip-cert-verify: true
-  - name: "107.189.11.28:8443"
-    type: socks5
-    server: 107.189.11.28
-    port: 8443
-    # full params preserved via source subscription
-  - name: "107.189.11.28:7443"
-    type: socks5
-    server: 107.189.11.28
-    port: 7443
-    # full params preserved via source subscription
 
 proxy-groups:
   - name: "地区-LU"
     type: url-test
     proxies:
-      - "@proxy_online_net"
-      - "🇱🇺254594"
-      - "丹麦 002"
-      - "丹麦 006"
-      - "107.189.11.28:8443"
-      - "107.189.11.28:7443"
+      - "🇱🇺256626"
+      - "🇱🇺256628"
+      - "@hex_proxy"
+      - "丹麦 003"
+      - "🇱🇺LU_1|2.4MB/s"
     url: http://www.gstatic.com/generate_204
     interval: 300
 
